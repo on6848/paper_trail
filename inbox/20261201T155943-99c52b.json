@@ -1,0 +1,169 @@
+[
+ {
+  "url": "10.1109/cscwd.2014.6846815",
+  "title": "An effective demonstration for group collaboration based on storyline visualization technology",
+  "context": "Storyline可視化の網羅調査（共同作業）",
+  "project": "",
+  "tags": [
+   "storyline",
+   "応用"
+  ],
+  "source": "chat",
+  "at": "2026-12-01T15:59:33Z"
+ },
+ {
+  "url": "10.1007/s00371-019-01789-1",
+  "title": "Evaluation on visualization methods of dynamic collaborative relationships for project management",
+  "context": "Storyline可視化の網羅調査（他手法との比較評価）",
+  "project": "",
+  "tags": [
+   "storyline",
+   "ユーザー評価"
+  ],
+  "source": "chat",
+  "at": "2026-12-01T15:59:33Z"
+ },
+ {
+  "url": "10.1007/s11192-018-2803-x",
+  "title": "LitStoryTeller+: an interactive system for multi-level scientific paper visual storytelling with a supportive text mining toolbox",
+  "context": "Storyline可視化の網羅調査（論文の物語化）",
+  "project": "",
+  "tags": [
+   "storyline",
+   "システム・ツール"
+  ],
+  "source": "chat",
+  "at": "2026-12-01T15:59:33Z"
+ },
+ {
+  "url": "10.1016/j.vrih.2022.08.008",
+  "title": "NPIPVis: A visualization system involving NBA visual analysis and integrated learning model prediction",
+  "context": "Storyline可視化の網羅調査（スポーツへの応用）",
+  "project": "",
+  "tags": [
+   "storyline",
+   "応用"
+  ],
+  "source": "chat",
+  "at": "2026-12-01T15:59:33Z"
+ },
+ {
+  "url": "",
+  "title": "Visualizing the Spatio-Temporal Evolution of Gameplay using Storyline Visualization: A Study with League of Legends",
+  "context": "Storyline可視化の網羅調査（ゲームへの応用）",
+  "project": "",
+  "tags": [
+   "storyline",
+   "応用"
+  ],
+  "source": "chat",
+  "at": "2026-12-01T15:59:33Z"
+ },
+ {
+  "url": "10.1109/CW.2013.36",
+  "title": "A Study on Enhancing Timeline-Like Visualization with Verbal Text",
+  "context": "Storyline可視化の網羅調査（文章ラベルの付与）",
+  "project": "",
+  "tags": [
+   "storyline",
+   "物語・テキスト"
+  ],
+  "source": "chat",
+  "at": "2026-12-01T15:59:33Z"
+ },
+ {
+  "url": "",
+  "title": "Visual exploratory tool for storyline generation",
+  "context": "Storyline可視化の網羅調査（データ生成ツール）",
+  "project": "",
+  "tags": [
+   "storyline",
+   "システム・ツール"
+  ],
+  "source": "chat",
+  "at": "2026-12-01T15:59:33Z"
+ },
+ {
+  "url": "",
+  "title": "Exploring Dinofun park happenings",
+  "context": "Storyline可視化の網羅調査（VAST Challenge 2015）",
+  "project": "",
+  "tags": [
+   "storyline",
+   "応用"
+  ],
+  "source": "chat",
+  "at": "2026-12-01T15:59:33Z"
+ },
+ {
+  "url": "10.1109/BigData.2015.7363802",
+  "title": "Visual analysis of bi-directional movement behavior",
+  "context": "Storyline可視化の網羅調査（移動データ）",
+  "project": "",
+  "tags": [
+   "storyline",
+   "応用"
+  ],
+  "source": "chat",
+  "at": "2026-12-01T15:59:33Z"
+ },
+ {
+  "url": "",
+  "title": "An application of optimization method for storyline based on cluster analysis",
+  "context": "Storyline可視化の網羅調査（クラスタ分析と最適化）",
+  "project": "",
+  "tags": [
+   "storyline",
+   "レイアウト手法"
+  ],
+  "source": "chat",
+  "at": "2026-12-01T15:59:33Z"
+ },
+ {
+  "url": "10.1007/978-3-031-28694-0_9",
+  "title": "Design of a Process and a Container-Based Cloud Architecture for the Automatic Generation of Storyline Visualizations",
+  "context": "Storyline可視化の網羅調査（自動生成のクラウド基盤）",
+  "project": "",
+  "tags": [
+   "storyline",
+   "システム・ツール"
+  ],
+  "source": "chat",
+  "at": "2026-12-01T15:59:33Z"
+ },
+ {
+  "url": "",
+  "title": "Story of a 'Storyline Visualization' in High School Readings",
+  "context": "Storyline可視化の網羅調査（教育への応用）",
+  "project": "",
+  "tags": [
+   "storyline",
+   "応用"
+  ],
+  "source": "chat",
+  "at": "2026-12-01T15:59:33Z"
+ },
+ {
+  "url": "10.1145/1842993.1843035",
+  "title": "Tracing genealogical data with TimeNets",
+  "context": "Storyline可視化の網羅調査（系図。周辺手法）",
+  "project": "",
+  "tags": [
+   "storyline周辺"
+  ],
+  "source": "chat",
+  "at": "2026-12-01T15:59:33Z"
+ },
+ {
+  "url": "2601.15295",
+  "title": "Elsewise: Authoring Open-ended Interactive Narrative with Possibility Space Visualization",
+  "context": "Storyline可視化の網羅調査（Bundled Storylineの新提案）",
+  "project": "",
+  "tags": [
+   "storyline周辺",
+   "LLM"
+  ],
+  "source": "chat",
+  "at": "2026-12-01T15:59:33Z"
+ }
+]
