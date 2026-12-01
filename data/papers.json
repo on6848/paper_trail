@@ -1,6 +1,1564 @@
 {
- "updated": "2026-12-01T16:01:17+00:00",
+ "updated": "2026-12-01T16:03:35+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T21:07:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Padia et al. 2019。計画手法によるstoryline生成",
+     "url": null
+    },
+    {
+     "at": "2026-09-29T21:17:08Z",
+     "source": "chat",
+     "project": null,
+     "context": "要約:複数の時間軸を持つ物語を自動構成し可視化。新規性:HTN計画をYarnに組込み非線形の物語も扱う",
+     "url": "https://www.semanticscholar.org/paper/eea1717db0943d1e53c98e2faa298618f39c81d3"
+    },
+    {
+     "at": "2026-12-01T15:59:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（Yarnの拡張版）",
+     "url": "https://doi.org/10.1016/j.cag.2018.11.004"
+    },
+    {
+     "at": "2026-12-01T16:00:51Z",
+     "source": "chat",
+     "project": null,
+     "context": "複数の時間軸を持つ非線形な物語をstorylineで描く例として紹介",
+     "url": "https://doi.org/10.1016/j.cag.2018.11.004"
+    }
+   ],
+   "title": "A system for generating storyline visualizations using hierarchical task network planning",
+   "authors": [
+    "Kalpesh Padia",
+    "K. Bandara",
+    "Christopher G. Healey"
+   ],
+   "year": 2019,
+   "venue": "Computers & graphics",
+   "abstract": "Abstract Existing storyline visualization techniques present narratives as a node-link graph where a sequence of links shows the evolution of causal and temporal relationships between characters in the narrative. These techniques make a number of simplifying assumptions about the narrative structure, however. They assume that all narratives progress linearly in time, with a well-defined beginning, middle, and end. They assume that the narrative is complete prior to visualization. They also assume that at least two participants interact at every event. Finally, they assume that all events in the narrative occur along a single timeline. Thus, while existing techniques are suitable for visualizing linear narratives, they are not well suited for visualizing narratives with multiple timelines, non-linear narratives such as those with flashbacks, or for narratives that contain events with only one participant. In our previous work we presented Yarn, a system for automatic construction and visualization of narratives with multiple timelines. Yarn employs hierarchical task network planning to generate all possible narrative timelines and visualize them in a web-based interface. In this work, we extend Yarn to support non-linear narratives with flashbacks and flash-forwards, and non-linear point-of-view narratives. Our technique supports both single-participant as well as multi-participant events in the narrative, and constructs both linear as well as non-linear narratives. Additionally, it enables pairwise comparison within a group of multiple narrative timelines.",
+   "tldr": "Yarn is extended, a system for automatic construction and visualization of narratives with multiple timelines, and constructs both linear as well as non-linear narratives, and enables pairwise comparison within a group of multiple narrative timelines.",
+   "citationCount": 31,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/eea1717db0943d1e53c98e2faa298618f39c81d3",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "eea1717db0943d1e53c98e2faa298618f39c81d3",
+    "doi": "10.1016/j.cag.2018.11.004"
+   },
+   "key": "doi:10.1016/j.cag.2018.11.004",
+   "verified": true,
+   "firstSeen": "2026-09-29T21:07:13Z",
+   "lastSeen": "2026-12-01T16:00:51Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T21:20:02Z",
+     "source": "chat",
+     "project": null,
+     "context": "要約:映画の語られる順と実際の時系列順を曲線で対比。新規性:非線形な物語構造のパターンを可視化し10作品で分析",
+     "url": "https://doi.org/10.1109/tvcg.2017.2744118"
+    },
+    {
+     "at": "2026-12-01T16:00:51Z",
+     "source": "chat",
+     "project": null,
+     "context": "物語内の時間と語りの順序の両方を扱う可視化の代表例として紹介",
+     "url": "https://doi.org/10.1109/tvcg.2017.2744118"
+    }
+   ],
+   "title": "Visualizing Nonlinear Narratives with Story Curves",
+   "authors": [
+    "Nam Wook Kim",
+    "Benjamin Bach",
+    "Hyejin Im",
+    "Sasha Schriber",
+    "M. Gross",
+    "H. Pfister"
+   ],
+   "year": 2018,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 86,
+   "pdf": "https://hdl.handle.net/20.500.11820/38200ad1-f671-4a2f-9f01-33584a7bbcb8",
+   "url": "https://www.semanticscholar.org/paper/905c6b08557252253be51e09cf397a73837f4e89",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "905c6b08557252253be51e09cf397a73837f4e89",
+    "doi": "10.1109/tvcg.2017.2744118"
+   },
+   "key": "doi:10.1109/tvcg.2017.2744118",
+   "verified": true,
+   "firstSeen": "2026-09-29T21:20:02Z",
+   "lastSeen": "2026-12-01T16:00:51Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T21:07:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "CHI 2025。storyline等の可視化を執筆支援に応用",
+     "url": "https://arxiv.org/abs/2410.07486"
+    },
+    {
+     "at": "2026-09-29T21:17:08Z",
+     "source": "chat",
+     "project": null,
+     "context": "要約:人物・場所・出来事の可視化を操作して文章を編集。新規性:可視化の操作をLLMで本文修正に反映",
+     "url": "https://www.semanticscholar.org/paper/e247b1948acffc5241be56eefea158eb9dc800c2"
+    },
+    {
+     "at": "2026-12-01T16:00:51Z",
+     "source": "chat",
+     "project": null,
+     "context": "fabula（時系列）とsyuzhet（語りの順）を枠組みで区別した例として紹介",
+     "url": "https://arxiv.org/abs/2410.07486"
+    }
+   ],
+   "title": "Visual Story-Writing: Writing by Manipulating Visual Representations of Stories",
+   "authors": [
+    "Damien Masson",
+    "Zixin Zhao",
+    "Fanny Chevalier"
+   ],
+   "year": 2024,
+   "venue": "ACM Symposium on User Interface Software and Technology",
+   "abstract": "We define “visual story-writing” as using visual representations of story elements to support writing and revising narrative texts. To demonstrate this approach, we developed a text editor that automatically visualizes a graph of entity interactions, movement between locations, and a timeline of story events. Interacting with these visualizations results in suggested text edits: for example, connecting two characters in the graph creates an interaction between them, moving an entity updates their described location, and rearranging events on the timeline reorganizes the narrative sequence. Through two user studies on narrative text editing and writing, we found that visuals supported participants in planning high-level revisions, tracking story elements, and exploring story variations in ways that encourage creativity. Broadly, our work lays the foundation for writing support, not just through words, but also visuals.",
+   "tldr": "Through two user studies on narrative text editing and writing, it is found that visuals supported participants in planning high-level revisions, tracking story elements, and exploring story variations in ways that encourage creativity.",
+   "citationCount": 19,
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3746059.3747758",
+   "url": "https://www.semanticscholar.org/paper/e247b1948acffc5241be56eefea158eb9dc800c2",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "e247b1948acffc5241be56eefea158eb9dc800c2",
+    "arxiv": "2410.07486",
+    "doi": "10.1145/3746059.3747758"
+   },
+   "key": "arxiv:2410.07486",
+   "verified": true,
+   "firstSeen": "2026-09-29T21:07:13Z",
+   "lastSeen": "2026-12-01T16:00:51Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T21:11:08Z",
+     "source": "chat",
+     "project": null,
+     "context": "storylineの応用例。グループ共同作業の分析",
+     "url": null
+    },
+    {
+     "at": "2026-09-29T21:17:08Z",
+     "source": "chat",
+     "project": null,
+     "context": "要約:グループ共同作業の推移をstorylineで表示。新規性:協働分析へのstoryline適用（題名ベースの要約）",
+     "url": "https://www.semanticscholar.org/paper/4c719be1b4e45d2d9a8b49faebc73a696daade33"
+    },
+    {
+     "at": "2026-12-01T15:59:33Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（共同作業）",
+     "url": "https://doi.org/10.1109/cscwd.2014.6846815"
+    }
+   ],
+   "title": "An effective demonstration for group collaboration based on storyline visualization technology",
+   "authors": [
+    "Qiang Lu",
+    "Xiang-Yuan Zhu",
+    "Li Liu",
+    "Shu-Bo Cao"
+   ],
+   "year": 2014,
+   "venue": "International Conference on Computer Supported Cooperative Work in Design",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 13,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/4c719be1b4e45d2d9a8b49faebc73a696daade33",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "4c719be1b4e45d2d9a8b49faebc73a696daade33",
+    "doi": "10.1109/cscwd.2014.6846815"
+   },
+   "key": "doi:10.1109/cscwd.2014.6846815",
+   "verified": true,
+   "firstSeen": "2026-09-29T21:11:08Z",
+   "lastSeen": "2026-12-01T15:59:33Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T20:50:20Z",
+     "source": "chat",
+     "project": null,
+     "context": "向きのある辺を持つストーリーライン系手法の例",
+     "url": null
+    },
+    {
+     "at": "2026-09-29T21:07:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Kim, Card, Heer 2010。storylineに近い系譜の時系列可視化",
+     "url": null
+    },
+    {
+     "at": "2026-12-01T15:59:33Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（系図。周辺手法）",
+     "url": "https://doi.org/10.1145/1842993.1843035"
+    }
+   ],
+   "title": "Tracing genealogical data with TimeNets",
+   "authors": [
+    "Nam Wook Kim",
+    "S. Card",
+    "Jeffrey Heer"
+   ],
+   "year": 2010,
+   "venue": "International Working Conference on Advanced Visual Interfaces",
+   "abstract": null,
+   "tldr": "TimeNets, a new visualization technique for genealogical data that facilitates perception of temporal trends and provides a substrate for communicating non-hierarchical patterns such as divorce, remarriage, and plural marriage is presented.",
+   "citationCount": 88,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/24f0231e58fc41ee6c293f31b3eeb2244215da62",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "24f0231e58fc41ee6c293f31b3eeb2244215da62",
+    "doi": "10.1145/1842993.1843035"
+   },
+   "key": "doi:10.1145/1842993.1843035",
+   "verified": true,
+   "firstSeen": "2026-09-29T20:50:20Z",
+   "lastSeen": "2026-12-01T15:59:33Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-01T15:59:33Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（他手法との比較評価）",
+     "url": "https://doi.org/10.1007/s00371-019-01789-1"
+    }
+   ],
+   "title": "Evaluation on visualization methods of dynamic collaborative relationships for project management",
+   "authors": [
+    "Qiang Lu",
+    "Jing Huang",
+    "Qingyu Zhang",
+    "Xiao-Hui Yuan",
+    "Jie Li"
+   ],
+   "year": 2020,
+   "venue": "The Visual Computer",
+   "abstract": null,
+   "tldr": "This work presents an evaluation system and design a task-based user evaluation experiment with the Dutch railway project data and lists three key recommendations to provide preliminary clues to visual designers that can help the designers discover faster and more accurate ways to visualize the characteristics and changes of collaborative relationships, thus promoting the smooth progress of collaborative work.",
+   "citationCount": 5,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/4a59d9e5a094b56f84376322166ce717cfad4723",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "4a59d9e5a094b56f84376322166ce717cfad4723",
+    "doi": "10.1007/s00371-019-01789-1"
+   },
+   "key": "doi:10.1007/s00371-019-01789-1",
+   "verified": true,
+   "firstSeen": "2026-12-01T15:59:33Z",
+   "lastSeen": "2026-12-01T15:59:33Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-01T15:59:33Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（論文の物語化）",
+     "url": "https://doi.org/10.1007/s11192-018-2803-x"
+    }
+   ],
+   "title": "LitStoryTeller+: an interactive system for multi-level scientific paper visual storytelling with a supportive text mining toolbox",
+   "authors": [
+    "Q. Ping",
+    "Chaomei Chen"
+   ],
+   "year": 2018,
+   "venue": "Scientometrics",
+   "abstract": null,
+   "tldr": "LitStoryTeller+, an interactive system under a unified framework that can support both meso-level and micro-level scientific paper visual storytelling, uses entities (concepts and terminologies) as basic visual elements, and visualize entity storylines across papers and within a paper borrowing metaphors from screen play.",
+   "citationCount": 10,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/74d0698411d17d8fc57f021a4d3a07eab97e25d3",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "74d0698411d17d8fc57f021a4d3a07eab97e25d3",
+    "doi": "10.1007/s11192-018-2803-x"
+   },
+   "key": "doi:10.1007/s11192-018-2803-x",
+   "verified": true,
+   "firstSeen": "2026-12-01T15:59:33Z",
+   "lastSeen": "2026-12-01T15:59:33Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-01T15:59:33Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（スポーツへの応用）",
+     "url": "https://doi.org/10.1016/j.vrih.2022.08.008"
+    }
+   ],
+   "title": "NPIPVis: A Visualization System Involving NBA Visual Analysis and Integrated Learning Model Prediction",
+   "authors": [
+    "Zhuo Shi",
+    "Mingrui Li",
+    "Meng Wang",
+    "Jing Shen",
+    "Wei Chen",
+    "Xiaonan Luo"
+   ],
+   "year": 2022,
+   "venue": "Virtual Reality & Intelligent Hardware",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 12,
+   "pdf": "https://www.sciencedirect.com/science/article/pii/S2096579622000833/pdf",
+   "url": "https://www.semanticscholar.org/paper/4d25962b3b4f71113d6fcf73266eed7aa01bc045",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "4d25962b3b4f71113d6fcf73266eed7aa01bc045",
+    "doi": "10.1016/j.vrih.2022.08.008"
+   },
+   "key": "doi:10.1016/j.vrih.2022.08.008",
+   "verified": true,
+   "firstSeen": "2026-12-01T15:59:33Z",
+   "lastSeen": "2026-12-01T15:59:33Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-01T15:59:33Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（ゲームへの応用）",
+     "url": null
+    }
+   ],
+   "title": "Visualizing the Spatio-Temporal Evolution of Gameplay using Storyline Visualization: A Study with League of Legends",
+   "authors": [
+    "G. Wallner",
+    "Letian Wang",
+    "C. Dormann"
+   ],
+   "year": 2023,
+   "venue": "Proc. ACM Hum. Comput. Interact.",
+   "abstract": "Players increasingly adopt a data-driven approach to review and improve their gaming skills. In the wake of this, spatio-temporal visualizations gained popularity but remain challenging to design. Storyline visualizations are unique in the way they integrate time and location information into a single view to show how entity relationships develop over time. We adopt the storyline visualization technique to summarize gameplay for the purpose of post-play review. We demonstrate the method by applying it to League of Legends matches and evaluated it with 39 players of the game in a task-based online study using the triad framework for spatio-temporal queries by Peuquet. Results indicate that players responded positively to the approach and could, by and large, solve tasks well but that time-based tasks proved most challenging and least efficient to solve. Based on our findings, we reflect on possibilities for enhancing the design of storyline visualizations for game-related data analysis.",
+   "tldr": "This work adopts the storyline visualization technique to summarize gameplay for the purpose of post-play review and reflects on possibilities for enhancing the design of storyline visualizations for game-related data analysis.",
+   "citationCount": 16,
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3611058",
+   "url": "https://www.semanticscholar.org/paper/63d61de40d2e005639ce096c9e672ffd2d4a6c8e",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "63d61de40d2e005639ce096c9e672ffd2d4a6c8e",
+    "doi": "10.1145/3611058"
+   },
+   "key": "doi:10.1145/3611058",
+   "verified": true,
+   "firstSeen": "2026-12-01T15:59:33Z",
+   "lastSeen": "2026-12-01T15:59:33Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-01T15:59:33Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（文章ラベルの付与）",
+     "url": "https://doi.org/10.1109/cw.2013.36"
+    }
+   ],
+   "title": "A Study on Enhancing Timeline-Like Visualization with Verbal Text",
+   "authors": [
+    "Jia-Kai Chou",
+    "Isaac Liao",
+    "K. Ma",
+    "Chuan-Kai Yang"
+   ],
+   "year": 2013,
+   "venue": "International Conference on Cyberworlds",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 2,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/9dcba93c21e3820aae1d23293b2b8ac779852244",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "9dcba93c21e3820aae1d23293b2b8ac779852244",
+    "doi": "10.1109/cw.2013.36"
+   },
+   "key": "doi:10.1109/cw.2013.36",
+   "verified": true,
+   "firstSeen": "2026-12-01T15:59:33Z",
+   "lastSeen": "2026-12-01T15:59:33Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-01T15:59:33Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（データ生成ツール）",
+     "url": null
+    }
+   ],
+   "title": "Visual exploratory tool for storyline generation",
+   "authors": [
+    "Erk Ediz Akyigit",
+    "Tugkan Cengiz",
+    "Onur Burak Yıldırım",
+    "Selim Balcısoy"
+   ],
+   "year": 2014,
+   "venue": "IEEE Conference on Visual Analytics Science and Technology",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 3,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/5210e00ee86b8d811d1e51df54c493178338abb4",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "5210e00ee86b8d811d1e51df54c493178338abb4",
+    "doi": "10.1109/vast.2014.7042497"
+   },
+   "key": "doi:10.1109/vast.2014.7042497",
+   "verified": true,
+   "firstSeen": "2026-12-01T15:59:33Z",
+   "lastSeen": "2026-12-01T15:59:33Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-01T15:59:33Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（VAST Challenge 2015）",
+     "url": null
+    }
+   ],
+   "title": "Exploring Dinofun park happenings",
+   "authors": [
+    "Pascal Held",
+    "C. Braune",
+    "R. Kruse"
+   ],
+   "year": 2015,
+   "venue": "IEEE Conference on Visual Analytics Science and Technology",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 1,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/1fe395f85efdeafae1fa0d4994a577200e202310",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "1fe395f85efdeafae1fa0d4994a577200e202310",
+    "doi": "10.1109/vast.2015.7347658"
+   },
+   "key": "doi:10.1109/vast.2015.7347658",
+   "verified": true,
+   "firstSeen": "2026-12-01T15:59:33Z",
+   "lastSeen": "2026-12-01T15:59:33Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-01T15:59:33Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（移動データ）",
+     "url": "https://doi.org/10.1109/bigdata.2015.7363802"
+    }
+   ],
+   "title": "Visual analysis of bi-directional movement behavior",
+   "authors": [
+    "Yixian Zheng",
+    "Wenchao Wu",
+    "Huamin Qu",
+    "Chunyan Ma",
+    "Lionel M. Ni"
+   ],
+   "year": 2015,
+   "venue": "2015 IEEE International Conference on Big Data (Big Data)",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 9,
+   "pdf": null,
+   "url": "https://doi.org/10.1109/bigdata.2015.7363802",
+   "metaSource": "crossref",
+   "ids": {
+    "doi": "10.1109/bigdata.2015.7363802"
+   },
+   "key": "doi:10.1109/bigdata.2015.7363802",
+   "verified": true,
+   "firstSeen": "2026-12-01T15:59:33Z",
+   "lastSeen": "2026-12-01T15:59:33Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-01T15:59:33Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（クラスタ分析と最適化）",
+     "url": null
+    }
+   ],
+   "title": "An application of optimization method for storyline based on cluster analysis",
+   "authors": [
+    "Yuhua Liu",
+    "Hanfei Lin",
+    "Yitao Liang",
+    "Chang-Bo Wang"
+   ],
+   "year": 2017,
+   "venue": "International Symposiu on Visual Information Communication and Interaction",
+   "abstract": null,
+   "tldr": "This paper introduces the idea of cluster analysis to the storyline to present the clustering information and reduce the time complexity under the condition where a large number of entities interact in the same period.",
+   "citationCount": 3,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/b13c76c59ab3e825b4cb64f7bab9e2681fbed239",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "b13c76c59ab3e825b4cb64f7bab9e2681fbed239",
+    "doi": "10.1145/3105971.3105986"
+   },
+   "key": "doi:10.1145/3105971.3105986",
+   "verified": true,
+   "firstSeen": "2026-12-01T15:59:33Z",
+   "lastSeen": "2026-12-01T15:59:33Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-01T15:59:33Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（自動生成のクラウド基盤）",
+     "url": "https://doi.org/10.1007/978-3-031-28694-0_9"
+    }
+   ],
+   "title": "Design of a Process and a Container-Based Cloud Architecture for the Automatic Generation of Storyline Visualizations",
+   "authors": [
+    "Emilio di Giacomo",
+    "B. di Martino",
+    "W. Didimo",
+    "A. Esposito",
+    "G. Liotta",
+    "F. Montecchiani"
+   ],
+   "year": 2023,
+   "venue": "International Conference on Advanced Information Networking and Applications",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 0,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/108304a1ec648ebc4683a32b75a755fc568855a2",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "108304a1ec648ebc4683a32b75a755fc568855a2",
+    "doi": "10.1007/978-3-031-28694-0_9"
+   },
+   "key": "doi:10.1007/978-3-031-28694-0_9",
+   "verified": true,
+   "firstSeen": "2026-12-01T15:59:33Z",
+   "lastSeen": "2026-12-01T15:59:33Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-01T15:59:33Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（教育への応用）",
+     "url": null
+    }
+   ],
+   "title": "Story of a ‘storyline visualization’ in high school readings",
+   "authors": [
+    "K. Osmakcic",
+    "Kristina Kocijan"
+   ],
+   "year": 2017,
+   "venue": "International Convention on Information and Communication Technology, Electronics and Microelectronics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 2,
+   "pdf": "http://darhiv.ffzg.unizg.hr/id/eprint/8837/1/Osmakcic%26Kocijan_MIPRO2017.pdf",
+   "url": "https://www.semanticscholar.org/paper/c7a168edb589a8f94cb3b326bc6bdd28ce6981ff",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "c7a168edb589a8f94cb3b326bc6bdd28ce6981ff",
+    "doi": "10.23919/mipro.2017.7973532"
+   },
+   "key": "doi:10.23919/mipro.2017.7973532",
+   "verified": true,
+   "firstSeen": "2026-12-01T15:59:33Z",
+   "lastSeen": "2026-12-01T15:59:33Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-01T15:59:33Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（Bundled Storylineの新提案）",
+     "url": "https://arxiv.org/abs/2601.15295"
+    }
+   ],
+   "title": "Elsewise: Authoring Open-ended Interactive Narrative with Possibility Space Visualization",
+   "authors": [
+    "Yi Wang",
+    "John Joon Young Chung",
+    "Melissa Roemmele",
+    "Yuqian Sun",
+    "Tiffany Wang",
+    "Shm Garanganao Almeda",
+    "Brett A. Halperin",
+    "Yuwen Lu",
+    "Max Kreminski"
+   ],
+   "year": 2025,
+   "venue": "arXiv",
+   "abstract": "Interactive narrative (IN) authors craft spaces of divergent narrative possibilities for players to explore, with the player's input determining which narrative possibilities they actually experience. Generative AI can enable new forms of IN by improvisationally expanding on pre-authored content in response to open-ended player input. However, this extrapolation risks widening the gap between author-envisioned and player-experienced stories, potentially limiting the strength of plot progression and the communication of the author's narrative intent. To bridge the gap, we introduce Elsewise: an authoring tool for LLM-based INs that implements a novel Bundled Storyline concept to enhance author's perception and understanding of the narrative possibility space, allowing authors to explore similarities and differences between possible playthroughs of their IN in terms of open-ended, user-configurable narrative dimensions. A user study (n=12) shows that our approach improves author anticipation of player-experienced narrative, leading to more effective control and exploration of the narrative possibility spaces.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2601.15295",
+   "url": "https://arxiv.org/abs/2601.15295",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2601.15295"
+   },
+   "key": "arxiv:2601.15295",
+   "verified": true,
+   "firstSeen": "2026-12-01T15:59:33Z",
+   "lastSeen": "2026-12-01T15:59:33Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T21:11:08Z",
+     "source": "chat",
+     "project": null,
+     "context": "storylineの応用例。動的ハイパーグラフ（多人数の関係）を展開",
+     "url": null
+    },
+    {
+     "at": "2026-09-29T21:17:08Z",
+     "source": "chat",
+     "project": null,
+     "context": "要約:多人数が同時に関わる関係の時間変化を線で展開。新規性:動的ハイパーグラフにstorylineを適用しPAOHVisより良好",
+     "url": "https://www.semanticscholar.org/paper/de68b032dab743d5f0236aa043990e037c477d0e"
+    },
+    {
+     "at": "2026-09-30T03:52:35Z",
+     "source": "chat",
+     "project": null,
+     "context": "たぐり×storyline。多人数の関係（官公演の制作陣）を扱う先行例",
+     "url": "https://doi.org/10.1177/14738716211045007"
+    },
+    {
+     "at": "2026-12-01T15:59:25Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（ハイパーグラフへの拡張）",
+     "url": "https://doi.org/10.1177/14738716211045007"
+    }
+   ],
+   "title": "HyperStorylines: Interactively untangling dynamic hypergraphs",
+   "authors": [
+    "Vanessa Peña-Araya",
+    "Tong Xue",
+    "E. Pietriga",
+    "L. Amsaleg",
+    "A. Bezerianos"
+   ],
+   "year": 2021,
+   "venue": "Information Visualization",
+   "abstract": "We present the design and evaluation of HyperStorylines, a technique that generalizes Storylines to visualize the evolution of relationships involving multiple types of entities such as, for example, people, locations, and companies. Datasets which describe such multi-entity relationships are often modeled as hypergraphs, that can be difficult to visualize, especially when these relationships evolve over time. HyperStorylines builds upon Storylines, enabling the aggregation and nesting of these dynamic, multi-entity relationships. We report on the design process of HyperStorylines, which was informed by discussions and workshops with data journalists; and on the results of a comparative study in which participants had to answer questions inspired by the tasks that journalists typically perform with such data. We observe that although HyperStorylines takes some practice to master, it performs better for identifying and characterizing relationships than the selected baseline visualization (PAOHVis) and was preferred overall.",
+   "tldr": "It is observed that although HyperStorylines takes some practice to master, it performs better for identifying and characterizing relationships than the selected baseline visualization (PAOHVis) and was preferred overall.",
+   "citationCount": 24,
+   "pdf": "https://inria.hal.science/hal-03352276",
+   "url": "https://www.semanticscholar.org/paper/de68b032dab743d5f0236aa043990e037c477d0e",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "de68b032dab743d5f0236aa043990e037c477d0e",
+    "doi": "10.1177/14738716211045007"
+   },
+   "key": "doi:10.1177/14738716211045007",
+   "verified": true,
+   "firstSeen": "2026-09-29T21:11:08Z",
+   "lastSeen": "2026-12-01T15:59:25Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T21:07:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "TVCG 2022。地図とstorylineの統合",
+     "url": null
+    },
+    {
+     "at": "2026-09-29T21:12:24Z",
+     "source": "chat",
+     "project": null,
+     "context": "要約:storylineに地図情報を統合。新規性:時間と場所を1つのビューで扱う設計の選択肢を整理し提示",
+     "url": null
+    },
+    {
+     "at": "2026-09-30T03:52:35Z",
+     "source": "chat",
+     "project": null,
+     "context": "たぐり×storyline。劇場の位置と地域の粒度を扱う案の先行研究",
+     "url": "https://doi.org/10.1109/tvcg.2022.3209480"
+    },
+    {
+     "at": "2026-12-01T15:59:25Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（地図との統合）",
+     "url": "https://doi.org/10.1109/tvcg.2022.3209480"
+    }
+   ],
+   "title": "Geo-Storylines: Integrating Maps into Storyline Visualizations",
+   "authors": [
+    "G. Hulstein",
+    "Vanessa Peña-Araya",
+    "A. Bezerianos"
+   ],
+   "year": 2022,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": "Storyline visualizations are a powerful way to compactly visualize how the relationships between people evolve over time. Real-world relationships often also involve space, for example the cities that two political rivals visited together or alone over the years. By default, Storyline visualizations only show implicitly geospatial co-occurrence between people (drawn as lines), by bringing their lines together. Even the few designs that do explicitly show geographic locations only do so in abstract ways (e.g., annotations) and do not communicate geospatial information, such as the direction or extent of their political campains. We introduce Geo-Storylines, a collection of visualisation designs that integrate geospatial context into Storyline visualizations, using different strategies for compositing time and space. Our contribution is twofold. First, we present the results of a sketching workshop with 11 participants, that we used to derive a design space for integrating maps into Storylines. Second, by analyzing the strengths and weaknesses of the potential designs of the design space in terms of legibility and ability to scale to multiple relationships, we extract the three most promising: Time Glyphs, Coordinated Views, and Map Glyphs. We compare these three techniques first in a controlled study with 18 participants, under five different geospatial tasks and two maps of different complexity. We additionally collected informal feedback about their usefulness from domain experts in data journalism. Our results indicate that, as expected, detailed performance depends on the task. Nevertheless, Coordinated Views remain a highly effective and preferred technique across the board.",
+   "tldr": null,
+   "citationCount": 21,
+   "pdf": "https://inria.hal.science/hal-03752409v1/document",
+   "url": "https://www.semanticscholar.org/paper/11e484c15e81f9ec16fb025ea180afefd7d06e1d",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "11e484c15e81f9ec16fb025ea180afefd7d06e1d",
+    "doi": "10.1109/tvcg.2022.3209480"
+   },
+   "key": "doi:10.1109/tvcg.2022.3209480",
+   "verified": true,
+   "firstSeen": "2026-09-29T21:07:13Z",
+   "lastSeen": "2026-12-01T15:59:25Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T21:09:31Z",
+     "source": "chat",
+     "project": null,
+     "context": "storylineの応用例。個人中心の影響関係の時間変化を可視化",
+     "url": "https://arxiv.org/abs/2408.08992"
+    },
+    {
+     "at": "2026-09-29T21:12:24Z",
+     "source": "chat",
+     "project": null,
+     "context": "要約:1人を中心に周囲との関係と影響の時間変化を表示。新規性:storylineをエゴセントリックな動的影響に適用",
+     "url": "https://arxiv.org/abs/2408.08992"
+    },
+    {
+     "at": "2026-09-30T03:41:28Z",
+     "source": "chat",
+     "project": null,
+     "context": "storyline×推薦の着想。ユーザー中心のstoryline設計の土台として参照",
+     "url": "https://arxiv.org/abs/2408.08992"
+    },
+    {
+     "at": "2026-12-01T15:59:25Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（エゴネットワーク）",
+     "url": "https://doi.org/10.1109/tvcg.2024.3456373"
+    }
+   ],
+   "title": "SpreadLine: Visualizing Egocentric Dynamic Influence",
+   "authors": [
+    "Yun-Hsin Kuo",
+    "Dong-Yu Liu",
+    "Kwan-Liu Ma"
+   ],
+   "year": 2024,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": "Egocentric networks, often visualized as node-link diagrams, portray the complex relationship (link) dynamics between an entity (node) and others. However, common analytics tasks are multifaceted, encompassing interactions among four key aspects: strength, function, structure, and content. Current node-link visualization designs may fall short, focusing narrowly on certain aspects and neglecting the holistic, dynamic nature of egocentric networks. To bridge this gap, we introduce SpreadLine, a novel visualization framework designed to enable the visual exploration of egocentric networks from these four aspects at the microscopic level. Leveraging the intuitive appeal of storyline visualizations, SpreadLine adopts a storyline-based design to represent entities and their evolving relationships. We further encode essential topological information in the layout and condense the contextual information in a metro map metaphor, allowing for a more engaging and effective way to explore temporal and attribute-based information. To guide our work, with a thorough review of pertinent literature, we have distilled a task taxonomy that addresses the analytical needs specific to egocentric network exploration. Acknowledging the diverse analytical requirements of users, SpreadLine offers customizable encodings to enable users to tailor the framework for their tasks. We demonstrate the efficacy and general applicability of SpreadLine through three diverse real-world case studies (disease surveillance, social media trends, and academic career evolution) and a usability study.",
+   "tldr": "SpreadLine is introduced, a novel visualization framework designed to enable the visual exploration of egocentric networks from these four aspects at the microscopic level and offers customizable encodings to enable users to tailor the framework for their tasks.",
+   "citationCount": 7,
+   "pdf": "https://arxiv.org/pdf/2408.08992",
+   "url": "https://www.semanticscholar.org/paper/a093c4af07b25c20628a8b3d57487a2b4186379c",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "a093c4af07b25c20628a8b3d57487a2b4186379c",
+    "arxiv": "2408.08992",
+    "doi": "10.1109/tvcg.2024.3456373"
+   },
+   "key": "arxiv:2408.08992",
+   "verified": true,
+   "firstSeen": "2026-09-29T21:09:31Z",
+   "lastSeen": "2026-12-01T15:59:25Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T21:11:08Z",
+     "source": "chat",
+     "project": null,
+     "context": "storylineの応用例。SNSのコミュニティ構造の時間変化",
+     "url": null
+    },
+    {
+     "at": "2026-09-29T21:17:08Z",
+     "source": "chat",
+     "project": null,
+     "context": "要約:SNSのコミュニティ変化を人物の線と集団の帯で表示。新規性:コミュニティ検出結果をstoryline型で描き米下院に適用",
+     "url": "https://www.semanticscholar.org/paper/f7d3b47f21b19faa1da7aad282a7c326a91f1520"
+    },
+    {
+     "at": "2026-12-01T15:59:25Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（コミュニティの変化）",
+     "url": "https://doi.org/10.1111/j.1467-8659.2011.01955.x"
+    }
+   ],
+   "title": "Visualizing the Evolution of Community Structures in Dynamic Social Networks",
+   "authors": [
+    "K. Reda",
+    "C. Tantipathananandh",
+    "Andrew E. Johnson",
+    "J. Leigh",
+    "T. Berger-Wolf"
+   ],
+   "year": 2011,
+   "venue": "Computer graphics forum (Print)",
+   "abstract": null,
+   "tldr": "This paper presents an interactive visualization methodology for dynamic social networks that focuses on revealing the community structure implied by the evolving interaction patterns between individuals, and applies this technique to analyze thecommunity structure in the US House of Representatives.",
+   "citationCount": 106,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/f7d3b47f21b19faa1da7aad282a7c326a91f1520",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "f7d3b47f21b19faa1da7aad282a7c326a91f1520",
+    "doi": "10.1111/j.1467-8659.2011.01955.x"
+   },
+   "key": "doi:10.1111/j.1467-8659.2011.01955.x",
+   "verified": true,
+   "firstSeen": "2026-09-29T21:11:08Z",
+   "lastSeen": "2026-12-01T15:59:25Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T21:11:08Z",
+     "source": "chat",
+     "project": null,
+     "context": "storylineの応用例。階層的な物語構造を表現",
+     "url": null
+    },
+    {
+     "at": "2026-09-29T21:17:08Z",
+     "source": "chat",
+     "project": null,
+     "context": "要約:物語の階層構造を極座標の扇形で表示。新規性:storylineを極座標化し階層的な筋の関係を追いやすくした",
+     "url": "https://www.semanticscholar.org/paper/b16147d467777cb59732932a168e6d63ef2ec7e0"
+    },
+    {
+     "at": "2026-12-01T15:59:25Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（StoryCakeの雑誌版）",
+     "url": "https://doi.org/10.1007/s00371-017-1409-2"
+    }
+   ],
+   "title": "Storytelling by the StoryCake visualization",
+   "authors": [
+    "Qiang Lu",
+    "Bing-Jie Chai",
+    "Hai-Bo Zhang"
+   ],
+   "year": 2017,
+   "venue": "The Visual Computer",
+   "abstract": null,
+   "tldr": "Experimental results show that the proposed hierarchical plot visualization method in polar coordinates can reveal discontinuous events and nonlinear stories and the algorithm presents the narrative structure and development of the story.",
+   "citationCount": 5,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/4a56a00706305c98ce0c36e86f714d01ee3836c3",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "4a56a00706305c98ce0c36e86f714d01ee3836c3",
+    "doi": "10.1007/s00371-017-1409-2"
+   },
+   "key": "doi:10.1007/s00371-017-1409-2",
+   "verified": true,
+   "firstSeen": "2026-09-29T21:11:08Z",
+   "lastSeen": "2026-12-01T15:59:25Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T21:09:31Z",
+     "source": "chat",
+     "project": null,
+     "context": "storylineの応用例。ニュース記事の登場人物と出来事を可視化",
+     "url": null
+    },
+    {
+     "at": "2026-09-29T21:17:08Z",
+     "source": "chat",
+     "project": null,
+     "context": "要約:ニュース記事の出来事と参加者をstorylineで表示。新規性:ニュース文章から生成するOSSのWeb試作",
+     "url": "https://www.semanticscholar.org/paper/a04acac3eb9ecba18ac0a6ea23acb54f00bbb59b"
+    },
+    {
+     "at": "2026-12-01T15:59:25Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（ニュース記事）",
+     "url": null
+    }
+   ],
+   "title": "NewsLines: Narrative Visualization of News Stories",
+   "authors": [
+    "Mariana Costa",
+    "Sérgio Nunes"
+   ],
+   "year": 2023,
+   "venue": "Text2Story@ECIR",
+   "abstract": null,
+   "tldr": "The development of NewsLine, an open-source web-based prototype that focuses on narrative visualizations of news content, produces a storyline which showcases the narrative’s events and participants, allowing the user to interact with the visualization in a number of ways.",
+   "citationCount": 4,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/a04acac3eb9ecba18ac0a6ea23acb54f00bbb59b",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "a04acac3eb9ecba18ac0a6ea23acb54f00bbb59b"
+   },
+   "key": "s2:a04acac3eb9ecba18ac0a6ea23acb54f00bbb59b",
+   "verified": true,
+   "firstSeen": "2026-09-29T21:09:31Z",
+   "lastSeen": "2026-12-01T15:59:25Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T21:07:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Tang et al. 2018。手描き風レイアウトへのインタラクティブ調整",
+     "url": "https://doi.org/10.1109/tvcg.2018.2864899"
+    },
+    {
+     "at": "2026-09-29T21:17:08Z",
+     "source": "chat",
+     "project": null,
+     "context": "要約:ユーザー操作を制約として最適化に取り込む。新規性:手描きに近いstorylineへ対話的に収束させる仕組み",
+     "url": "https://www.semanticscholar.org/paper/0b0549975c366abac203294099da2e3ac9e87172"
+    },
+    {
+     "at": "2026-12-01T15:59:25Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（オーサリング）",
+     "url": "https://doi.org/10.1109/tvcg.2018.2864899"
+    }
+   ],
+   "title": "iStoryline: Effective Convergence to Hand-drawn Storylines",
+   "authors": [
+    "Tan Tang",
+    "Sadia Rubab",
+    "Jiewen Lai",
+    "Weiwei Cui",
+    "Ling-Yun Yu",
+    "Ying-Cai Wu"
+   ],
+   "year": 2019,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": "Storyline visualization techniques have progressed significantly to generate illustrations of complex stories automatically. However, the visual layouts of storylines are not enhanced accordingly despite the improvement in the performance and extension of its application area. Existing methods attempt to achieve several shared optimization goals, such as reducing empty space and minimizing line crossings and wiggles. However, these goals do not always produce optimal results when compared to hand-drawn storylines. We conducted a preliminary study to learn how users translate a narrative into a hand-drawn storyline and check whether the visual elements in hand-drawn illustrations can be mapped back to appropriate narrative contexts. We also compared the hand-drawn storylines with storylines generated by the state-of-the-art methods and found they have significant differences. Our findings led to a design space that summarizes 1) how artists utilize narrative elements and 2) the sequence of actions artists follow to portray expressive and attractive storylines. We developed iStoryline, an authoring tool for integrating high-level user interactions into optimization algorithms and achieving a balance between hand-drawn storylines and automatic layouts. iStoryline allows users to create novel storyline visualizations easily according to their preferences by modifying the automatically generated layouts. The effectiveness and usability of iStoryline are studied with qualitative evaluations.",
+   "tldr": null,
+   "citationCount": 60,
+   "pdf": "https://research.rug.nl/files/81367771/08440828.pdf",
+   "url": "https://www.semanticscholar.org/paper/0b0549975c366abac203294099da2e3ac9e87172",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "0b0549975c366abac203294099da2e3ac9e87172",
+    "doi": "10.1109/tvcg.2018.2864899"
+   },
+   "key": "doi:10.1109/tvcg.2018.2864899",
+   "verified": true,
+   "firstSeen": "2026-09-29T21:07:13Z",
+   "lastSeen": "2026-12-01T15:59:25Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T21:07:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Tang et al. 2020。強化学習によるレイアウト生成",
+     "url": "https://doi.org/10.1109/tvcg.2020.3030467"
+    },
+    {
+     "at": "2026-09-29T21:17:08Z",
+     "source": "chat",
+     "project": null,
+     "context": "要約:強化学習エージェントがレイアウト作成を補助。新規性:AIと人が協調して表現豊かなstorylineを作るツール",
+     "url": "https://www.semanticscholar.org/paper/392a2b92a0be230f8bb2a26c0e70cebc11ad6ff9"
+    },
+    {
+     "at": "2026-12-01T15:59:25Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（強化学習による作成支援）",
+     "url": "https://doi.org/10.1109/tvcg.2020.3030467"
+    }
+   ],
+   "title": "PlotThread: Creating Expressive Storyline Visualizations using Reinforcement Learning",
+   "authors": [
+    "Tan Tang",
+    "Ren-Zhong Li",
+    "Xin-Ke Wu",
+    "Shu-Han Liu",
+    "Johannes Knittel",
+    "S. Koch",
+    "T. Ertl",
+    "Ling-Yun Yu",
+    "Pei-Ran Ren",
+    "Ying-Cai Wu"
+   ],
+   "year": 2020,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": "Storyline visualizations are an effective means to present the evolution of plots and reveal the scenic interactions among characters. However, the design of storyline visualizations is a difficult task as users need to balance between aesthetic goals and narrative constraints. Despite that the optimization-based methods have been improved significantly in terms of producing aesthetic and legible layouts, the existing (semi-) automatic methods are still limited regarding 1) efficient exploration of the storyline design space and 2) flexible customization of storyline layouts. In this work, we propose a reinforcement learning framework to train an AI agent that assists users in exploring the design space efficiently and generating well-optimized storylines. Based on the framework, we introduce PlotThread, an authoring tool that integrates a set of flexible interactions to support easy customization of storyline visualizations. To seamlessly integrate the AI agent into the authoring process, we employ a mixed-initiative approach where both the agent and designers work on the same canvas to boost the collaborative design of storylines. We evaluate the reinforcement learning model through qualitative and quantitative experiments and demonstrate the usage of PlotThread using a collection of use cases.",
+   "tldr": "This work proposes a reinforcement learning framework to train an AI agent that assists users in exploring the design space efficiently and generating well-optimized storylines and introduces PlotThread, an authoring tool that integrates a set of flexible interactions to support easy customization of storyline visualizations.",
+   "citationCount": 68,
+   "pdf": "https://arxiv.org/pdf/2009.00249",
+   "url": "https://www.semanticscholar.org/paper/392a2b92a0be230f8bb2a26c0e70cebc11ad6ff9",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "392a2b92a0be230f8bb2a26c0e70cebc11ad6ff9",
+    "arxiv": "2009.00249",
+    "doi": "10.1109/tvcg.2020.3030467"
+   },
+   "key": "arxiv:2009.00249",
+   "verified": true,
+   "firstSeen": "2026-09-29T21:07:13Z",
+   "lastSeen": "2026-12-01T15:59:25Z",
+   "matchedByTitle": true
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T21:07:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "2024。storylineの3D・没入型への拡張",
+     "url": "https://arxiv.org/abs/2408.01775"
+    },
+    {
+     "at": "2026-09-29T21:17:08Z",
+     "source": "chat",
+     "project": null,
+     "context": "要約:storylineを3D空間に拡張し没入環境で閲覧。新規性:VRでのstorylineの表現と操作を検討",
+     "url": "https://arxiv.org/abs/2408.01775"
+    },
+    {
+     "at": "2026-12-01T15:59:25Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（3D・没入型）",
+     "url": "https://doi.org/10.1007/s12650-025-01058-5"
+    }
+   ],
+   "title": "3DStoryline: immersive visual storytelling",
+   "authors": [
+    "Haonan Yao",
+    "Lixiang Zhao",
+    "Boyuan Chen",
+    "Kai-Wen Li",
+    "Hai-Ning Liang",
+    "Lingyun Yu"
+   ],
+   "year": 2024,
+   "venue": "Journal of Vision",
+   "abstract": "In this study, we investigate the potential of immersive environments, such as virtual reality (VR), for enhancing storyline visualizations. Storyline visualization has gained attention as an innovative method for illustrating the progression and dynamics of stories across various domains. However, traditional approaches use 2D lines on 2D screens, which, due to limited space and simplistic layouts, often struggle to effectively represent complex stories involving multiple characters and intricate temporal and spatial dynamics. To address these limitations, we explore the use of immersive VR environments as a storytelling medium. We began by identifying key design considerations for effective storyline visualization in VR. Guided by these considerations, we developed 3DStoryline, a system that allows users to view, navigate and interact with 3D immersive storyline visualizations by exploring storylines from multiple angles and perspectives. To evaluate the effectiveness of 3DStoryline, we conducted a task-based user study, revealing that the system significantly enhances users’ comprehension of complex narratives. Through our exploration of storytelling visualization in VR, we recognize the potential of 3D immersive environments in assisting users to better understand complex story structures.",
+   "tldr": "3DStoryline, a system that allows users to view, navigate and interact with 3D immersive storyline visualizations by exploring storylines from multiple angles and perspectives, is developed and evaluated, revealing that the system significantly enhances users’ comprehension of complex narratives.",
+   "citationCount": 6,
+   "pdf": "https://arxiv.org/pdf/2408.01775",
+   "url": "https://www.semanticscholar.org/paper/5bc1980f1f7a5adbabda5751307f2ce041a50186",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "arxiv": "2408.01775",
+    "s2": "5bc1980f1f7a5adbabda5751307f2ce041a50186",
+    "doi": "10.1007/s12650-025-01058-5"
+   },
+   "key": "arxiv:2408.01775",
+   "verified": true,
+   "firstSeen": "2026-09-29T21:07:13Z",
+   "lastSeen": "2026-12-01T15:59:25Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T21:07:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "2024。GPT支援で文章からstorylineを構築",
+     "url": "https://arxiv.org/abs/2411.05435"
+    },
+    {
+     "at": "2026-09-29T21:17:08Z",
+     "source": "chat",
+     "project": null,
+     "context": "要約:文章から物語の断片を抽出しstorylineを構築。新規性:手書き注釈とGPTのヒントを組合せた作成手順",
+     "url": "https://www.semanticscholar.org/paper/8f8a2194b9357a6b117d8b252c95d1e688e89ea8"
+    },
+    {
+     "at": "2026-12-01T15:59:25Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（文章からの生成）",
+     "url": null
+    }
+   ],
+   "title": "StoryExplorer: A Visualization Framework for Storyline Generation of Textual Narratives",
+   "authors": [
+    "Li Ye",
+    "Lei Wang",
+    "Shaolun Ruan",
+    "Yuwei Meng",
+    "Yi-Gang Wang",
+    "Wei Chen",
+    "Zhi-Guang Zhou"
+   ],
+   "year": 2024,
+   "venue": "arXiv.org",
+   "abstract": "In the context of the exponentially increasing volume of narrative texts such as novels and news, readers struggle to extract and consistently remember storyline from these intricate texts due to the constraints of human working memory and attention span. To tackle this issue, we propose a visualization approach StoryExplorer, which facilitates the process of knowledge externalization of narrative texts and further makes the form of mental models more coherent. Through the formative study and close collaboration with 2 domain experts, we identified key challenges for the extraction of the storyline. Guided by the distilled requirements, we then propose a set of workflow (i.e., insight finding-scripting-storytelling) to enable users to interactively generate fragments of narrative structures. We then propose a visualization system StoryExplorer which combines stroke annotation and GPT-based visual hints to quickly extract story fragments and interactively construct storyline. To evaluate the effectiveness and usefulness of StoryExplorer, we conducted 2 case studies and in-depth user interviews with 16 target users. The result shows that users can better extract the storyline by using StoryExplorer along with the proposed workflow.",
+   "tldr": "The result shows that users can better extract the storyline by using StoryExplorer along with the proposed workflow, which combines stroke annotation and GPT-based visual hints to quickly extract story fragments and interactively construct storyline.",
+   "citationCount": 5,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/8f8a2194b9357a6b117d8b252c95d1e688e89ea8",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "8f8a2194b9357a6b117d8b252c95d1e688e89ea8",
+    "arxiv": "2411.05435",
+    "doi": "10.48550/arxiv.2411.05435"
+   },
+   "key": "arxiv:2411.05435",
+   "verified": true,
+   "firstSeen": "2026-09-29T21:07:13Z",
+   "lastSeen": "2026-12-01T15:59:25Z",
+   "matchedByTitle": true
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T21:07:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "2025。LLMで小説から人物・テーマの軌跡を抽出",
+     "url": "https://arxiv.org/abs/2508.06772"
+    },
+    {
+     "at": "2026-09-29T21:17:08Z",
+     "source": "chat",
+     "project": null,
+     "context": "要約:LLMで小説や脚本から人物・テーマを抽出。新規性:抽出結果を複数の粒度で探れる対話型システム",
+     "url": "https://www.semanticscholar.org/paper/154026c491fe603984ff66200970b7a1b713247e"
+    },
+    {
+     "at": "2026-12-01T15:59:25Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（LLMで小説から抽出、VIS 2025）",
+     "url": "https://arxiv.org/abs/2508.06772"
+    }
+   ],
+   "title": "Story Ribbons: Reimagining Storyline Visualizations with Large Language Models",
+   "authors": [
+    "Catherine Yeh",
+    "T. Menon",
+    "Robin Singh Arya",
+    "He He",
+    "Moira Weigel",
+    "Fernanda Viégas",
+    "M. Wattenberg"
+   ],
+   "year": 2025,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": "Analyzing literature involves tracking interactions between characters, locations, and themes. Visualization has the potential to facilitate the mapping and analysis of these complex relationships, but capturing structured information from unstructured story data remains a challenge. As large language models (LLMs) continue to advance, we see an opportunity to use their text processing and analysis capabilities to augment and reimagine existing storyline visualization techniques. Toward this goal, we introduce an LLM-driven data parsing pipeline that automatically extracts relevant narrative information from novels and scripts. We then apply this pipeline to create Story Ribbons, an interactive visualization system that helps novice and expert literary analysts explore detailed character and theme trajectories at multiple narrative levels. Through pipeline evaluations and user studies with Story Ribbons on 36 literary works, we demonstrate the potential of LLMs to streamline narrative visualization creation and reveal new insights about familiar stories. We also describe current limitations of AI-based systems, and interaction motifs designed to address these issues.",
+   "tldr": "An LLM-driven data parsing pipeline is introduced that automatically extracts relevant narrative information from novels and scripts and is applied to create Story Ribbons, an interactive visualization system that helps novice and expert literary analysts explore detailed character and theme trajectories at multiple narrative levels.",
+   "citationCount": 3,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/154026c491fe603984ff66200970b7a1b713247e",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "arxiv": "2508.06772",
+    "s2": "154026c491fe603984ff66200970b7a1b713247e",
+    "doi": "10.1109/tvcg.2025.3634265"
+   },
+   "key": "arxiv:2508.06772",
+   "verified": true,
+   "firstSeen": "2026-09-29T21:07:13Z",
+   "lastSeen": "2026-12-01T15:59:25Z",
+   "matchedByTitle": true
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T21:07:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Ogawa & Ma 2010。storyline可視化を最初に論文化した研究",
+     "url": null
+    },
+    {
+     "at": "2026-09-29T21:12:24Z",
+     "source": "chat",
+     "project": null,
+     "context": "要約:開発履歴から開発者の協力関係を時系列で表示。新規性:xkcd型storylineを初めて自動生成し論文化",
+     "url": null
+    },
+    {
+     "at": "2026-12-01T15:59:25Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（最初期の自動生成）",
+     "url": "https://doi.org/10.1145/1879211.1879219"
+    }
+   ],
+   "title": "Software evolution storylines",
+   "authors": [
+    "Michael Ogawa",
+    "K. Ma"
+   ],
+   "year": 2010,
+   "venue": "Software Visualization",
+   "abstract": null,
+   "tldr": "The software evolution storylines technique draws inspiration from XKCD's \"Movie Narrative Charts\" and the aesthetic design of metro maps to produce a visualization that shows more detail than animated software histories, but keeps the same focus on aesthetics and presentation.",
+   "citationCount": 150,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/93b20637a8fb4ef3db785e8bc618bfe051c779eb",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "93b20637a8fb4ef3db785e8bc618bfe051c779eb",
+    "doi": "10.1145/1879211.1879219"
+   },
+   "key": "doi:10.1145/1879211.1879219",
+   "verified": true,
+   "firstSeen": "2026-09-29T21:07:13Z",
+   "lastSeen": "2026-12-01T15:59:25Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-01T15:59:25Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（映像から登場人物の交流）",
+     "url": null
+    }
+   ],
+   "title": "StoryGraphs: Visualizing Character Interactions as a Timeline",
+   "authors": [
+    "Makarand Tapaswi",
+    "M. Bäuml",
+    "R. Stiefelhagen"
+   ],
+   "year": 2014,
+   "venue": "2014 IEEE Conference on Computer Vision and Pattern Recognition",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 70,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/beed70985ea523474fe0903fbb1dbae98b7fbe73",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "beed70985ea523474fe0903fbb1dbae98b7fbe73",
+    "doi": "10.1109/cvpr.2014.111"
+   },
+   "key": "doi:10.1109/cvpr.2014.111",
+   "verified": true,
+   "firstSeen": "2026-12-01T15:59:25Z",
+   "lastSeen": "2026-12-01T15:59:25Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-01T15:59:25Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（三つ組の関係）",
+     "url": "https://doi.org/10.1145/3633519"
+    }
+   ],
+   "title": "E2Storyline: Visualizing the Relationship with Triplet Entities and Event Discovery",
+   "authors": [
+    "Yunchao Wang",
+    "Guo-Dao Sun",
+    "Zi-Hao Zhu",
+    "Tong Li",
+    "Ling Chen",
+    "Rong-Hua Liang"
+   ],
+   "year": 2023,
+   "venue": "ACM Transactions on Intelligent Systems and Technology",
+   "abstract": "The narrative progression of events, evolving into a cohesive story, relies on the entity-entity relationships. Among the plethora of visualization techniques, storyline visualization has gained significant recognition for its effectiveness in offering an overview of story trends, revealing entity relationships, and facilitating visual communication. However, existing methods for storyline visualization often fall short in accurately depicting the specific relationships between entities. In this study, we present E2Storyline, a novel approach that emphasizes simplicity and aesthetics of layout while effectively conveying entity-entity relationships to users. To achieve this, we begin by extracting entity-entity relationships from textual data and representing them as subject-predicate-object (SPO) triplets, thereby obtaining structured data. By considering three types of design requirements, we establish new optimization objectives and model the layout problem using multi-objective optimization (MOO) techniques. The aforementioned SPO triplets, together with time and event information, are incorporated into the optimization model to ensure a straightforward and easily comprehensible storyline layout. Through a qualitative user study, we determine that a pixel-based view is the most suitable method for displaying the relationships between entities. Finally, we apply E2Storyline to real-world data, including movie synopses and live text commentaries. Through comprehensive case studies, we demonstrate that E2Storyline enables users to better extract information from stories and comprehend the relationships between entities.",
+   "tldr": "A novel approach that emphasizes simplicity and aesthetics of layout while effectively conveying entity-entity relationships to users is presented, and it is demonstrated that E2Storyline enables users to better extract information from stories and comprehend the relationships between entities.",
+   "citationCount": 9,
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3633519",
+   "url": "https://www.semanticscholar.org/paper/344b4cd7428e669cb7c5c38fedb07aa8b6962560",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "344b4cd7428e669cb7c5c38fedb07aa8b6962560",
+    "doi": "10.1145/3633519"
+   },
+   "key": "doi:10.1145/3633519",
+   "verified": true,
+   "firstSeen": "2026-12-01T15:59:25Z",
+   "lastSeen": "2026-12-01T15:59:25Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-01T15:59:25Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（極座標化）",
+     "url": "https://doi.org/10.1109/cw.2016.43"
+    }
+   ],
+   "title": "StoryCake: A Hierarchical Plot Visualization Method for Storytelling in Polar Coordinates",
+   "authors": [
+    "Qiang Lu",
+    "Bing-Jie Chai"
+   ],
+   "year": 2016,
+   "venue": "International Conference on Cyberworlds",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 9,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/683f1ab12dc9c4099d6d02080aba851b44fa55d9",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "683f1ab12dc9c4099d6d02080aba851b44fa55d9",
+    "doi": "10.1109/cw.2016.43"
+   },
+   "key": "doi:10.1109/cw.2016.43",
+   "verified": true,
+   "firstSeen": "2026-12-01T15:59:25Z",
+   "lastSeen": "2026-12-01T15:59:25Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-01T15:59:25Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（会議の振り返り）",
+     "url": "https://doi.org/10.1109/tvcg.2018.2816203"
+    }
+   ],
+   "title": "MeetingVis: Visual Narratives to Assist in Recalling Meeting Context and Content",
+   "authors": [
+    "Yang Shi",
+    "Chris Bryan",
+    "Sridatt Bhamidipati",
+    "Ying Zhao",
+    "Yaoxue Zhang",
+    "K. Ma"
+   ],
+   "year": 2018,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": "In team-based workplaces, reviewing and reflecting on the content from a previously held meeting can lead to better planning and preparation. However, ineffective meeting summaries can impair this process, especially when participants have difficulty remembering what was said and what its context was. To assist with this process, we introduce MeetingVis, a visual narrative-based approach to meeting summarization. MeetingVis is composed of two primary components: (1) a data pipeline that processes the spoken audio from a group discussion, and (2) a visual-based interface that efficiently displays the summarized content. To design MeetingVis, we create a taxonomy of relevant meeting data points, identifying salient elements to promote recall and reflection. These are mapped to an augmented storyline visualization, which combines the display of participant activities, topic evolutions, and task assignments. For evaluation, we conduct a qualitative user study with five groups. Feedback from the study indicates that MeetingVis effectively triggers the recall of subtle details from prior meetings: all study participants were able to remember new details, points, and tasks compared to an unaided, memory-only baseline. This visual-based approaches can also potentially enhance the productivity of both individuals and the whole team.",
+   "tldr": null,
+   "citationCount": 68,
+   "pdf": "https://doi.org/10.1109/tvcg.2018.2816203",
+   "url": "https://www.semanticscholar.org/paper/7c791da49acac3f6d795e63e4878ff6ce907b8bd",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "7c791da49acac3f6d795e63e4878ff6ce907b8bd",
+    "doi": "10.1109/tvcg.2018.2816203"
+   },
+   "key": "doi:10.1109/tvcg.2018.2816203",
+   "verified": true,
+   "firstSeen": "2026-12-01T15:59:25Z",
+   "lastSeen": "2026-12-01T15:59:25Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-01T15:59:25Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（安定性を目的に含む階層型）",
+     "url": "https://doi.org/10.1016/j.cag.2025.104166"
+    }
+   ],
+   "title": "Stratiline: A visualization system based on stratified storyline",
+   "authors": [
+    "Mingdong Zhang",
+    "Li Chen",
+    "Junhai Yong"
+   ],
+   "year": 2025,
+   "venue": "Computers & graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 3,
+   "pdf": "https://doi.org/10.2139/ssrn.4835629",
+   "url": "https://www.semanticscholar.org/paper/b267a69dd8fc5e3e534560808af6c3dc357d22d0",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "b267a69dd8fc5e3e534560808af6c3dc357d22d0",
+    "doi": "10.1016/j.cag.2025.104166"
+   },
+   "key": "doi:10.1016/j.cag.2025.104166",
+   "verified": true,
+   "firstSeen": "2026-12-01T15:59:25Z",
+   "lastSeen": "2026-12-01T15:59:25Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-01T15:59:25Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（スポーツへの応用）",
+     "url": "https://doi.org/10.1016/j.cag.2025.104169"
+    }
+   ],
+   "title": "Visualizing NBA information via storylines",
+   "authors": [
+    "Jie Lin",
+    "Chuan-Kai Yang",
+    "Chiun-How Kao"
+   ],
+   "year": 2025,
+   "venue": "Computers & graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 3,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/9310cc9585d494aeb59526cc30394b0e546d34a3",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "9310cc9585d494aeb59526cc30394b0e546d34a3",
+    "doi": "10.1016/j.cag.2025.104169"
+   },
+   "key": "doi:10.1016/j.cag.2025.104169",
+   "verified": true,
+   "firstSeen": "2026-12-01T15:59:25Z",
+   "lastSeen": "2026-12-01T15:59:25Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-01T15:59:25Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（大規模な空間時系列）",
+     "url": null
+    }
+   ],
+   "title": "Visualizing Large-Scale Spatial Time Series with GeoChron",
+   "authors": [
+    "Zikun Deng",
+    "Shifu Chen",
+    "Tobias Schreck",
+    "Da-Zhen Deng",
+    "Tan Tang",
+    "Ming-Liang Xu",
+    "Di Weng",
+    "Ying-Cai Wu"
+   ],
+   "year": 2023,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": "In geo-related fields such as urban informatics, atmospheric science, and geography, large-scale spatial time (ST) series (i.e., geo-referred time series) are collected for monitoring and understanding important spatiotemporal phenomena. ST series visualization is an effective means of understanding the data and reviewing spatiotemporal phenomena, which is a prerequisite for in-depth data analysis. However, visualizing these series is challenging due to their large scales, inherent dynamics, and spatiotemporal nature. In this study, we introduce the notion of patterns of evolution in ST series. Each evolution pattern is characterized by 1) a set of ST series that are close in space and 2) a time period when the trends of these ST series are correlated. We then leverage Storyline techniques by considering an analogy between evolution patterns and sessions, and finally design a novel visualization called GeoChron, which is capable of visualizing large-scale ST series in an evolution pattern-aware and narrative-preserving manner. GeoChron includes a mining framework to extract evolution patterns and two-level visualizations to enhance its visual scalability. We evaluate GeoChron with two case studies, an informal user study, an ablation study, parameter analysis, and running time analysis.",
+   "tldr": null,
+   "citationCount": 25,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/60dfaa4fee65fede6b20d138de5b3622ce845550",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "60dfaa4fee65fede6b20d138de5b3622ce845550",
+    "doi": "10.1109/tvcg.2023.3327162"
+   },
+   "key": "doi:10.1109/tvcg.2023.3327162",
+   "verified": true,
+   "firstSeen": "2026-12-01T15:59:25Z",
+   "lastSeen": "2026-12-01T15:59:25Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-01T15:59:25Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（古典テキストの異同）",
+     "url": null
+    }
+   ],
+   "title": "Visualizing Variation in Classical Text with Force Directed Storylines",
+   "authors": [
+    "Shejuti Silvia",
+    "R. Etemadpour",
+    "June M. Abbas",
+    "S. Huskey",
+    "Chris E. Weaver"
+   ],
+   "year": null,
+   "venue": null,
+   "abstract": null,
+   "tldr": "An initial force directed layout algorithm is contributed that dynamically reﬂows storyline layouts with best effort response to internal and coordinated interactions, and is anticipate that the characteristics of the layout algorithm will allow for graceful response to a wide variety of interaction types, speeds, and patterns.",
+   "citationCount": 17,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/7b6d3a55ec6b2098ba2f8811e3fa41994a14e80a",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "7b6d3a55ec6b2098ba2f8811e3fa41994a14e80a"
+   },
+   "key": "s2:7b6d3a55ec6b2098ba2f8811e3fa41994a14e80a",
+   "verified": true,
+   "firstSeen": "2026-12-01T15:59:25Z",
+   "lastSeen": "2026-12-01T15:59:25Z"
+  },
   {
    "refs": [
     {
@@ -288,54 +1846,6 @@
    "firstSeen": "2026-09-29T21:07:13Z",
    "lastSeen": "2026-12-01T15:59:13Z",
    "matchedByTitle": true
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-09-29T21:07:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Padia et al. 2019。計画手法によるstoryline生成",
-     "url": null
-    },
-    {
-     "at": "2026-09-29T21:17:08Z",
-     "source": "chat",
-     "project": null,
-     "context": "要約:複数の時間軸を持つ物語を自動構成し可視化。新規性:HTN計画をYarnに組込み非線形の物語も扱う",
-     "url": "https://www.semanticscholar.org/paper/eea1717db0943d1e53c98e2faa298618f39c81d3"
-    },
-    {
-     "at": "2026-12-01T15:59:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（Yarnの拡張版）",
-     "url": "https://doi.org/10.1016/j.cag.2018.11.004"
-    }
-   ],
-   "title": "A system for generating storyline visualizations using hierarchical task network planning",
-   "authors": [
-    "Kalpesh Padia",
-    "K. Bandara",
-    "Christopher G. Healey"
-   ],
-   "year": 2019,
-   "venue": "Computers & graphics",
-   "abstract": "Abstract Existing storyline visualization techniques present narratives as a node-link graph where a sequence of links shows the evolution of causal and temporal relationships between characters in the narrative. These techniques make a number of simplifying assumptions about the narrative structure, however. They assume that all narratives progress linearly in time, with a well-defined beginning, middle, and end. They assume that the narrative is complete prior to visualization. They also assume that at least two participants interact at every event. Finally, they assume that all events in the narrative occur along a single timeline. Thus, while existing techniques are suitable for visualizing linear narratives, they are not well suited for visualizing narratives with multiple timelines, non-linear narratives such as those with flashbacks, or for narratives that contain events with only one participant. In our previous work we presented Yarn, a system for automatic construction and visualization of narratives with multiple timelines. Yarn employs hierarchical task network planning to generate all possible narrative timelines and visualize them in a web-based interface. In this work, we extend Yarn to support non-linear narratives with flashbacks and flash-forwards, and non-linear point-of-view narratives. Our technique supports both single-participant as well as multi-participant events in the narrative, and constructs both linear as well as non-linear narratives. Additionally, it enables pairwise comparison within a group of multiple narrative timelines.",
-   "tldr": "Yarn is extended, a system for automatic construction and visualization of narratives with multiple timelines, and constructs both linear as well as non-linear narratives, and enables pairwise comparison within a group of multiple narrative timelines.",
-   "citationCount": 31,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/eea1717db0943d1e53c98e2faa298618f39c81d3",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "eea1717db0943d1e53c98e2faa298618f39c81d3",
-    "doi": "10.1016/j.cag.2018.11.004"
-   },
-   "key": "doi:10.1016/j.cag.2018.11.004",
-   "verified": true,
-   "firstSeen": "2026-09-29T21:07:13Z",
-   "lastSeen": "2026-12-01T15:59:13Z"
   },
   {
    "refs": [
@@ -1753,104 +3263,6 @@
   {
    "refs": [
     {
-     "at": "2026-09-29T21:11:08Z",
-     "source": "chat",
-     "project": null,
-     "context": "storylineの応用例。動的ハイパーグラフ（多人数の関係）を展開",
-     "url": null
-    },
-    {
-     "at": "2026-09-29T21:17:08Z",
-     "source": "chat",
-     "project": null,
-     "context": "要約:多人数が同時に関わる関係の時間変化を線で展開。新規性:動的ハイパーグラフにstorylineを適用しPAOHVisより良好",
-     "url": "https://www.semanticscholar.org/paper/de68b032dab743d5f0236aa043990e037c477d0e"
-    },
-    {
-     "at": "2026-09-30T03:52:35Z",
-     "source": "chat",
-     "project": null,
-     "context": "たぐり×storyline。多人数の関係（官公演の制作陣）を扱う先行例",
-     "url": "https://doi.org/10.1177/14738716211045007"
-    }
-   ],
-   "title": "HyperStorylines: Interactively untangling dynamic hypergraphs",
-   "authors": [
-    "Vanessa Peña-Araya",
-    "Tong Xue",
-    "Emmanuel Pietriga",
-    "L. Amsaleg",
-    "A. Bezerianos"
-   ],
-   "year": 2021,
-   "venue": "Information Visualization",
-   "abstract": "We present the design and evaluation of HyperStorylines, a technique that generalizes Storylines to visualize the evolution of relationships involving multiple types of entities such as, for example, people, locations, and companies. Datasets which describe such multi-entity relationships are often modeled as hypergraphs, that can be difficult to visualize, especially when these relationships evolve over time. HyperStorylines builds upon Storylines, enabling the aggregation and nesting of these dynamic, multi-entity relationships. We report on the design process of HyperStorylines, which was informed by discussions and workshops with data journalists; and on the results of a comparative study in which participants had to answer questions inspired by the tasks that journalists typically perform with such data. We observe that although HyperStorylines takes some practice to master, it performs better for identifying and characterizing relationships than the selected baseline visualization (PAOHVis) and was preferred overall.",
-   "tldr": "It is observed that although HyperStorylines takes some practice to master, it performs better for identifying and characterizing relationships than the selected baseline visualization (PAOHVis) and was preferred overall.",
-   "citationCount": 23,
-   "pdf": "https://hal.inria.fr/hal-03352276/file/main.pdf",
-   "url": "https://www.semanticscholar.org/paper/de68b032dab743d5f0236aa043990e037c477d0e",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "de68b032dab743d5f0236aa043990e037c477d0e",
-    "doi": "10.1177/14738716211045007"
-   },
-   "key": "doi:10.1177/14738716211045007",
-   "verified": true,
-   "firstSeen": "2026-09-29T21:11:08Z",
-   "lastSeen": "2026-09-30T03:52:35Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-09-29T21:07:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "TVCG 2022。地図とstorylineの統合",
-     "url": null
-    },
-    {
-     "at": "2026-09-29T21:12:24Z",
-     "source": "chat",
-     "project": null,
-     "context": "要約:storylineに地図情報を統合。新規性:時間と場所を1つのビューで扱う設計の選択肢を整理し提示",
-     "url": null
-    },
-    {
-     "at": "2026-09-30T03:52:35Z",
-     "source": "chat",
-     "project": null,
-     "context": "たぐり×storyline。劇場の位置と地域の粒度を扱う案の先行研究",
-     "url": "https://doi.org/10.1109/tvcg.2022.3209480"
-    }
-   ],
-   "title": "Geo-Storylines: Integrating Maps into Storyline Visualizations",
-   "authors": [
-    "Golina Hulstein",
-    "Vanessa Peña-Araya",
-    "A. Bezerianos"
-   ],
-   "year": 2022,
-   "venue": "IEEE Transactions on Visualization and Computer Graphics",
-   "abstract": "Storyline visualizations are a powerful way to compactly visualize how the relationships between people evolve over time. Real-world relationships often also involve space, for example the cities that two political rivals visited together or alone over the years. By default, Storyline visualizations only show implicitly geospatial co-occurrence between people (drawn as lines), by bringing their lines together. Even the few designs that do explicitly show geographic locations only do so in abstract ways (e.g., annotations) and do not communicate geospatial information, such as the direction or extent of their political campains. We introduce Geo-Storylines, a collection of visualisation designs that integrate geospatial context into Storyline visualizations, using different strategies for compositing time and space. Our contribution is twofold. First, we present the results of a sketching workshop with 11 participants, that we used to derive a design space for integrating maps into Storylines. Second, by analyzing the strengths and weaknesses of the potential designs of the design space in terms of legibility and ability to scale to multiple relationships, we extract the three most promising: Time Glyphs, Coordinated Views, and Map Glyphs. We compare these three techniques first in a controlled study with 18 participants, under five different geospatial tasks and two maps of different complexity. We additionally collected informal feedback about their usefulness from domain experts in data journalism. Our results indicate that, as expected, detailed performance depends on the task. Nevertheless, Coordinated Views remain a highly effective and preferred technique across the board.",
-   "tldr": null,
-   "citationCount": 21,
-   "pdf": "https://inria.hal.science/hal-03752409v1/document",
-   "url": "https://www.semanticscholar.org/paper/11e484c15e81f9ec16fb025ea180afefd7d06e1d",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "11e484c15e81f9ec16fb025ea180afefd7d06e1d",
-    "doi": "10.1109/tvcg.2022.3209480"
-   },
-   "key": "doi:10.1109/tvcg.2022.3209480",
-   "verified": true,
-   "firstSeen": "2026-09-29T21:07:13Z",
-   "lastSeen": "2026-09-30T03:52:35Z"
-  },
-  {
-   "refs": [
-    {
      "at": "2026-09-30T03:43:38Z",
      "source": "chat",
      "project": null,
@@ -1978,54 +3390,6 @@
    "key": "doi:10.1145/2827872",
    "verified": true,
    "firstSeen": "2026-09-30T03:41:28Z",
-   "lastSeen": "2026-09-30T03:41:28Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-09-29T21:09:31Z",
-     "source": "chat",
-     "project": null,
-     "context": "storylineの応用例。個人中心の影響関係の時間変化を可視化",
-     "url": "https://arxiv.org/abs/2408.08992"
-    },
-    {
-     "at": "2026-09-29T21:12:24Z",
-     "source": "chat",
-     "project": null,
-     "context": "要約:1人を中心に周囲との関係と影響の時間変化を表示。新規性:storylineをエゴセントリックな動的影響に適用",
-     "url": "https://arxiv.org/abs/2408.08992"
-    },
-    {
-     "at": "2026-09-30T03:41:28Z",
-     "source": "chat",
-     "project": null,
-     "context": "storyline×推薦の着想。ユーザー中心のstoryline設計の土台として参照",
-     "url": "https://arxiv.org/abs/2408.08992"
-    }
-   ],
-   "title": "SpreadLine: Visualizing Egocentric Dynamic Influence",
-   "authors": [
-    "Yun-Hsin Kuo",
-    "Dong-Yu Liu",
-    "Kwan-Liu Ma"
-   ],
-   "year": 2024,
-   "venue": "IEEE Transactions on Visualization and Computer Graphics",
-   "abstract": "Egocentric networks, often visualized as node-link diagrams, portray the complex relationship (link) dynamics between an entity (node) and others. However, common analytics tasks are multifaceted, encompassing interactions among four key aspects: strength, function, structure, and content. Current node-link visualization designs may fall short, focusing narrowly on certain aspects and neglecting the holistic, dynamic nature of egocentric networks. To bridge this gap, we introduce SpreadLine, a novel visualization framework designed to enable the visual exploration of egocentric networks from these four aspects at the microscopic level. Leveraging the intuitive appeal of storyline visualizations, SpreadLine adopts a storyline-based design to represent entities and their evolving relationships. We further encode essential topological information in the layout and condense the contextual information in a metro map metaphor, allowing for a more engaging and effective way to explore temporal and attribute-based information. To guide our work, with a thorough review of pertinent literature, we have distilled a task taxonomy that addresses the analytical needs specific to egocentric network exploration. Acknowledging the diverse analytical requirements of users, SpreadLine offers customizable encodings to enable users to tailor the framework for their tasks. We demonstrate the efficacy and general applicability of SpreadLine through three diverse real-world case studies (disease surveillance, social media trends, and academic career evolution) and a usability study.",
-   "tldr": "SpreadLine is introduced, a novel visualization framework designed to enable the visual exploration of egocentric networks from these four aspects at the microscopic level and offers customizable encodings to enable users to tailor the framework for their tasks.",
-   "citationCount": 6,
-   "pdf": "https://arxiv.org/pdf/2408.08992",
-   "url": "https://www.semanticscholar.org/paper/a093c4af07b25c20628a8b3d57487a2b4186379c",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "a093c4af07b25c20628a8b3d57487a2b4186379c",
-    "arxiv": "2408.08992",
-    "doi": "10.1109/tvcg.2024.3456373"
-   },
-   "key": "arxiv:2408.08992",
-   "verified": true,
-   "firstSeen": "2026-09-29T21:09:31Z",
    "lastSeen": "2026-09-30T03:41:28Z"
   },
   {
@@ -2333,42 +3697,6 @@
      "at": "2026-09-29T21:20:02Z",
      "source": "chat",
      "project": null,
-     "context": "要約:映画の語られる順と実際の時系列順を曲線で対比。新規性:非線形な物語構造のパターンを可視化し10作品で分析",
-     "url": "https://doi.org/10.1109/tvcg.2017.2744118"
-    }
-   ],
-   "title": "Visualizing Nonlinear Narratives with Story Curves",
-   "authors": [
-    "Nam Wook Kim",
-    "Benjamin Bach",
-    "Hyejin Im",
-    "Sasha Schriber",
-    "M. Gross",
-    "H. Pfister"
-   ],
-   "year": 2018,
-   "venue": "IEEE Transactions on Visualization and Computer Graphics",
-   "abstract": null,
-   "tldr": null,
-   "citationCount": 84,
-   "pdf": "https://hdl.handle.net/20.500.11820/38200ad1-f671-4a2f-9f01-33584a7bbcb8",
-   "url": "https://www.semanticscholar.org/paper/905c6b08557252253be51e09cf397a73837f4e89",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "905c6b08557252253be51e09cf397a73837f4e89",
-    "doi": "10.1109/tvcg.2017.2744118"
-   },
-   "key": "doi:10.1109/tvcg.2017.2744118",
-   "verified": true,
-   "firstSeen": "2026-09-29T21:20:02Z",
-   "lastSeen": "2026-09-29T21:20:02Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-09-29T21:20:02Z",
-     "source": "chat",
-     "project": null,
      "context": "要約:脚本の場面・人物の登場・感情を同心円状に表示。新規性:円形の時間軸で作品同士の構造比較を支援",
      "url": "https://doi.org/10.1145/3301275.3302302"
     }
@@ -2603,439 +3931,6 @@
   {
    "refs": [
     {
-     "at": "2026-09-29T21:11:08Z",
-     "source": "chat",
-     "project": null,
-     "context": "storylineの応用例。SNSのコミュニティ構造の時間変化",
-     "url": null
-    },
-    {
-     "at": "2026-09-29T21:17:08Z",
-     "source": "chat",
-     "project": null,
-     "context": "要約:SNSのコミュニティ変化を人物の線と集団の帯で表示。新規性:コミュニティ検出結果をstoryline型で描き米下院に適用",
-     "url": "https://www.semanticscholar.org/paper/f7d3b47f21b19faa1da7aad282a7c326a91f1520"
-    }
-   ],
-   "title": "Visualizing the Evolution of Community Structures in Dynamic Social Networks",
-   "authors": [
-    "Khairi Reda",
-    "Chayant Tantipathananandh",
-    "Andrew E. Johnson",
-    "J. Leigh",
-    "T. Berger-Wolf"
-   ],
-   "year": 2011,
-   "venue": "Computer graphics forum (Print)",
-   "abstract": null,
-   "tldr": "This paper presents an interactive visualization methodology for dynamic social networks that focuses on revealing the community structure implied by the evolving interaction patterns between individuals, and applies this technique to analyze thecommunity structure in the US House of Representatives.",
-   "citationCount": 105,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/f7d3b47f21b19faa1da7aad282a7c326a91f1520",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "f7d3b47f21b19faa1da7aad282a7c326a91f1520",
-    "doi": "10.1111/j.1467-8659.2011.01955.x"
-   },
-   "key": "doi:10.1111/j.1467-8659.2011.01955.x",
-   "verified": true,
-   "firstSeen": "2026-09-29T21:11:08Z",
-   "lastSeen": "2026-09-29T21:17:08Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-09-29T21:11:08Z",
-     "source": "chat",
-     "project": null,
-     "context": "storylineの応用例。階層的な物語構造を表現",
-     "url": null
-    },
-    {
-     "at": "2026-09-29T21:17:08Z",
-     "source": "chat",
-     "project": null,
-     "context": "要約:物語の階層構造を極座標の扇形で表示。新規性:storylineを極座標化し階層的な筋の関係を追いやすくした",
-     "url": "https://www.semanticscholar.org/paper/b16147d467777cb59732932a168e6d63ef2ec7e0"
-    }
-   ],
-   "title": "Storytelling by the StoryCake visualization",
-   "authors": [
-    "Qiang Lu",
-    "Bing-Jie Chai",
-    "Hai-Bo Zhang"
-   ],
-   "year": 2017,
-   "venue": "The Visual Computer",
-   "abstract": null,
-   "tldr": "Experimental results show that the proposed hierarchical plot visualization method in polarcoordinates can reveal the narrative structure and development of the story and a fan-shaped visualization view to enable people better understand how story evolves and track thehierarchical relationship more conveniently.",
-   "citationCount": 16,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/b16147d467777cb59732932a168e6d63ef2ec7e0",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "b16147d467777cb59732932a168e6d63ef2ec7e0",
-    "doi": "10.1007/s00371-017-1409-2"
-   },
-   "key": "doi:10.1007/s00371-017-1409-2",
-   "verified": true,
-   "firstSeen": "2026-09-29T21:11:08Z",
-   "lastSeen": "2026-09-29T21:17:08Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-09-29T21:11:08Z",
-     "source": "chat",
-     "project": null,
-     "context": "storylineの応用例。グループ共同作業の分析",
-     "url": null
-    },
-    {
-     "at": "2026-09-29T21:17:08Z",
-     "source": "chat",
-     "project": null,
-     "context": "要約:グループ共同作業の推移をstorylineで表示。新規性:協働分析へのstoryline適用（題名ベースの要約）",
-     "url": "https://www.semanticscholar.org/paper/4c719be1b4e45d2d9a8b49faebc73a696daade33"
-    }
-   ],
-   "title": "An effective demonstration for group collaboration based on storyline visualization technology",
-   "authors": [
-    "Qiang Lu",
-    "Xiang-Yuan Zhu",
-    "Li Liu",
-    "Shu-Bo Cao"
-   ],
-   "year": 2014,
-   "venue": "International Conference on Computer Supported Cooperative Work in Design",
-   "abstract": null,
-   "tldr": null,
-   "citationCount": 13,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/4c719be1b4e45d2d9a8b49faebc73a696daade33",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "4c719be1b4e45d2d9a8b49faebc73a696daade33",
-    "doi": "10.1109/cscwd.2014.6846815"
-   },
-   "key": "doi:10.1109/cscwd.2014.6846815",
-   "verified": true,
-   "firstSeen": "2026-09-29T21:11:08Z",
-   "lastSeen": "2026-09-29T21:17:08Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-09-29T21:09:31Z",
-     "source": "chat",
-     "project": null,
-     "context": "storylineの応用例。ニュース記事の登場人物と出来事を可視化",
-     "url": null
-    },
-    {
-     "at": "2026-09-29T21:17:08Z",
-     "source": "chat",
-     "project": null,
-     "context": "要約:ニュース記事の出来事と参加者をstorylineで表示。新規性:ニュース文章から生成するOSSのWeb試作",
-     "url": "https://www.semanticscholar.org/paper/a04acac3eb9ecba18ac0a6ea23acb54f00bbb59b"
-    }
-   ],
-   "title": "NewsLines: Narrative Visualization of News Stories",
-   "authors": [
-    "Mariana Costa",
-    "Sérgio Nunes"
-   ],
-   "year": 2023,
-   "venue": "Text2Story@ECIR",
-   "abstract": null,
-   "tldr": "The development of NewsLine, an open-source web-based prototype that focuses on narrative visualizations of news content, produces a storyline which showcases the narrative’s events and participants, allowing the user to interact with the visualization in a number of ways.",
-   "citationCount": 4,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/a04acac3eb9ecba18ac0a6ea23acb54f00bbb59b",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "a04acac3eb9ecba18ac0a6ea23acb54f00bbb59b"
-   },
-   "key": "s2:a04acac3eb9ecba18ac0a6ea23acb54f00bbb59b",
-   "verified": true,
-   "firstSeen": "2026-09-29T21:09:31Z",
-   "lastSeen": "2026-09-29T21:17:08Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-09-29T21:07:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Tang et al. 2018。手描き風レイアウトへのインタラクティブ調整",
-     "url": "https://doi.org/10.1109/tvcg.2018.2864899"
-    },
-    {
-     "at": "2026-09-29T21:17:08Z",
-     "source": "chat",
-     "project": null,
-     "context": "要約:ユーザー操作を制約として最適化に取り込む。新規性:手描きに近いstorylineへ対話的に収束させる仕組み",
-     "url": "https://www.semanticscholar.org/paper/0b0549975c366abac203294099da2e3ac9e87172"
-    }
-   ],
-   "title": "iStoryline: Effective Convergence to Hand-drawn Storylines",
-   "authors": [
-    "Tan Tang",
-    "Sadia Rubab",
-    "Jiewen Lai",
-    "Weiwei Cui",
-    "Lingyun Yu",
-    "Yingcai Wu"
-   ],
-   "year": 2019,
-   "venue": "IEEE Transactions on Visualization and Computer Graphics",
-   "abstract": "Storyline visualization techniques have progressed significantly to generate illustrations of complex stories automatically. However, the visual layouts of storylines are not enhanced accordingly despite the improvement in the performance and extension of its application area. Existing methods attempt to achieve several shared optimization goals, such as reducing empty space and minimizing line crossings and wiggles. However, these goals do not always produce optimal results when compared to hand-drawn storylines. We conducted a preliminary study to learn how users translate a narrative into a hand-drawn storyline and check whether the visual elements in hand-drawn illustrations can be mapped back to appropriate narrative contexts. We also compared the hand-drawn storylines with storylines generated by the state-of-the-art methods and found they have significant differences. Our findings led to a design space that summarizes 1) how artists utilize narrative elements and 2) the sequence of actions artists follow to portray expressive and attractive storylines. We developed iStoryline, an authoring tool for integrating high-level user interactions into optimization algorithms and achieving a balance between hand-drawn storylines and automatic layouts. iStoryline allows users to create novel storyline visualizations easily according to their preferences by modifying the automatically generated layouts. The effectiveness and usability of iStoryline are studied with qualitative evaluations.",
-   "tldr": null,
-   "citationCount": 57,
-   "pdf": "https://research.rug.nl/files/81367771/08440828.pdf",
-   "url": "https://www.semanticscholar.org/paper/0b0549975c366abac203294099da2e3ac9e87172",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "0b0549975c366abac203294099da2e3ac9e87172",
-    "doi": "10.1109/tvcg.2018.2864899"
-   },
-   "key": "doi:10.1109/tvcg.2018.2864899",
-   "verified": true,
-   "firstSeen": "2026-09-29T21:07:13Z",
-   "lastSeen": "2026-09-29T21:17:08Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-09-29T21:07:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Tang et al. 2020。強化学習によるレイアウト生成",
-     "url": "https://doi.org/10.1109/tvcg.2020.3030467"
-    },
-    {
-     "at": "2026-09-29T21:17:08Z",
-     "source": "chat",
-     "project": null,
-     "context": "要約:強化学習エージェントがレイアウト作成を補助。新規性:AIと人が協調して表現豊かなstorylineを作るツール",
-     "url": "https://www.semanticscholar.org/paper/392a2b92a0be230f8bb2a26c0e70cebc11ad6ff9"
-    }
-   ],
-   "title": "PlotThread: Creating Expressive Storyline Visualizations using Reinforcement Learning",
-   "authors": [
-    "Tan Tang",
-    "Renzhong Li",
-    "Xinke Wu",
-    "Shuhan Liu",
-    "Johannes Knittel",
-    "Steffen Koch",
-    "Lingyun Yu",
-    "Peiran Ren",
-    "Thomas Ertl",
-    "Yingcai Wu"
-   ],
-   "year": 2020,
-   "venue": "IEEE Transactions on Visualization and Computer Graphics",
-   "abstract": "Storyline visualizations are an effective means to present the evolution of plots and reveal the scenic interactions among characters. However, the design of storyline visualizations is a difficult task as users need to balance between aesthetic goals and narrative constraints. Despite that the optimization-based methods have been improved significantly in terms of producing aesthetic and legible layouts, the existing (semi-) automatic methods are still limited regarding 1) efficient exploration of the storyline design space and 2) flexible customization of storyline layouts. In this work, we propose a reinforcement learning framework to train an AI agent that assists users in exploring the design space efficiently and generating well-optimized storylines. Based on the framework, we introduce PlotThread, an authoring tool that integrates a set of flexible interactions to support easy customization of storyline visualizations. To seamlessly integrate the AI agent into the authoring process, we employ a mixed-initiative approach where both the agent and designers work on the same canvas to boost the collaborative design of storylines. We evaluate the reinforcement learning model through qualitative and quantitative experiments and demonstrate the usage of PlotThread using a collection of use cases.",
-   "tldr": "This work proposes a reinforcement learning framework to train an AI agent that assists users in exploring the design space efficiently and generating well-optimized storylines and introduces PlotThread, an authoring tool that integrates a set of flexible interactions to support easy customization of storyline visualizations.",
-   "citationCount": 68,
-   "pdf": "https://arxiv.org/pdf/2009.00249",
-   "url": "https://www.semanticscholar.org/paper/392a2b92a0be230f8bb2a26c0e70cebc11ad6ff9",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "392a2b92a0be230f8bb2a26c0e70cebc11ad6ff9",
-    "arxiv": "2009.00249",
-    "doi": "10.1109/tvcg.2020.3030467"
-   },
-   "key": "arxiv:2009.00249",
-   "verified": true,
-   "firstSeen": "2026-09-29T21:07:13Z",
-   "lastSeen": "2026-09-29T21:17:08Z",
-   "matchedByTitle": true
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-09-29T21:07:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "2024。storylineの3D・没入型への拡張",
-     "url": "https://arxiv.org/abs/2408.01775"
-    },
-    {
-     "at": "2026-09-29T21:17:08Z",
-     "source": "chat",
-     "project": null,
-     "context": "要約:storylineを3D空間に拡張し没入環境で閲覧。新規性:VRでのstorylineの表現と操作を検討",
-     "url": "https://arxiv.org/abs/2408.01775"
-    }
-   ],
-   "title": "3DStoryline: immersive visual storytelling",
-   "authors": [
-    "Haonan Yao",
-    "Lixiang Zhao",
-    "Boyuan Chen",
-    "Kai-Wen Li",
-    "Hai-Ning Liang",
-    "Lingyun Yu"
-   ],
-   "year": 2024,
-   "venue": "Journal of Vision",
-   "abstract": "In this study, we investigate the potential of immersive environments, such as virtual reality (VR), for enhancing storyline visualizations. Storyline visualization has gained attention as an innovative method for illustrating the progression and dynamics of stories across various domains. However, traditional approaches use 2D lines on 2D screens, which, due to limited space and simplistic layouts, often struggle to effectively represent complex stories involving multiple characters and intricate temporal and spatial dynamics. To address these limitations, we explore the use of immersive VR environments as a storytelling medium. We began by identifying key design considerations for effective storyline visualization in VR. Guided by these considerations, we developed 3DStoryline, a system that allows users to view, navigate and interact with 3D immersive storyline visualizations by exploring storylines from multiple angles and perspectives. To evaluate the effectiveness of 3DStoryline, we conducted a task-based user study, revealing that the system significantly enhances users’ comprehension of complex narratives. Through our exploration of storytelling visualization in VR, we recognize the potential of 3D immersive environments in assisting users to better understand complex story structures.",
-   "tldr": "3DStoryline, a system that allows users to view, navigate and interact with 3D immersive storyline visualizations by exploring storylines from multiple angles and perspectives, is developed and evaluated, revealing that the system significantly enhances users’ comprehension of complex narratives.",
-   "citationCount": 6,
-   "pdf": "http://arxiv.org/pdf/2408.01775",
-   "url": "https://www.semanticscholar.org/paper/5bc1980f1f7a5adbabda5751307f2ce041a50186",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "arxiv": "2408.01775",
-    "s2": "5bc1980f1f7a5adbabda5751307f2ce041a50186",
-    "doi": "10.1007/s12650-025-01058-5"
-   },
-   "key": "arxiv:2408.01775",
-   "verified": true,
-   "firstSeen": "2026-09-29T21:07:13Z",
-   "lastSeen": "2026-09-29T21:17:08Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-09-29T21:07:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "2024。GPT支援で文章からstorylineを構築",
-     "url": "https://arxiv.org/abs/2411.05435"
-    },
-    {
-     "at": "2026-09-29T21:17:08Z",
-     "source": "chat",
-     "project": null,
-     "context": "要約:文章から物語の断片を抽出しstorylineを構築。新規性:手書き注釈とGPTのヒントを組合せた作成手順",
-     "url": "https://www.semanticscholar.org/paper/8f8a2194b9357a6b117d8b252c95d1e688e89ea8"
-    }
-   ],
-   "title": "StoryExplorer: A Visualization Framework for Storyline Generation of Textual Narratives",
-   "authors": [
-    "Li Ye",
-    "Lei Wang",
-    "Shaolun Ruan",
-    "Yuwei Meng",
-    "Yi-Gang Wang",
-    "Wei Chen",
-    "Zhiguang Zhou"
-   ],
-   "year": 2024,
-   "venue": "arXiv.org",
-   "abstract": "In the context of the exponentially increasing volume of narrative texts such as novels and news, readers struggle to extract and consistently remember storyline from these intricate texts due to the constraints of human working memory and attention span. To tackle this issue, we propose a visualization approach StoryExplorer, which facilitates the process of knowledge externalization of narrative texts and further makes the form of mental models more coherent. Through the formative study and close collaboration with 2 domain experts, we identified key challenges for the extraction of the storyline. Guided by the distilled requirements, we then propose a set of workflow (i.e., insight finding-scripting-storytelling) to enable users to interactively generate fragments of narrative structures. We then propose a visualization system StoryExplorer which combines stroke annotation and GPT-based visual hints to quickly extract story fragments and interactively construct storyline. To evaluate the effectiveness and usefulness of StoryExplorer, we conducted 2 case studies and in-depth user interviews with 16 target users. The result shows that users can better extract the storyline by using StoryExplorer along with the proposed workflow.",
-   "tldr": "The result shows that users can better extract the storyline by using StoryExplorer along with the proposed workflow, which combines stroke annotation and GPT-based visual hints to quickly extract story fragments and interactively construct storyline.",
-   "citationCount": 5,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/8f8a2194b9357a6b117d8b252c95d1e688e89ea8",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "8f8a2194b9357a6b117d8b252c95d1e688e89ea8",
-    "arxiv": "2411.05435",
-    "doi": "10.48550/arxiv.2411.05435"
-   },
-   "key": "arxiv:2411.05435",
-   "verified": true,
-   "firstSeen": "2026-09-29T21:07:13Z",
-   "lastSeen": "2026-09-29T21:17:08Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-09-29T21:07:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "2025。LLMで小説から人物・テーマの軌跡を抽出",
-     "url": "https://arxiv.org/abs/2508.06772"
-    },
-    {
-     "at": "2026-09-29T21:17:08Z",
-     "source": "chat",
-     "project": null,
-     "context": "要約:LLMで小説や脚本から人物・テーマを抽出。新規性:抽出結果を複数の粒度で探れる対話型システム",
-     "url": "https://www.semanticscholar.org/paper/154026c491fe603984ff66200970b7a1b713247e"
-    }
-   ],
-   "title": "Story Ribbons: Reimagining Storyline Visualizations with Large Language Models",
-   "authors": [
-    "Catherine Yeh",
-    "T. Menon",
-    "Robin Singh Arya",
-    "He He",
-    "Moira Weigel",
-    "Fernanda Viégas",
-    "M. Wattenberg"
-   ],
-   "year": 2025,
-   "venue": "IEEE Transactions on Visualization and Computer Graphics",
-   "abstract": "Analyzing literature involves tracking interactions between characters, locations, and themes. Visualization has the potential to facilitate the mapping and analysis of these complex relationships, but capturing structured information from unstructured story data remains a challenge. As large language models (LLMs) continue to advance, we see an opportunity to use their text processing and analysis capabilities to augment and reimagine existing storyline visualization techniques. Toward this goal, we introduce an LLM-driven data parsing pipeline that automatically extracts relevant narrative information from novels and scripts. We then apply this pipeline to create Story Ribbons, an interactive visualization system that helps novice and expert literary analysts explore detailed character and theme trajectories at multiple narrative levels. Through pipeline evaluations and user studies with Story Ribbons on 36 literary works, we demonstrate the potential of LLMs to streamline narrative visualization creation and reveal new insights about familiar stories. We also describe current limitations of AI-based systems, and interaction motifs designed to address these issues.",
-   "tldr": "An LLM-driven data parsing pipeline is introduced that automatically extracts relevant narrative information from novels and scripts and is applied to create Story Ribbons, an interactive visualization system that helps novice and expert literary analysts explore detailed character and theme trajectories at multiple narrative levels.",
-   "citationCount": 3,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/154026c491fe603984ff66200970b7a1b713247e",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "arxiv": "2508.06772",
-    "s2": "154026c491fe603984ff66200970b7a1b713247e",
-    "doi": "10.1109/tvcg.2025.3634265"
-   },
-   "key": "arxiv:2508.06772",
-   "verified": true,
-   "firstSeen": "2026-09-29T21:07:13Z",
-   "lastSeen": "2026-09-29T21:17:08Z",
-   "matchedByTitle": true
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-09-29T21:07:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "CHI 2025。storyline等の可視化を執筆支援に応用",
-     "url": "https://arxiv.org/abs/2410.07486"
-    },
-    {
-     "at": "2026-09-29T21:17:08Z",
-     "source": "chat",
-     "project": null,
-     "context": "要約:人物・場所・出来事の可視化を操作して文章を編集。新規性:可視化の操作をLLMで本文修正に反映",
-     "url": "https://www.semanticscholar.org/paper/e247b1948acffc5241be56eefea158eb9dc800c2"
-    }
-   ],
-   "title": "Visual Story-Writing: Writing by Manipulating Visual Representations of Stories",
-   "authors": [
-    "Damien Masson",
-    "Zixin Zhao",
-    "Fanny Chevalier"
-   ],
-   "year": 2024,
-   "venue": "ACM Symposium on User Interface Software and Technology",
-   "abstract": "We define “visual story-writing” as using visual representations of story elements to support writing and revising narrative texts. To demonstrate this approach, we developed a text editor that automatically visualizes a graph of entity interactions, movement between locations, and a timeline of story events. Interacting with these visualizations results in suggested text edits: for example, connecting two characters in the graph creates an interaction between them, moving an entity updates their described location, and rearranging events on the timeline reorganizes the narrative sequence. Through two user studies on narrative text editing and writing, we found that visuals supported participants in planning high-level revisions, tracking story elements, and exploring story variations in ways that encourage creativity. Broadly, our work lays the foundation for writing support, not just through words, but also visuals.",
-   "tldr": "Through two user studies on narrative text editing and writing, it is found that visuals supported participants in planning high-level revisions, tracking story elements, and exploring story variations in ways that encourage creativity.",
-   "citationCount": 19,
-   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3746059.3747758",
-   "url": "https://www.semanticscholar.org/paper/e247b1948acffc5241be56eefea158eb9dc800c2",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "e247b1948acffc5241be56eefea158eb9dc800c2",
-    "arxiv": "2410.07486",
-    "doi": "10.1145/3746059.3747758"
-   },
-   "key": "arxiv:2410.07486",
-   "verified": true,
-   "firstSeen": "2026-09-29T21:07:13Z",
-   "lastSeen": "2026-09-29T21:17:08Z"
-  },
-  {
-   "refs": [
-    {
      "at": "2026-09-29T21:07:13Z",
      "source": "chat",
      "project": null,
@@ -3129,46 +4024,6 @@
    "key": "arxiv:2008.09552",
    "verified": true,
    "firstSeen": "2026-09-29T21:09:31Z",
-   "lastSeen": "2026-09-29T21:12:24Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-09-29T21:07:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Ogawa & Ma 2010。storyline可視化を最初に論文化した研究",
-     "url": null
-    },
-    {
-     "at": "2026-09-29T21:12:24Z",
-     "source": "chat",
-     "project": null,
-     "context": "要約:開発履歴から開発者の協力関係を時系列で表示。新規性:xkcd型storylineを初めて自動生成し論文化",
-     "url": null
-    }
-   ],
-   "title": "Software evolution storylines",
-   "authors": [
-    "Michael Ogawa",
-    "K. Ma"
-   ],
-   "year": 2010,
-   "venue": "Software Visualization",
-   "abstract": null,
-   "tldr": "The software evolution storylines technique draws inspiration from XKCD's \"Movie Narrative Charts\" and the aesthetic design of metro maps to produce a visualization that shows more detail than animated software histories, but keeps the same focus on aesthetics and presentation.",
-   "citationCount": 148,
-   "pdf": "http://vis.cs.ucdavis.edu/papers/softvis2010.pdf",
-   "url": "https://www.semanticscholar.org/paper/93b20637a8fb4ef3db785e8bc618bfe051c779eb",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "93b20637a8fb4ef3db785e8bc618bfe051c779eb",
-    "doi": "10.1145/1879211.1879219"
-   },
-   "key": "doi:10.1145/1879211.1879219",
-   "verified": true,
-   "firstSeen": "2026-09-29T21:07:13Z",
    "lastSeen": "2026-09-29T21:12:24Z"
   },
   {
@@ -3290,47 +4145,6 @@
    "verified": true,
    "firstSeen": "2026-09-29T21:09:31Z",
    "lastSeen": "2026-09-29T21:09:31Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-09-29T20:50:20Z",
-     "source": "chat",
-     "project": null,
-     "context": "向きのある辺を持つストーリーライン系手法の例",
-     "url": null
-    },
-    {
-     "at": "2026-09-29T21:07:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Kim, Card, Heer 2010。storylineに近い系譜の時系列可視化",
-     "url": null
-    }
-   ],
-   "title": "Tracing genealogical data with TimeNets",
-   "authors": [
-    "Nam Wook Kim",
-    "S. Card",
-    "Jeffrey Heer"
-   ],
-   "year": 2010,
-   "venue": "International Working Conference on Advanced Visual Interfaces",
-   "abstract": null,
-   "tldr": "TimeNets, a new visualization technique for genealogical data that facilitates perception of temporal trends and provides a substrate for communicating non-hierarchical patterns such as divorce, remarriage, and plural marriage is presented.",
-   "citationCount": 89,
-   "pdf": "http://hci.stanford.edu/jheer/files/2010-TimeNets-AVI.pdf",
-   "url": "https://www.semanticscholar.org/paper/24f0231e58fc41ee6c293f31b3eeb2244215da62",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "24f0231e58fc41ee6c293f31b3eeb2244215da62",
-    "doi": "10.1145/1842993.1843035"
-   },
-   "key": "doi:10.1145/1842993.1843035",
-   "verified": true,
-   "firstSeen": "2026-09-29T20:50:20Z",
-   "lastSeen": "2026-09-29T21:07:13Z"
   },
   {
    "refs": [
