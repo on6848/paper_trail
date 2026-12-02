@@ -826,5 +826,100 @@
    "LLM",
    "推薦システム"
   ]
+ },
+ "arxiv:2402.13364": {
+  "tags": [
+   "LLM",
+   "自然言語処理"
+  ]
+ },
+ "arxiv:2601.16946": {
+  "tags": [
+   "LLM",
+   "自然言語処理"
+  ]
+ },
+ "doi:10.1145/1502650.1502661": {
+  "tags": [
+   "推薦システム",
+   "説明可能性"
+  ]
+ },
+ "doi:10.1145/1316624.1316678": {
+  "tags": [
+   "推薦システム",
+   "ユーザー評価"
+  ]
+ },
+ "arxiv:1202.5820": {
+  "tags": [
+   "推薦システム",
+   "サーベイ"
+  ]
+ },
+ "arxiv:2406.14043": {
+  "tags": [
+   "推薦システム",
+   "LLM"
+  ]
+ },
+ "arxiv:2602.05945": {
+  "tags": [
+   "推薦システム",
+   "LLM"
+  ]
+ },
+ "arxiv:1905.13416": {
+  "tags": [
+   "自然言語処理",
+   "物語・テキスト"
+  ]
+ },
+ "doi:10.1287/mnsc.2021.4244": {
+  "tags": [
+   "ユーザー評価"
+  ]
+ },
+ "url:https://tsukuba.repo.nii.ac.jp/record/2006713/files/M048548.pdf": {
+  "tags": [
+   "推薦システム",
+   "物語・テキスト"
+  ]
+ },
+ "url:https://www.ieice.org/publications/conference-FIT-DVDs/FIT2022/data/html/program/pdf/E-030.pdf": {
+  "tags": [
+   "情報検索",
+   "物語・テキスト"
+  ]
+ },
+ "url:https://www.ieice.org/publications/conference-FIT-DVDs/FIT2012/data/pdf/E-015.pdf": {
+  "tags": [
+   "情報検索",
+   "物語・テキスト"
+  ]
+ },
+ "url:https://anlp.jp/proceedings/annual_meeting/2020/pdf_dir/P4-26.pdf": {
+  "tags": [
+   "自然言語処理",
+   "物語・テキスト"
+  ]
+ },
+ "url:https://cir.nii.ac.jp/crid/1050012313331762304": {
+  "tags": [
+   "推薦システム",
+   "説明可能性"
+  ]
+ },
+ "s2:bb2811ffc3189bac68b6f4eb4144be461000b719": {
+  "tags": [
+   "自然言語処理",
+   "物語・テキスト"
+  ]
+ },
+ "url:https://anlp.jp/proceedings/annual_meeting/2014/pdf_dir/P7-16.pdf": {
+  "tags": [
+   "自然言語処理",
+   "物語・テキスト"
+  ]
  }
 }

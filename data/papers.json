@@ -1,6 +1,455 @@
 {
- "updated": "2026-12-02T12:20:26+00:00",
+ "updated": "2026-12-02T12:45:13+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T12:43:12Z",
+     "source": "chat",
+     "project": "たぐり",
+     "context": "推薦のタグ: 利用者は事実より主観のタグ（funny・poignant）を説明として好んだ",
+     "url": "https://doi.org/10.1145/1502650.1502661"
+    }
+   ],
+   "title": "Tagsplanations: explaining recommendations using tags",
+   "authors": [
+    "J. Vig",
+    "Shilad Sen",
+    "J. Riedl"
+   ],
+   "year": 2009,
+   "venue": "International Conference on Intelligent User Interfaces",
+   "abstract": null,
+   "tldr": "This paper develops novel algorithms for estimating tag relevance and tag preference, and conducts a user study exploring the roles of tag relevanceand tag preference in promoting effective tagsplanations.",
+   "citationCount": 386,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/bb7519078a45824c711e4ad6317fcfaa3aba3c13",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "bb7519078a45824c711e4ad6317fcfaa3aba3c13",
+    "doi": "10.1145/1502650.1502661"
+   },
+   "key": "doi:10.1145/1502650.1502661",
+   "verified": true,
+   "firstSeen": "2026-12-02T12:43:12Z",
+   "lastSeen": "2026-12-02T12:43:12Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T12:43:12Z",
+     "source": "chat",
+     "project": "たぐり",
+     "context": "推薦のタグ: 良いタグとは何か（MovieLens、GROUP 2007）",
+     "url": null
+    }
+   ],
+   "title": "The quest for quality tags",
+   "authors": [
+    "Shilad Sen",
+    "F. Harper",
+    "Adam LaPitz",
+    "J. Riedl"
+   ],
+   "year": 2007,
+   "venue": "Group",
+   "abstract": null,
+   "tldr": "This work offers simple suggestions to designers of online communities to improve the quality of tags seen by their users, and explores implicit (behavioral) and explicit (rating) mechanisms for determining tag quality.",
+   "citationCount": 101,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/92832ab6db37f77c2d52bfc209c3c83cb0aec0a8",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "92832ab6db37f77c2d52bfc209c3c83cb0aec0a8",
+    "doi": "10.1145/1316624.1316678"
+   },
+   "key": "doi:10.1145/1316624.1316678",
+   "verified": true,
+   "firstSeen": "2026-12-02T12:43:12Z",
+   "lastSeen": "2026-12-02T12:43:12Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T12:43:12Z",
+     "source": "chat",
+     "project": "たぐり",
+     "context": "推薦のタグ: 自由なタグは重複・疎・あいまいで正規化が要る",
+     "url": "https://arxiv.org/abs/1202.5820"
+    }
+   ],
+   "title": "Tag-Aware Recommender Systems: A State-of-the-Art Survey",
+   "authors": [
+    "Zi-Ke Zhang",
+    "Tao Zhou",
+    "Yi-Cheng Zhang"
+   ],
+   "year": 2011,
+   "venue": "Journal of Computational Science and Technology",
+   "abstract": "In the past decade, Social Tagging Systems have attracted increasing attention from both physical and computer science communities. Besides the underlying structure and dynamics of tagging systems, many efforts have been addressed to unify tagging information to reveal user behaviors and preferences, extract the latent semantic relations among items, make recommendations, and so on. Specifically, this article summarizes recent progress about tag-aware recommender systems, emphasizing on the contributions from three mainstream perspectives and approaches: network-based methods, tensor-based methods, and the topic-based methods. Finally, we outline some other tag-related studies and future challenges of tag-aware recommendation algorithms.",
+   "tldr": "This article summarizes recent progress about tag-aware recommender systems, emphasizing on the contributions from three mainstream perspectives and approaches: network-based methods, tensor- based methods, and the topic-based Methods.",
+   "citationCount": 154,
+   "pdf": "https://arxiv.org/pdf/1202.5820",
+   "url": "https://www.semanticscholar.org/paper/00ec0923a12e6ee12591ab8c1ce941b540e419a8",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "00ec0923a12e6ee12591ab8c1ce941b540e419a8",
+    "arxiv": "1202.5820",
+    "doi": "10.1007/s11390-011-0176-1"
+   },
+   "key": "arxiv:1202.5820",
+   "verified": true,
+   "firstSeen": "2026-12-02T12:43:12Z",
+   "lastSeen": "2026-12-02T12:43:12Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T12:43:12Z",
+     "source": "chat",
+     "project": "たぐり",
+     "context": "LLMで品目に分類の欄を付けて推薦する（TaxRec）",
+     "url": "https://arxiv.org/abs/2406.14043"
+    }
+   ],
+   "title": "Taxonomy-Guided Zero-Shot Recommendations with LLMs",
+   "authors": [
+    "Yue-Qing Liang",
+    "Liangwei Yang",
+    "Chen Wang",
+    "Xiong-Xiao Xu",
+    "Philip S. Yu",
+    "Kai Shu"
+   ],
+   "year": 2024,
+   "venue": "International Conference on Computational Linguistics",
+   "abstract": "With the emergence of large language models (LLMs) and their ability to perform a variety of tasks, their application in recommender systems (RecSys) has shown promise. However, we are facing significant challenges when deploying LLMs into RecSys, such as limited prompt length, unstructured item information, and un-constrained generation of recommendations, leading to sub-optimal performance. To address these issues, we propose a novel method using a taxonomy dictionary. This method provides a systematic framework for categorizing and organizing items, improving the clarity and structure of item information. By incorporating the taxonomy dictionary into LLM prompts, we achieve efficient token utilization and controlled feature generation, leading to more accurate and contextually relevant recommendations. Our Taxonomy-guided Recommendation (TaxRec) approach features a two-step process: one-time taxonomy categorization and LLM-based recommendation, enabling zero-shot recommendations without the need for domain-specific fine-tuning. Experimental results demonstrate TaxRec significantly enhances recommendation quality compared to traditional zero-shot approaches, showcasing its efficacy as personal recommender with LLMs. Code is available at https://github.com/yueqingliang1/TaxRec.",
+   "tldr": "Experimental results demonstrate TaxRec significantly enhances recommendation quality compared to traditional zero-shot approaches, showcasing its efficacy as personal recommender with LLMs.",
+   "citationCount": 30,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/7a7da5e38c5b917b99c794436c8da58f4474cefe",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "7a7da5e38c5b917b99c794436c8da58f4474cefe",
+    "arxiv": "2406.14043",
+    "doi": "10.48550/arxiv.2406.14043"
+   },
+   "key": "arxiv:2406.14043",
+   "verified": true,
+   "firstSeen": "2026-12-02T12:43:12Z",
+   "lastSeen": "2026-12-02T12:43:12Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T12:43:12Z",
+     "source": "chat",
+     "project": "たぐり",
+     "context": "LLMのタグを階層つきの少ない語彙に縛る。たぐりの語彙表と同じ方向",
+     "url": "https://arxiv.org/abs/2602.05945"
+    }
+   ],
+   "title": "AgenticTagger: Structured Item Representation for Recommendation with LLM Agents",
+   "authors": [
+    "Zhou-Hang Xie",
+    "Bo Peng",
+    "Zhan-Kui He",
+    "Zi-Qi Chen",
+    "Alice Han",
+    "Isabella Ye",
+    "Benjamin Coleman",
+    "Noveen Sachdeva",
+    "Fernando Pereira",
+    "Julian J. McAuley",
+    "Wang-Cheng Kang",
+    "D. Cheng",
+    "Bei-Dou Wang",
+    "Randolph M. Brown"
+   ],
+   "year": 2026,
+   "venue": "arXiv.org",
+   "abstract": "High-quality representations are a core requirement for effective recommendation. In this work, we study the problem of LLM-based descriptor generation, i.e., keyphrase-like natural language item representation generation frameworks with minimal constraints on downstream applications. We propose AgenticTagger, a framework that queries LLMs for representing items with sequences of text descriptors. However, open-ended generation provides little control over the generation space, leading to high cardinality, low-performance descriptors that render downstream modeling challenging. To this end, AgenticTagger features two core stages: (1) a vocabulary-building stage in which a set of hierarchical, low-cardinality, and high-quality descriptors is identified, and (2) a vocabulary-assignment stage in which LLMs assign in-vocabulary descriptors to items. To effectively and efficiently ground vocabulary in the item corpus of interest, we design a multi-agent reflection mechanism in which an architect LLM iteratively refines the vocabulary guided by parallelized feedback from annotator LLMs that validate the vocabulary against item data. Experiments on public and private data show AgenticTagger brings consistent improvements across diverse recommendation scenarios, including generative and term-based retrieval, ranking, and controllability-oriented, critique-based recommendation.",
+   "tldr": "To effectively and efficiently ground vocabulary in the item corpus of interest, a multi-agent reflection mechanism in which an architect LLM iteratively refines the vocabulary guided by parallelized feedback from annotator LLMs that validate the vocabulary against item data is designed.",
+   "citationCount": 6,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/0bbd2fd88d53467e9fe3d73c2eb7ed18ee8df6bf",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "0bbd2fd88d53467e9fe3d73c2eb7ed18ee8df6bf",
+    "arxiv": "2602.05945",
+    "doi": "10.48550/arxiv.2602.05945"
+   },
+   "key": "arxiv:2602.05945",
+   "verified": true,
+   "firstSeen": "2026-12-02T12:43:12Z",
+   "lastSeen": "2026-12-02T12:43:12Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T12:43:12Z",
+     "source": "chat",
+     "project": "たぐり",
+     "context": "タグ・あらすじでネタバレを避ける根拠（Goodreads）",
+     "url": "https://aclanthology.org/P19-1248/"
+    }
+   ],
+   "title": "Fine-Grained Spoiler Detection from Large-Scale Review Corpora",
+   "authors": [
+    "Mengting Wan",
+    "Rishabh Misra",
+    "Ndapandula Nakashole",
+    "Julian McAuley"
+   ],
+   "year": 2019,
+   "venue": "Annual Meeting of the Association for Computational Linguistics",
+   "abstract": "This paper presents computational approaches for automatically detecting critical plot twists in reviews of media products. First, we created a large-scale book review dataset that includes fine-grained spoiler annotations at the sentence-level, as well as book and (anonymized) user information. Second, we carefully analyzed this dataset, and found that: spoiler language tends to be book-specific; spoiler distributions vary greatly across books and review authors; and spoiler sentences tend to jointly appear in the latter part of reviews. Third, inspired by these findings, we developed an end-to-end neural network architecture to detect spoiler sentences in review corpora. Quantitative and qualitative results demonstrate that the proposed method substantially outperforms existing baselines.",
+   "tldr": "An end-to-end neural network architecture to detect spoiler sentences in review corpora is developed and quantitative and qualitative results demonstrate that the proposed method substantially outperforms existing baselines.",
+   "citationCount": 199,
+   "pdf": "https://www.aclweb.org/anthology/P19-1248.pdf",
+   "url": "https://www.semanticscholar.org/paper/00fb281a201b0349fb6c59ef90a549120f6eddf7",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "00fb281a201b0349fb6c59ef90a549120f6eddf7",
+    "arxiv": "1905.13416",
+    "doi": "10.18653/v1/p19-1248",
+    "acl": "P19-1248"
+   },
+   "key": "arxiv:1905.13416",
+   "verified": true,
+   "firstSeen": "2026-12-02T12:43:12Z",
+   "lastSeen": "2026-12-02T12:43:12Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T12:43:12Z",
+     "source": "chat",
+     "project": "たぐり",
+     "context": "問いの形のハッシュタグの根拠（情報の隙間の理論）",
+     "url": "https://www.cmu.edu/dietrich/sds/docs/golman/the-demand-for__and-avoidance-of__information.pdf"
+    }
+   ],
+   "title": "The Demand for, and Avoidance of, Information",
+   "authors": [
+    "Russell Golman",
+    "G. Loewenstein",
+    "A. Molnár",
+    "Silvia Saccardo"
+   ],
+   "year": 2021,
+   "venue": "Management Sciences",
+   "abstract": "Management scientists recognize that decision making depends on the information people have but lack a unified behavioral theory of the demand for (and avoidance of) information. Drawing on an existing theoretical framework in which utility depends on beliefs and the attention paid to them, we develop and test a theory of the demand for information encompassing instrumental considerations, curiosity, and desire to direct attention to beliefs one feels good about. We decompose an individual’s demand for information into the desire to refine beliefs, holding attention constant, and the desire to focus attention on anticipated beliefs, holding these beliefs constant. Because the utility of resolving uncertainty (i.e., refining beliefs) depends on the attention paid to it and more important or salient questions capture more attention, demand for information depends on the importance and salience of the question(s) it addresses. In addition, because getting new information focuses attention on one’s beliefs and people want to savor good news and ignore bad news, the desire to obtain or avoid information depends on the valence (i.e., goodness or badness) of anticipated beliefs. Five experiments (n = 2,361) test and find support for these hypotheses, looking at neutrally valenced as well as ego-relevant information. People are indeed more inclined to acquire information (a) when it feels more important, even if it cannot aid decision making (Experiments 1A and 2A); (b) when a question is more salient, manipulated through time lag (Experiments 1B and 2B); and (c) when anticipated beliefs have higher valence (Experiment 2C). This paper was accepted by Yan Chen, behavioral economics and decision analysis.",
+   "tldr": null,
+   "citationCount": 19,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/5ca6d1fe89ed4bb62b95eded18482f81c2f636b8",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "5ca6d1fe89ed4bb62b95eded18482f81c2f636b8",
+    "doi": "10.1287/mnsc.2021.4244"
+   },
+   "key": "doi:10.1287/mnsc.2021.4244",
+   "verified": true,
+   "firstSeen": "2026-12-02T12:43:12Z",
+   "lastSeen": "2026-12-02T12:43:12Z"
+  },
+  {
+   "key": "url:https://tsukuba.repo.nii.ac.jp/record/2006713/files/M048548.pdf",
+   "title": "オンライン小説における効果的な検索タグ推薦手法に関する研究",
+   "authors": [],
+   "year": null,
+   "venue": null,
+   "abstract": null,
+   "tldr": null,
+   "citationCount": null,
+   "pdf": null,
+   "url": "https://tsukuba.repo.nii.ac.jp/record/2006713/files/M048548.pdf",
+   "ids": {
+    "url": "https://tsukuba.repo.nii.ac.jp/record/2006713/files/M048548.pdf"
+   },
+   "verified": false,
+   "refs": [
+    {
+     "at": "2026-12-02T12:43:12Z",
+     "source": "chat",
+     "project": "たぐり",
+     "context": "日本語: 小説投稿サイトで次に読む作品を探すタグの推薦",
+     "url": "https://tsukuba.repo.nii.ac.jp/record/2006713/files/M048548.pdf"
+    }
+   ],
+   "firstSeen": "2026-12-02T12:43:12Z",
+   "lastSeen": "2026-12-02T12:43:12Z"
+  },
+  {
+   "key": "url:https://www.ieice.org/publications/conference-FIT-DVDs/FIT2022/data/html/program/pdf/E-030.pdf",
+   "title": "小説検索のための同義タグの認識に関する一考察",
+   "authors": [],
+   "year": null,
+   "venue": null,
+   "abstract": null,
+   "tldr": null,
+   "citationCount": null,
+   "pdf": null,
+   "url": "https://www.ieice.org/publications/conference-FIT-DVDs/FIT2022/data/html/program/pdf/E-030.pdf",
+   "ids": {
+    "url": "https://www.ieice.org/publications/conference-FIT-DVDs/FIT2022/data/html/program/pdf/E-030.pdf"
+   },
+   "verified": false,
+   "refs": [
+    {
+     "at": "2026-12-02T12:43:12Z",
+     "source": "chat",
+     "project": "たぐり",
+     "context": "日本語: 自由なタグの表記ゆれ・同義タグ",
+     "url": "https://www.ieice.org/publications/conference-FIT-DVDs/FIT2022/data/html/program/pdf/E-030.pdf"
+    }
+   ],
+   "firstSeen": "2026-12-02T12:43:12Z",
+   "lastSeen": "2026-12-02T12:43:12Z"
+  },
+  {
+   "key": "url:https://www.ieice.org/publications/conference-FIT-DVDs/FIT2012/data/pdf/E-015.pdf",
+   "title": "https://www.ieice.org/publications/conference-FIT-DVDs/FIT2012/data/pdf/E-015.pdf",
+   "authors": [],
+   "year": null,
+   "venue": null,
+   "abstract": null,
+   "tldr": null,
+   "citationCount": null,
+   "pdf": null,
+   "url": "https://www.ieice.org/publications/conference-FIT-DVDs/FIT2012/data/pdf/E-015.pdf",
+   "ids": {
+    "url": "https://www.ieice.org/publications/conference-FIT-DVDs/FIT2012/data/pdf/E-015.pdf"
+   },
+   "verified": false,
+   "refs": [
+    {
+     "at": "2026-12-02T12:43:12Z",
+     "source": "chat",
+     "project": "たぐり",
+     "context": "日本語: 「明るい小説」など印象語で小説を探す表現の収集と分類（FIT2012）",
+     "url": "https://www.ieice.org/publications/conference-FIT-DVDs/FIT2012/data/pdf/E-015.pdf"
+    }
+   ],
+   "firstSeen": "2026-12-02T12:43:12Z",
+   "lastSeen": "2026-12-02T12:43:12Z"
+  },
+  {
+   "key": "url:https://anlp.jp/proceedings/annual_meeting/2020/pdf_dir/P4-26.pdf",
+   "title": "系列ラベリングによる小説のあらすじからの人物情報抽出の検討",
+   "authors": [],
+   "year": null,
+   "venue": null,
+   "abstract": null,
+   "tldr": null,
+   "citationCount": null,
+   "pdf": null,
+   "url": "https://anlp.jp/proceedings/annual_meeting/2020/pdf_dir/P4-26.pdf",
+   "ids": {
+    "url": "https://anlp.jp/proceedings/annual_meeting/2020/pdf_dir/P4-26.pdf"
+   },
+   "verified": false,
+   "refs": [
+    {
+     "at": "2026-12-02T12:43:12Z",
+     "source": "chat",
+     "project": "たぐり",
+     "context": "日本語: あらすじから人物情報を抜き出す",
+     "url": "https://anlp.jp/proceedings/annual_meeting/2020/pdf_dir/P4-26.pdf"
+    }
+   ],
+   "firstSeen": "2026-12-02T12:43:12Z",
+   "lastSeen": "2026-12-02T12:43:12Z"
+  },
+  {
+   "key": "url:https://cir.nii.ac.jp/crid/1050012313331762304",
+   "title": "ユーザレビューを用いた機械学習モデルの説明可能性に基づく推薦フレーズの抽出",
+   "authors": [],
+   "year": null,
+   "venue": null,
+   "abstract": null,
+   "tldr": null,
+   "citationCount": null,
+   "pdf": null,
+   "url": "https://cir.nii.ac.jp/crid/1050012313331762304",
+   "ids": {
+    "url": "https://cir.nii.ac.jp/crid/1050012313331762304"
+   },
+   "verified": false,
+   "refs": [
+    {
+     "at": "2026-12-02T12:43:12Z",
+     "source": "chat",
+     "project": "たぐり",
+     "context": "日本語: 興味を引く推薦フレーズをレビューから抽出（書籍）",
+     "url": "https://cir.nii.ac.jp/crid/1050012313331762304"
+    }
+   ],
+   "firstSeen": "2026-12-02T12:43:12Z",
+   "lastSeen": "2026-12-02T12:43:12Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T12:43:12Z",
+     "source": "chat",
+     "project": "たぐり",
+     "context": "日本語: 興味を引く短い言葉（キャッチコピー）の研究",
+     "url": "https://www.ieice.org/publications/conference-FIT-DVDs/FIT2015/data/pdf/D-027.pdf"
+    }
+   ],
+   "title": "D-027 書籍のキャッチコピー自動生成に向けたキャッチコピーの収集と分析(D分野:データベース,一般論文)",
+   "authors": [
+    "浩典 橋本",
+    "一秋 安藤"
+   ],
+   "year": 2015,
+   "venue": null,
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 0,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/bb2811ffc3189bac68b6f4eb4144be461000b719",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "bb2811ffc3189bac68b6f4eb4144be461000b719"
+   },
+   "key": "s2:bb2811ffc3189bac68b6f4eb4144be461000b719",
+   "verified": true,
+   "firstSeen": "2026-12-02T12:43:12Z",
+   "lastSeen": "2026-12-02T12:43:12Z"
+  },
+  {
+   "key": "url:https://anlp.jp/proceedings/annual_meeting/2014/pdf_dir/P7-16.pdf",
+   "title": "https://anlp.jp/proceedings/annual_meeting/2014/pdf_dir/P7-16.pdf",
+   "authors": [],
+   "year": null,
+   "venue": null,
+   "abstract": null,
+   "tldr": null,
+   "citationCount": null,
+   "pdf": null,
+   "url": "https://anlp.jp/proceedings/annual_meeting/2014/pdf_dir/P7-16.pdf",
+   "ids": {
+    "url": "https://anlp.jp/proceedings/annual_meeting/2014/pdf_dir/P7-16.pdf"
+   },
+   "verified": false,
+   "refs": [
+    {
+     "at": "2026-12-02T12:43:12Z",
+     "source": "chat",
+     "project": "たぐり",
+     "context": "日本語: あらすじとレビューから映画のキャッチコピー作成を支援（NLP2014）",
+     "url": "https://anlp.jp/proceedings/annual_meeting/2014/pdf_dir/P7-16.pdf"
+    }
+   ],
+   "firstSeen": "2026-12-02T12:43:12Z",
+   "lastSeen": "2026-12-02T12:43:12Z"
+  },
   {
    "key": "acl:2025.coling-main.248",
    "title": "https://aclanthology.org/2025.coling-main.248",
@@ -66,6 +515,74 @@
     "doi": "10.48550/arxiv.2307.15780"
    },
    "key": "arxiv:2307.15780",
+   "verified": true,
+   "firstSeen": "2026-12-02T12:17:37Z",
+   "lastSeen": "2026-12-02T12:17:37Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T12:17:37Z",
+     "source": "chat",
+     "project": "たぐり",
+     "context": "あらすじ抽出: LLMの抜き出しを原文にあいまい一致で合わせる例（verbatim照合の根拠）",
+     "url": "https://arxiv.org/abs/2402.13364"
+    }
+   ],
+   "title": "A Simple but Effective Approach to Improve Structured Language Model Output for Information Extraction",
+   "authors": [
+    "Yinghao Li",
+    "R. Ramprasad",
+    "Chao Zhang"
+   ],
+   "year": 2024,
+   "venue": "Conference on Empirical Methods in Natural Language Processing",
+   "abstract": "Large language models (LLMs) have demonstrated impressive abilities in generating unstructured natural language according to instructions. However, their performance can be inconsistent when tasked with producing text that adheres to specific structured formats, which is crucial in applications like named entity recognition (NER) or relation extraction (RE). To address this issue, this paper introduces an efficient method, G&O, to enhance their structured text generation capabilities. It breaks the generation into a two-step pipeline: initially, LLMs generate answers in natural language as intermediate responses. Subsequently, LLMs are asked to organize the output into the desired structure, using the intermediate responses as context. G&O effectively separates the generation of content from the structuring process, reducing the pressure of completing two orthogonal tasks simultaneously. Tested on zero-shot NER and RE, the results indicate a significant improvement in LLM performance with minimal additional efforts. This straightforward and adaptable prompting technique can also be combined with other strategies, like self-consistency, to further elevate LLM capabilities in various structured text generation tasks.",
+   "tldr": "An efficient method, G&O, is introduced to enhance large language models' structured text generation capabilities, by separating the generation of content from the structuring process, reducing the pressure of completing two orthogonal tasks simultaneously.",
+   "citationCount": 49,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/79ff4eb495094e3b47468515846d507144135ae8",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "79ff4eb495094e3b47468515846d507144135ae8",
+    "arxiv": "2402.13364",
+    "doi": "10.48550/arxiv.2402.13364"
+   },
+   "key": "arxiv:2402.13364",
+   "verified": true,
+   "firstSeen": "2026-12-02T12:17:37Z",
+   "lastSeen": "2026-12-02T12:17:37Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T12:17:37Z",
+     "source": "chat",
+     "project": "たぐり",
+     "context": "あらすじ抽出: span labelingで完全一致が失敗する報告。行の位置で答えさせる案の根拠",
+     "url": "https://arxiv.org/abs/2601.16946"
+    }
+   ],
+   "title": "Strategies for Span Labeling with Large Language Models",
+   "authors": [
+    "Danil Semin",
+    "Ondrej Dusek",
+    "Zdeněk Kasner"
+   ],
+   "year": 2026,
+   "venue": "arXiv.org",
+   "abstract": "Large language models (LLMs) are increasingly used for text analysis tasks, such as named entity recognition or error detection. Unlike encoder-based models, however, generative architectures lack an explicit mechanism to refer to specific parts of their input. This leads to a variety of ad-hoc prompting strategies for span labeling, often with inconsistent results. In this paper, we categorize these strategies into three families: tagging the input text, indexing numerical positions of spans, and matching span content. To address the limitations of content matching, we introduce LogitMatch, a new constrained decoding method that forces the model's output to align with valid input spans. We evaluate all methods across four diverse tasks. We find that while tagging remains a robust baseline, LogitMatch improves upon competitive matching-based methods by eliminating span matching issues and outperforms other strategies in some setups.",
+   "tldr": "LogitMatch is introduced, a new constrained decoding method that forces the model's output to align with valid input spans and improves upon competitive matching-based methods by eliminating span matching issues and outperforms other strategies in some setups.",
+   "citationCount": 5,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/11a95b8a02d0a863fce21df56355411c10c11881",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "11a95b8a02d0a863fce21df56355411c10c11881",
+    "arxiv": "2601.16946",
+    "doi": "10.48550/arxiv.2601.16946"
+   },
+   "key": "arxiv:2601.16946",
    "verified": true,
    "firstSeen": "2026-12-02T12:17:37Z",
    "lastSeen": "2026-12-02T12:17:37Z"
