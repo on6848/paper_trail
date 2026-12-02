@@ -1,6 +1,142 @@
 {
- "updated": "2026-12-02T17:09:38+00:00",
+ "updated": "2026-12-02T17:22:22+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T17:00:54Z",
+     "source": "chat",
+     "project": "たぐり",
+     "context": "重みを利用者が動かせると推薦の評価が上がる（MovieLens）。優先順の個人差",
+     "url": "https://typeset.io/pdf/putting-users-in-control-of-their-recommendations-4t9vv71wgc.pdf"
+    }
+   ],
+   "title": "Putting Users in Control of their Recommendations",
+   "authors": [
+    "F. Harper",
+    "F. Xu",
+    "Harmanpreet Kaur",
+    "Kyle Condiff",
+    "Shuo Chang",
+    "L. Terveen"
+   ],
+   "year": 2015,
+   "venue": "ACM Conference on Recommender Systems",
+   "abstract": null,
+   "tldr": "This work builds and evaluates a system that incorporates user-tuned popularity and recency modifiers, allowing users to express concepts like \"show more popular items\" and finds that users who are given these controls evaluate the resulting recommendations much more positively.",
+   "citationCount": 122,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/604eaa4febe0df273ad021b4d9244e3dde2575e7",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "604eaa4febe0df273ad021b4d9244e3dde2575e7",
+    "doi": "10.1145/2792838.2800179"
+   },
+   "key": "doi:10.1145/2792838.2800179",
+   "verified": true,
+   "firstSeen": "2026-12-02T17:00:54Z",
+   "lastSeen": "2026-12-02T17:00:54Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T17:00:54Z",
+     "source": "chat",
+     "project": "たぐり",
+     "context": "利用者が言った観点の順位と学んだ重みの比較",
+     "url": "https://arxiv.org/abs/2403.05534"
+    }
+   ],
+   "title": "Bayesian Preference Elicitation with Language Models",
+   "authors": [
+    "Kunal Handa",
+    "Yarin Gal",
+    "Ellie Pavlick",
+    "Noah Goodman",
+    "Jacob Andreas",
+    "Alex Tamkin",
+    "Belinda Z. Li"
+   ],
+   "year": 2024,
+   "venue": "arXiv",
+   "abstract": "Aligning AI systems to users' interests requires understanding and incorporating humans' complex values and preferences. Recently, language models (LMs) have been used to gather information about the preferences of human users. This preference data can be used to fine-tune or guide other LMs and/or AI systems. However, LMs have been shown to struggle with crucial aspects of preference learning: quantifying uncertainty, modeling human mental states, and asking informative questions. These challenges have been addressed in other areas of machine learning, such as Bayesian Optimal Experimental Design (BOED), which focus on designing informative queries within a well-defined feature space. But these methods, in turn, are difficult to scale and apply to real-world problems where simply identifying the relevant features can be difficult. We introduce OPEN (Optimal Preference Elicitation with Natural language) a framework that uses BOED to guide the choice of informative questions and an LM to extract features and translate abstract BOED queries into natural language questions. By combining the flexibility of LMs with the rigor of BOED, OPEN can optimize the informativity of queries while remaining adaptable to real-world domains. In user studies, we find that OPEN outperforms existing LM- and BOED-based methods for preference elicitation.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2403.05534",
+   "url": "https://arxiv.org/abs/2403.05534",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2403.05534"
+   },
+   "key": "arxiv:2403.05534",
+   "verified": true,
+   "firstSeen": "2026-12-02T17:00:54Z",
+   "lastSeen": "2026-12-02T17:00:54Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T17:00:54Z",
+     "source": "chat",
+     "project": "たぐり",
+     "context": "言える好みは一部だけ。言った好みと振る舞いの両方を使う",
+     "url": "https://arxiv.org/abs/2510.12742"
+    }
+   ],
+   "title": "CTRL-Rec: Controlling Recommender Systems With Natural Language",
+   "authors": [
+    "Micah Carroll",
+    "Adeline Foote",
+    "Kevin Feng",
+    "Marcus Williams",
+    "Anca Dragan",
+    "W. Bradley Knox",
+    "Smitha Milli"
+   ],
+   "year": 2025,
+   "venue": "arXiv",
+   "abstract": "When users are dissatisfied with recommendations from a recommender system, they often lack fine-grained controls for changing them. Large language models (LLMs) offer a solution by allowing users to guide their recommendations through natural language requests (e.g., \"I want to see respectful posts with a different perspective than mine\"). We propose a method, CTRL-Rec, that allows for natural language control of traditional recommender systems in real-time with computational efficiency. Specifically, at training time, we use an LLM to simulate whether users would approve of items based on their language requests, and we train embedding models that approximate such simulated judgments. We then integrate these user-request-based predictions into the standard weighting of signals that traditional recommender systems optimize. At deployment time, we require only a single LLM embedding computation per user request, allowing for real-time control of recommendations. In experiments with the MovieLens dataset, our method consistently allows for fine-grained control across a diversity of requests. In a study with 19 Letterboxd users, we find that CTRL-Rec was positively received by users and significantly enhanced users' sense of control and satisfaction with recommendations compared to traditional controls.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2510.12742",
+   "url": "https://arxiv.org/abs/2510.12742",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2510.12742"
+   },
+   "key": "arxiv:2510.12742",
+   "verified": true,
+   "firstSeen": "2026-12-02T17:00:54Z",
+   "lastSeen": "2026-12-02T17:00:54Z"
+  },
+  {
+   "key": "url:https://ceur-ws.org/Vol-3815/paper2.pdf",
+   "title": "https://ceur-ws.org/Vol-3815/paper2.pdf",
+   "authors": [],
+   "year": null,
+   "venue": null,
+   "abstract": null,
+   "tldr": null,
+   "citationCount": null,
+   "pdf": null,
+   "url": "https://ceur-ws.org/Vol-3815/paper2.pdf",
+   "ids": {
+    "url": "https://ceur-ws.org/Vol-3815/paper2.pdf"
+   },
+   "verified": false,
+   "refs": [
+    {
+     "at": "2026-12-02T17:00:54Z",
+     "source": "chat",
+     "project": "たぐり",
+     "context": "スライダーではなく観点を相対で上げ下げする操作",
+     "url": "https://ceur-ws.org/Vol-3815/paper2.pdf"
+    }
+   ],
+   "firstSeen": "2026-12-02T17:00:54Z",
+   "lastSeen": "2026-12-02T17:00:54Z"
+  },
   {
    "refs": [
     {
@@ -13,19 +149,21 @@
    ],
    "title": "VBPR: Visual Bayesian Personalized Ranking from Implicit Feedback",
    "authors": [
-    "Ruining He",
+    "Rui-Ning He",
     "Julian McAuley"
    ],
    "year": 2015,
-   "venue": "arXiv",
-   "abstract": "Modern recommender systems model people and items by discovering or `teasing apart' the underlying dimensions that encode the properties of items and users' preferences toward them. Critically, such dimensions are uncovered based on user feedback, often in implicit form (such as purchase histories, browsing logs, etc.); in addition, some recommender systems make use of side information, such as product attributes, temporal information, or review text. However one important feature that is typically ignored by existing personalized recommendation and ranking methods is the visual appearance of the items being considered. In this paper we propose a scalable factorization model to incorporate visual signals into predictors of people's opinions, which we apply to a selection of large, real-world datasets. We make use of visual features extracted from product images using (pre-trained) deep networks, on top of which we learn an additional layer that uncovers the visual dimensions that best explain the variation in people's feedback. This not only leads to significantly more accurate personalized ranking methods, but also helps to alleviate cold start issues, and qualitatively to analyze the visual dimensions that influence people's opinions.",
-   "tldr": null,
-   "citationCount": null,
-   "pdf": "https://arxiv.org/pdf/1510.01784",
-   "url": "https://arxiv.org/abs/1510.01784",
-   "metaSource": "arxiv",
+   "venue": "AAAI Conference on Artificial Intelligence",
+   "abstract": "\n \n Modern recommender systems model people and items by discovering or `teasing apart' the underlying dimensions that encode the properties of items and users' preferences toward them. Critically, such dimensions are uncovered based on user feedback, often in implicit form (such as purchase histories, browsing logs, etc.); in addition, some recommender systems make use of side information, such as product attributes, temporal information, or review text.However one important feature that is typically ignored by existing personalized recommendation and ranking methods is the visual appearance of the items being considered. In this paper we propose a scalable factorization model to incorporate visual signals into predictors of people's opinions, which we apply to a selection of large, real-world datasets. We make use of visual features extracted from product images using (pre-trained) deep networks, on top of which we learn an additional layer that uncovers the visual dimensions that best explain the variation in people's feedback. This not only leads to significantly more accurate personalized ranking methods, but also helps to alleviate cold start issues, and qualitatively to analyze the visual dimensions that influence people's opinions.\n \n",
+   "tldr": "This paper proposes a scalable factorization model to incorporate visual signals into predictors of people's opinions, which is applied to a selection of large, real-world datasets and makes use of visual features extracted from product images using (pre-trained) deep networks.",
+   "citationCount": 1383,
+   "pdf": "https://doi.org/10.1609/aaai.v30i1.9973",
+   "url": "https://www.semanticscholar.org/paper/bbb4a5e24d8b227e553b9efd6f1d62a56b7fba92",
+   "metaSource": "semanticscholar",
    "ids": {
-    "arxiv": "1510.01784"
+    "arxiv": "1510.01784",
+    "s2": "bbb4a5e24d8b227e553b9efd6f1d62a56b7fba92",
+    "doi": "10.1609/aaai.v30i1.9973"
    },
    "key": "arxiv:1510.01784",
    "verified": true,
@@ -143,21 +281,23 @@
    ],
    "title": "Unraveling Movie Genres through Cross-Attention Fusion of Bi-Modal Synergy of Poster",
    "authors": [
-    "Utsav Kumar Nareti",
+    "U. Nareti",
     "Chandranath Adak",
-    "Soumi Chattopadhyay",
+    "Soumiki Chattopadhyay",
     "Pichao Wang"
    ],
    "year": 2024,
-   "venue": "arXiv",
+   "venue": "arXiv.org",
    "abstract": "Movie posters are not just decorative; they are meticulously designed to capture the essence of a movie, such as its genre, storyline, and tone/vibe. For decades, movie posters have graced cinema walls, billboards, and now our digital screens as a form of digital posters. Movie genre classification plays a pivotal role in film marketing, audience engagement, and recommendation systems. Previous explorations into movie genre classification have been mostly examined in plot summaries, subtitles, trailers and movie scenes. Movie posters provide a pre-release tantalizing glimpse into a film's key aspects, which can ignite public interest. In this paper, we presented the framework that exploits movie posters from a visual and textual perspective to address the multilabel movie genre classification problem. Firstly, we extracted text from movie posters using an OCR and retrieved the relevant embedding. Next, we introduce a cross-attention-based fusion module to allocate attention weights to visual and textual embedding. In validating our framework, we utilized 13882 posters sourced from the Internet Movie Database (IMDb). The outcomes of the experiments indicate that our model exhibited promising performance and outperformed even some prominent contemporary architectures.",
-   "tldr": null,
-   "citationCount": null,
-   "pdf": "https://arxiv.org/pdf/2410.19764",
-   "url": "https://arxiv.org/abs/2410.19764",
-   "metaSource": "arxiv",
+   "tldr": "This paper presented the framework that exploits movie posters from a visual and textual perspective to address the multilabel movie genre classification problem and introduced a cross-attention-based fusion module to allocate attention weights to visual and textual embedding.",
+   "citationCount": 0,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/db6991f70b90bf9014e5a097934ae7e950c65be4",
+   "metaSource": "semanticscholar",
    "ids": {
-    "arxiv": "2410.19764"
+    "arxiv": "2410.19764",
+    "s2": "db6991f70b90bf9014e5a097934ae7e950c65be4",
+    "doi": "10.48550/arxiv.2410.19764"
    },
    "key": "arxiv:2410.19764",
    "verified": true,
@@ -198,6 +338,33 @@
    },
    "key": "arxiv:2203.13281",
    "verified": true,
+   "firstSeen": "2026-12-02T16:52:44Z",
+   "lastSeen": "2026-12-02T16:52:44Z"
+  },
+  {
+   "key": "url:https://cir.nii.ac.jp/crid/1520009407244141568",
+   "title": "映画ポスターの感性予測",
+   "authors": [],
+   "year": null,
+   "venue": null,
+   "abstract": null,
+   "tldr": null,
+   "citationCount": null,
+   "pdf": null,
+   "url": "https://cir.nii.ac.jp/crid/1520009407244141568",
+   "ids": {
+    "url": "https://cir.nii.ac.jp/crid/1520009407244141568"
+   },
+   "verified": false,
+   "refs": [
+    {
+     "at": "2026-12-02T16:52:44Z",
+     "source": "chat",
+     "project": "たぐり",
+     "context": "日本語: ポスターの印象の予測（2007）",
+     "url": "https://cir.nii.ac.jp/crid/1520009407244141568"
+    }
+   ],
    "firstSeen": "2026-12-02T16:52:44Z",
    "lastSeen": "2026-12-02T16:52:44Z"
   },
