@@ -1177,5 +1177,28 @@
    "情報検索",
    "性格推定"
   ]
+ },
+ "doi:10.1145/1978942.1979157": {
+  "tags": [
+   "ユーザー評価",
+   "可視化"
+  ]
+ },
+ "doi:10.1073/pnas.1008636108": {
+  "tags": [
+   "ユーザー評価"
+  ]
+ },
+ "url:https://iis.seas.harvard.edu/papers/huber17effect.pdf": {
+  "tags": [
+   "ユーザー評価",
+   "可視化"
+  ]
+ },
+ "url:https://www.hullmanlab.northwestern.edu/assets/papers/2021-vis-equilibrium.pdf": {
+  "tags": [
+   "可視化",
+   "ユーザー評価"
+  ]
  }
 }

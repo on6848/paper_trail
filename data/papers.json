@@ -1,6 +1,127 @@
 {
- "updated": "2026-12-02T19:27:42+00:00",
+ "updated": "2026-12-02T19:54:49+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T19:54:16Z",
+     "source": "chat",
+     "project": "たぐり",
+     "context": "結果の見せ方で次の答え方が変わるか（仲間はずれ探しの実験案）",
+     "url": "https://doi.org/10.1145/1978942.1979157"
+    }
+   ],
+   "title": "The impact of social information on visual judgments",
+   "authors": [
+    "Jessica Hullman",
+    "Eytan Adar",
+    "P. Shah"
+   ],
+   "year": 2011,
+   "venue": "International Conference on Human Factors in Computing Systems",
+   "abstract": null,
+   "tldr": "This work addresses how social information signals (social proof) affect quantitative judgments in the context of graphical perception, and describes how these findings can be applied to collaborative visualization systems to produce more accurate individual interpretations in social contexts.",
+   "citationCount": 82,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/ad59b401dbcd4793447ea6da16aa0d362f38393e",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "ad59b401dbcd4793447ea6da16aa0d362f38393e",
+    "doi": "10.1145/1978942.1979157"
+   },
+   "key": "doi:10.1145/1978942.1979157",
+   "verified": true,
+   "firstSeen": "2026-12-02T19:54:16Z",
+   "lastSeen": "2026-12-02T19:54:16Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T19:54:16Z",
+     "source": "chat",
+     "project": "たぐり",
+     "context": "他人の答えを見せると多様さが減る",
+     "url": "https://doi.org/10.1073/pnas.1008636108"
+    }
+   ],
+   "title": "How social influence can undermine the wisdom of crowd effect",
+   "authors": [
+    "J. Lorenz",
+    "H. Rauhut",
+    "F. Schweitzer",
+    "D. Helbing"
+   ],
+   "year": 2011,
+   "venue": "Proceedings of the National Academy of Sciences of the United States of America",
+   "abstract": null,
+   "tldr": "This work demonstrates by experimental evidence that even mild social influence can undermine the wisdom of crowd effect in simple estimation tasks.",
+   "citationCount": 1097,
+   "pdf": "https://www.ncbi.nlm.nih.gov/pmc/articles/3107299",
+   "url": "https://www.semanticscholar.org/paper/8108f3c5332ea5aedaf3230c4388d9f50db66e41",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "8108f3c5332ea5aedaf3230c4388d9f50db66e41",
+    "doi": "10.1073/pnas.1008636108"
+   },
+   "key": "doi:10.1073/pnas.1008636108",
+   "verified": true,
+   "firstSeen": "2026-12-02T19:54:16Z",
+   "lastSeen": "2026-12-02T19:54:16Z"
+  },
+  {
+   "key": "url:https://iis.seas.harvard.edu/papers/huber17effect.pdf",
+   "title": "https://iis.seas.harvard.edu/papers/huber17effect.pdf",
+   "authors": [],
+   "year": null,
+   "venue": null,
+   "abstract": null,
+   "tldr": null,
+   "citationCount": null,
+   "pdf": null,
+   "url": "https://iis.seas.harvard.edu/papers/huber17effect.pdf",
+   "ids": {
+    "url": "https://iis.seas.harvard.edu/papers/huber17effect.pdf"
+   },
+   "verified": false,
+   "refs": [
+    {
+     "at": "2026-12-02T19:54:16Z",
+     "source": "chat",
+     "project": "たぐり",
+     "context": "成績の見せ方（他人との比較）の効き目（LabintheWild）",
+     "url": "https://iis.seas.harvard.edu/papers/huber17effect.pdf"
+    }
+   ],
+   "firstSeen": "2026-12-02T19:54:16Z",
+   "lastSeen": "2026-12-02T19:54:16Z"
+  },
+  {
+   "key": "url:https://www.hullmanlab.northwestern.edu/assets/papers/2021-vis-equilibrium.pdf",
+   "title": "https://www.hullmanlab.northwestern.edu/assets/papers/2021-vis-equilibrium.pdf",
+   "authors": [],
+   "year": null,
+   "venue": null,
+   "abstract": null,
+   "tldr": null,
+   "citationCount": null,
+   "pdf": null,
+   "url": "https://www.hullmanlab.northwestern.edu/assets/papers/2021-vis-equilibrium.pdf",
+   "ids": {
+    "url": "https://www.hullmanlab.northwestern.edu/assets/papers/2021-vis-equilibrium.pdf"
+   },
+   "verified": false,
+   "refs": [
+    {
+     "at": "2026-12-02T19:54:16Z",
+     "source": "chat",
+     "project": "たぐり",
+     "context": "共有の表示を見てから行動するときの変わり方（可視化の均衡）",
+     "url": "https://www.hullmanlab.northwestern.edu/assets/papers/2021-vis-equilibrium.pdf"
+    }
+   ],
+   "firstSeen": "2026-12-02T19:54:16Z",
+   "lastSeen": "2026-12-02T19:54:16Z"
+  },
   {
    "refs": [
     {
