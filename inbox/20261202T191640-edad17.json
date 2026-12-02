@@ -1,0 +1,143 @@
+[
+ {
+  "url": "https://aclanthology.org/2024.findings-acl.117",
+  "title": "KPEval: Towards Fine-Grained Semantic-Based Keyphrase Evaluation",
+  "context": "タグの評価: 完全一致でなく一致・忠実・多様・役立ちの4面で測る（再登録）",
+  "project": "たぐり",
+  "tags": [
+   "自然言語処理",
+   "LLM",
+   "ベンチマーク"
+  ],
+  "source": "chat",
+  "at": "2026-12-02T19:15:21Z"
+ },
+ {
+  "url": "https://home.cs.colorado.edu/~jbg/docs/nips2009-rtl.pdf",
+  "title": "Reading Tea Leaves: How Humans Interpret Topic Models",
+  "context": "仲間はずれ探しの元の方法（言葉のまとまりを人に測らせる）（再登録）",
+  "project": "たぐり",
+  "tags": [
+   "ユーザー評価",
+   "自然言語処理"
+  ],
+  "source": "chat",
+  "at": "2026-12-02T19:15:21Z"
+ },
+ {
+  "url": "https://arxiv.org/abs/2303.15056",
+  "title": "ChatGPT Outperforms Crowd-Workers for Text-Annotation Tasks",
+  "context": "LLMを判定役に使える範囲（再登録）",
+  "project": "たぐり",
+  "tags": [
+   "LLM",
+   "ユーザー評価"
+  ],
+  "source": "chat",
+  "at": "2026-12-02T19:15:21Z"
+ },
+ {
+  "url": "https://preview.aclanthology.org/fix_video/2020.law-1.7.pdf",
+  "title": "",
+  "context": "人どうしの一致は機械の性能の天井ではない（Boguslav・Cohen, LAW 2020）（再登録）",
+  "project": "たぐり",
+  "tags": [
+   "自然言語処理",
+   "ユーザー評価"
+  ],
+  "source": "chat",
+  "at": "2026-12-02T19:15:21Z"
+ },
+ {
+  "url": "https://arxiv.org/abs/1704.02853",
+  "title": "SemEval 2017 Task 10: ScienceIE - Extracting Keyphrases and Relations from Scientific Publications",
+  "context": "鍵語の注釈者の一致（再登録）",
+  "project": "たぐり",
+  "tags": [
+   "自然言語処理",
+   "データセット"
+  ],
+  "source": "chat",
+  "at": "2026-12-02T19:15:21Z"
+ },
+ {
+  "url": "https://doi.org/10.1016/j.cognition.2008.07.003",
+  "title": "Individual differences in the perception of similarity and difference",
+  "context": "仲間はずれ探し: テーマ型か分類型かの個人差（再登録）",
+  "project": "たぐり",
+  "tags": [
+   "性格推定",
+   "ユーザー評価"
+  ],
+  "source": "chat",
+  "at": "2026-12-02T19:15:21Z"
+ },
+ {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3315601",
+  "title": "",
+  "context": "三つ組課題の好みを語の活性化で予測（Mirman・Graziano 2012）（再登録）",
+  "project": "たぐり",
+  "tags": [
+   "性格推定"
+  ],
+  "source": "chat",
+  "at": "2026-12-02T19:15:21Z"
+ },
+ {
+  "url": "https://doi.org/10.1002/per.2157",
+  "title": "Remotely Close Associations: Openness to Experience and Semantic Memory Structure",
+  "context": "開放性と連想の網（再登録）",
+  "project": "たぐり",
+  "tags": [
+   "性格推定"
+  ],
+  "source": "chat",
+  "at": "2026-12-02T19:15:21Z"
+ },
+ {
+  "url": "https://doi.org/10.1073/pnas.2022340118",
+  "title": "Naming unrelated words predicts creativity",
+  "context": "離れた言葉を挙げる力で創造性を測る（DAT）（再登録）",
+  "project": "たぐり",
+  "tags": [
+   "性格推定"
+  ],
+  "source": "chat",
+  "at": "2026-12-02T19:15:21Z"
+ },
+ {
+  "url": "https://www.Gwern.net/doc/psychology/novelty/2016-goldberg.pdf",
+  "title": "What Does It Mean to Span Cultural Boundaries? Variety and Atypicality in Cultural Consumption",
+  "context": "雑食の人ほど分類の境を守る。組み分けの型と観劇の幅を結ぶ案",
+  "project": "たぐり",
+  "tags": [
+   "推薦システム",
+   "性格推定"
+  ],
+  "source": "chat",
+  "at": "2026-12-02T19:15:21Z"
+ },
+ {
+  "url": "https://discovery-pp.ucl.ac.uk/id/eprint/10078871/1/Tolerance%20of%20Ambiguity.pdf",
+  "title": "",
+  "context": "曖昧さへの耐性の研究の総説（Furnham・Marks）。重なりのある組との関係",
+  "project": "たぐり",
+  "tags": [
+   "性格推定"
+  ],
+  "source": "chat",
+  "at": "2026-12-02T19:15:21Z"
+ },
+ {
+  "url": "https://arxiv.org/html/2506.03310v1",
+  "title": "",
+  "context": "物語の評価の読者の型（表層型・全体型）",
+  "project": "たぐり",
+  "tags": [
+   "物語・テキスト",
+   "性格推定"
+  ],
+  "source": "chat",
+  "at": "2026-12-02T19:15:21Z"
+ }
+]
