@@ -921,5 +921,29 @@
    "自然言語処理",
    "物語・テキスト"
   ]
+ },
+ "arxiv:1802.07858": {
+  "tags": [
+   "自然言語処理",
+   "物語・テキスト",
+   "データセット"
+  ]
+ },
+ "arxiv:1704.06109": {
+  "tags": [
+   "推薦システム"
+  ]
+ },
+ "url:https://www.ieice.org/publications/conference-FIT-DVDs/FIT2015/data/pdf/D-008.pdf": {
+  "tags": [
+   "推薦システム",
+   "物語・テキスト"
+  ]
+ },
+ "url:https://www.ieice.org/publications/conference-FIT-DVDs/FIT2018/data/pdf/D-013.pdf": {
+  "tags": [
+   "推薦システム",
+   "ユーザー評価"
+  ]
  }
 }
