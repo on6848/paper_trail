@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-02T19:18:01+00:00",
+ "updated": "2026-12-02T19:22:39+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T19:20:44Z",
+     "source": "chat",
+     "project": "たぐり",
+     "context": "仲間はずれ探し: みんなの答えを先に見せると答えが引きずられる（社会的影響）",
+     "url": "https://doi.org/10.1126/science.1121066"
+    }
+   ],
+   "title": "Experimental Study of Inequality and Unpredictability in an Artificial Cultural Market",
+   "authors": [
+    "Matthew J. Salganik",
+    "P. Dodds",
+    "D. Watts"
+   ],
+   "year": 2006,
+   "venue": "Science",
+   "abstract": null,
+   "tldr": "An artificial “music market” was created in which 14,341 participants downloaded previously unknown songs either with or without knowledge of previous participants' choices, and increasing the strength of social influence increased both inequality and unpredictability of success.",
+   "citationCount": 2227,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/982670ad8463c69eabc745a62aca170d255d0ee0",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "982670ad8463c69eabc745a62aca170d255d0ee0",
+    "doi": "10.1126/science.1121066"
+   },
+   "key": "doi:10.1126/science.1121066",
+   "verified": true,
+   "firstSeen": "2026-12-02T19:20:44Z",
+   "lastSeen": "2026-12-02T19:20:44Z"
+  },
   {
    "refs": [
     {
@@ -390,6 +423,41 @@
     "doi": "10.48550/arxiv.2506.03310"
    },
    "key": "arxiv:2506.03310",
+   "verified": true,
+   "firstSeen": "2026-12-02T19:15:21Z",
+   "lastSeen": "2026-12-02T19:15:21Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T19:15:21Z",
+     "source": "chat",
+     "project": "たぐり",
+     "context": "仲間はずれ探しの元の方法（言葉のまとまりを人に測らせる）（再登録）",
+     "url": "https://home.cs.colorado.edu/~jbg/docs/nips2009-rtl.pdf"
+    }
+   ],
+   "title": "Reading Tea Leaves: How Humans Interpret Topic Models",
+   "authors": [
+    "Jonathan D. Chang",
+    "J. Boyd-Graber",
+    "S. Gerrish",
+    "Chong Wang",
+    "D. Blei"
+   ],
+   "year": 2009,
+   "venue": "Neural Information Processing Systems",
+   "abstract": null,
+   "tldr": "New quantitative methods for measuring semantic meaning in inferred topics are presented, showing that they capture aspects of the model that are undetected by previous measures of model quality based on held-out likelihood.",
+   "citationCount": 2678,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/00facc08b06e5a8ce32278e8d0072b59fcf9f252",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "00facc08b06e5a8ce32278e8d0072b59fcf9f252"
+   },
+   "key": "s2:00facc08b06e5a8ce32278e8d0072b59fcf9f252",
    "verified": true,
    "firstSeen": "2026-12-02T19:15:21Z",
    "lastSeen": "2026-12-02T19:15:21Z"
