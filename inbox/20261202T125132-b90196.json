@@ -1,0 +1,62 @@
+[
+ {
+  "url": "https://aclanthology.org/L18-1274",
+  "title": "MPST: A Corpus of Movie Plot Synopses with Tags",
+  "context": "映画: あらすじから71種類のタグを当てるコーパス。本との比較",
+  "project": "たぐり",
+  "tags": [
+   "自然言語処理",
+   "物語・テキスト",
+   "データセット"
+  ],
+  "source": "chat",
+  "at": "2026-12-02T12:51:22Z"
+ },
+ {
+  "url": "1704.06109",
+  "title": "",
+  "context": "映画: 予告編の映像の作り（色・質感）を推薦に使う（Deldjoo ほか）",
+  "project": "たぐり",
+  "tags": [
+   "推薦システム"
+  ],
+  "source": "chat",
+  "at": "2026-12-02T12:51:22Z"
+ },
+ {
+  "url": "2212.06034",
+  "title": "",
+  "context": "映画: IMDb Spoiler Dataset。あらすじとネタバレ",
+  "project": "たぐり",
+  "tags": [
+   "自然言語処理",
+   "データセット"
+  ],
+  "source": "chat",
+  "at": "2026-12-02T12:51:22Z"
+ },
+ {
+  "url": "https://www.ieice.org/publications/conference-FIT-DVDs/FIT2015/data/pdf/D-008.pdf",
+  "title": "",
+  "context": "日本語・映画: あらすじから印象語を付けて推薦（FIT2015）",
+  "project": "たぐり",
+  "tags": [
+   "推薦システム",
+   "物語・テキスト"
+  ],
+  "source": "chat",
+  "at": "2026-12-02T12:51:22Z"
+ },
+ {
+  "url": "https://www.ieice.org/publications/conference-FIT-DVDs/FIT2018/data/pdf/D-013.pdf",
+  "title": "",
+  "context": "日本語・映画: 印象語188語をアンケートで39語に絞る（FIT2018）",
+  "project": "たぐり",
+  "tags": [
+   "推薦システム",
+   "ユーザー評価"
+  ],
+  "source": "chat",
+  "at": "2026-12-02T12:51:22Z"
+ }
+]
