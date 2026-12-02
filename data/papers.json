@@ -1,6 +1,202 @@
 {
- "updated": "2026-12-02T12:53:28+00:00",
+ "updated": "2026-12-02T14:29:45+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T20:21:38+00:00",
+     "source": "manual",
+     "project": null,
+     "context": "動作確認",
+     "url": "https://doi.org/10.1109/TVCG.2013.196"
+    },
+    {
+     "at": "2026-09-29T20:48:46Z",
+     "source": "chat",
+     "project": null,
+     "context": "卒論（Storyline可視化）の先行研究として記録",
+     "url": "https://www.semanticscholar.org/paper/1fdf9a918b8f549a30db2d191cb4796e6a67c99e"
+    },
+    {
+     "at": "2026-09-29T20:50:20Z",
+     "source": "chat",
+     "project": null,
+     "context": "場所を背景の色帯にするストーリーラインの例として紹介",
+     "url": null
+    },
+    {
+     "at": "2026-09-30T03:52:35Z",
+     "source": "chat",
+     "project": null,
+     "context": "たぐり×storyline。場所の階層をレイアウトに反映する先行例として参照",
+     "url": "https://doi.org/10.1109/tvcg.2013.196"
+    },
+    {
+     "at": "2026-10-13T03:09:11Z",
+     "source": "chat",
+     "project": null,
+     "context": "エクスパンダ講義の感想。線の並び順と隣接行列・固有値を結びつける根拠",
+     "url": "https://doi.org/10.1109/tvcg.2013.196"
+    },
+    {
+     "at": "2026-12-01T15:59:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（レイアウト手法の基本）",
+     "url": "https://doi.org/10.1109/tvcg.2013.196"
+    },
+    {
+     "at": "2026-12-02T10:10:42Z",
+     "source": "chat",
+     "project": "Storyline可視化",
+     "context": "卒研のベース手法。セッション定義・場所の木の扱いの比較",
+     "url": "https://doi.org/10.1109/tvcg.2013.196"
+    },
+    {
+     "at": "2026-12-02T11:56:16Z",
+     "source": "chat",
+     "project": null,
+     "context": "図から読む課題の正解データ形式（時刻ごとのセッション）の根拠",
+     "url": "https://doi.org/10.1109/tvcg.2013.196"
+    },
+    {
+     "at": "2026-12-02T14:27:42Z",
+     "source": "chat",
+     "project": "Storyline研究",
+     "context": "卒研コードの土台。S(t)対応表で実装と比べた",
+     "url": null
+    }
+   ],
+   "title": "StoryFlow: Tracking the Evolution of Stories",
+   "authors": [
+    "Shi-Xia Liu",
+    "Ying-Cai Wu",
+    "Enxun Wei",
+    "Mengchen Liu",
+    "Yang Liu"
+   ],
+   "year": 2013,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 244,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/1fdf9a918b8f549a30db2d191cb4796e6a67c99e",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "1fdf9a918b8f549a30db2d191cb4796e6a67c99e",
+    "doi": "10.1109/tvcg.2013.196"
+   },
+   "key": "doi:10.1109/tvcg.2013.196",
+   "verified": true,
+   "firstSeen": "2026-09-29T20:21:38+00:00",
+   "lastSeen": "2026-12-02T14:27:42Z",
+   "matchedByTitle": true
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T20:50:20Z",
+     "source": "chat",
+     "project": null,
+     "context": "ストーリーライン可視化の最新サーベイ（CGF 2026）として紹介",
+     "url": null
+    },
+    {
+     "at": "2026-09-29T21:07:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の最新サーベイ（2026）。文献全体の地図として",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-01T15:59:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査の土台（EuroVis 2026 STAR、53本を分類）",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-02T10:10:42Z",
+     "source": "chat",
+     "project": "Storyline可視化",
+     "context": "セッション用語・階層・粒度の整理に使ったサーベイ",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-02T14:27:42Z",
+     "source": "chat",
+     "project": "Storyline研究",
+     "context": "Storylineサーベイ。Stratilineを安定性の例として紹介",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    }
+   ],
+   "title": "The\n Story(line)\n So Far: A Survey on Storyline Visualization",
+   "authors": [
+    "S. Di Bartolomeo",
+    "A. Dobler",
+    "V. Filipov",
+    "M. Nöllenburg",
+    "H. Ehlers"
+   ],
+   "year": 2026,
+   "venue": "Computer graphics forum (Print)",
+   "abstract": "\n Storyline visualizations model narratives as temporal networks, using x‐monotone lines to represent entities and their interactions over time. This technique offers an intuitive way to reveal structural patterns over time, such as character co‐occurrence and narrative flow. Storylines represent a visualization approach with growing interest from the visualization community and applications in diverse contexts. Researchers have developed various layout algorithms and formalized a set of optimization objectives with the goal of automating their generation and balancing their readability, graph aesthetics, and efficiency. These methods vary in their algorithmic formulations and implementations as well as the visual elements they support, such as labels, grouping, or continuity preservation across time. This state‐of‐the‐art report maps the current landscape of storyline visualization approaches, with a specific focus on the visual structures, optimization objectives, and the characteristic of the layout algorithms that generate these.",
+   "tldr": "This state‐of‐the‐art report maps the current landscape of storyline visualization approaches, with a specific focus on the visual structures, optimization objectives, and the characteristic of the layout algorithms that generate these.",
+   "citationCount": 1,
+   "pdf": "https://doi.org/10.1111/cgf.70499",
+   "url": "https://www.semanticscholar.org/paper/584c01df65dc14b6a7f9f3ecfd72e5d9417e89db",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "584c01df65dc14b6a7f9f3ecfd72e5d9417e89db",
+    "doi": "10.1111/cgf.70499"
+   },
+   "key": "doi:10.1111/cgf.70499",
+   "verified": true,
+   "firstSeen": "2026-09-29T20:50:20Z",
+   "lastSeen": "2026-12-02T14:27:42Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-01T15:59:25Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（安定性を目的に含む階層型）",
+     "url": "https://doi.org/10.1016/j.cag.2025.104166"
+    },
+    {
+     "at": "2026-12-02T14:27:42Z",
+     "source": "chat",
+     "project": "Storyline研究",
+     "context": "原典確認：卒研の配置一貫性（anchor）との違いを比べた",
+     "url": "https://doi.org/10.1016/j.cag.2025.104166"
+    }
+   ],
+   "title": "Stratiline: A visualization system based on stratified storyline",
+   "authors": [
+    "Mingdong Zhang",
+    "Li Chen",
+    "Junhai Yong"
+   ],
+   "year": 2025,
+   "venue": "Computers & graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 3,
+   "pdf": "https://doi.org/10.2139/ssrn.4835629",
+   "url": "https://www.semanticscholar.org/paper/b267a69dd8fc5e3e534560808af6c3dc357d22d0",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "b267a69dd8fc5e3e534560808af6c3dc357d22d0",
+    "doi": "10.1016/j.cag.2025.104166"
+   },
+   "key": "doi:10.1016/j.cag.2025.104166",
+   "verified": true,
+   "firstSeen": "2026-12-01T15:59:25Z",
+   "lastSeen": "2026-12-02T14:27:42Z"
+  },
   {
    "refs": [
     {
@@ -1308,91 +1504,6 @@
   {
    "refs": [
     {
-     "at": "2026-09-29T20:21:38+00:00",
-     "source": "manual",
-     "project": null,
-     "context": "動作確認",
-     "url": "https://doi.org/10.1109/TVCG.2013.196"
-    },
-    {
-     "at": "2026-09-29T20:48:46Z",
-     "source": "chat",
-     "project": null,
-     "context": "卒論（Storyline可視化）の先行研究として記録",
-     "url": "https://www.semanticscholar.org/paper/1fdf9a918b8f549a30db2d191cb4796e6a67c99e"
-    },
-    {
-     "at": "2026-09-29T20:50:20Z",
-     "source": "chat",
-     "project": null,
-     "context": "場所を背景の色帯にするストーリーラインの例として紹介",
-     "url": null
-    },
-    {
-     "at": "2026-09-30T03:52:35Z",
-     "source": "chat",
-     "project": null,
-     "context": "たぐり×storyline。場所の階層をレイアウトに反映する先行例として参照",
-     "url": "https://doi.org/10.1109/tvcg.2013.196"
-    },
-    {
-     "at": "2026-10-13T03:09:11Z",
-     "source": "chat",
-     "project": null,
-     "context": "エクスパンダ講義の感想。線の並び順と隣接行列・固有値を結びつける根拠",
-     "url": "https://doi.org/10.1109/tvcg.2013.196"
-    },
-    {
-     "at": "2026-12-01T15:59:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（レイアウト手法の基本）",
-     "url": "https://doi.org/10.1109/tvcg.2013.196"
-    },
-    {
-     "at": "2026-12-02T10:10:42Z",
-     "source": "chat",
-     "project": "Storyline可視化",
-     "context": "卒研のベース手法。セッション定義・場所の木の扱いの比較",
-     "url": "https://doi.org/10.1109/tvcg.2013.196"
-    },
-    {
-     "at": "2026-12-02T11:56:16Z",
-     "source": "chat",
-     "project": null,
-     "context": "図から読む課題の正解データ形式（時刻ごとのセッション）の根拠",
-     "url": "https://doi.org/10.1109/tvcg.2013.196"
-    }
-   ],
-   "title": "StoryFlow: Tracking the Evolution of Stories",
-   "authors": [
-    "Shi-Xia Liu",
-    "Ying-Cai Wu",
-    "Enxun Wei",
-    "Mengchen Liu",
-    "Yang Liu"
-   ],
-   "year": 2013,
-   "venue": "IEEE Transactions on Visualization and Computer Graphics",
-   "abstract": null,
-   "tldr": null,
-   "citationCount": 244,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/1fdf9a918b8f549a30db2d191cb4796e6a67c99e",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "1fdf9a918b8f549a30db2d191cb4796e6a67c99e",
-    "doi": "10.1109/tvcg.2013.196"
-   },
-   "key": "doi:10.1109/tvcg.2013.196",
-   "verified": true,
-   "firstSeen": "2026-09-29T20:21:38+00:00",
-   "lastSeen": "2026-12-02T11:56:16Z",
-   "matchedByTitle": true
-  },
-  {
-   "refs": [
-    {
      "at": "2026-09-29T20:50:20Z",
      "source": "chat",
      "project": null,
@@ -1834,63 +1945,6 @@
     "doi": "10.1007/978-3-319-50106-2_29"
    },
    "key": "arxiv:1608.08027",
-   "verified": true,
-   "firstSeen": "2026-09-29T20:50:20Z",
-   "lastSeen": "2026-12-02T10:10:42Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-09-29T20:50:20Z",
-     "source": "chat",
-     "project": null,
-     "context": "ストーリーライン可視化の最新サーベイ（CGF 2026）として紹介",
-     "url": null
-    },
-    {
-     "at": "2026-09-29T21:07:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の最新サーベイ（2026）。文献全体の地図として",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-01T15:59:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査の土台（EuroVis 2026 STAR、53本を分類）",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-02T10:10:42Z",
-     "source": "chat",
-     "project": "Storyline可視化",
-     "context": "セッション用語・階層・粒度の整理に使ったサーベイ",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    }
-   ],
-   "title": "The\n Story(line)\n So Far: A Survey on Storyline Visualization",
-   "authors": [
-    "S. Di Bartolomeo",
-    "A. Dobler",
-    "V. Filipov",
-    "M. Nöllenburg",
-    "H. Ehlers"
-   ],
-   "year": 2026,
-   "venue": "Computer graphics forum (Print)",
-   "abstract": "\n Storyline visualizations model narratives as temporal networks, using x‐monotone lines to represent entities and their interactions over time. This technique offers an intuitive way to reveal structural patterns over time, such as character co‐occurrence and narrative flow. Storylines represent a visualization approach with growing interest from the visualization community and applications in diverse contexts. Researchers have developed various layout algorithms and formalized a set of optimization objectives with the goal of automating their generation and balancing their readability, graph aesthetics, and efficiency. These methods vary in their algorithmic formulations and implementations as well as the visual elements they support, such as labels, grouping, or continuity preservation across time. This state‐of‐the‐art report maps the current landscape of storyline visualization approaches, with a specific focus on the visual structures, optimization objectives, and the characteristic of the layout algorithms that generate these.",
-   "tldr": "This state‐of‐the‐art report maps the current landscape of storyline visualization approaches, with a specific focus on the visual structures, optimization objectives, and the characteristic of the layout algorithms that generate these.",
-   "citationCount": 1,
-   "pdf": "https://doi.org/10.1111/cgf.70499",
-   "url": "https://www.semanticscholar.org/paper/584c01df65dc14b6a7f9f3ecfd72e5d9417e89db",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "584c01df65dc14b6a7f9f3ecfd72e5d9417e89db",
-    "doi": "10.1111/cgf.70499"
-   },
-   "key": "doi:10.1111/cgf.70499",
    "verified": true,
    "firstSeen": "2026-09-29T20:50:20Z",
    "lastSeen": "2026-12-02T10:10:42Z"
@@ -3249,39 +3303,6 @@
     "doi": "10.1109/tvcg.2018.2816203"
    },
    "key": "doi:10.1109/tvcg.2018.2816203",
-   "verified": true,
-   "firstSeen": "2026-12-01T15:59:25Z",
-   "lastSeen": "2026-12-01T15:59:25Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-01T15:59:25Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（安定性を目的に含む階層型）",
-     "url": "https://doi.org/10.1016/j.cag.2025.104166"
-    }
-   ],
-   "title": "Stratiline: A visualization system based on stratified storyline",
-   "authors": [
-    "Mingdong Zhang",
-    "Li Chen",
-    "Junhai Yong"
-   ],
-   "year": 2025,
-   "venue": "Computers & graphics",
-   "abstract": null,
-   "tldr": null,
-   "citationCount": 3,
-   "pdf": "https://doi.org/10.2139/ssrn.4835629",
-   "url": "https://www.semanticscholar.org/paper/b267a69dd8fc5e3e534560808af6c3dc357d22d0",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "b267a69dd8fc5e3e534560808af6c3dc357d22d0",
-    "doi": "10.1016/j.cag.2025.104166"
-   },
-   "key": "doi:10.1016/j.cag.2025.104166",
    "verified": true,
    "firstSeen": "2026-12-01T15:59:25Z",
    "lastSeen": "2026-12-01T15:59:25Z"
