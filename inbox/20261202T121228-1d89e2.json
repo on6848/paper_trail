@@ -1,0 +1,73 @@
+[
+ {
+  "url": "2407.06581",
+  "title": "Vision Language Models are blind",
+  "context": "VLMは線の交差・経路追跡が苦手。Storyline読み取りの失敗の予想根拠",
+  "project": "storyline-vlm-reading",
+  "tags": [
+   "ベンチマーク",
+   "LLM"
+  ],
+  "source": "chat",
+  "at": "2026-12-02T12:12:18Z"
+ },
+ {
+  "url": "2604.10999",
+  "title": "TraversalBench: Challenging Paths to Follow for Vision Language Models",
+  "context": "交差が経路追跡の主な失敗要因→入れ替わり誤りの仮説の根拠",
+  "project": "storyline-vlm-reading",
+  "tags": [
+   "ベンチマーク",
+   "LLM"
+  ],
+  "source": "chat",
+  "at": "2026-12-02T12:12:18Z"
+ },
+ {
+  "url": "2605.15672",
+  "title": "VLMs Trace Without Tracking: Diagnosing Failures in Visual Path Following",
+  "context": "近くの線があると線の追跡が崩れる。束の中の間隔の効き目の予想",
+  "project": "storyline-vlm-reading",
+  "tags": [
+   "ベンチマーク",
+   "LLM"
+  ],
+  "source": "chat",
+  "at": "2026-12-02T12:12:18Z"
+ },
+ {
+  "url": "10.18653/v1/2025.findings-emnlp.1266",
+  "title": "ProcVQA: Benchmarking the Effects of Structural Properties in Mined Process Visualizations on Vision-Language Model Performance",
+  "context": "図の構造の性質を合成で変えてVLMを測る方法の先行例（対象はプロセス図）",
+  "project": "storyline-vlm-reading",
+  "tags": [
+   "ベンチマーク",
+   "LLM"
+  ],
+  "source": "chat",
+  "at": "2026-12-02T12:12:18Z"
+ },
+ {
+  "url": "2504.09809",
+  "title": "See or Recall: A Sanity Check for the Role of Vision in Solving Visualization Question Answer Tasks with Multimodal LLMs",
+  "context": "XKCDの映画の図を記憶で答える交絡の先行例",
+  "project": "storyline-vlm-reading",
+  "tags": [
+   "ベンチマーク",
+   "LLM"
+  ],
+  "source": "chat",
+  "at": "2026-12-02T12:12:18Z"
+ },
+ {
+  "url": "10.1109/tvcg.2025.3634791",
+  "title": "Probing the Visualization Literacy of Vision Language Models: The Good, the Bad, and the Ugly",
+  "context": "VLMの可視化リテラシー評価。関連研究",
+  "project": "storyline-vlm-reading",
+  "tags": [
+   "LLM"
+  ],
+  "source": "chat",
+  "at": "2026-12-02T12:12:18Z"
+ }
+]
