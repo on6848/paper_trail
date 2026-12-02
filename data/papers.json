@@ -1,6 +1,185 @@
 {
- "updated": "2026-12-02T12:12:55+00:00",
+ "updated": "2026-12-02T12:16:32+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T12:12:18Z",
+     "source": "chat",
+     "project": "storyline-vlm-reading",
+     "context": "VLMは線の交差・経路追跡が苦手。Storyline読み取りの失敗の予想根拠",
+     "url": "https://arxiv.org/abs/2407.06581"
+    }
+   ],
+   "title": "Vision language models are blind",
+   "authors": [
+    "Pooyan Rahmanzadehgervi",
+    "Logan Bolton",
+    "Mohammad Reza Taesiri",
+    "A. Nguyen"
+   ],
+   "year": 2024,
+   "venue": "arXiv.org",
+   "abstract": "While large language models with vision capabilities (VLMs), e.g., GPT-4o and Gemini 1.5 Pro, score high on many vision-understanding benchmarks, they are still struggling with low-level vision tasks that are easy to humans. Specifically, on BlindTest, our suite of 7 very simple tasks, including identifying (a) whether two circles overlap; (b) how many times two lines intersect; (c) which letter is being circled in a word; and (d) the number of circles in an Olympic-like logo, four state-of-the-art VLMs are only 58.07% accurate on average. Claude 3.5 Sonnet performs the best at 77.84% accuracy, far from the human expected accuracy of 100%. Across different image resolutions and line widths, VLMs including slow-thinking models consistently struggle with those tasks that require precise spatial information when geometric primitives overlap or are close. Yet, VLMs perform at near-100% accuracy when much more space is added to separate shapes and letters. Linear probing experiments show that vision encoders contain sufficient visual information to solve BlindTest and that language models fail to decode this information into correct answers. Code and data are at: https://vlmsareblind.github.io",
+   "tldr": "Linear probing experiments show that vision encoders contain sufficient visual information to solve BlindTest and that language models fail to decode this information into correct answers.",
+   "citationCount": 191,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/ad12e9233dad5408da24b5581b05558f27b183f1",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "ad12e9233dad5408da24b5581b05558f27b183f1",
+    "arxiv": "2407.06581",
+    "doi": "10.48550/arxiv.2407.06581"
+   },
+   "key": "arxiv:2407.06581",
+   "verified": true,
+   "firstSeen": "2026-12-02T12:12:18Z",
+   "lastSeen": "2026-12-02T12:12:18Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T12:12:18Z",
+     "source": "chat",
+     "project": "storyline-vlm-reading",
+     "context": "近くの線があると線の追跡が崩れる。束の中の間隔の効き目の予想",
+     "url": "https://arxiv.org/abs/2605.15672"
+    }
+   ],
+   "title": "VLMs Trace Without Tracking: Diagnosing Failures in Visual Path Following",
+   "authors": [
+    "Hyesoo Hong",
+    "Minsoo Kim",
+    "Wonje Jeung",
+    "Sangyeon Yoon",
+    "Dongjae Jeon",
+    "Albert No"
+   ],
+   "year": 2026,
+   "venue": "arXiv.org",
+   "abstract": "Vision-language models (VLMs) perform strongly on multimodal benchmarks, yet their ability to reliably follow continuous visual structure remains unclear. We focus on path following, a basic operation that requires following a selected path through successive visual continuations. Before considering complex factors such as crossings or overlaps, we first test whether current VLMs can robustly follow a simple continuous line under controlled settings that remove such confounds. Across frontier models, we find that tracing is already fragile, with this vulnerability manifesting as unstable path preservation in the presence of other nearby paths. Analysis of internal representations shows that information needed to determine the correct path continuation becomes weaker, with this degradation already emerging in the visual encoding stage. Common remedies do not resolve this weakness: model scaling provides limited improvement, additional reasoning provides uneven gains at substantial cost, and explicit tracing instructions fail to stabilize performance. The same path-preservation failures and sensitivity to nearby paths persist in visually richer and more realistic settings, suggesting that current VLMs lack a robust mechanism for following a selected path.",
+   "tldr": "This work tests whether current VLMs can robustly follow a simple continuous line under controlled settings that remove such confounds, and finds that tracing is already fragile, with this vulnerability manifesting as unstable path preservation in the presence of other nearby paths.",
+   "citationCount": 1,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/8da14db068281c65704a4d0c17d1cd7d2b8a3c6b",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "8da14db068281c65704a4d0c17d1cd7d2b8a3c6b",
+    "arxiv": "2605.15672",
+    "doi": "10.48550/arxiv.2605.15672"
+   },
+   "key": "arxiv:2605.15672",
+   "verified": true,
+   "firstSeen": "2026-12-02T12:12:18Z",
+   "lastSeen": "2026-12-02T12:12:18Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T12:12:18Z",
+     "source": "chat",
+     "project": "storyline-vlm-reading",
+     "context": "図の構造の性質を合成で変えてVLMを測る方法の先行例（対象はプロセス図）",
+     "url": "https://doi.org/10.18653/v1/2025.findings-emnlp.1266"
+    }
+   ],
+   "title": "ProcVQA: Benchmarking the Effects of Structural Properties in Mined Process Visualizations on Vision-Language Model Performance",
+   "authors": [
+    "Kazi Tasnim Zinat",
+    "S. Abrar",
+    "Shoumik Saha",
+    "Sharmila Duppala",
+    "Saimadhav Naga Sakhamuri",
+    "Zhi-Cheng Liu"
+   ],
+   "year": 2025,
+   "venue": "Conference on Empirical Methods in Natural Language Processing",
+   "abstract": "Vision-Language Models have shown both impressive capabilities and notable failures in data visualization understanding tasks, but we have limited understanding on how specific properties within a visualization type affect model performance. We present ProcVQA, a benchmark designed to analyze how VLM performance can be affected by structure type and structural density of visualizations depicting frequent patterns mined from sequence data. ProcVQA consists of mined process visualizations spanning three structure types (linear sequences, tree, graph) with varying levels of structural density (quantified using the number of nodes and edges), with expert-validated QA pairs on these visualizations. We evaluate 21 proprietary and open-source models on the dataset on two major tasks: visual data extraction (VDE) and visual question answering (VQA) (with four categories of questions). Our analysis reveals three key findings. First, models exhibit steep performance drops on multi-hop reasoning, with question type and structure type impacting the degradation. Second, structural density strongly affects VDE performance: hallucinations and extraction errors increase with edge density, even in frontier models. Third, extraction accuracy does not necessarily translate into strong reasoning ability. By isolating structural factors through controlled visualization generation, ProcVQA enables precise identification of VLM limitations. ProcVQA is available at: https",
+   "tldr": "ProcVQA, a benchmark designed to analyze how VLM performance can be affected by structure type and structural density of visualizations depicting frequent patterns mined from sequence data, enables precise identification of VLM limitations.",
+   "citationCount": 0,
+   "pdf": "https://aclanthology.org/2025.findings-emnlp.1266.pdf",
+   "url": "https://www.semanticscholar.org/paper/b38134cc69470a915bd3114e7bb10e889c7566d3",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "b38134cc69470a915bd3114e7bb10e889c7566d3",
+    "doi": "10.18653/v1/2025.findings-emnlp.1266"
+   },
+   "key": "doi:10.18653/v1/2025.findings-emnlp.1266",
+   "verified": true,
+   "firstSeen": "2026-12-02T12:12:18Z",
+   "lastSeen": "2026-12-02T12:12:18Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T12:12:18Z",
+     "source": "chat",
+     "project": "storyline-vlm-reading",
+     "context": "XKCDの映画の図を記憶で答える交絡の先行例",
+     "url": "https://arxiv.org/abs/2504.09809"
+    }
+   ],
+   "title": "See or Recall: A Sanity Check for the Role of Vision in Solving Visualization Question Answer Tasks with Multimodal LLMs",
+   "authors": [
+    "Zhi-Min Li",
+    "H. Miao",
+    "Xin-Yuan Yan",
+    "V. Pascucci",
+    "Matthew Berger",
+    "Shu-Sen Liu"
+   ],
+   "year": 2025,
+   "venue": "arXiv.org",
+   "abstract": "Recent developments in multimodal large language models (MLLM) have equipped language models to reason about vision and language jointly. This permits MLLMs to both perceive and answer questions about data visualization across a variety of designs and tasks. Applying MLLMs to a broad range of visualization tasks requires us to properly evaluate their capabilities, and the most common way to conduct evaluation is through measuring a model's visualization reasoning capability, analogous to how we would evaluate human understanding of visualizations (e.g., visualization literacy). However, we found that in the context of visualization question answering (VisQA), how an MLLM perceives and reasons about visualizations can be fundamentally different from how humans approach the same problem. During the evaluation, even without visualization, the model could correctly answer a substantial portion of the visualization test questions, regardless of whether any selection options were provided. We hypothesize that the vast amount of knowledge encoded in the language model permits factual recall that supersedes the need to seek information from the visual signal. It raises concerns that the current VisQA evaluation may not fully capture the models' visualization reasoning capabilities. To address this, we propose a comprehensive sanity check framework that integrates a rule-based decision tree and a sanity check table to disentangle the effects of\"seeing\"(visual processing) and\"recall\"(reliance on prior knowledge). This validates VisQA datasets for evaluation, highlighting where models are truly\"seeing\", positively or negatively affected by the factual recall, or relying on inductive biases for question answering. Our study underscores the need for careful consideration in designing future visualization understanding studies when utilizing MLLMs.",
+   "tldr": "A comprehensive sanity check framework is proposed that integrates a rule-based decision tree and a sanity check table to disentangle the effects of\"seeing\"(visual processing) and\"recall\"(reliance on prior knowledge) and validates VisQA datasets for evaluation, highlighting where models are truly seeing, positively or negatively affected by the factual recall, or relying on inductive biases for question answering.",
+   "citationCount": 12,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/01ff6c7aab34d76a5be9c095d99fd779e68a87de",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "01ff6c7aab34d76a5be9c095d99fd779e68a87de",
+    "arxiv": "2504.09809",
+    "doi": "10.48550/arxiv.2504.09809"
+   },
+   "key": "arxiv:2504.09809",
+   "verified": true,
+   "firstSeen": "2026-12-02T12:12:18Z",
+   "lastSeen": "2026-12-02T12:12:18Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T12:12:18Z",
+     "source": "chat",
+     "project": "storyline-vlm-reading",
+     "context": "VLMの可視化リテラシー評価。関連研究",
+     "url": "https://doi.org/10.1109/tvcg.2025.3634791"
+    }
+   ],
+   "title": "Probing the Visualization Literacy of Vision Language Models: The Good, the Bad, and the Ugly",
+   "authors": [
+    "Li Dong",
+    "Anamaria Crisan"
+   ],
+   "year": 2025,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": "Vision Language Models (VLMs) demonstrate promising chart comprehension capabilities. Yet, prior explorations of their visualization literacy have been limited to assessing their response correctness and fail to explore their internal reasoning. To address this gap, we adapted attention-guided class activation maps (AG-CAM) for VLMs, to visualize the influence and importance of input features (image and text) on model responses. Using this approach, we conducted an examination of four open-source (ChartGemma, Janus 1B and 7B, and LLaVA) and two closed-source (GPT-4o, Gemini) models comparing their performance and, for the open-source models, their AG-CAM results. Overall, we found that ChartGemma, a 3B parameter VLM fine-tuned for chart question-answering (QA), outperformed other open-source models and exhibited performance on par with significantly larger closed-source VLMs. We also found that VLMs exhibit spatial reasoning by accurately localizing key chart features, and semantic reasoning by associating visual elements with corresponding data values and query tokens. Our approach is the first to demonstrate the use of AG-CAM on early fusion VLM architectures, which are widely used, and for chart QA. We also show preliminary evidence that these results can align with human reasoning. Our promising open-source VLMs results pave the way for transparent and reproducible research in AI visualization literacy. Code and Supplemental Materials: https://osf.io/fp3rg",
+   "tldr": "This approach is the first to demonstrate the use of AG-CAM on early fusion VLM architectures, which are widely used, and for chart QA, and shows preliminary evidence that these results can align with human reasoning.",
+   "citationCount": 18,
+   "pdf": "https://arxiv.org/pdf/2504.05445",
+   "url": "https://www.semanticscholar.org/paper/69b4415049d43c7adcac0dc1f65678683c362d1a",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "69b4415049d43c7adcac0dc1f65678683c362d1a",
+    "arxiv": "2504.05445",
+    "doi": "10.1109/tvcg.2025.3634791"
+   },
+   "key": "arxiv:2504.05445",
+   "verified": true,
+   "firstSeen": "2026-12-02T12:12:18Z",
+   "lastSeen": "2026-12-02T12:12:18Z"
+  },
   {
    "refs": [
     {
@@ -220,6 +399,92 @@
     "doi": "10.48550/arxiv.2312.15156"
    },
    "key": "arxiv:2312.15156",
+   "verified": true,
+   "firstSeen": "2026-12-02T12:08:04Z",
+   "lastSeen": "2026-12-02T12:08:04Z",
+   "matchedByTitle": true
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T12:08:04Z",
+     "source": "chat",
+     "project": "たぐり",
+     "context": "あらすじ抽出の精度改善計画: 題材の言葉を本文と1つずつ照らす考え方",
+     "url": "https://aclanthology.org/2023.emnlp-main.741"
+    }
+   ],
+   "title": "FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation",
+   "authors": [
+    "Sewon Min",
+    "Kalpesh Krishna",
+    "Xinxi Lyu",
+    "M. Lewis",
+    "Wen-Tau Yih",
+    "Pang Wei Koh",
+    "M. Iyyer",
+    "Luke Zettlemoyer",
+    "Hannaneh Hajishirzi"
+   ],
+   "year": 2023,
+   "venue": "Conference on Empirical Methods in Natural Language Processing",
+   "abstract": "Evaluating the factuality of long-form text generated by large language models (LMs) is non-trivial because (1) generations often contain a mixture of supported and unsupported pieces of information, making binary judgments of quality inadequate, and (2) human evaluation is time-consuming and costly. In this paper, we introduce FACTSCORE, a new evaluation that breaks a generation into a series of atomic facts and computes the percentage of atomic facts supported by a reliable knowledge source. We conduct an extensive human evaluation to obtain FACTSCOREs of people biographies generated by several state-of-the-art commercial LMs -- InstructGPT, ChatGPT, and the retrieval-augmented PerplexityAI -- and report new analysis demonstrating the need for such a fine-grained score (e.g., ChatGPT only achieves 58%). Since human evaluation is costly, we also introduce an automated model that estimates FACTSCORE using retrieval and a strong language model, with less than a 2% error rate. Finally, we use this automated metric to evaluate 6,500 generations from a new set of 13 recent LMs that would have cost $26K if evaluated by humans, with various findings: GPT-4 and ChatGPT are more factual than public models, and Vicuna and Alpaca are some of the best public models. FACTSCORE is available for public use via `pip install factscore`.",
+   "tldr": "An automated model is introduced that estimates FACTSCORE using retrieval and a strong language model, and is used to evaluate 6,500 generations from a new set of 13 recent LMs that would have cost $26K if evaluated by humans, with various findings.",
+   "citationCount": 2098,
+   "pdf": "https://arxiv.org/pdf/2305.14251",
+   "url": "https://www.semanticscholar.org/paper/bd5deadc58ee45b5e004378ba1d54a96bc947b4a",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "bd5deadc58ee45b5e004378ba1d54a96bc947b4a",
+    "arxiv": "2305.14251",
+    "doi": "10.48550/arxiv.2305.14251"
+   },
+   "key": "arxiv:2305.14251",
+   "verified": true,
+   "firstSeen": "2026-12-02T12:08:04Z",
+   "lastSeen": "2026-12-02T12:08:04Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T12:08:04Z",
+     "source": "chat",
+     "project": "たぐり",
+     "context": "あらすじ抽出の精度改善計画: Claudeが採点する審査の偏りへの注意",
+     "url": "https://arxiv.org/abs/2306.05685"
+    }
+   ],
+   "title": "Judging LLM-as-a-judge with MT-Bench and Chatbot Arena",
+   "authors": [
+    "Lian-Min Zheng",
+    "Wei-Lin Chiang",
+    "Ying Sheng",
+    "Si-Yuan Zhuang",
+    "Zhanghao Wu",
+    "Yong-Hao Zhuang",
+    "Zi Lin",
+    "Zhuo-Han Li",
+    "Da-Cheng Li",
+    "E. Xing",
+    "Haotong Zhang",
+    "Joseph E. Gonzalez",
+    "I. Stoica"
+   ],
+   "year": 2023,
+   "venue": "Neural Information Processing Systems",
+   "abstract": "Evaluating large language model (LLM) based chat assistants is challenging due to their broad capabilities and the inadequacy of existing benchmarks in measuring human preferences. To address this, we explore using strong LLMs as judges to evaluate these models on more open-ended questions. We examine the usage and limitations of LLM-as-a-judge, including position, verbosity, and self-enhancement biases, as well as limited reasoning ability, and propose solutions to mitigate some of them. We then verify the agreement between LLM judges and human preferences by introducing two benchmarks: MT-bench, a multi-turn question set; and Chatbot Arena, a crowdsourced battle platform. Our results reveal that strong LLM judges like GPT-4 can match both controlled and crowdsourced human preferences well, achieving over 80% agreement, the same level of agreement between humans. Hence, LLM-as-a-judge is a scalable and explainable way to approximate human preferences, which are otherwise very expensive to obtain. Additionally, we show our benchmark and traditional benchmarks complement each other by evaluating several variants of LLaMA and Vicuna. The MT-bench questions, 3K expert votes, and 30K conversations with human preferences are publicly available at https://github.com/lm-sys/FastChat/tree/main/fastchat/llm_judge.",
+   "tldr": "The results reveal that strong LLM judges like GPT-4 can match both controlled and crowdsourced human preferences well, achieving over 80% agreement, the same level of agreement between humans, and LLM-as-a-judge is a scalable and explainable way to approximate human preferences, which are otherwise very expensive to obtain.",
+   "citationCount": 13861,
+   "pdf": "https://doi.org/10.52202/075280-2020",
+   "url": "https://www.semanticscholar.org/paper/a0a79dad89857a96f8f71b14238e5237cbfc4787",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "a0a79dad89857a96f8f71b14238e5237cbfc4787",
+    "arxiv": "2306.05685",
+    "doi": "10.52202/075280-2020"
+   },
+   "key": "arxiv:2306.05685",
    "verified": true,
    "firstSeen": "2026-12-02T12:08:04Z",
    "lastSeen": "2026-12-02T12:08:04Z"
