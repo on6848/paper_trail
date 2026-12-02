@@ -1,0 +1,71 @@
+[
+ {
+  "url": "",
+  "title": "Design Considerations for Optimizing Storyline Visualizations",
+  "context": "XKCD風の図からセッション所属を読む課題の、セッション定義の根拠",
+  "project": "",
+  "tags": [
+   "storyline"
+  ],
+  "source": "chat",
+  "at": "2026-12-02T11:56:16Z"
+ },
+ {
+  "url": "10.1109/tvcg.2013.196",
+  "title": "StoryFlow: Tracking the Evolution of Stories",
+  "context": "図から読む課題の正解データ形式（時刻ごとのセッション）の根拠",
+  "project": "",
+  "tags": [
+   "storyline"
+  ],
+  "source": "chat",
+  "at": "2026-12-02T11:56:16Z"
+ },
+ {
+  "url": "2008.04125",
+  "title": "Storyline Visualizations with Ubiquitous Actors",
+  "context": "1人1時刻1セッションの前提＝採点を分割比較にできる根拠",
+  "project": "",
+  "tags": [
+   "storyline"
+  ],
+  "source": "chat",
+  "at": "2026-12-02T11:56:16Z"
+ },
+ {
+  "url": "2508.06772",
+  "title": "Story Ribbons: Reimagining Storyline Visualizations with Large Language Models",
+  "context": "LLM抽出の評価方法の参考（文章から、図からではない）",
+  "project": "",
+  "tags": [
+   "storyline",
+   "LLM"
+  ],
+  "source": "chat",
+  "at": "2026-12-02T11:56:16Z"
+ },
+ {
+  "url": "2203.10244",
+  "title": "ChartQA: A Benchmark for Question Answering about Charts with Visual and Logical Reasoning",
+  "context": "図を読むベンチマークの作り方の先行例",
+  "project": "",
+  "tags": [
+   "ベンチマーク",
+   "LLM"
+  ],
+  "source": "chat",
+  "at": "2026-12-02T11:56:16Z"
+ },
+ {
+  "url": "2406.18521",
+  "title": "CharXiv: Charting Gaps in Realistic Chart Understanding in Multimodal LLMs",
+  "context": "合成図と実図で成績が乖離する点、ベンチ設計の参考",
+  "project": "",
+  "tags": [
+   "ベンチマーク",
+   "LLM"
+  ],
+  "source": "chat",
+  "at": "2026-12-02T11:56:16Z"
+ }
+]
