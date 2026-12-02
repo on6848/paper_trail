@@ -1,6 +1,179 @@
 {
- "updated": "2026-12-02T17:22:22+00:00",
+ "updated": "2026-12-02T17:33:06+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T17:09:00Z",
+     "source": "chat",
+     "project": "Storyline研究",
+     "context": "体感時間：経験中と思い出しで長さの感じ方が逆になる根拠",
+     "url": "https://doi.org/10.3758/bf03209393"
+    }
+   ],
+   "title": "Prospective and retrospective duration judgments: A meta-analytic review",
+   "authors": [
+    "Richard A. Block",
+    "Za-Kay Dan"
+   ],
+   "year": 1997,
+   "venue": "Psychonomic Bulletin & Review",
+   "abstract": null,
+   "tldr": "A meta-analytic review of prospective and retrospective judgments of duration revealed that prospective judgments are longer and less variable than are retrospective judgments, and attentional and memory-based models are needed to explain prospective judgments.",
+   "citationCount": 672,
+   "pdf": "https://link.springer.com/content/pdf/10.3758/BF03209393.pdf",
+   "url": "https://www.semanticscholar.org/paper/b6475d8e7a3e2a8afd7925dd472c4d1550ae2249",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "b6475d8e7a3e2a8afd7925dd472c4d1550ae2249",
+    "doi": "10.3758/bf03209393"
+   },
+   "key": "doi:10.3758/bf03209393",
+   "verified": true,
+   "firstSeen": "2026-12-02T17:09:00Z",
+   "lastSeen": "2026-12-02T17:09:00Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T17:09:00Z",
+     "source": "chat",
+     "project": "Storyline研究",
+     "context": "出来事が多い区間ほど、思い出すと長い（Cognition 2015）",
+     "url": null
+    }
+   ],
+   "title": "In search of lost time: Reconstructing the unfolding of events from memory.",
+   "authors": [
+    "Myrthe Faber",
+    "Silvia P. Gennari"
+   ],
+   "year": 2015,
+   "venue": "Cognition",
+   "abstract": null,
+   "tldr": "It is found that despite clock duration remaining constant, more sub-events and less similar ones led to longer recognition memory latencies, duration judgments and mental event replaying, suggesting that these event properties, which mediate the amount of information encoded for an event, modulate the subsequent recollection of its temporal unfolding.",
+   "citationCount": 63,
+   "pdf": "https://eprints.whiterose.ac.uk/93702/1/Reconstructing_time_Word_version.docx",
+   "url": "https://www.semanticscholar.org/paper/079a2607e1ef296e5c9807ef6b08a931fc78b52f",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "079a2607e1ef296e5c9807ef6b08a931fc78b52f",
+    "doi": "10.1016/j.cognition.2015.06.014"
+   },
+   "key": "doi:10.1016/j.cognition.2015.06.014",
+   "verified": true,
+   "firstSeen": "2026-12-02T17:09:00Z",
+   "lastSeen": "2026-12-02T17:09:00Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T17:09:00Z",
+     "source": "chat",
+     "project": "Storyline研究",
+     "context": "主観的な長さは客観的な長さに対して凹（log・べきで当てはまる）",
+     "url": "https://doi.org/10.1509/jmkr.46.4.543"
+    }
+   ],
+   "title": "Discounting Time and Time Discounting: Subjective Time Perception and Intertemporal Preferences",
+   "authors": [
+    "G. Zauberman",
+    "B. Kim",
+    "Selin A. Malkoc",
+    "J. Bettman"
+   ],
+   "year": 2009,
+   "venue": null,
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 638,
+   "pdf": "https://doi.org/10.2139/ssrn.2164506",
+   "url": "https://www.semanticscholar.org/paper/0777990cc1f38abfa1fa730f1f3f72f6933b670c",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "0777990cc1f38abfa1fa730f1f3f72f6933b670c",
+    "doi": "10.1509/jmkr.46.4.543"
+   },
+   "key": "doi:10.1509/jmkr.46.4.543",
+   "verified": true,
+   "firstSeen": "2026-12-02T17:09:00Z",
+   "lastSeen": "2026-12-02T17:09:00Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T17:09:00Z",
+     "source": "chat",
+     "project": "Storyline研究",
+     "context": "映画のカットが場面の体感の長さを変える（Sci Rep 2022）",
+     "url": "https://www.nature.com/articles/s41598-022-23992-2"
+    }
+   ],
+   "title": "Movie editing influences spectators’ time perception",
+   "authors": [
+    "K. Kovarski",
+    "J. D. dos Reis",
+    "Claire Chevais",
+    "A. Hamel",
+    "D. Makowski",
+    "Marco Sperduti"
+   ],
+   "year": 2022,
+   "venue": "Scientific Reports",
+   "abstract": "Filmmakers use different techniques (e.g., camera movements, editing) to shape viewers' experience. In particular, editing can be used to handle the temporal unfolding of events represented in a movie. Nevertheless, little is known about how different editing types impact viewers’ time perception. In an exploratory on-line study (90 participants) and a pre-registered conceptual replication study (60 participants), we asked participants to judge (Study 1) or reproduce (Study 2) the duration of 45 excerpts of the movie “Le Ballon Rouge” containing either continuous editing, action discontinuity editing or no editing. Each excerpt was formatted in three durations (2000, 2500 or 3000 ms). In both studies, we reported that scenes containing continuous editing were perceived as longer than the other two scene types. Moreover, scenes containing action discontinuity editing were perceived as longer than scenes with no editing. This study contributes to the emerging field of psycho-cinematics which could ultimately develop the dialog between arts and science.",
+   "tldr": null,
+   "citationCount": 11,
+   "pdf": "https://www.nature.com/articles/s41598-022-23992-2.pdf",
+   "url": "https://www.semanticscholar.org/paper/6446aab3cf345c4e7c9bf1df076716d9fda7065b",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "6446aab3cf345c4e7c9bf1df076716d9fda7065b",
+    "doi": "10.1038/s41598-022-23992-2"
+   },
+   "key": "doi:10.1038/s41598-022-23992-2",
+   "verified": true,
+   "firstSeen": "2026-12-02T17:09:00Z",
+   "lastSeen": "2026-12-02T17:09:00Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T17:09:00Z",
+     "source": "chat",
+     "project": "Storyline研究",
+     "context": "伸ばした編集の場面は長く見積もられる（Acta Psychologica 2024）",
+     "url": "https://www.pubmed.gov/38461581/"
+    }
+   ],
+   "title": "Time perception in film viewing: A modulation of scene's duration estimates as a function of film editing.",
+   "authors": [
+    "Lydia Liapi",
+    "Elpida Manoudi",
+    "Maria Revelou",
+    "Katerina Christodoulou",
+    "Petros Koutras",
+    "P. Maragos",
+    "A. Vatakis"
+   ],
+   "year": 2024,
+   "venue": "Acta Psychologica",
+   "abstract": "Filmmakers and editors have empirically developed techniques to ensure the spatiotemporal continuity of a film's narration. In terms of time, editing techniques (e.g., elliptical, overlapping, or cut minimization) allow for the manipulation of the perceived duration of events as they unfold on screen. More specifically, a scene can be edited to be time compressed, expanded, or real-time in terms of its perceived duration. Despite the consistent application of these techniques in filmmaking, their perceptual outcomes have not been experimentally validated. Given that viewing a film is experienced as a precise simulation of the physical world, the use of cinematic material to examine aspects of time perception allows for experimentation with high ecological validity, while filmmakers gain more insight on how empirically developed techniques influence viewers' time percept. Here, we investigated how such time manipulation techniques of an action affect a scene's perceived duration. Specifically, we presented videos depicting different actions (e.g., a woman talking on the phone), edited according to the techniques applied for temporal manipulation and asked participants to make verbal estimations of the presented scenes' perceived durations. Analysis of data revealed that the duration of expanded scenes was significantly overestimated as compared to that of compressed and real-time scenes, as was the duration of real-time scenes as compared to that of compressed scenes. Therefore, our results validate the empirical techniques applied for the modulation of a scene's perceived duration. We also found interactions on time estimates of scene type and editing technique as a function of the characteristics and the action of the scene presented. Thus, these findings add to the discussion that the content and characteristics of a scene, along with the editing technique applied, can also modulate perceived duration. Our findings are discussed by considering current timing frameworks, as well as attentional saliency algorithms measuring the visual saliency of the presented stimuli.",
+   "tldr": null,
+   "citationCount": 4,
+   "pdf": "https://doi.org/10.1016/j.actpsy.2024.104206",
+   "url": "https://www.semanticscholar.org/paper/0c7d4c47e29fcd9460a03ad4edf7fadb5bc4cacf",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "0c7d4c47e29fcd9460a03ad4edf7fadb5bc4cacf",
+    "doi": "10.1016/j.actpsy.2024.104206"
+   },
+   "key": "doi:10.1016/j.actpsy.2024.104206",
+   "verified": true,
+   "firstSeen": "2026-12-02T17:09:00Z",
+   "lastSeen": "2026-12-02T17:09:00Z"
+  },
   {
    "refs": [
     {
