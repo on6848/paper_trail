@@ -1,6 +1,229 @@
 {
- "updated": "2026-12-02T11:58:57+00:00",
+ "updated": "2026-12-02T12:12:55+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T12:08:04Z",
+     "source": "chat",
+     "project": "たぐり",
+     "context": "あらすじ抽出の精度改善計画: 複数回読みで揺れ・作り話を見つける根拠",
+     "url": "https://arxiv.org/abs/2303.08896"
+    }
+   ],
+   "title": "SelfCheckGPT: Zero-Resource Black-Box Hallucination Detection for Generative Large Language Models",
+   "authors": [
+    "Potsawee Manakul",
+    "Adian Liusie",
+    "M. Gales"
+   ],
+   "year": 2023,
+   "venue": "Conference on Empirical Methods in Natural Language Processing",
+   "abstract": "Generative Large Language Models (LLMs) such as GPT-3 are capable of generating highly fluent responses to a wide variety of user prompts. However, LLMs are known to hallucinate facts and make non-factual statements which can undermine trust in their output. Existing fact-checking approaches either require access to the output probability distribution (which may not be available for systems such as ChatGPT) or external databases that are interfaced via separate, often complex, modules. In this work, we propose\"SelfCheckGPT\", a simple sampling-based approach that can be used to fact-check the responses of black-box models in a zero-resource fashion, i.e. without an external database. SelfCheckGPT leverages the simple idea that if an LLM has knowledge of a given concept, sampled responses are likely to be similar and contain consistent facts. However, for hallucinated facts, stochastically sampled responses are likely to diverge and contradict one another. We investigate this approach by using GPT-3 to generate passages about individuals from the WikiBio dataset, and manually annotate the factuality of the generated passages. We demonstrate that SelfCheckGPT can: i) detect non-factual and factual sentences; and ii) rank passages in terms of factuality. We compare our approach to several baselines and show that our approach has considerably higher AUC-PR scores in sentence-level hallucination detection and higher correlation scores in passage-level factuality assessment compared to grey-box methods.",
+   "tldr": "This work proposes \"SelfCheckGPT\", a simple sampling-based approach that can be used to fact-check the responses of black-box models in a zero-resource fashion, i.e. without an external database, and demonstrates that it can detect non-factual and factual sentences and rank passages in terms of factuality.",
+   "citationCount": 1504,
+   "pdf": "https://arxiv.org/pdf/2303.08896",
+   "url": "https://www.semanticscholar.org/paper/7c1707db9aafd209aa93db3251e7ebd593d55876",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "7c1707db9aafd209aa93db3251e7ebd593d55876",
+    "arxiv": "2303.08896",
+    "doi": "10.48550/arxiv.2303.08896"
+   },
+   "key": "arxiv:2303.08896",
+   "verified": true,
+   "firstSeen": "2026-12-02T12:08:04Z",
+   "lastSeen": "2026-12-02T12:08:04Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T12:08:04Z",
+     "source": "chat",
+     "project": "たぐり",
+     "context": "あらすじ抽出の精度改善計画: あらすじ欄を入力の先頭に置く根拠",
+     "url": "https://arxiv.org/abs/2307.03172"
+    }
+   ],
+   "title": "Lost in the Middle: How Language Models Use Long Contexts",
+   "authors": [
+    "Nelson F. Liu",
+    "Kevin Lin",
+    "John Hewitt",
+    "Ashwin Paranjape",
+    "Michele Bevilacqua",
+    "F. Petroni",
+    "Percy Liang"
+   ],
+   "year": 2023,
+   "venue": "Transactions of the Association for Computational Linguistics",
+   "abstract": "While recent language models have the ability to take long contexts as input, relatively little is known about how well they use longer context. We analyze the performance of language models on two tasks that require identifying relevant information in their input contexts: multi-document question answering and key-value retrieval. We find that performance can degrade significantly when changing the position of relevant information, indicating that current language models do not robustly make use of information in long input contexts. In particular, we observe that performance is often highest when relevant information occurs at the beginning or end of the input context, and significantly degrades when models must access relevant information in the middle of long contexts, even for explicitly long-context models. Our analysis provides a better understanding of how language models use their input context and provides new evaluation protocols for future long-context language models.",
+   "tldr": "Analyzing the performance of language models on two tasks that require identifying relevant information in their input contexts finds that performance can degrade significantly when changing the position of relevant information, indicating that current language models do not robustly make use of information in long input contexts.",
+   "citationCount": 6316,
+   "pdf": "https://direct.mit.edu/tacl/article-pdf/doi/10.1162/tacl_a_00638/2336043/tacl_a_00638.pdf",
+   "url": "https://www.semanticscholar.org/paper/1733eb7792f7a43dd21f51f4d1017a1bffd217b5",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "1733eb7792f7a43dd21f51f4d1017a1bffd217b5",
+    "arxiv": "2307.03172",
+    "doi": "10.1162/tacl_a_00638",
+    "acl": "2024.tacl-1.9"
+   },
+   "key": "arxiv:2307.03172",
+   "verified": true,
+   "firstSeen": "2026-12-02T12:08:04Z",
+   "lastSeen": "2026-12-02T12:08:04Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T12:08:04Z",
+     "source": "chat",
+     "project": "たぐり",
+     "context": "あらすじ抽出の精度改善計画: 3回読みの多数決で言葉の揺れを抑える",
+     "url": "https://arxiv.org/abs/2203.11171"
+    }
+   ],
+   "title": "Self-Consistency Improves Chain of Thought Reasoning in Language Models",
+   "authors": [
+    "Xue-Zhi Wang",
+    "Jason Wei",
+    "Dale Schuurmans",
+    "Quoc V. Le",
+    "Ed H. Chi",
+    "Sharan Narang",
+    "Aakanksha Chowdhery",
+    "Denny Zhou"
+   ],
+   "year": 2022,
+   "venue": "International Conference on Learning Representations",
+   "abstract": "Chain-of-thought prompting combined with pre-trained large language models has achieved encouraging results on complex reasoning tasks. In this paper, we propose a new decoding strategy, self-consistency, to replace the naive greedy decoding used in chain-of-thought prompting. It first samples a diverse set of reasoning paths instead of only taking the greedy one, and then selects the most consistent answer by marginalizing out the sampled reasoning paths. Self-consistency leverages the intuition that a complex reasoning problem typically admits multiple different ways of thinking leading to its unique correct answer. Our extensive empirical evaluation shows that self-consistency boosts the performance of chain-of-thought prompting with a striking margin on a range of popular arithmetic and commonsense reasoning benchmarks, including GSM8K (+17.9%), SVAMP (+11.0%), AQuA (+12.2%), StrategyQA (+6.4%) and ARC-challenge (+3.9%).",
+   "tldr": "This paper proposes a new decoding strategy, self-consistency, to replace the naive greedy decoding used in chain-of-thought prompting that first samples a diverse set of reasoning paths instead of only taking the greedy one, and then selects the most consistent answer by marginalizing out the sampled reasoning paths.",
+   "citationCount": 8498,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/5f19ae1135a9500940978104ec15a5b8751bc7d2",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "5f19ae1135a9500940978104ec15a5b8751bc7d2",
+    "arxiv": "2203.11171"
+   },
+   "key": "arxiv:2203.11171",
+   "verified": true,
+   "firstSeen": "2026-12-02T12:08:04Z",
+   "lastSeen": "2026-12-02T12:08:04Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T12:08:04Z",
+     "source": "chat",
+     "project": "たぐり",
+     "context": "あらすじ抽出の精度改善計画: 似た公演の手直しを手本に選ぶ",
+     "url": "https://arxiv.org/abs/2101.06804"
+    }
+   ],
+   "title": "What Makes Good In-Context Examples for GPT-3?",
+   "authors": [
+    "Jiachang Liu",
+    "Dinghan Shen",
+    "Yi-Zhe Zhang",
+    "B. Dolan",
+    "L. Carin",
+    "Wei-Zhu Chen"
+   ],
+   "year": 2021,
+   "venue": "Workshop on Knowledge Extraction and Integration for Deep Learning Architectures; Deep Learning Inside Out",
+   "abstract": "GPT-3 has attracted lots of attention due to its superior performance across a wide range of NLP tasks, especially with its in-context learning abilities. Despite its success, we found that the empirical results of GPT-3 depend heavily on the choice of in-context examples. In this work, we investigate whether there are more effective strategies for judiciously selecting in-context examples (relative to random sampling) that better leverage GPT-3’s in-context learning capabilities.Inspired by the recent success of leveraging a retrieval module to augment neural networks, we propose to retrieve examples that are semantically-similar to a test query sample to formulate its corresponding prompt. Intuitively, the examples selected with such a strategy may serve as more informative inputs to unleash GPT-3’s power of text generation. We evaluate the proposed approach on several natural language understanding and generation benchmarks, where the retrieval-based prompt selection approach consistently outperforms the random selection baseline. Moreover, it is observed that the sentence encoders fine-tuned on task-related datasets yield even more helpful retrieval results. Notably, significant gains are observed on tasks such as table-to-text generation (44.3% on the ToTTo dataset) and open-domain question answering (45.5% on the NQ dataset).",
+   "tldr": "This work proposes to retrieve examples that are semantically-similar to a test query sample to formulate its corresponding prompt, and evaluates the proposed approach on several natural language understanding and generation benchmarks, where the retrieval-based prompt selection approach consistently outperforms the random selection baseline.",
+   "citationCount": 2015,
+   "pdf": "https://arxiv.org/pdf/2101.06804",
+   "url": "https://www.semanticscholar.org/paper/59641c10ed7431a3cf841f308367dc2dc0281b74",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "59641c10ed7431a3cf841f308367dc2dc0281b74",
+    "arxiv": "2101.06804",
+    "doi": "10.48550/arxiv.2101.06804",
+    "acl": "2022.deelio-1.10"
+   },
+   "key": "arxiv:2101.06804",
+   "verified": true,
+   "firstSeen": "2026-12-02T12:08:04Z",
+   "lastSeen": "2026-12-02T12:08:04Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T12:08:04Z",
+     "source": "chat",
+     "project": "たぐり",
+     "context": "あらすじ抽出の精度改善計画: 公式サイトの飾りを浅い特徴で落とす",
+     "url": null
+    }
+   ],
+   "title": "Boilerplate detection using shallow text features",
+   "authors": [
+    "Christian Kohlschütter",
+    "Peter Fankhauser",
+    "W. Nejdl"
+   ],
+   "year": 2010,
+   "venue": "Web Search and Data Mining",
+   "abstract": null,
+   "tldr": "This paper analyzes a small set of shallow text features for classifying the individual text elements in a Web page and derives a simple and plausible stochastic model for describing the boilerplate creation process.",
+   "citationCount": 594,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/b11b8299608bd4411f037d4ba60327cd3f105b53",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "b11b8299608bd4411f037d4ba60327cd3f105b53",
+    "doi": "10.1145/1718487.1718542"
+   },
+   "key": "doi:10.1145/1718487.1718542",
+   "verified": true,
+   "firstSeen": "2026-12-02T12:08:04Z",
+   "lastSeen": "2026-12-02T12:08:04Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T12:08:04Z",
+     "source": "chat",
+     "project": "たぐり",
+     "context": "あらすじ抽出の精度改善計画: 指示だけで題材の言葉を抜く型の先行研究",
+     "url": "https://arxiv.org/abs/2312.15156"
+    }
+   ],
+   "title": "Large Language Models as Zero-Shot Keyphrase Extractors: A Preliminary Empirical Study",
+   "authors": [
+    "Mingyang Song",
+    "Xuelian Geng",
+    "Songfang Yao",
+    "Shilong Lu",
+    "Yi Feng",
+    "Li-Ping Jing"
+   ],
+   "year": 2023,
+   "venue": "arXiv.org",
+   "abstract": "Zero-shot keyphrase extraction aims to build a keyphrase extractor without training by human-annotated data, which is challenging due to the limited human intervention involved. Challenging but worthwhile, zero-shot setting efficiently reduces the time and effort that data labeling takes. Recent efforts on pre-trained large language models (e.g., ChatGPT and ChatGLM) show promising performance on zero-shot settings, thus inspiring us to explore prompt-based methods. In this paper, we ask whether strong keyphrase extraction models can be constructed by directly prompting the large language model ChatGPT. Through experimental results, it is found that ChatGPT still has a lot of room for improvement in the keyphrase extraction task compared to existing state-of-the-art unsupervised and supervised models.",
+   "tldr": "This paper asks whether strong keyphrase extraction models can be constructed by directly prompting the large language model ChatGPT, and finds that ChatGPT still has a lot of room for improvement in the keyphrase extraction task compared to existing state-of-the-art unsupervised and supervised models.",
+   "citationCount": 15,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/77bba0a2c362589d0194707a885f6100a3e01cbf",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "77bba0a2c362589d0194707a885f6100a3e01cbf",
+    "arxiv": "2312.15156",
+    "doi": "10.48550/arxiv.2312.15156"
+   },
+   "key": "arxiv:2312.15156",
+   "verified": true,
+   "firstSeen": "2026-12-02T12:08:04Z",
+   "lastSeen": "2026-12-02T12:08:04Z"
+  },
   {
    "refs": [
     {
@@ -305,7 +528,8 @@
    "key": "arxiv:2406.18521",
    "verified": true,
    "firstSeen": "2026-12-02T11:56:16Z",
-   "lastSeen": "2026-12-02T11:56:16Z"
+   "lastSeen": "2026-12-02T11:56:16Z",
+   "matchedByTitle": true
   },
   {
    "refs": [
