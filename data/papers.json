@@ -1,6 +1,71 @@
 {
- "updated": "2026-12-02T21:19:03+00:00",
+ "updated": "2026-12-02T23:57:11+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T23:56:25Z",
+     "source": "chat",
+     "project": null,
+     "context": "仲間はずれ探しの五角形を、自信と当たりの合い方で作り直す候補",
+     "url": null
+    }
+   ],
+   "title": "How to measure metacognition",
+   "authors": [
+    "S. Fleming",
+    "Ha-Kwan C. Lau"
+   ],
+   "year": 2014,
+   "venue": "Frontiers in Human Neuroscience",
+   "abstract": "The ability to recognize one's own successful cognitive processing, in e.g., perceptual or memory tasks, is often referred to as metacognition. How should we quantitatively measure such ability? Here we focus on a class of measures that assess the correspondence between trial-by-trial accuracy and one's own confidence. In general, for healthy subjects endowed with metacognitive sensitivity, when one is confident, one is more likely to be correct. Thus, the degree of association between accuracy and confidence can be taken as a quantitative measure of metacognition. However, many studies use a statistical correlation coefficient (e.g., Pearson's r) or its variant to assess this degree of association, and such measures are susceptible to undesirable influences from factors such as response biases. Here we review other measures based on signal detection theory and receiver operating characteristics (ROC) analysis that are “bias free,” and relate these quantities to the calibration and discrimination measures developed in the probability estimation literature. We go on to distinguish between the related concepts of metacognitive bias (a difference in subjective confidence despite basic task performance remaining constant), metacognitive sensitivity (how good one is at distinguishing between one's own correct and incorrect judgments) and metacognitive efficiency (a subject's level of metacognitive sensitivity given a certain level of task performance). Finally, we discuss how these three concepts pose interesting questions for the study of metacognition and conscious awareness.",
+   "tldr": "Other measures based on signal detection theory and receiver operating characteristics (ROC) analysis that are “bias free,” are reviewed, and these quantities are related to the calibration and discrimination measures developed in the probability estimation literature.",
+   "citationCount": 1247,
+   "pdf": "https://www.frontiersin.org/articles/10.3389/fnhum.2014.00443/pdf",
+   "url": "https://www.semanticscholar.org/paper/a2e0e3ba3831b3acaed5de5899241ebbccaa1016",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "a2e0e3ba3831b3acaed5de5899241ebbccaa1016",
+    "doi": "10.3389/fnhum.2014.00443"
+   },
+   "key": "doi:10.3389/fnhum.2014.00443",
+   "verified": true,
+   "firstSeen": "2026-12-02T23:56:25Z",
+   "lastSeen": "2026-12-02T23:56:25Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T23:56:25Z",
+     "source": "chat",
+     "project": null,
+     "context": "30秒の制限とスピードの軸：速さと正確さの兼ね合い",
+     "url": null
+    }
+   ],
+   "title": "Speed-accuracy tradeoff and information processing dynamics",
+   "authors": [
+    "Wayne A. Wickelgren"
+   ],
+   "year": 1977,
+   "venue": null,
+   "abstract": null,
+   "tldr": "A combination of the mixed-design signal method supplemented by partitioning of reaction times appears to be the optimal method.",
+   "citationCount": 1401,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/feffca7effb32909238f1a9ab47ea02f11000923",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "feffca7effb32909238f1a9ab47ea02f11000923",
+    "doi": "10.1016/0001-6918(77)90012-9"
+   },
+   "key": "doi:10.1016/0001-6918(77)90012-9",
+   "verified": true,
+   "firstSeen": "2026-12-02T23:56:25Z",
+   "lastSeen": "2026-12-02T23:56:25Z"
+  },
   {
    "refs": [
     {
