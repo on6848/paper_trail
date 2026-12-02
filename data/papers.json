@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T14:29:45+00:00",
+ "updated": "2026-12-02T15:02:06+00:00",
  "papers": [
   {
    "refs": [
@@ -320,6 +320,36 @@
      "url": "https://www.ieice.org/publications/conference-FIT-DVDs/FIT2018/data/pdf/D-013.pdf"
     }
    ],
+   "firstSeen": "2026-12-02T12:51:22Z",
+   "lastSeen": "2026-12-02T12:51:22Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T12:51:22Z",
+     "source": "chat",
+     "project": "たぐり",
+     "context": "映画: IMDb Spoiler Dataset。あらすじとネタバレ",
+     "url": "https://arxiv.org/abs/2212.06034"
+    }
+   ],
+   "title": "IMDB Spoiler Dataset",
+   "authors": [
+    "Rishabh Misra"
+   ],
+   "year": 2022,
+   "venue": "arXiv",
+   "abstract": "User-generated reviews are often our first point of contact when we consider watching a movie or a TV show. However, beyond telling us the qualitative aspects of the media we want to consume, reviews may inevitably contain undesired revelatory information (i.e. 'spoilers') such as the surprising fate of a character in a movie, or the identity of a murderer in a crime-suspense movie, etc. In this paper, we present a high-quality movie-review based spoiler dataset to tackle the problem of spoiler detection and describe various research questions it can answer.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2212.06034",
+   "url": "https://arxiv.org/abs/2212.06034",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2212.06034"
+   },
+   "key": "arxiv:2212.06034",
+   "verified": true,
    "firstSeen": "2026-12-02T12:51:22Z",
    "lastSeen": "2026-12-02T12:51:22Z"
   },
@@ -906,6 +936,39 @@
     "doi": "10.48550/arxiv.2601.16946"
    },
    "key": "arxiv:2601.16946",
+   "verified": true,
+   "firstSeen": "2026-12-02T12:17:37Z",
+   "lastSeen": "2026-12-02T12:17:37Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T12:17:37Z",
+     "source": "chat",
+     "project": "たぐり",
+     "context": "あらすじ抽出: 完全一致の後に意味で照らす二段の照合（決算書からの三つ組）",
+     "url": "https://arxiv.org/abs/2602.11886"
+    }
+   ],
+   "title": "LLM-based Triplet Extraction from Financial Reports",
+   "authors": [
+    "Dante Wesslund",
+    "Ville Stenström",
+    "Pontus Linde",
+    "Alexander Holmberg"
+   ],
+   "year": 2026,
+   "venue": "arXiv",
+   "abstract": "Corporate financial reports are a valuable source of structured knowledge for Knowledge Graph construction, but the lack of annotated ground truth in this domain makes evaluation difficult. We present a semi-automated pipeline for Subject-Predicate-Object triplet extraction that uses ontology-driven proxy metrics, specifically Ontology Conformance and Faithfulness, instead of ground-truth-based evaluation. We compare a static, manually engineered ontology against a fully automated, document-specific ontology induction approach across different LLMs and two corporate annual reports. The automatically induced ontology achieves 100% schema conformance in all configurations, eliminating the ontology drift observed with the manual approach. We also propose a hybrid verification strategy that combines regex matching with an LLM-as-a-judge check, reducing apparent subject hallucination rates from 65.2% to 1.6% by filtering false positives caused by coreference resolution. Finally, we identify a systematic asymmetry between subject and object hallucinations, which we attribute to passive constructions and omitted agents in financial prose.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2602.11886",
+   "url": "https://arxiv.org/abs/2602.11886",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2602.11886"
+   },
+   "key": "arxiv:2602.11886",
    "verified": true,
    "firstSeen": "2026-12-02T12:17:37Z",
    "lastSeen": "2026-12-02T12:17:37Z"
