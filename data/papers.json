@@ -1,6 +1,206 @@
 {
- "updated": "2026-12-02T15:02:06+00:00",
+ "updated": "2026-12-02T17:09:38+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T16:52:44Z",
+     "source": "chat",
+     "project": "たぐり",
+     "context": "ポスターの画像を推薦に使う: 画像の特徴＋利用者の反応で学ぶ",
+     "url": "https://arxiv.org/abs/1510.01784"
+    }
+   ],
+   "title": "VBPR: Visual Bayesian Personalized Ranking from Implicit Feedback",
+   "authors": [
+    "Ruining He",
+    "Julian McAuley"
+   ],
+   "year": 2015,
+   "venue": "arXiv",
+   "abstract": "Modern recommender systems model people and items by discovering or `teasing apart' the underlying dimensions that encode the properties of items and users' preferences toward them. Critically, such dimensions are uncovered based on user feedback, often in implicit form (such as purchase histories, browsing logs, etc.); in addition, some recommender systems make use of side information, such as product attributes, temporal information, or review text. However one important feature that is typically ignored by existing personalized recommendation and ranking methods is the visual appearance of the items being considered. In this paper we propose a scalable factorization model to incorporate visual signals into predictors of people's opinions, which we apply to a selection of large, real-world datasets. We make use of visual features extracted from product images using (pre-trained) deep networks, on top of which we learn an additional layer that uncovers the visual dimensions that best explain the variation in people's feedback. This not only leads to significantly more accurate personalized ranking methods, but also helps to alleviate cold start issues, and qualitatively to analyze the visual dimensions that influence people's opinions.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/1510.01784",
+   "url": "https://arxiv.org/abs/1510.01784",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "1510.01784"
+   },
+   "key": "arxiv:1510.01784",
+   "verified": true,
+   "firstSeen": "2026-12-02T16:52:44Z",
+   "lastSeen": "2026-12-02T16:52:44Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T16:52:44Z",
+     "source": "chat",
+     "project": "たぐり",
+     "context": "ポスターと場面写真の画像の特徴を行列分解に足す（映画）",
+     "url": "https://ijcai.org/proceedings/2016/555"
+    }
+   ],
+   "title": "VRConvMF: Visual Recurrent Convolutional Matrix Factorization for Movie Recommendation",
+   "authors": [
+    "Zhuang Wang",
+    "Honglong Chen",
+    "Zhe Li",
+    "Kai Lin",
+    "Nan Jiang",
+    "Feng Xia"
+   ],
+   "year": 2022,
+   "venue": "IEEE Transactions on Emerging Topics in Computational Intelligence",
+   "abstract": "Sparsity of user-to-item rating data becomes one of challenging issues in the recommender systems, which severely deteriorates the recommendation performance. Fortunately, context-aware recommender systems can alleviate the sparsity problem by making use of some auxiliary information, such as the information of both the users and items. In particular, the visual information of items, such as the movie poster, can be considered as the supplement for item description documents, which helps to obtain more item features. In this paper, we focus on movie recommender system and propose a probabilistic matrix factorization based recommendation scheme called visual recurrent convolutional matrix factorization (VRConvMF), which utilizes the textual and multi-level visual features extracted from the descriptive texts and posters respectively. We implement the proposed VRConvMF and conduct extensive experiments on three commonly used real world datasets to validate its effectiveness. The experimental results illustrate that the proposed VRConvMF outperforms the existing schemes.",
+   "tldr": "This paper proposes a probabilistic matrix factorization based recommendation scheme called visual recurrent convolutional matrixfactorization (VRConvMF), which utilizes the textual and multi-level visual features extracted from the descriptive texts and posters respectively, and implements and conducts extensive experiments to validate its effectiveness.",
+   "citationCount": 20,
+   "pdf": "https://arxiv.org/pdf/2202.10241",
+   "url": "https://www.semanticscholar.org/paper/3c694f1258a35ab23c76a17d0dd36296d853e272",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "3c694f1258a35ab23c76a17d0dd36296d853e272",
+    "arxiv": "2202.10241",
+    "doi": "10.1109/tetci.2021.3102619"
+   },
+   "key": "arxiv:2202.10241",
+   "verified": true,
+   "firstSeen": "2026-12-02T16:52:44Z",
+   "lastSeen": "2026-12-02T16:52:44Z"
+  },
+  {
+   "key": "url:https://doaj.org/article/be136772b32b4da7a4a7c15cc74ada7c",
+   "title": "https://doaj.org/article/be136772b32b4da7a4a7c15cc74ada7c",
+   "authors": [],
+   "year": null,
+   "venue": null,
+   "abstract": null,
+   "tldr": null,
+   "citationCount": null,
+   "pdf": null,
+   "url": "https://doaj.org/article/be136772b32b4da7a4a7c15cc74ada7c",
+   "ids": {
+    "url": "https://doaj.org/article/be136772b32b4da7a4a7c15cc74ada7c"
+   },
+   "verified": false,
+   "refs": [
+    {
+     "at": "2026-12-02T16:52:44Z",
+     "source": "chat",
+     "project": "たぐり",
+     "context": "UVMF（IEEE Access 2018）: ポスターのVGG16特徴＋行列分解で新作に効く",
+     "url": "https://doaj.org/article/be136772b32b4da7a4a7c15cc74ada7c"
+    }
+   ],
+   "firstSeen": "2026-12-02T16:52:44Z",
+   "lastSeen": "2026-12-02T16:52:44Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T16:52:44Z",
+     "source": "chat",
+     "project": "たぐり",
+     "context": "ポスター（ViT）＋文（BERT）で評価を予測（2024）",
+     "url": "https://arxiv.org/abs/2407.09157"
+    }
+   ],
+   "title": "Movie Recommendation with Poster Attention via Multi-modal Transformer Feature Fusion",
+   "authors": [
+    "Linhan Xia",
+    "Yicheng Yang",
+    "Ziou Chen",
+    "Zheng Yang",
+    "Shengxin Zhu"
+   ],
+   "year": 2024,
+   "venue": "arXiv",
+   "abstract": "Pre-trained models learn general representations from large datsets which can be fine-turned for specific tasks to significantly reduce training time. Pre-trained models like generative pretrained transformers (GPT), bidirectional encoder representations from transformers (BERT), vision transfomers (ViT) have become a cornerstone of current research in machine learning. This study proposes a multi-modal movie recommendation system by extract features of the well designed posters for each movie and the narrative text description of the movie. This system uses the BERT model to extract the information of text modality, the ViT model applied to extract the information of poster/image modality, and the Transformer architecture for feature fusion of all modalities to predict users' preference. The integration of pre-trained foundational models with some smaller data sets in downstream applications capture multi-modal content features in a more comprehensive manner, thereby providing more accurate recommendations. The efficiency of the proof-of-concept model is verified by the standard benchmark problem the MovieLens 100K and 1M datasets. The prediction accuracy of user ratings is enhanced in comparison to the baseline algorithm, thereby demonstrating the potential of this cross-modal algorithm to be applied for movie or video recommendation.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2407.09157",
+   "url": "https://arxiv.org/abs/2407.09157",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2407.09157"
+   },
+   "key": "arxiv:2407.09157",
+   "verified": true,
+   "firstSeen": "2026-12-02T16:52:44Z",
+   "lastSeen": "2026-12-02T16:52:44Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T16:52:44Z",
+     "source": "chat",
+     "project": "たぐり",
+     "context": "CLIPを使ってポスターからジャンルを当てる",
+     "url": "https://arxiv.org/abs/2410.19764"
+    }
+   ],
+   "title": "Unraveling Movie Genres through Cross-Attention Fusion of Bi-Modal Synergy of Poster",
+   "authors": [
+    "Utsav Kumar Nareti",
+    "Chandranath Adak",
+    "Soumi Chattopadhyay",
+    "Pichao Wang"
+   ],
+   "year": 2024,
+   "venue": "arXiv",
+   "abstract": "Movie posters are not just decorative; they are meticulously designed to capture the essence of a movie, such as its genre, storyline, and tone/vibe. For decades, movie posters have graced cinema walls, billboards, and now our digital screens as a form of digital posters. Movie genre classification plays a pivotal role in film marketing, audience engagement, and recommendation systems. Previous explorations into movie genre classification have been mostly examined in plot summaries, subtitles, trailers and movie scenes. Movie posters provide a pre-release tantalizing glimpse into a film's key aspects, which can ignite public interest. In this paper, we presented the framework that exploits movie posters from a visual and textual perspective to address the multilabel movie genre classification problem. Firstly, we extracted text from movie posters using an OCR and retrieved the relevant embedding. Next, we introduce a cross-attention-based fusion module to allocate attention weights to visual and textual embedding. In validating our framework, we utilized 13882 posters sourced from the Internet Movie Database (IMDb). The outcomes of the experiments indicate that our model exhibited promising performance and outperformed even some prominent contemporary architectures.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2410.19764",
+   "url": "https://arxiv.org/abs/2410.19764",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2410.19764"
+   },
+   "key": "arxiv:2410.19764",
+   "verified": true,
+   "firstSeen": "2026-12-02T16:52:44Z",
+   "lastSeen": "2026-12-02T16:52:44Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T16:52:44Z",
+     "source": "chat",
+     "project": "たぐり",
+     "context": "Movie-CLIP: 映像からジャンルを当てる",
+     "url": "https://arxiv.org/abs/2203.13281"
+    }
+   ],
+   "title": "Movie Genre Classification by Language Augmentation and Shot Sampling",
+   "authors": [
+    "Zhongping Zhang",
+    "Yiwen Gu",
+    "Bryan A. Plummer",
+    "Xin Miao",
+    "Jia-Yi Liu",
+    "Huayan Wang"
+   ],
+   "year": 2022,
+   "venue": "IEEE Workshop/Winter Conference on Applications of Computer Vision",
+   "abstract": "Video-based movie genre classification has garnered considerable attention due to its various applications in recommendation systems. Prior work has typically addressed this task by adapting models from traditional video classification tasks, such as action recognition or event detection. However, these models often neglect language elements (e.g., narrations or conversations) present in videos, which can implicitly convey high-level semantics of movie genres, like storylines or background context. Additionally, existing approaches are primarily designed to encode the entire content of the input video, leading to inefficiencies in predicting movie genres. Movie genre prediction may require only a few shots1 to accurately determine the genres, rendering a comprehensive understanding of the entire video unnecessary. To address these challenges, we propose a Movie genre Classification method based on Language augmentatIon and shot samPling (Movie-CLIP). MovieCLIP mainly consists of two parts: a language augmentation module to recognize language elements from the input audio, and a shot sampling module to select representative shots from the entire video. We evaluate our method on MovieNet and Condensed Movies datasets, achieving approximate 6 − 9% improvement in mean Average Precision (mAP) over the baselines. We also generalize Movie-CLIP to the scene boundary detection task, achieving 1.1% improvement in Average Precision (AP) over the state-of-the-art. We release our implementation at this http URL.",
+   "tldr": "A Movie genre Classification method based on Language augmentatIon and shot samPling (Movie-CLIP), which mainly consists of two parts: a language augmentation module to recognize language elements from the input audio, and a shot sampling module to select representative shots from the entire video.",
+   "citationCount": 2,
+   "pdf": "https://arxiv.org/pdf/2203.13281",
+   "url": "https://www.semanticscholar.org/paper/0ff06122ea3359871652a1486fddf785b061b765",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "0ff06122ea3359871652a1486fddf785b061b765",
+    "arxiv": "2203.13281",
+    "doi": "10.1109/wacv57701.2024.00711"
+   },
+   "key": "arxiv:2203.13281",
+   "verified": true,
+   "firstSeen": "2026-12-02T16:52:44Z",
+   "lastSeen": "2026-12-02T16:52:44Z"
+  },
   {
    "refs": [
     {
