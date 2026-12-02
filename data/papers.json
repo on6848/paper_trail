@@ -1,6 +1,312 @@
 {
- "updated": "2026-12-02T10:12:10+00:00",
+ "updated": "2026-12-02T11:58:57+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T21:07:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "2025。LLMで小説から人物・テーマの軌跡を抽出",
+     "url": "https://arxiv.org/abs/2508.06772"
+    },
+    {
+     "at": "2026-09-29T21:17:08Z",
+     "source": "chat",
+     "project": null,
+     "context": "要約:LLMで小説や脚本から人物・テーマを抽出。新規性:抽出結果を複数の粒度で探れる対話型システム",
+     "url": "https://www.semanticscholar.org/paper/154026c491fe603984ff66200970b7a1b713247e"
+    },
+    {
+     "at": "2026-12-01T15:59:25Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（LLMで小説から抽出、VIS 2025）",
+     "url": "https://arxiv.org/abs/2508.06772"
+    },
+    {
+     "at": "2026-12-02T10:10:42Z",
+     "source": "chat",
+     "project": "Storyline可視化",
+     "context": "LLMで場面分割、縦軸と色に別基準を割当てる例",
+     "url": "https://arxiv.org/abs/2508.06772"
+    },
+    {
+     "at": "2026-12-02T11:56:16Z",
+     "source": "chat",
+     "project": null,
+     "context": "LLM抽出の評価方法の参考（文章から、図からではない）",
+     "url": "https://arxiv.org/abs/2508.06772"
+    }
+   ],
+   "title": "Story Ribbons: Reimagining Storyline Visualizations with Large Language Models",
+   "authors": [
+    "Catherine Yeh",
+    "Tara Menon",
+    "Robin Singh Arya",
+    "He He",
+    "M. Weigel",
+    "F. Viégas",
+    "M. Wattenberg"
+   ],
+   "year": 2025,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": "Analyzing literature involves tracking interactions between characters, locations, and themes. Visualization has the potential to facilitate the mapping and analysis of these complex relationships, but capturing structured information from unstructured story data remains a challenge. As large language models (LLMs) continue to advance, we see an opportunity to use their text processing and analysis capabilities to augment and reimagine existing storyline visualization techniques. Toward this goal, we introduce an LLM-driven data parsing pipeline that automatically extracts relevant narrative information from novels and scripts. We then apply this pipeline to create Story Ribbons, an interactive visualization system that helps novice and expert literary analysts explore detailed character and theme trajectories at multiple narrative levels. Through pipeline evaluations and user studies with Story Ribbons on 36 literary works, we demonstrate the potential of LLMs to streamline narrative visualization creation and reveal new insights about familiar stories. We also describe current limitations of AI-based systems, and interaction motifs designed to address these issues.",
+   "tldr": "An LLM-driven data parsing pipeline is introduced that automatically extracts relevant narrative information from novels and scripts and is applied to create Story Ribbons, an interactive visualization system that helps novice and expert literary analysts explore detailed character and theme trajectories at multiple narrative levels.",
+   "citationCount": 7,
+   "pdf": "https://arxiv.org/pdf/2508.06772",
+   "url": "https://www.semanticscholar.org/paper/154026c491fe603984ff66200970b7a1b713247e",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "arxiv": "2508.06772",
+    "s2": "154026c491fe603984ff66200970b7a1b713247e",
+    "doi": "10.1109/tvcg.2025.3634265"
+   },
+   "key": "arxiv:2508.06772",
+   "verified": true,
+   "firstSeen": "2026-09-29T21:07:13Z",
+   "lastSeen": "2026-12-02T11:56:16Z",
+   "matchedByTitle": true
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T20:21:38+00:00",
+     "source": "manual",
+     "project": null,
+     "context": "動作確認",
+     "url": "https://doi.org/10.1109/TVCG.2013.196"
+    },
+    {
+     "at": "2026-09-29T20:48:46Z",
+     "source": "chat",
+     "project": null,
+     "context": "卒論（Storyline可視化）の先行研究として記録",
+     "url": "https://www.semanticscholar.org/paper/1fdf9a918b8f549a30db2d191cb4796e6a67c99e"
+    },
+    {
+     "at": "2026-09-29T20:50:20Z",
+     "source": "chat",
+     "project": null,
+     "context": "場所を背景の色帯にするストーリーラインの例として紹介",
+     "url": null
+    },
+    {
+     "at": "2026-09-30T03:52:35Z",
+     "source": "chat",
+     "project": null,
+     "context": "たぐり×storyline。場所の階層をレイアウトに反映する先行例として参照",
+     "url": "https://doi.org/10.1109/tvcg.2013.196"
+    },
+    {
+     "at": "2026-10-13T03:09:11Z",
+     "source": "chat",
+     "project": null,
+     "context": "エクスパンダ講義の感想。線の並び順と隣接行列・固有値を結びつける根拠",
+     "url": "https://doi.org/10.1109/tvcg.2013.196"
+    },
+    {
+     "at": "2026-12-01T15:59:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（レイアウト手法の基本）",
+     "url": "https://doi.org/10.1109/tvcg.2013.196"
+    },
+    {
+     "at": "2026-12-02T10:10:42Z",
+     "source": "chat",
+     "project": "Storyline可視化",
+     "context": "卒研のベース手法。セッション定義・場所の木の扱いの比較",
+     "url": "https://doi.org/10.1109/tvcg.2013.196"
+    },
+    {
+     "at": "2026-12-02T11:56:16Z",
+     "source": "chat",
+     "project": null,
+     "context": "図から読む課題の正解データ形式（時刻ごとのセッション）の根拠",
+     "url": "https://doi.org/10.1109/tvcg.2013.196"
+    }
+   ],
+   "title": "StoryFlow: Tracking the Evolution of Stories",
+   "authors": [
+    "Shi-Xia Liu",
+    "Ying-Cai Wu",
+    "Enxun Wei",
+    "Mengchen Liu",
+    "Yang Liu"
+   ],
+   "year": 2013,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 244,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/1fdf9a918b8f549a30db2d191cb4796e6a67c99e",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "1fdf9a918b8f549a30db2d191cb4796e6a67c99e",
+    "doi": "10.1109/tvcg.2013.196"
+   },
+   "key": "doi:10.1109/tvcg.2013.196",
+   "verified": true,
+   "firstSeen": "2026-09-29T20:21:38+00:00",
+   "lastSeen": "2026-12-02T11:56:16Z",
+   "matchedByTitle": true
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T20:50:20Z",
+     "source": "chat",
+     "project": null,
+     "context": "ストーリーラインを時刻ごとの順列の列として定式化する根拠",
+     "url": null
+    },
+    {
+     "at": "2026-09-29T21:07:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Di Giacomo et al. GD 2020。常に登場する人物の扱い",
+     "url": null
+    },
+    {
+     "at": "2026-09-30T03:52:35Z",
+     "source": "chat",
+     "project": null,
+     "context": "たぐり×storyline。同時期に複数公演へ出る作り手の描き方の参考",
+     "url": "https://arxiv.org/abs/2008.04125"
+    },
+    {
+     "at": "2026-12-01T15:59:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（同時に複数グループに属す人物）",
+     "url": "https://arxiv.org/abs/2008.04125"
+    },
+    {
+     "at": "2026-12-02T10:10:42Z",
+     "source": "chat",
+     "project": "Storyline可視化",
+     "context": "同時刻に複数グループへ所属（複数基準）の比較",
+     "url": "https://arxiv.org/abs/2008.04125"
+    },
+    {
+     "at": "2026-12-02T11:56:16Z",
+     "source": "chat",
+     "project": null,
+     "context": "1人1時刻1セッションの前提＝採点を分割比較にできる根拠",
+     "url": "https://arxiv.org/abs/2008.04125"
+    }
+   ],
+   "title": "Storyline Visualizations with Ubiquitous Actors",
+   "authors": [
+    "Emilio di Giacomo",
+    "W. Didimo",
+    "G. Liotta",
+    "F. Montecchiani",
+    "Alessandra Tappini"
+   ],
+   "year": 2020,
+   "venue": "International Symposium Graph Drawing and Network Visualization",
+   "abstract": "Storyline visualizations depict the temporal dynamics of social interactions, as they describe how groups of actors (individuals or organizations) change over time. A common constraint in storyline visualizations is that an actor cannot belong to two different groups at the same time instant. However, this constraint may be too severe in some application scenarios, thus we generalize the model by allowing an actor to simultaneously belong to distinct groups at any point in time. We call this model Storyline with Ubiquitous Actors (SUA). Essential to our model is that an actor is represented as a tree rather than a single line. We describe an algorithmic pipeline to compute storyline visualizations in the SUA model and discuss case studies on publication data.",
+   "tldr": "This work generalizes the model Storyline with Ubiquitous Actors by allowing an actor to simultaneously belong to distinct groups at any point in time, and describes an algorithmic pipeline to compute storyline visualizations in the SUA model.",
+   "citationCount": 20,
+   "pdf": "http://arxiv.org/pdf/2008.04125",
+   "url": "https://www.semanticscholar.org/paper/65472aceaeb5843ab3a135aaef72497931e3eda9",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "65472aceaeb5843ab3a135aaef72497931e3eda9",
+    "arxiv": "2008.04125",
+    "doi": "10.48550/arxiv.2008.04125"
+   },
+   "key": "arxiv:2008.04125",
+   "verified": true,
+   "firstSeen": "2026-09-29T20:50:20Z",
+   "lastSeen": "2026-12-02T11:56:16Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T11:56:16Z",
+     "source": "chat",
+     "project": null,
+     "context": "図を読むベンチマークの作り方の先行例",
+     "url": "https://arxiv.org/abs/2203.10244"
+    }
+   ],
+   "title": "ChartQA: A Benchmark for Question Answering about Charts with Visual and Logical Reasoning",
+   "authors": [
+    "Ahmed Masry",
+    "Do Xuan Long",
+    "J. Tan",
+    "Shafiq R. Joty",
+    "Enamul Hoque"
+   ],
+   "year": 2022,
+   "venue": "Findings",
+   "abstract": "Charts are very popular for analyzing data. When exploring charts, people often ask a variety of complex reasoning questions that involve several logical and arithmetic operations. They also commonly refer to visual features of a chart in their questions. However, most existing datasets do not focus on such complex reasoning questions as their questions are template-based and answers come from a fixed-vocabulary. In this work, we present a large-scale benchmark covering 9.6K human-written questions as well as 23.1K questions generated from human-written chart summaries. To address the unique challenges in our benchmark involving visual and logical reasoning over charts, we present two transformer-based models that combine visual features and the data table of the chart in a unified way to answer questions. While our models achieve the state-of-the-art results on the previous datasets as well as on our benchmark, the evaluation also reveals several challenges in answering complex reasoning questions.",
+   "tldr": "This work presents two transformer-based models that combine visual features and the data table of the chart in a unified way to answer questions and achieves the state-of-the-art results on the previous datasets as well as on the benchmark.",
+   "citationCount": 2144,
+   "pdf": "http://arxiv.org/pdf/2203.10244",
+   "url": "https://www.semanticscholar.org/paper/b611c501269224702d1a9942c8600a31ec66ab28",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "b611c501269224702d1a9942c8600a31ec66ab28",
+    "arxiv": "2203.10244",
+    "doi": "10.48550/arxiv.2203.10244",
+    "acl": "2022.findings-acl.177"
+   },
+   "key": "arxiv:2203.10244",
+   "verified": true,
+   "firstSeen": "2026-12-02T11:56:16Z",
+   "lastSeen": "2026-12-02T11:56:16Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T11:56:16Z",
+     "source": "chat",
+     "project": null,
+     "context": "合成図と実図で成績が乖離する点、ベンチ設計の参考",
+     "url": "https://arxiv.org/abs/2406.18521"
+    }
+   ],
+   "title": "CharXiv: Charting Gaps in Realistic Chart Understanding in Multimodal LLMs",
+   "authors": [
+    "Zirui Wang",
+    "Mengzhou Xia",
+    "Luxi He",
+    "Howard Chen",
+    "Yitao Liu",
+    "Richard Zhu",
+    "Kaiqu Liang",
+    "Xindi Wu",
+    "Haotian Liu",
+    "Sadhika Malladi",
+    "A. Chevalier",
+    "Sanjeev Arora",
+    "Danqi Chen"
+   ],
+   "year": 2024,
+   "venue": "Neural Information Processing Systems",
+   "abstract": "Chart understanding plays a pivotal role when applying Multimodal Large Language Models (MLLMs) to real-world tasks such as analyzing scientific papers or financial reports. However, existing datasets often focus on oversimplified and homogeneous charts with template-based questions, leading to an over-optimistic measure of progress. We demonstrate that although open-source models can appear to outperform strong proprietary models on these benchmarks, a simple stress test with slightly different charts or questions can deteriorate performance by up to 34.5%. In this work, we propose CharXiv, a comprehensive evaluation suite involving 2,323 natural, challenging, and diverse charts from arXiv papers. CharXiv includes two types of questions: 1) descriptive questions about examining basic chart elements and 2) reasoning questions that require synthesizing information across complex visual elements in the chart. To ensure quality, all charts and questions are handpicked, curated, and verified by human experts. Our results reveal a substantial, previously underestimated gap between the reasoning skills of the strongest proprietary model (i.e., GPT-4o), which achieves 47.1% accuracy, and the strongest open-source model (i.e., InternVL Chat V1.5), which achieves 29.2%. All models lag far behind human performance of 80.5%, underscoring weaknesses in the chart understanding capabilities of existing MLLMs. We hope CharXiv facilitates future research on MLLM chart understanding by providing a more realistic and faithful measure of progress. Project page and leaderboard: https://charxiv.github.io/",
+   "tldr": "This work proposes CharXiv, a comprehensive evaluation suite involving 2,323 natural, challenging, and diverse charts from arXiv papers, and reveals a substantial, previously underestimated gap between the reasoning skills of the strongest proprietary model and the strongest open-source model.",
+   "citationCount": 330,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/bd3b3e8197d56aa8c20d18e61fae48753d618c5e",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "bd3b3e8197d56aa8c20d18e61fae48753d618c5e",
+    "arxiv": "2406.18521",
+    "doi": "10.48550/arxiv.2406.18521"
+   },
+   "key": "arxiv:2406.18521",
+   "verified": true,
+   "firstSeen": "2026-12-02T11:56:16Z",
+   "lastSeen": "2026-12-02T11:56:16Z"
+  },
   {
    "refs": [
     {
@@ -120,209 +426,6 @@
    "firstSeen": "2026-09-29T21:07:13Z",
    "lastSeen": "2026-12-02T10:10:42Z",
    "matchedByTitle": true
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-09-29T21:07:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "2025。LLMで小説から人物・テーマの軌跡を抽出",
-     "url": "https://arxiv.org/abs/2508.06772"
-    },
-    {
-     "at": "2026-09-29T21:17:08Z",
-     "source": "chat",
-     "project": null,
-     "context": "要約:LLMで小説や脚本から人物・テーマを抽出。新規性:抽出結果を複数の粒度で探れる対話型システム",
-     "url": "https://www.semanticscholar.org/paper/154026c491fe603984ff66200970b7a1b713247e"
-    },
-    {
-     "at": "2026-12-01T15:59:25Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（LLMで小説から抽出、VIS 2025）",
-     "url": "https://arxiv.org/abs/2508.06772"
-    },
-    {
-     "at": "2026-12-02T10:10:42Z",
-     "source": "chat",
-     "project": "Storyline可視化",
-     "context": "LLMで場面分割、縦軸と色に別基準を割当てる例",
-     "url": "https://arxiv.org/abs/2508.06772"
-    }
-   ],
-   "title": "Story Ribbons: Reimagining Storyline Visualizations with Large Language Models",
-   "authors": [
-    "Catherine Yeh",
-    "Tara Menon",
-    "Robin Singh Arya",
-    "He He",
-    "M. Weigel",
-    "F. Viégas",
-    "M. Wattenberg"
-   ],
-   "year": 2025,
-   "venue": "IEEE Transactions on Visualization and Computer Graphics",
-   "abstract": "Analyzing literature involves tracking interactions between characters, locations, and themes. Visualization has the potential to facilitate the mapping and analysis of these complex relationships, but capturing structured information from unstructured story data remains a challenge. As large language models (LLMs) continue to advance, we see an opportunity to use their text processing and analysis capabilities to augment and reimagine existing storyline visualization techniques. Toward this goal, we introduce an LLM-driven data parsing pipeline that automatically extracts relevant narrative information from novels and scripts. We then apply this pipeline to create Story Ribbons, an interactive visualization system that helps novice and expert literary analysts explore detailed character and theme trajectories at multiple narrative levels. Through pipeline evaluations and user studies with Story Ribbons on 36 literary works, we demonstrate the potential of LLMs to streamline narrative visualization creation and reveal new insights about familiar stories. We also describe current limitations of AI-based systems, and interaction motifs designed to address these issues.",
-   "tldr": "An LLM-driven data parsing pipeline is introduced that automatically extracts relevant narrative information from novels and scripts and is applied to create Story Ribbons, an interactive visualization system that helps novice and expert literary analysts explore detailed character and theme trajectories at multiple narrative levels.",
-   "citationCount": 7,
-   "pdf": "https://arxiv.org/pdf/2508.06772",
-   "url": "https://www.semanticscholar.org/paper/154026c491fe603984ff66200970b7a1b713247e",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "arxiv": "2508.06772",
-    "s2": "154026c491fe603984ff66200970b7a1b713247e",
-    "doi": "10.1109/tvcg.2025.3634265"
-   },
-   "key": "arxiv:2508.06772",
-   "verified": true,
-   "firstSeen": "2026-09-29T21:07:13Z",
-   "lastSeen": "2026-12-02T10:10:42Z",
-   "matchedByTitle": true
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-09-29T20:21:38+00:00",
-     "source": "manual",
-     "project": null,
-     "context": "動作確認",
-     "url": "https://doi.org/10.1109/TVCG.2013.196"
-    },
-    {
-     "at": "2026-09-29T20:48:46Z",
-     "source": "chat",
-     "project": null,
-     "context": "卒論（Storyline可視化）の先行研究として記録",
-     "url": "https://www.semanticscholar.org/paper/1fdf9a918b8f549a30db2d191cb4796e6a67c99e"
-    },
-    {
-     "at": "2026-09-29T20:50:20Z",
-     "source": "chat",
-     "project": null,
-     "context": "場所を背景の色帯にするストーリーラインの例として紹介",
-     "url": null
-    },
-    {
-     "at": "2026-09-30T03:52:35Z",
-     "source": "chat",
-     "project": null,
-     "context": "たぐり×storyline。場所の階層をレイアウトに反映する先行例として参照",
-     "url": "https://doi.org/10.1109/tvcg.2013.196"
-    },
-    {
-     "at": "2026-10-13T03:09:11Z",
-     "source": "chat",
-     "project": null,
-     "context": "エクスパンダ講義の感想。線の並び順と隣接行列・固有値を結びつける根拠",
-     "url": "https://doi.org/10.1109/tvcg.2013.196"
-    },
-    {
-     "at": "2026-12-01T15:59:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（レイアウト手法の基本）",
-     "url": "https://doi.org/10.1109/tvcg.2013.196"
-    },
-    {
-     "at": "2026-12-02T10:10:42Z",
-     "source": "chat",
-     "project": "Storyline可視化",
-     "context": "卒研のベース手法。セッション定義・場所の木の扱いの比較",
-     "url": "https://doi.org/10.1109/tvcg.2013.196"
-    }
-   ],
-   "title": "StoryFlow: Tracking the Evolution of Stories",
-   "authors": [
-    "Shi-Xia Liu",
-    "Ying-Cai Wu",
-    "Enxun Wei",
-    "Mengchen Liu",
-    "Yang Liu"
-   ],
-   "year": 2013,
-   "venue": "IEEE Transactions on Visualization and Computer Graphics",
-   "abstract": null,
-   "tldr": null,
-   "citationCount": 244,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/1fdf9a918b8f549a30db2d191cb4796e6a67c99e",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "1fdf9a918b8f549a30db2d191cb4796e6a67c99e",
-    "doi": "10.1109/tvcg.2013.196"
-   },
-   "key": "doi:10.1109/tvcg.2013.196",
-   "verified": true,
-   "firstSeen": "2026-09-29T20:21:38+00:00",
-   "lastSeen": "2026-12-02T10:10:42Z",
-   "matchedByTitle": true
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-09-29T20:50:20Z",
-     "source": "chat",
-     "project": null,
-     "context": "ストーリーラインを時刻ごとの順列の列として定式化する根拠",
-     "url": null
-    },
-    {
-     "at": "2026-09-29T21:07:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Di Giacomo et al. GD 2020。常に登場する人物の扱い",
-     "url": null
-    },
-    {
-     "at": "2026-09-30T03:52:35Z",
-     "source": "chat",
-     "project": null,
-     "context": "たぐり×storyline。同時期に複数公演へ出る作り手の描き方の参考",
-     "url": "https://arxiv.org/abs/2008.04125"
-    },
-    {
-     "at": "2026-12-01T15:59:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（同時に複数グループに属す人物）",
-     "url": "https://arxiv.org/abs/2008.04125"
-    },
-    {
-     "at": "2026-12-02T10:10:42Z",
-     "source": "chat",
-     "project": "Storyline可視化",
-     "context": "同時刻に複数グループへ所属（複数基準）の比較",
-     "url": "https://arxiv.org/abs/2008.04125"
-    }
-   ],
-   "title": "Storyline Visualizations with Ubiquitous Actors",
-   "authors": [
-    "Emilio di Giacomo",
-    "W. Didimo",
-    "G. Liotta",
-    "F. Montecchiani",
-    "Alessandra Tappini"
-   ],
-   "year": 2020,
-   "venue": "International Symposium Graph Drawing and Network Visualization",
-   "abstract": "Storyline visualizations depict the temporal dynamics of social interactions, as they describe how groups of actors (individuals or organizations) change over time. A common constraint in storyline visualizations is that an actor cannot belong to two different groups at the same time instant. However, this constraint may be too severe in some application scenarios, thus we generalize the model by allowing an actor to simultaneously belong to distinct groups at any point in time. We call this model Storyline with Ubiquitous Actors (SUA). Essential to our model is that an actor is represented as a tree rather than a single line. We describe an algorithmic pipeline to compute storyline visualizations in the SUA model and discuss case studies on publication data.",
-   "tldr": "This work generalizes the model Storyline with Ubiquitous Actors by allowing an actor to simultaneously belong to distinct groups at any point in time, and describes an algorithmic pipeline to compute storyline visualizations in the SUA model.",
-   "citationCount": 20,
-   "pdf": "http://arxiv.org/pdf/2008.04125",
-   "url": "https://www.semanticscholar.org/paper/65472aceaeb5843ab3a135aaef72497931e3eda9",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "65472aceaeb5843ab3a135aaef72497931e3eda9",
-    "arxiv": "2008.04125",
-    "doi": "10.48550/arxiv.2008.04125"
-   },
-   "key": "arxiv:2008.04125",
-   "verified": true,
-   "firstSeen": "2026-09-29T20:50:20Z",
-   "lastSeen": "2026-12-02T10:10:42Z"
   },
   {
    "refs": [
@@ -541,6 +644,63 @@
    "verified": true,
    "firstSeen": "2026-12-01T15:59:13Z",
    "lastSeen": "2026-12-02T10:10:42Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T21:07:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "GD 2017。SATによるブロック交差の最適化",
+     "url": "https://arxiv.org/abs/1709.01055"
+    },
+    {
+     "at": "2026-09-29T21:17:08Z",
+     "source": "chat",
+     "project": null,
+     "context": "要約:ブロック交差が少ないレイアウトを計算。新規性:SATやILPによる厳密解法を実装し比較",
+     "url": "https://arxiv.org/abs/1709.01055"
+    },
+    {
+     "at": "2026-12-01T15:59:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（ブロック交差）",
+     "url": null
+    },
+    {
+     "at": "2026-12-02T10:10:42Z",
+     "source": "chat",
+     "project": "Storyline可視化",
+     "context": "交差削減法の比較候補（ブロック交差）",
+     "url": "https://arxiv.org/abs/1709.01055"
+    }
+   ],
+   "title": "Computing Storyline Visualizations with Few Block Crossings",
+   "authors": [
+    "T. V. van Dijk",
+    "Fabian Lipp",
+    "Peter Markfelder",
+    "A. Wolff"
+   ],
+   "year": 2017,
+   "venue": "International Symposium Graph Drawing and Network Visualization",
+   "abstract": "Storyline visualizations show the structure of a story, by depicting the interactions of the characters over time. Each character is represented by an x-monotone curve from left to right, and a meeting is represented by having the curves of the participating characters run close together for some time. There have been various approaches to drawing storyline visualizations in an automated way. In order to keep the visual complexity low, rather than minimizing pairwise crossings of curves, we count block crossings, that is, pairs of intersecting bundles of lines. \nPartly inspired by the ILP-based approach of Gronemann et al. [GD 2016] for minimizing the number of pairwise crossings, we model the problem as a satisfiability problem (since the straightforward ILP formulation becomes more complicated and harder to solve). Having restricted ourselves to a decision problem, we can apply powerful SAT solvers to find optimal drawings in reasonable time. We compare this SAT-based approach with two exact algorithms for block crossing minimization, using both the benchmark instances of Gronemann et al. and random instances. We show that the SAT approach is suitable for real-world instances and identify cases where the other algorithms are preferable.",
+   "tldr": "This paper compares this SAT-based approach with two exact algorithms for block crossing minimization, using both the benchmark instances of Gronemann et al. and random instances, and shows that the SAT approach is suitable for real-world instances and identifies cases where the other algorithms are preferable.",
+   "citationCount": 20,
+   "pdf": "https://arxiv.org/pdf/1709.01055",
+   "url": "https://www.semanticscholar.org/paper/1cd1d5c9e13b8ed3079b7b467f22ccc45e556738",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "arxiv": "1709.01055",
+    "s2": "1cd1d5c9e13b8ed3079b7b467f22ccc45e556738",
+    "doi": "10.1007/978-3-319-73915-1_29"
+   },
+   "key": "arxiv:1709.01055",
+   "verified": true,
+   "firstSeen": "2026-09-29T21:07:13Z",
+   "lastSeen": "2026-12-02T10:10:42Z",
+   "matchedByTitle": true
   },
   {
    "refs": [
@@ -1990,56 +2150,6 @@
     "doi": "10.1007/978-3-319-50106-2_30"
    },
    "key": "arxiv:1609.00321",
-   "verified": true,
-   "firstSeen": "2026-09-29T21:07:13Z",
-   "lastSeen": "2026-12-01T15:59:13Z",
-   "matchedByTitle": true
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-09-29T21:07:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "GD 2017。SATによるブロック交差の最適化",
-     "url": "https://arxiv.org/abs/1709.01055"
-    },
-    {
-     "at": "2026-09-29T21:17:08Z",
-     "source": "chat",
-     "project": null,
-     "context": "要約:ブロック交差が少ないレイアウトを計算。新規性:SATやILPによる厳密解法を実装し比較",
-     "url": "https://arxiv.org/abs/1709.01055"
-    },
-    {
-     "at": "2026-12-01T15:59:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（ブロック交差）",
-     "url": null
-    }
-   ],
-   "title": "Computing Storyline Visualizations with Few Block Crossings",
-   "authors": [
-    "T. V. van Dijk",
-    "Fabian Lipp",
-    "Peter Markfelder",
-    "A. Wolff"
-   ],
-   "year": 2017,
-   "venue": "International Symposium Graph Drawing and Network Visualization",
-   "abstract": "Storyline visualizations show the structure of a story, by depicting the interactions of the characters over time. Each character is represented by an x-monotone curve from left to right, and a meeting is represented by having the curves of the participating characters run close together for some time. There have been various approaches to drawing storyline visualizations in an automated way. In order to keep the visual complexity low, rather than minimizing pairwise crossings of curves, we count block crossings, that is, pairs of intersecting bundles of lines. \nPartly inspired by the ILP-based approach of Gronemann et al. [GD 2016] for minimizing the number of pairwise crossings, we model the problem as a satisfiability problem (since the straightforward ILP formulation becomes more complicated and harder to solve). Having restricted ourselves to a decision problem, we can apply powerful SAT solvers to find optimal drawings in reasonable time. We compare this SAT-based approach with two exact algorithms for block crossing minimization, using both the benchmark instances of Gronemann et al. and random instances. We show that the SAT approach is suitable for real-world instances and identify cases where the other algorithms are preferable.",
-   "tldr": "This paper compares this SAT-based approach with two exact algorithms for block crossing minimization, using both the benchmark instances of Gronemann et al. and random instances, and shows that the SAT approach is suitable for real-world instances and identifies cases where the other algorithms are preferable.",
-   "citationCount": 20,
-   "pdf": "https://arxiv.org/pdf/1709.01055",
-   "url": "https://www.semanticscholar.org/paper/1cd1d5c9e13b8ed3079b7b467f22ccc45e556738",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "arxiv": "1709.01055",
-    "s2": "1cd1d5c9e13b8ed3079b7b467f22ccc45e556738",
-    "doi": "10.1007/978-3-319-73915-1_29"
-   },
-   "key": "arxiv:1709.01055",
    "verified": true,
    "firstSeen": "2026-09-29T21:07:13Z",
    "lastSeen": "2026-12-01T15:59:13Z",
