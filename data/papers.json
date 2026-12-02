@@ -1,6 +1,224 @@
 {
- "updated": "2026-12-02T21:15:43+00:00",
+ "updated": "2026-12-02T21:19:03+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T19:15:21Z",
+     "source": "chat",
+     "project": "たぐり",
+     "context": "仲間はずれ探しの元の方法（言葉のまとまりを人に測らせる）（再登録）",
+     "url": "https://home.cs.colorado.edu/~jbg/docs/nips2009-rtl.pdf"
+    },
+    {
+     "at": "2026-12-02T21:04:14Z",
+     "source": "chat",
+     "project": null,
+     "context": "仲間はずれ探しの元の課題（単語の侵入検出、Chang ほか 2009）",
+     "url": null
+    },
+    {
+     "at": "2026-12-02T21:18:28Z",
+     "source": "chat",
+     "project": null,
+     "context": "仲間はずれ探し（単語の侵入課題）の元になった方法",
+     "url": null
+    }
+   ],
+   "title": "Reading Tea Leaves: How Humans Interpret Topic Models",
+   "authors": [
+    "Jonathan D. Chang",
+    "J. Boyd-Graber",
+    "S. Gerrish",
+    "Chong Wang",
+    "D. Blei"
+   ],
+   "year": 2009,
+   "venue": "Neural Information Processing Systems",
+   "abstract": null,
+   "tldr": "New quantitative methods for measuring semantic meaning in inferred topics are presented, showing that they capture aspects of the model that are undetected by previous measures of model quality based on held-out likelihood.",
+   "citationCount": 2679,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/00facc08b06e5a8ce32278e8d0072b59fcf9f252",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "00facc08b06e5a8ce32278e8d0072b59fcf9f252"
+   },
+   "key": "s2:00facc08b06e5a8ce32278e8d0072b59fcf9f252",
+   "verified": true,
+   "firstSeen": "2026-12-02T19:15:21Z",
+   "lastSeen": "2026-12-02T21:18:28Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T21:18:28Z",
+     "source": "chat",
+     "project": null,
+     "context": "侵入課題の人の判断は、言葉や分野を知っているかで変わる",
+     "url": "https://arxiv.org/abs/2107.02173"
+    }
+   ],
+   "title": "Is Automated Topic Model Evaluation Broken?: The Incoherence of Coherence",
+   "authors": [
+    "Alexander Miserlis Hoyle",
+    "Pranav Goel",
+    "D. Peskov",
+    "Andrew Hian-Cheong",
+    "J. Boyd-Graber",
+    "P. Resnik"
+   ],
+   "year": 2021,
+   "venue": "Neural Information Processing Systems",
+   "abstract": "Topic model evaluation, like evaluation of other unsupervised methods, can be contentious. However, the field has coalesced around automated estimates of topic coherence, which rely on the frequency of word co-occurrences in a reference corpus. Contemporary neural topic models surpass classical ones according to these metrics. At the same time, topic model evaluation suffers from a validation gap: automated coherence, developed for classical models, has not been validated using human experimentation for neural models. In addition, a meta-analysis of topic modeling literature reveals a substantial standardization gap in automated topic modeling benchmarks. To address the validation gap, we compare automated coherence with the two most widely accepted human judgment tasks: topic rating and word intrusion. To address the standardization gap, we systematically evaluate a dominant classical model and two state-of-the-art neural models on two commonly used datasets. Automated evaluations declare a winning model when corresponding human evaluations do not, calling into question the validity of fully automatic evaluations independent of human judgments.",
+   "tldr": "A meta-analysis of topic modeling literature reveals a substantial standardization gap in automated topic modeling benchmarks and systematically evaluates a dominant classical model and two state-of-the-art neural models on two commonly used datasets.",
+   "citationCount": 235,
+   "pdf": "http://arxiv.org/pdf/2107.02173",
+   "url": "https://www.semanticscholar.org/paper/c5258ed58bd9062d9df467a09392aad8b54f4d20",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "c5258ed58bd9062d9df467a09392aad8b54f4d20",
+    "arxiv": "2107.02173",
+    "doi": "10.48550/arxiv.2107.02173"
+   },
+   "key": "arxiv:2107.02173",
+   "verified": true,
+   "firstSeen": "2026-12-02T21:18:28Z",
+   "lastSeen": "2026-12-02T21:18:28Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T21:18:28Z",
+     "source": "chat",
+     "project": null,
+     "context": "分野に特有の資料では、まとまりの判断に分野の知識が要る",
+     "url": null
+    }
+   ],
+   "title": "Topic Model or Topic Twaddle? Re-evaluating Semantic Interpretability Measures",
+   "authors": [
+    "C. Doogan",
+    "Wray L. Buntine"
+   ],
+   "year": 2021,
+   "venue": "North American Chapter of the Association for Computational Linguistics",
+   "abstract": "When developing topic models, a critical question that should be asked is: How well will this model work in an applied setting? Because standard performance evaluation of topic interpretability uses automated measures modeled on human evaluation tests that are dissimilar to applied usage, these models’ generalizability remains in question. In this paper, we probe the issue of validity in topic model evaluation and assess how informative coherence measures are for specialized collections used in an applied setting. Informed by the literature, we propose four understandings of interpretability. We evaluate these using a novel experimental framework reflective of varied applied settings, including human evaluations using open labeling, typical of applied research. These evaluations show that for some specialized collections, standard coherence measures may not inform the most appropriate topic model or the optimal number of topics, and current interpretability performance validation methods are challenged as a means to confirm model quality in the absence of ground truth data.",
+   "tldr": "These evaluations show that for some specialized collections, standard coherence measures may not inform the most appropriate topic model or the optimal number of topics, and current interpretability performance validation methods are challenged as a means to confirm model quality in the absence of ground truth data.",
+   "citationCount": 115,
+   "pdf": "https://aclanthology.org/2021.naacl-main.300.pdf",
+   "url": "https://www.semanticscholar.org/paper/6a1e38c8da6e1e1a65b029b3e409049c90f6dd73",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "6a1e38c8da6e1e1a65b029b3e409049c90f6dd73",
+    "doi": "10.18653/v1/2021.naacl-main.300",
+    "acl": "2021.naacl-main.300"
+   },
+   "key": "doi:10.18653/v1/2021.naacl-main.300",
+   "verified": true,
+   "firstSeen": "2026-12-02T21:18:28Z",
+   "lastSeen": "2026-12-02T21:18:28Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T21:18:28Z",
+     "source": "chat",
+     "project": null,
+     "context": "比べる組によって、似ているかの決め手になる特徴が変わる（診断性）",
+     "url": null
+    }
+   ],
+   "title": "Features of Similarity",
+   "authors": [
+    "A. Tversky"
+   ],
+   "year": 1977,
+   "venue": null,
+   "abstract": null,
+   "tldr": "The metric and dimensional assumptions that underlie the geometric representation of similarity are questioned on both theoretical and empirical grounds and a set of qualitative assumptions are shown to imply the contrast model, which expresses the similarity between objects as a linear combination of the measures of their common and distinctive features.",
+   "citationCount": 8256,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/f718309706172d6fb1e89f583927274f9a4cdf4f",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "f718309706172d6fb1e89f583927274f9a4cdf4f",
+    "doi": "10.1037/0033-295x.84.4.327"
+   },
+   "key": "doi:10.1037/0033-295x.84.4.327",
+   "verified": true,
+   "firstSeen": "2026-12-02T21:18:28Z",
+   "lastSeen": "2026-12-02T21:18:28Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T21:18:28Z",
+     "source": "chat",
+     "project": null,
+     "context": "似ているかの判断は、どの観点で比べるかという文脈で変わる",
+     "url": null
+    }
+   ],
+   "title": "Respects for similarity",
+   "authors": [
+    "D. Medin",
+    "R. Goldstone",
+    "D. Gentner"
+   ],
+   "year": 1993,
+   "venue": null,
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 1260,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/cade3495247f7ff9a48abe4fafa6772b0a1b17c7",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "cade3495247f7ff9a48abe4fafa6772b0a1b17c7",
+    "doi": "10.1037/0033-295x.100.2.254"
+   },
+   "key": "doi:10.1037/0033-295x.100.2.254",
+   "verified": true,
+   "firstSeen": "2026-12-02T21:18:28Z",
+   "lastSeen": "2026-12-02T21:18:28Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T21:18:28Z",
+     "source": "chat",
+     "project": null,
+     "context": "説明文から実験者の期待を読み取って答えが変わる（要求特性）",
+     "url": null
+    }
+   ],
+   "title": "On the social psychology of the psychological experiment: With particular reference to demand characteristics and their implications.",
+   "authors": [
+    "M. Orne"
+   ],
+   "year": 1962,
+   "venue": null,
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 829,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/ef90441f825c5cfa4fcdabc87d2e58118a71979c",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "ef90441f825c5cfa4fcdabc87d2e58118a71979c",
+    "doi": "10.1037/h0043424"
+   },
+   "key": "doi:10.1037/h0043424",
+   "verified": true,
+   "firstSeen": "2026-12-02T21:18:28Z",
+   "lastSeen": "2026-12-02T21:18:28Z"
+  },
   {
    "refs": [
     {
@@ -246,48 +464,6 @@
    "verified": true,
    "firstSeen": "2026-12-02T21:15:00Z",
    "lastSeen": "2026-12-02T21:15:00Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-02T19:15:21Z",
-     "source": "chat",
-     "project": "たぐり",
-     "context": "仲間はずれ探しの元の方法（言葉のまとまりを人に測らせる）（再登録）",
-     "url": "https://home.cs.colorado.edu/~jbg/docs/nips2009-rtl.pdf"
-    },
-    {
-     "at": "2026-12-02T21:04:14Z",
-     "source": "chat",
-     "project": null,
-     "context": "仲間はずれ探しの元の課題（単語の侵入検出、Chang ほか 2009）",
-     "url": null
-    }
-   ],
-   "title": "Reading Tea Leaves: How Humans Interpret Topic Models",
-   "authors": [
-    "Jonathan D. Chang",
-    "J. Boyd-Graber",
-    "S. Gerrish",
-    "Chong Wang",
-    "D. Blei"
-   ],
-   "year": 2009,
-   "venue": "Neural Information Processing Systems",
-   "abstract": null,
-   "tldr": "New quantitative methods for measuring semantic meaning in inferred topics are presented, showing that they capture aspects of the model that are undetected by previous measures of model quality based on held-out likelihood.",
-   "citationCount": 2679,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/00facc08b06e5a8ce32278e8d0072b59fcf9f252",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "00facc08b06e5a8ce32278e8d0072b59fcf9f252"
-   },
-   "key": "s2:00facc08b06e5a8ce32278e8d0072b59fcf9f252",
-   "verified": true,
-   "firstSeen": "2026-12-02T19:15:21Z",
-   "lastSeen": "2026-12-02T21:04:14Z"
   },
   {
    "refs": [
