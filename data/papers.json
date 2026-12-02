@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T19:15:56+00:00",
+ "updated": "2026-12-02T19:18:01+00:00",
  "papers": [
   {
    "refs": [
@@ -9,6 +9,13 @@
      "project": "たぐり",
      "context": "仲間はずれ探し: テーマ型か分類型かの個人差（Simmons・Estes 2008）",
      "url": "https://eprints.leedsbeckett.ac.uk/id/eprint/1007/1/Individual%20differences%20in%20the%20perception%20of%20similarity%20and%20difference.pdf"
+    },
+    {
+     "at": "2026-12-02T19:15:21Z",
+     "source": "chat",
+     "project": "たぐり",
+     "context": "仲間はずれ探し: テーマ型か分類型かの個人差（再登録）",
+     "url": "https://doi.org/10.1016/j.cognition.2008.07.003"
     }
    ],
    "title": "Individual differences in the perception of similarity and difference.",
@@ -32,7 +39,7 @@
    "key": "doi:10.1016/j.cognition.2008.07.003",
    "verified": true,
    "firstSeen": "2026-12-02T19:12:16Z",
-   "lastSeen": "2026-12-02T19:12:16Z"
+   "lastSeen": "2026-12-02T19:15:21Z"
   },
   {
    "refs": [
@@ -41,6 +48,13 @@
      "source": "chat",
      "project": "たぐり",
      "context": "三つ組課題の好みを語の活性化で予測（Mirman・Graziano 2012）",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3315601"
+    },
+    {
+     "at": "2026-12-02T19:15:21Z",
+     "source": "chat",
+     "project": "たぐり",
+     "context": "三つ組課題の好みを語の活性化で予測（Mirman・Graziano 2012）（再登録）",
      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3315601"
     }
    ],
@@ -64,7 +78,7 @@
    "key": "doi:10.1037/a0026451",
    "verified": true,
    "firstSeen": "2026-12-02T19:12:16Z",
-   "lastSeen": "2026-12-02T19:12:16Z"
+   "lastSeen": "2026-12-02T19:15:21Z"
   },
   {
    "refs": [
@@ -74,6 +88,13 @@
      "project": "たぐり",
      "context": "開放性の高い人は連想の網が密で柔軟。言葉の選び方で性格診断の根拠候補",
      "url": "https://beatylab.la.psu.edu/files/2020/08/2018_Christensen_EurJPers.pdf"
+    },
+    {
+     "at": "2026-12-02T19:15:21Z",
+     "source": "chat",
+     "project": "たぐり",
+     "context": "開放性と連想の網（再登録）",
+     "url": "https://doi.org/10.1002/per.2157"
     }
    ],
    "title": "Remotely Close Associations: Openness to Experience and Semantic Memory Structure",
@@ -101,7 +122,7 @@
    "key": "doi:10.1002/per.2157",
    "verified": true,
    "firstSeen": "2026-12-02T19:12:16Z",
-   "lastSeen": "2026-12-02T19:12:16Z"
+   "lastSeen": "2026-12-02T19:15:21Z"
   },
   {
    "refs": [
@@ -111,6 +132,13 @@
      "project": "たぐり",
      "context": "離れた言葉を挙げる力で創造性を測る（DAT）",
      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8237676"
+    },
+    {
+     "at": "2026-12-02T19:15:21Z",
+     "source": "chat",
+     "project": "たぐり",
+     "context": "離れた言葉を挙げる力で創造性を測る（DAT）（再登録）",
+     "url": "https://doi.org/10.1073/pnas.2022340118"
     }
    ],
    "title": "Naming unrelated words predicts creativity",
@@ -136,7 +164,235 @@
    "key": "doi:10.1073/pnas.2022340118",
    "verified": true,
    "firstSeen": "2026-12-02T19:12:16Z",
-   "lastSeen": "2026-12-02T19:12:16Z"
+   "lastSeen": "2026-12-02T19:15:21Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T19:15:21Z",
+     "source": "chat",
+     "project": "たぐり",
+     "context": "タグの評価: 完全一致でなく一致・忠実・多様・役立ちの4面で測る（再登録）",
+     "url": "https://aclanthology.org/2024.findings-acl.117"
+    }
+   ],
+   "title": "KPEval: Towards Fine-Grained Semantic-Based Keyphrase Evaluation",
+   "authors": [
+    "Di Wu",
+    "Da Yin",
+    "Kai-Wei Chang"
+   ],
+   "year": 2023,
+   "venue": "Annual Meeting of the Association for Computational Linguistics",
+   "abstract": "Despite the significant advancements in keyphrase extraction and keyphrase generation methods, the predominant approach for evaluation mainly relies on exact matching with human references. This scheme fails to recognize systems that generate keyphrases semantically equivalent to the references or diverse keyphrases that carry practical utility. To better assess the capability of keyphrase systems, we propose KPEval, a comprehensive evaluation framework consisting of four critical aspects: reference agreement, faithfulness, diversity, and utility. For each aspect, we design semantic-based metrics to reflect the evaluation objectives. Meta-evaluation studies demonstrate that our evaluation strategy correlates better with human preferences compared to a range of previously proposed metrics. Using KPEval, we re-evaluate 23 keyphrase systems and discover that (1) established model comparison results have blind-spots especially when considering reference-free evaluation; (2) large language models are underestimated by prior evaluation works; and (3) there is no single best model that can excel in all the aspects.",
+   "tldr": "KPEval, a comprehensive evaluation framework consisting of four critical aspects: reference agreement, faithfulness, diversity, and utility, is proposed and it is discovered that there is no single best model that can excel in all the aspects.",
+   "citationCount": 13,
+   "pdf": "https://aclanthology.org/2024.findings-acl.117.pdf",
+   "url": "https://www.semanticscholar.org/paper/206840284d25c00d9b07216a573dde19a91d95ed",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "206840284d25c00d9b07216a573dde19a91d95ed",
+    "arxiv": "2303.15422",
+    "doi": "10.18653/v1/2024.findings-acl.117"
+   },
+   "key": "arxiv:2303.15422",
+   "verified": true,
+   "firstSeen": "2026-12-02T19:15:21Z",
+   "lastSeen": "2026-12-02T19:15:21Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T19:15:21Z",
+     "source": "chat",
+     "project": "たぐり",
+     "context": "LLMを判定役に使える範囲（再登録）",
+     "url": "https://arxiv.org/abs/2303.15056"
+    }
+   ],
+   "title": "ChatGPT outperforms crowd workers for text-annotation tasks",
+   "authors": [
+    "F. Gilardi",
+    "Meysam Alizadeh",
+    "M. Kubli"
+   ],
+   "year": 2023,
+   "venue": "Proceedings of the National Academy of Sciences of the United States of America",
+   "abstract": "Many NLP applications require manual text annotations for a variety of tasks, notably to train classifiers or evaluate the performance of unsupervised models. Depending on the size and degree of complexity, the tasks may be conducted by crowd workers on platforms such as MTurk as well as trained annotators, such as research assistants. Using four samples of tweets and news articles (n = 6,183), we show that ChatGPT outperforms crowd workers for several annotation tasks, including relevance, stance, topics, and frame detection. Across the four datasets, the zero-shot accuracy of ChatGPT exceeds that of crowd workers by about 25 percentage points on average, while ChatGPT’s intercoder agreement exceeds that of both crowd workers and trained annotators for all tasks. Moreover, the per-annotation cost of ChatGPT is less than $0.003—about thirty times cheaper than MTurk. These results demonstrate the potential of large language models to drastically increase the efficiency of text classification.",
+   "tldr": "It is shown thatChatGPT outperforms crowd workers for several annotation tasks, including relevance, stance, topics, and frame detection, and the per-annotation cost of ChatGPT is less than $0.003—about thirty times cheaper than MTurk.",
+   "citationCount": 2145,
+   "pdf": "https://doi.org/10.1073/pnas.2305016120",
+   "url": "https://www.semanticscholar.org/paper/a9e155fda1d97baa2b8712f580cc61887cc64e9b",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "a9e155fda1d97baa2b8712f580cc61887cc64e9b",
+    "arxiv": "2303.15056",
+    "doi": "10.1073/pnas.2305016120"
+   },
+   "key": "arxiv:2303.15056",
+   "verified": true,
+   "firstSeen": "2026-12-02T19:15:21Z",
+   "lastSeen": "2026-12-02T19:15:21Z"
+  },
+  {
+   "key": "url:https://preview.aclanthology.org/fix_video/2020.law-1.7.pdf",
+   "title": "https://preview.aclanthology.org/fix_video/2020.law-1.7.pdf",
+   "authors": [],
+   "year": null,
+   "venue": null,
+   "abstract": null,
+   "tldr": null,
+   "citationCount": null,
+   "pdf": null,
+   "url": "https://preview.aclanthology.org/fix_video/2020.law-1.7.pdf",
+   "ids": {
+    "url": "https://preview.aclanthology.org/fix_video/2020.law-1.7.pdf"
+   },
+   "verified": false,
+   "refs": [
+    {
+     "at": "2026-12-02T19:15:21Z",
+     "source": "chat",
+     "project": "たぐり",
+     "context": "人どうしの一致は機械の性能の天井ではない（Boguslav・Cohen, LAW 2020）（再登録）",
+     "url": "https://preview.aclanthology.org/fix_video/2020.law-1.7.pdf"
+    }
+   ],
+   "firstSeen": "2026-12-02T19:15:21Z",
+   "lastSeen": "2026-12-02T19:15:21Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T19:15:21Z",
+     "source": "chat",
+     "project": "たぐり",
+     "context": "鍵語の注釈者の一致（再登録）",
+     "url": "https://arxiv.org/abs/1704.02853"
+    }
+   ],
+   "title": "SemEval 2017 Task 10: ScienceIE - Extracting Keyphrases and Relations from Scientific Publications",
+   "authors": [
+    "Isabelle Augenstein",
+    "Mrinal Das",
+    "Sebastian Riedel",
+    "Lakshmi Vikraman",
+    "A. Mccallum"
+   ],
+   "year": 2017,
+   "venue": "International Workshop on Semantic Evaluation",
+   "abstract": "We describe the SemEval task of extracting keyphrases and relations between them from scientific documents, which is crucial for understanding which publications describe which processes, tasks and materials. Although this was a new task, we had a total of 26 submissions across 3 evaluation scenarios. We expect the task and the findings reported in this paper to be relevant for researchers working on understanding scientific content, as well as the broader knowledge base population and information extraction communities.",
+   "tldr": "The SemEval task of extracting keyphrases and relations between them from scientific documents, which is crucial for understanding which publications describe which processes, tasks and materials, is described.",
+   "citationCount": 481,
+   "pdf": "https://www.aclweb.org/anthology/S17-2091.pdf",
+   "url": "https://www.semanticscholar.org/paper/a26accf878216be4388ad9a0474e658aa03d33e2",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "a26accf878216be4388ad9a0474e658aa03d33e2",
+    "arxiv": "1704.02853",
+    "doi": "10.18653/v1/s17-2091",
+    "acl": "S17-2091"
+   },
+   "key": "arxiv:1704.02853",
+   "verified": true,
+   "firstSeen": "2026-12-02T19:15:21Z",
+   "lastSeen": "2026-12-02T19:15:21Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T19:15:21Z",
+     "source": "chat",
+     "project": "たぐり",
+     "context": "雑食の人ほど分類の境を守る。組み分けの型と観劇の幅を結ぶ案",
+     "url": "https://www.Gwern.net/doc/psychology/novelty/2016-goldberg.pdf"
+    }
+   ],
+   "title": "What Does It Mean to Span Cultural Boundaries? Variety and Atypicality in Cultural Consumption",
+   "authors": [
+    "Amir Goldberg",
+    "M. Hannan",
+    "Balázs Kovács"
+   ],
+   "year": 2016,
+   "venue": null,
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 177,
+   "pdf": "https://durham-repository.worktribe.com/preview/1434609/16001.pdf",
+   "url": "https://www.semanticscholar.org/paper/8430d911043e9994ed6846de2e1620ecdb054856",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "8430d911043e9994ed6846de2e1620ecdb054856",
+    "doi": "10.1177/0003122416632787"
+   },
+   "key": "doi:10.1177/0003122416632787",
+   "verified": true,
+   "firstSeen": "2026-12-02T19:15:21Z",
+   "lastSeen": "2026-12-02T19:15:21Z"
+  },
+  {
+   "key": "url:https://discovery-pp.ucl.ac.uk/id/eprint/10078871/1/Tolerance%20of%20Ambiguity.pdf",
+   "title": "https://discovery-pp.ucl.ac.uk/id/eprint/10078871/1/Tolerance%20of%20Ambiguity.pdf",
+   "authors": [],
+   "year": null,
+   "venue": null,
+   "abstract": null,
+   "tldr": null,
+   "citationCount": null,
+   "pdf": null,
+   "url": "https://discovery-pp.ucl.ac.uk/id/eprint/10078871/1/Tolerance%20of%20Ambiguity.pdf",
+   "ids": {
+    "url": "https://discovery-pp.ucl.ac.uk/id/eprint/10078871/1/Tolerance%20of%20Ambiguity.pdf"
+   },
+   "verified": false,
+   "refs": [
+    {
+     "at": "2026-12-02T19:15:21Z",
+     "source": "chat",
+     "project": "たぐり",
+     "context": "曖昧さへの耐性の研究の総説（Furnham・Marks）。重なりのある組との関係",
+     "url": "https://discovery-pp.ucl.ac.uk/id/eprint/10078871/1/Tolerance%20of%20Ambiguity.pdf"
+    }
+   ],
+   "firstSeen": "2026-12-02T19:15:21Z",
+   "lastSeen": "2026-12-02T19:15:21Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T19:15:21Z",
+     "source": "chat",
+     "project": "たぐり",
+     "context": "物語の評価の読者の型（表層型・全体型）",
+     "url": "https://arxiv.org/html/2506.03310v1"
+    }
+   ],
+   "title": "The Reader is the Metric: How Textual Features and Reader Profiles Explain Conflicting Evaluations of AI Creative Writing",
+   "authors": [
+    "G. Marco",
+    "Julio Gonzalo",
+    "Víctor Fresno-Fernández"
+   ],
+   "year": 2025,
+   "venue": "Annual Meeting of the Association for Computational Linguistics",
+   "abstract": "Recent studies comparing AI-generated and human-authored literary texts have produced conflicting results: some suggest AI already surpasses human quality, while others argue it still falls short. We start from the hypothesis that such divergences can be largely explained by genuine differences in how readers interpret and value literature, rather than by an intrinsic quality of the texts evaluated. Using five public datasets (1,471 stories, 101 annotators including critics, students, and lay readers), we (i) extract 17 reference-less textual features (e.g., coherence, emotional variance, average sentence length...); (ii) model individual reader preferences, deriving feature importance vectors that reflect their textual priorities; and (iii) analyze these vectors in a shared\"preference space\". Reader vectors cluster into two profiles: 'surface-focused readers' (mainly non-experts), who prioritize readability and textual richness; and 'holistic readers' (mainly experts), who value thematic development, rhetorical variety, and sentiment dynamics. Our results quantitatively explain how measurements of literary quality are a function of how text features align with each reader's preferences. These findings advocate for reader-sensitive evaluation frameworks in the field of creative text generation.",
+   "tldr": "The results quantitatively explain how measurements of literary quality are a function of how text features align with each reader's preferences, and advocate for reader-sensitive evaluation frameworks in the field of creative text generation.",
+   "citationCount": 12,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/744b5d05abcceb1bc9fdfaaa3072d5a51db0596b",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "744b5d05abcceb1bc9fdfaaa3072d5a51db0596b",
+    "arxiv": "2506.03310",
+    "doi": "10.48550/arxiv.2506.03310"
+   },
+   "key": "arxiv:2506.03310",
+   "verified": true,
+   "firstSeen": "2026-12-02T19:15:21Z",
+   "lastSeen": "2026-12-02T19:15:21Z"
   },
   {
    "refs": [

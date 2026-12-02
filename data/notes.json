@@ -1099,5 +1099,47 @@
   "tags": [
    "性格推定"
   ]
+ },
+ "arxiv:2303.15422": {
+  "tags": [
+   "自然言語処理",
+   "LLM",
+   "ベンチマーク"
+  ]
+ },
+ "arxiv:2303.15056": {
+  "tags": [
+   "LLM",
+   "ユーザー評価"
+  ]
+ },
+ "url:https://preview.aclanthology.org/fix_video/2020.law-1.7.pdf": {
+  "tags": [
+   "自然言語処理",
+   "ユーザー評価"
+  ]
+ },
+ "arxiv:1704.02853": {
+  "tags": [
+   "自然言語処理",
+   "データセット"
+  ]
+ },
+ "doi:10.1177/0003122416632787": {
+  "tags": [
+   "推薦システム",
+   "性格推定"
+  ]
+ },
+ "url:https://discovery-pp.ucl.ac.uk/id/eprint/10078871/1/Tolerance%20of%20Ambiguity.pdf": {
+  "tags": [
+   "性格推定"
+  ]
+ },
+ "arxiv:2506.03310": {
+  "tags": [
+   "物語・テキスト",
+   "性格推定"
+  ]
  }
 }
