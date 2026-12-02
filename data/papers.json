@@ -1,6 +1,196 @@
 {
- "updated": "2026-12-02T19:54:49+00:00",
+ "updated": "2026-12-02T21:05:24+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T19:15:21Z",
+     "source": "chat",
+     "project": "たぐり",
+     "context": "仲間はずれ探しの元の方法（言葉のまとまりを人に測らせる）（再登録）",
+     "url": "https://home.cs.colorado.edu/~jbg/docs/nips2009-rtl.pdf"
+    },
+    {
+     "at": "2026-12-02T21:04:14Z",
+     "source": "chat",
+     "project": null,
+     "context": "仲間はずれ探しの元の課題（単語の侵入検出、Chang ほか 2009）",
+     "url": null
+    }
+   ],
+   "title": "Reading Tea Leaves: How Humans Interpret Topic Models",
+   "authors": [
+    "Jonathan D. Chang",
+    "J. Boyd-Graber",
+    "S. Gerrish",
+    "Chong Wang",
+    "D. Blei"
+   ],
+   "year": 2009,
+   "venue": "Neural Information Processing Systems",
+   "abstract": null,
+   "tldr": "New quantitative methods for measuring semantic meaning in inferred topics are presented, showing that they capture aspects of the model that are undetected by previous measures of model quality based on held-out likelihood.",
+   "citationCount": 2679,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/00facc08b06e5a8ce32278e8d0072b59fcf9f252",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "00facc08b06e5a8ce32278e8d0072b59fcf9f252"
+   },
+   "key": "s2:00facc08b06e5a8ce32278e8d0072b59fcf9f252",
+   "verified": true,
+   "firstSeen": "2026-12-02T19:15:21Z",
+   "lastSeen": "2026-12-02T21:04:14Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T21:04:14Z",
+     "source": "chat",
+     "project": null,
+     "context": "LLM に単語の侵入検出をさせると人と同程度の正答率（72%と71%）",
+     "url": "https://arxiv.org/abs/2305.12152"
+    }
+   ],
+   "title": "Re-visiting Automated Topic Model Evaluation with Large Language Models",
+   "authors": [
+    "Dominik Stammbach",
+    "Vilém Zouhar",
+    "Alexander Miserlis Hoyle",
+    "Mrinmaya Sachan",
+    "Elliott Ash"
+   ],
+   "year": 2023,
+   "venue": "Conference on Empirical Methods in Natural Language Processing",
+   "abstract": "Topic models are used to make sense of large text collections. However, automatically evaluating topic model output and determining the optimal number of topics both have been longstanding challenges, with no effective automated solutions to date. This paper proposes using large language models to evaluate such output. We find that large language models appropriately assess the resulting topics, correlating more strongly with human judgments than existing automated metrics. We then investigate whether we can use large language models to automatically determine the optimal number of topics. We automatically assign labels to documents and choosing configurations with the most pure labels returns reasonable values for the optimal number of topics.",
+   "tldr": "This paper finds that large language models appropriately assess the resulting topics, correlating more strongly with human judgments than existing automated metrics.",
+   "citationCount": 7,
+   "pdf": "http://arxiv.org/pdf/2305.12152",
+   "url": "https://www.semanticscholar.org/paper/a2943fe9c71f116cd08f5f43626033cb7039e966",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "a2943fe9c71f116cd08f5f43626033cb7039e966",
+    "arxiv": "2305.12152",
+    "doi": "10.48550/arxiv.2305.12152"
+   },
+   "key": "arxiv:2305.12152",
+   "verified": true,
+   "firstSeen": "2026-12-02T21:04:14Z",
+   "lastSeen": "2026-12-02T21:04:14Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T21:04:14Z",
+     "source": "chat",
+     "project": null,
+     "context": "LLM でトピックの質を測る（人の判断と比較）",
+     "url": "https://arxiv.org/abs/2406.09008"
+    }
+   ],
+   "title": "LLM Reading Tea Leaves: Automatically Evaluating Topic Models with Large Language Models",
+   "authors": [
+    "Xiaohao Yang",
+    "He Zhao",
+    "Dinh Phung",
+    "Wray Buntine",
+    "Lan Du"
+   ],
+   "year": 2024,
+   "venue": "arXiv",
+   "abstract": "Topic modeling has been a widely used tool for unsupervised text analysis. However, comprehensive evaluations of a topic model remain challenging. Existing evaluation methods are either less comparable across different models (e.g., perplexity) or focus on only one specific aspect of a model (e.g., topic quality or document representation quality) at a time, which is insufficient to reflect the overall model performance. In this paper, we propose WALM (Word Agreement with Language Model), a new evaluation method for topic modeling that considers the semantic quality of document representations and topics in a joint manner, leveraging the power of Large Language Models (LLMs). With extensive experiments involving different types of topic models, WALM is shown to align with human judgment and can serve as a complementary evaluation method to the existing ones, bringing a new perspective to topic modeling. Our software package is available at https://github.com/Xiaohao-Yang/Topic_Model_Evaluation.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2406.09008",
+   "url": "https://arxiv.org/abs/2406.09008",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2406.09008"
+   },
+   "key": "arxiv:2406.09008",
+   "verified": true,
+   "firstSeen": "2026-12-02T21:04:14Z",
+   "lastSeen": "2026-12-02T21:04:14Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T21:04:14Z",
+     "source": "chat",
+     "project": null,
+     "context": "三つ組の仲間はずれ課題で LLM と人の判断を大規模に比較",
+     "url": "https://arxiv.org/abs/2407.01067"
+    }
+   ],
+   "title": "Human-like object concept representations emerge naturally in multimodal large language models",
+   "authors": [
+    "Chang-De Du",
+    "Kaicheng Fu",
+    "Bincheng Wen",
+    "Yi Sun",
+    "Jie Peng",
+    "Wei Wei",
+    "Ying Gao",
+    "Sheng-Pei Wang",
+    "Chun-Cheng Zhang",
+    "Jin-Peng Li",
+    "Shuang Qiu",
+    "Le Chang",
+    "Hui-Guang He"
+   ],
+   "year": 2024,
+   "venue": "Nature Machine Intelligence",
+   "abstract": "Understanding how humans conceptualize and categorize natural objects offers critical insights into perception and cognition. With the advent of large language models (LLMs), a key question arises: can these models develop human-like object representations from linguistic and multimodal data? Here we combined behavioural and neuroimaging analyses to explore the relationship between object concept representations in LLMs and human cognition. We collected 4.7 million triplet judgements from LLMs and multimodal LLMs to derive low-dimensional embeddings that capture the similarity structure of 1,854 natural objects. The resulting 66-dimensional embeddings were stable, predictive and exhibited semantic clustering similar to human mental representations. Remarkably, the dimensions underlying these embeddings were interpretable, suggesting that LLMs and multimodal LLMs develop human-like conceptual representations of objects. Further analysis showed strong alignment between model embeddings and neural activity patterns in brain regions such as the extrastriate body area, parahippocampal place area, retrosplenial cortex and fusiform face area. This provides compelling evidence that the object representations in LLMs, although not identical to human ones, share fundamental similarities that reflect key aspects of human conceptual knowledge. Our findings advance the understanding of machine intelligence and inform the development of more human-like artificial cognitive systems. Multimodal large language models are shown to develop object concept representations similar to those of humans. These representations closely align with neural activity in brain regions involved in object recognition, revealing similarities between artificial intelligence and human cognition.",
+   "tldr": "Multimodal large language models are shown to develop object concept representations similar to those of humans, which closely align with neural activity in brain regions involved in object recognition, revealing similarities between artificial intelligence and human cognition.",
+   "citationCount": 69,
+   "pdf": "https://www.researchsquare.com/article/rs-4641719/latest.pdf",
+   "url": "https://www.semanticscholar.org/paper/adf921d81430a8edba97b72cf2a8347139534731",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "adf921d81430a8edba97b72cf2a8347139534731",
+    "arxiv": "2407.01067",
+    "doi": "10.1038/s42256-025-01049-z"
+   },
+   "key": "arxiv:2407.01067",
+   "verified": true,
+   "firstSeen": "2026-12-02T21:04:14Z",
+   "lastSeen": "2026-12-02T21:04:14Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T21:04:14Z",
+     "source": "chat",
+     "project": null,
+     "context": "仲間はずれ課題で機械と人の一致を測る方法",
+     "url": "https://arxiv.org/abs/2211.01201"
+    }
+   ],
+   "title": "Human alignment of neural network representations",
+   "authors": [
+    "Lukas Muttenthaler",
+    "Jonas Dippel",
+    "Lorenz Linhardt",
+    "Robert A. Vandermeulen",
+    "Simon Kornblith"
+   ],
+   "year": 2022,
+   "venue": "arXiv",
+   "abstract": "Today's computer vision models achieve human or near-human level performance across a wide variety of vision tasks. However, their architectures, data, and learning algorithms differ in numerous ways from those that give rise to human vision. In this paper, we investigate the factors that affect the alignment between the representations learned by neural networks and human mental representations inferred from behavioral responses. We find that model scale and architecture have essentially no effect on the alignment with human behavioral responses, whereas the training dataset and objective function both have a much larger impact. These findings are consistent across three datasets of human similarity judgments collected using two different tasks. Linear transformations of neural network representations learned from behavioral responses from one dataset substantially improve alignment with human similarity judgments on the other two datasets. In addition, we find that some human concepts such as food and animals are well-represented by neural networks whereas others such as royal or sports-related objects are not. Overall, although models trained on larger, more diverse datasets achieve better alignment with humans than models trained on ImageNet alone, our results indicate that scaling alone is unlikely to be sufficient to train neural networks with conceptual representations that match those used by humans.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2211.01201",
+   "url": "https://arxiv.org/abs/2211.01201",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2211.01201"
+   },
+   "key": "arxiv:2211.01201",
+   "verified": true,
+   "firstSeen": "2026-12-02T21:04:14Z",
+   "lastSeen": "2026-12-02T21:04:14Z"
+  },
   {
    "refs": [
     {
@@ -677,41 +867,6 @@
     "doi": "10.48550/arxiv.2506.03310"
    },
    "key": "arxiv:2506.03310",
-   "verified": true,
-   "firstSeen": "2026-12-02T19:15:21Z",
-   "lastSeen": "2026-12-02T19:15:21Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-02T19:15:21Z",
-     "source": "chat",
-     "project": "たぐり",
-     "context": "仲間はずれ探しの元の方法（言葉のまとまりを人に測らせる）（再登録）",
-     "url": "https://home.cs.colorado.edu/~jbg/docs/nips2009-rtl.pdf"
-    }
-   ],
-   "title": "Reading Tea Leaves: How Humans Interpret Topic Models",
-   "authors": [
-    "Jonathan D. Chang",
-    "J. Boyd-Graber",
-    "S. Gerrish",
-    "Chong Wang",
-    "D. Blei"
-   ],
-   "year": 2009,
-   "venue": "Neural Information Processing Systems",
-   "abstract": null,
-   "tldr": "New quantitative methods for measuring semantic meaning in inferred topics are presented, showing that they capture aspects of the model that are undetected by previous measures of model quality based on held-out likelihood.",
-   "citationCount": 2678,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/00facc08b06e5a8ce32278e8d0072b59fcf9f252",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "00facc08b06e5a8ce32278e8d0072b59fcf9f252"
-   },
-   "key": "s2:00facc08b06e5a8ce32278e8d0072b59fcf9f252",
    "verified": true,
    "firstSeen": "2026-12-02T19:15:21Z",
    "lastSeen": "2026-12-02T19:15:21Z"
