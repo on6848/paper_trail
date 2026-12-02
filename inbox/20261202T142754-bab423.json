@@ -1,0 +1,38 @@
+[
+ {
+  "url": "10.1016/j.cag.2025.104166",
+  "title": "Stratiline: A visualization system based on stratified storyline",
+  "context": "原典確認：卒研の配置一貫性（anchor）との違いを比べた",
+  "project": "Storyline研究",
+  "tags": [
+   "storyline",
+   "レイアウト手法"
+  ],
+  "source": "chat",
+  "at": "2026-12-02T14:27:42Z"
+ },
+ {
+  "url": "",
+  "title": "StoryFlow: Tracking the Evolution of Stories",
+  "context": "卒研コードの土台。S(t)対応表で実装と比べた",
+  "project": "Storyline研究",
+  "tags": [
+   "storyline",
+   "レイアウト手法"
+  ],
+  "source": "chat",
+  "at": "2026-12-02T14:27:42Z"
+ },
+ {
+  "url": "10.1111/cgf.70499",
+  "title": "The Story(line) So Far",
+  "context": "Storylineサーベイ。Stratilineを安定性の例として紹介",
+  "project": "Storyline研究",
+  "tags": [
+   "storyline",
+   "サーベイ"
+  ],
+  "source": "chat",
+  "at": "2026-12-02T14:27:42Z"
+ }
+]
