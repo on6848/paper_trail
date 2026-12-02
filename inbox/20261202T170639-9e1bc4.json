@@ -1,0 +1,96 @@
+[
+ {
+  "url": "1510.01784",
+  "title": "VBPR: Visual Bayesian Personalized Ranking from Implicit Feedback",
+  "context": "ポスターの画像を推薦に使う: 画像の特徴＋利用者の反応で学ぶ",
+  "project": "たぐり",
+  "tags": [
+   "推薦システム",
+   "機械学習",
+   "コールドスタート"
+  ],
+  "source": "chat",
+  "at": "2026-12-02T16:52:44Z"
+ },
+ {
+  "url": "https://ijcai.org/proceedings/2016/555",
+  "title": "Matrix Factorization+ for Movie Recommendation",
+  "context": "ポスターと場面写真の画像の特徴を行列分解に足す（映画）",
+  "project": "たぐり",
+  "tags": [
+   "推薦システム",
+   "コールドスタート"
+  ],
+  "source": "chat",
+  "at": "2026-12-02T16:52:44Z"
+ },
+ {
+  "url": "https://doaj.org/article/be136772b32b4da7a4a7c15cc74ada7c",
+  "title": "",
+  "context": "UVMF（IEEE Access 2018）: ポスターのVGG16特徴＋行列分解で新作に効く",
+  "project": "たぐり",
+  "tags": [
+   "推薦システム",
+   "コールドスタート"
+  ],
+  "source": "chat",
+  "at": "2026-12-02T16:52:44Z"
+ },
+ {
+  "url": "2407.09157",
+  "title": "",
+  "context": "ポスター（ViT）＋文（BERT）で評価を予測（2024）",
+  "project": "たぐり",
+  "tags": [
+   "推薦システム",
+   "機械学習"
+  ],
+  "source": "chat",
+  "at": "2026-12-02T16:52:44Z"
+ },
+ {
+  "url": "2410.19764",
+  "title": "Unraveling Movie Genres through Cross-Attention Fusion of Bi-Modal Synergy of Poster",
+  "context": "CLIPを使ってポスターからジャンルを当てる",
+  "project": "たぐり",
+  "tags": [
+   "機械学習"
+  ],
+  "source": "chat",
+  "at": "2026-12-02T16:52:44Z"
+ },
+ {
+  "url": "https://aclanthology.org/2022.repl4nlp-1.4/",
+  "title": "",
+  "context": "CLIPの学習なしで映画のジャンルを当てる検討とデータセット（REPL4NLP 2022）",
+  "project": "たぐり",
+  "tags": [
+   "機械学習",
+   "データセット"
+  ],
+  "source": "chat",
+  "at": "2026-12-02T16:52:44Z"
+ },
+ {
+  "url": "2203.13281",
+  "title": "Movie Genre Classification by Language Augmentation and Shot Sampling",
+  "context": "Movie-CLIP: 映像からジャンルを当てる",
+  "project": "たぐり",
+  "tags": [
+   "機械学習"
+  ],
+  "source": "chat",
+  "at": "2026-12-02T16:52:44Z"
+ },
+ {
+  "url": "https://cir.nii.ac.jp/crid/1520009407244141568",
+  "title": "映画ポスターの感性予測",
+  "context": "日本語: ポスターの印象の予測（2007）",
+  "project": "たぐり",
+  "tags": [
+   "ユーザー評価"
+  ],
+  "source": "chat",
+  "at": "2026-12-02T16:52:44Z"
+ }
+]
