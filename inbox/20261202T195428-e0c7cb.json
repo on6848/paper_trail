@@ -1,0 +1,49 @@
+[
+ {
+  "url": "https://doi.org/10.1145/1978942.1979157",
+  "title": "The Impact of Social Information on Visual Judgments",
+  "context": "結果の見せ方で次の答え方が変わるか（仲間はずれ探しの実験案）",
+  "project": "たぐり",
+  "tags": [
+   "ユーザー評価",
+   "可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-02T19:54:16Z"
+ },
+ {
+  "url": "https://doi.org/10.1073/pnas.1008636108",
+  "title": "How social influence can undermine the wisdom of crowd effect",
+  "context": "他人の答えを見せると多様さが減る",
+  "project": "たぐり",
+  "tags": [
+   "ユーザー評価"
+  ],
+  "source": "chat",
+  "at": "2026-12-02T19:54:16Z"
+ },
+ {
+  "url": "https://iis.seas.harvard.edu/papers/huber17effect.pdf",
+  "title": "",
+  "context": "成績の見せ方（他人との比較）の効き目（LabintheWild）",
+  "project": "たぐり",
+  "tags": [
+   "ユーザー評価",
+   "可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-02T19:54:16Z"
+ },
+ {
+  "url": "https://www.hullmanlab.northwestern.edu/assets/papers/2021-vis-equilibrium.pdf",
+  "title": "",
+  "context": "共有の表示を見てから行動するときの変わり方（可視化の均衡）",
+  "project": "たぐり",
+  "tags": [
+   "可視化",
+   "ユーザー評価"
+  ],
+  "source": "chat",
+  "at": "2026-12-02T19:54:16Z"
+ }
+]
