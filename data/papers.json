@@ -1,6 +1,41 @@
 {
- "updated": "2026-12-02T18:26:23+00:00",
+ "updated": "2026-12-02T18:27:30+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T18:23:38Z",
+     "source": "chat",
+     "project": "たぐり",
+     "context": "タグの答え合わせを何人でやるか（非専門家の注釈を合わせる）",
+     "url": "https://aclanthology.org/D08-1027/"
+    }
+   ],
+   "title": "Cheap and Fast – But is it Good? Evaluating Non-Expert Annotations for Natural Language Tasks",
+   "authors": [
+    "R. Snow",
+    "Brendan T. O'Connor",
+    "Dan Jurafsky",
+    "A. Ng"
+   ],
+   "year": 2008,
+   "venue": "Conference on Empirical Methods in Natural Language Processing",
+   "abstract": "Human linguistic annotation is crucial for many natural language processing tasks but can be expensive and time-consuming. We explore the use of Amazon's Mechanical Turk system, a significantly cheaper and faster method for collecting annotations from a broad base of paid non-expert contributors over the Web. We investigate five tasks: affect recognition, word similarity, recognizing textual entailment, event temporal ordering, and word sense disambiguation. For all five, we show high agreement between Mechanical Turk non-expert annotations and existing gold standard labels provided by expert labelers. For the task of affect recognition, we also show that using non-expert labels for training machine learning algorithms can be as effective as using gold standard annotations from experts. We propose a technique for bias correction that significantly improves annotation quality on two tasks. We conclude that many large labeling tasks can be effectively designed and carried out in this method at a fraction of the usual expense.",
+   "tldr": "This work explores the use of Amazon's Mechanical Turk system, a significantly cheaper and faster method for collecting annotations from a broad base of paid non-expert contributors over the Web, and proposes a technique for bias correction that significantly improves annotation quality on two tasks.",
+   "citationCount": 2600,
+   "pdf": "https://dl.acm.org/ft_gateway.cfm?id=1613751&type=pdf",
+   "url": "https://www.semanticscholar.org/paper/0165568bcc1a819c18564567f2ec15d859be2519",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "0165568bcc1a819c18564567f2ec15d859be2519",
+    "doi": "10.3115/1613715.1613751",
+    "acl": "D08-1027"
+   },
+   "key": "doi:10.3115/1613715.1613751",
+   "verified": true,
+   "firstSeen": "2026-12-02T18:23:38Z",
+   "lastSeen": "2026-12-02T18:23:38Z"
+  },
   {
    "refs": [
     {
@@ -796,6 +831,41 @@
      "url": "https://cir.nii.ac.jp/crid/1520009407244141568"
     }
    ],
+   "firstSeen": "2026-12-02T16:52:44Z",
+   "lastSeen": "2026-12-02T16:52:44Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T16:52:44Z",
+     "source": "chat",
+     "project": "たぐり",
+     "context": "CLIPの学習なしで映画のジャンルを当てる検討とデータセット（REPL4NLP 2022）",
+     "url": "https://aclanthology.org/2022.repl4nlp-1.4/"
+    }
+   ],
+   "title": "When does CLIP generalize better than unimodal models? When judging human-centric concepts",
+   "authors": [
+    "Romain Bielawski",
+    "Benjamin Devillers",
+    "Tim Van de Cruys",
+    "R. Vanrullen"
+   ],
+   "year": 2022,
+   "venue": "Workshop on Representation Learning for NLP",
+   "abstract": "CLIP, a vision-language network trained with a multimodal contrastive learning objective on a large dataset of images and captions, has demonstrated impressive zero-shot ability in various tasks. However, recent work showed that in comparison to unimodal (visual) networks, CLIP’s multimodal training does not benefit generalization (e.g. few-shot or transfer learning) for standard visual classification tasks such as object, street numbers or animal recognition. Here, we hypothesize that CLIP’s improved unimodal generalization abilities may be most prominent in domains that involve human-centric concepts (cultural, social, aesthetic, affective...); this is because CLIP’s training dataset is mainly composed of image annotations made by humans for other humans. To evaluate this, we use 3 tasks that require judging human-centric concepts”:\" sentiment analysis on tweets, genre classification on books or movies. We introduce and publicly release a new multimodal dataset for movie genre classification. We compare CLIP’s visual stream against two visually trained networks and CLIP’s textual stream against two linguistically trained networks, as well as multimodal combinations of these networks. We show that CLIP generally outperforms other networks, whether using one or two modalities. We conclude that CLIP’s multimodal training is beneficial for both unimodal and multimodal tasks that require classification of human-centric concepts.",
+   "tldr": "CLIP’s multimodal training is beneficial for both unimodal and multi-modal tasks that require classification of human-centric concepts, and generally outperforms other networks, whether using one or two modalities.",
+   "citationCount": 7,
+   "pdf": "https://aclanthology.org/2022.repl4nlp-1.4.pdf",
+   "url": "https://www.semanticscholar.org/paper/a76fd5030bbb5b1a562e1d6141eb329dbe567302",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "a76fd5030bbb5b1a562e1d6141eb329dbe567302",
+    "doi": "10.18653/v1/2022.repl4nlp-1.4",
+    "acl": "2022.repl4nlp-1.4"
+   },
+   "key": "doi:10.18653/v1/2022.repl4nlp-1.4",
+   "verified": true,
    "firstSeen": "2026-12-02T16:52:44Z",
    "lastSeen": "2026-12-02T16:52:44Z"
   },
