@@ -1,6 +1,143 @@
 {
- "updated": "2026-12-02T18:27:30+00:00",
+ "updated": "2026-12-02T19:15:56+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T19:12:16Z",
+     "source": "chat",
+     "project": "たぐり",
+     "context": "仲間はずれ探し: テーマ型か分類型かの個人差（Simmons・Estes 2008）",
+     "url": "https://eprints.leedsbeckett.ac.uk/id/eprint/1007/1/Individual%20differences%20in%20the%20perception%20of%20similarity%20and%20difference.pdf"
+    }
+   ],
+   "title": "Individual differences in the perception of similarity and difference.",
+   "authors": [
+    "Sabrina Simmons",
+    "Z. Estes"
+   ],
+   "year": 2008,
+   "venue": "Cognition",
+   "abstract": null,
+   "tldr": "Results suggest that models of similarity and difference must be attuned to large and consistent individual variability in the weighting of thematic relations.",
+   "citationCount": 78,
+   "pdf": "https://eprints.leedsbeckett.ac.uk/id/eprint/1007/1/Individual%20differences%20in%20the%20perception%20of%20similarity%20and%20difference.pdf",
+   "url": "https://www.semanticscholar.org/paper/d7b6cb7adfc1ba0de63b5a6574a075a72538f6c4",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "d7b6cb7adfc1ba0de63b5a6574a075a72538f6c4",
+    "doi": "10.1016/j.cognition.2008.07.003"
+   },
+   "key": "doi:10.1016/j.cognition.2008.07.003",
+   "verified": true,
+   "firstSeen": "2026-12-02T19:12:16Z",
+   "lastSeen": "2026-12-02T19:12:16Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T19:12:16Z",
+     "source": "chat",
+     "project": "たぐり",
+     "context": "三つ組課題の好みを語の活性化で予測（Mirman・Graziano 2012）",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3315601"
+    }
+   ],
+   "title": "Individual differences in the strength of taxonomic versus thematic relations",
+   "authors": [
+    "D. Mirman",
+    "Kristen M. Graziano"
+   ],
+   "year": 2011,
+   "venue": "Journal of experimental psychology. General",
+   "abstract": "Knowledge about word and object meanings can be organized taxonomically (fruits, mammals, etc.) based on shared features, or thematically (eating breakfast, taking a dog for a walk, etc.) based on participation in events or scenarios. An eye-tracking study showed that both kinds of knowledge are activated during comprehension of a single spoken word, even when the listener is not required to perform any active task. The results further revealed that an individual’s relative activation of taxonomic relations compared to thematic relations predicts that individual’s tendency to favor taxonomic over thematic relations when asked to choose between them in a similarity judgment task. These results argue that individuals differ in the relative strengths of their taxonomic and thematic semantic knowledge and suggest that meaning information is organized in two parallel, complementary semantic systems.",
+   "tldr": "The results indicate that individuals differ in the relative strengths of their taxonomic and thematic semantic knowledge and suggest that meaning information is organized in 2 parallel, complementary semantic systems.",
+   "citationCount": 89,
+   "pdf": "http://europepmc.org/articles/PMC3315601",
+   "url": "https://www.semanticscholar.org/paper/c4a1a89d53880e36aa653846dc76d2b5bf81fba0",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "c4a1a89d53880e36aa653846dc76d2b5bf81fba0",
+    "doi": "10.1037/a0026451"
+   },
+   "key": "doi:10.1037/a0026451",
+   "verified": true,
+   "firstSeen": "2026-12-02T19:12:16Z",
+   "lastSeen": "2026-12-02T19:12:16Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T19:12:16Z",
+     "source": "chat",
+     "project": "たぐり",
+     "context": "開放性の高い人は連想の網が密で柔軟。言葉の選び方で性格診断の根拠候補",
+     "url": "https://beatylab.la.psu.edu/files/2020/08/2018_Christensen_EurJPers.pdf"
+    }
+   ],
+   "title": "Remotely Close Associations: Openness to Experience and Semantic Memory Structure",
+   "authors": [
+    "A. Christensen",
+    "Yoed N. Kenett",
+    "K. Cotter",
+    "R. Beaty",
+    "P. Silvia",
+    "R. Mõttus"
+   ],
+   "year": 2018,
+   "venue": "European Journal of Personality",
+   "abstract": "Openness to experience—the enjoyment of novel experiences and ideas—has many connections to cognitive processes. People high in openness to experience, for example, tend to be more creative and have broader general knowledge than people low in openness to experience. In the current study, we use a network science approach to examine if the organization of semantic memory differs between high and low groups of openness to experience. A sample of 516 adults completed measures of openness to experience (from the NEO Five–Factor Inventory–3 and Big Five Aspect Scales) and a semantic verbal fluency task. Next, the sample was split into half to form high (n = 258) and low (n = 258) openness to experience groups. Semantic networks were then constructed on the basis of their verbal fluency responses. Our results revealed that the high openness to experience group's network was more interconnected, flexible, and had better local organization of associations than the low openness to experience group. We also found that the high openness to experience group generated more responses on average and provided more unique responses than the low openness to experience group. Taken together, our results indicate that openness to experience is related to semantic memory structure. © 2018 European Association of Personality Psychology",
+   "tldr": null,
+   "citationCount": 86,
+   "pdf": "http://libres.uncg.edu/ir/uncg/f/P_Silvia_Remotely_2018.pdf",
+   "url": "https://www.semanticscholar.org/paper/9a0181c5f3f09444c737c0a664b8dd213f69c396",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "9a0181c5f3f09444c737c0a664b8dd213f69c396",
+    "doi": "10.1002/per.2157"
+   },
+   "key": "doi:10.1002/per.2157",
+   "verified": true,
+   "firstSeen": "2026-12-02T19:12:16Z",
+   "lastSeen": "2026-12-02T19:12:16Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T19:12:16Z",
+     "source": "chat",
+     "project": "たぐり",
+     "context": "離れた言葉を挙げる力で創造性を測る（DAT）",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8237676"
+    }
+   ],
+   "title": "Naming unrelated words predicts creativity",
+   "authors": [
+    "Jay A. Olson",
+    "Johnny Nahas",
+    "Denis Chmoulevitch",
+    "S. Cropper",
+    "M. Webb"
+   ],
+   "year": 2021,
+   "venue": "Proceedings of the National Academy of Sciences of the United States of America",
+   "abstract": "Significance Many traditional measures of creativity require time-intensive and subjective scoring procedures. Their scores are relative to the specific sample, which makes multicultural or international assessments difficult. Our results show that a shorter and simpler task with automatic and objective scoring may be at least as reliable at measuring verbal creativity. This finding enables assessments across larger and more diverse samples with less bias. Several theories posit that creative people are able to generate more divergent ideas. If this is correct, simply naming unrelated words and then measuring the semantic distance between them could serve as an objective measure of divergent thinking. To test this hypothesis, we asked 8,914 participants to name 10 words that are as different from each other as possible. A computational algorithm then estimated the average semantic distance between the words; related words (e.g., cat and dog) have shorter distances than unrelated ones (e.g., cat and thimble). We predicted that people producing greater semantic distances would also score higher on traditional creativity measures. In Study 1, we found moderate to strong correlations between semantic distance and two widely used creativity measures (the Alternative Uses Task and the Bridge-the-Associative-Gap Task). In Study 2, with participants from 98 countries, semantic distances varied only slightly by basic demographic variables. There was also a positive correlation between semantic distance and performance on a range of problems known to predict creativity. Overall, semantic distance correlated at least as strongly with established creativity measures as those measures did with each other. Naming unrelated words in what we call the Divergent Association Task can thus serve as a brief, reliable, and objective measure of divergent thinking.",
+   "tldr": "The results show that a shorter and simpler task with automatic and objective scoring may be at least as reliable at measuring verbal creativity, and can serve as a brief, reliable, and objective measure of divergent thinking.",
+   "citationCount": 205,
+   "pdf": "https://doi.org/10.1073/pnas.2022340118",
+   "url": "https://www.semanticscholar.org/paper/705de5d08f8a792887a85f12c54a46a675884226",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "705de5d08f8a792887a85f12c54a46a675884226",
+    "doi": "10.1073/pnas.2022340118"
+   },
+   "key": "doi:10.1073/pnas.2022340118",
+   "verified": true,
+   "firstSeen": "2026-12-02T19:12:16Z",
+   "lastSeen": "2026-12-02T19:12:16Z"
+  },
   {
    "refs": [
     {
