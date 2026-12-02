@@ -1,0 +1,100 @@
+[
+ {
+  "url": "2303.08896",
+  "title": "SelfCheckGPT: Zero-Resource Black-Box Hallucination Detection for Generative Large Language Models",
+  "context": "あらすじ抽出の精度改善計画: 複数回読みで揺れ・作り話を見つける根拠",
+  "project": "たぐり",
+  "tags": [
+   "LLM",
+   "自然言語処理",
+   "演劇"
+  ],
+  "source": "chat",
+  "at": "2026-12-02T12:08:04Z"
+ },
+ {
+  "url": "https://aclanthology.org/2023.emnlp-main.741",
+  "title": "FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation",
+  "context": "あらすじ抽出の精度改善計画: 題材の言葉を本文と1つずつ照らす考え方",
+  "project": "たぐり",
+  "tags": [
+   "LLM",
+   "自然言語処理",
+   "演劇"
+  ],
+  "source": "chat",
+  "at": "2026-12-02T12:08:04Z"
+ },
+ {
+  "url": "2307.03172",
+  "title": "Lost in the Middle: How Language Models Use Long Contexts",
+  "context": "あらすじ抽出の精度改善計画: あらすじ欄を入力の先頭に置く根拠",
+  "project": "たぐり",
+  "tags": [
+   "LLM",
+   "自然言語処理"
+  ],
+  "source": "chat",
+  "at": "2026-12-02T12:08:04Z"
+ },
+ {
+  "url": "2203.11171",
+  "title": "Self-Consistency Improves Chain of Thought Reasoning in Language Models",
+  "context": "あらすじ抽出の精度改善計画: 3回読みの多数決で言葉の揺れを抑える",
+  "project": "たぐり",
+  "tags": [
+   "LLM",
+   "自然言語処理"
+  ],
+  "source": "chat",
+  "at": "2026-12-02T12:08:04Z"
+ },
+ {
+  "url": "2101.06804",
+  "title": "What Makes Good In-Context Examples for GPT-3?",
+  "context": "あらすじ抽出の精度改善計画: 似た公演の手直しを手本に選ぶ",
+  "project": "たぐり",
+  "tags": [
+   "LLM",
+   "自然言語処理"
+  ],
+  "source": "chat",
+  "at": "2026-12-02T12:08:04Z"
+ },
+ {
+  "url": "2306.05685",
+  "title": "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena",
+  "context": "あらすじ抽出の精度改善計画: Claudeが採点する審査の偏りへの注意",
+  "project": "たぐり",
+  "tags": [
+   "LLM",
+   "ユーザー評価"
+  ],
+  "source": "chat",
+  "at": "2026-12-02T12:08:04Z"
+ },
+ {
+  "url": "",
+  "title": "Boilerplate Detection using Shallow Text Features",
+  "context": "あらすじ抽出の精度改善計画: 公式サイトの飾りを浅い特徴で落とす",
+  "project": "たぐり",
+  "tags": [
+   "自然言語処理",
+   "情報検索"
+  ],
+  "source": "chat",
+  "at": "2026-12-02T12:08:04Z"
+ },
+ {
+  "url": "2312.15156",
+  "title": "Large Language Models as Zero-Shot Keyphrase Extractors: A Preliminary Empirical Study",
+  "context": "あらすじ抽出の精度改善計画: 指示だけで題材の言葉を抜く型の先行研究",
+  "project": "たぐり",
+  "tags": [
+   "LLM",
+   "自然言語処理"
+  ],
+  "source": "chat",
+  "at": "2026-12-02T12:08:04Z"
+ }
+]
