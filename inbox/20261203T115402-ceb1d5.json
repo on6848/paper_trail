@@ -1,0 +1,242 @@
+[
+ {
+  "url": "https://doi.org/10.1145/22949.22950",
+  "title": "Automating the Design of Graphical Presentations of Relational Information",
+  "context": "知覚の文献集め（グラフ知覚）: expressiveness/effectiveness ranking (APT)",
+  "project": "",
+  "tags": [
+   "知覚",
+   "可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T11:53:53Z"
+ },
+ {
+  "url": "",
+  "title": "Semiology of Graphics: Diagrams, Networks, Maps",
+  "context": "知覚の文献集め（グラフ知覚）: visual variables（書籍）",
+  "project": "",
+  "tags": [
+   "知覚",
+   "可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T11:53:53Z"
+ },
+ {
+  "url": "https://doi.org/10.2312/eurovisshort.20161167",
+  "title": "Judgment Error in Pie Chart Variations",
+  "context": "知覚の文献集め（グラフ知覚）: pie chart perception",
+  "project": "",
+  "tags": [
+   "知覚",
+   "可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T11:53:53Z"
+ },
+ {
+  "url": "https://doi.org/10.1111/cgf.12888",
+  "title": "Arcs, Angles, or Areas: Individual Data Encodings in Pie and Donut Charts",
+  "context": "知覚の文献集め（グラフ知覚）: pie chart perception",
+  "project": "",
+  "tags": [
+   "知覚",
+   "可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T11:53:53Z"
+ },
+ {
+  "url": "https://doi.org/10.1109/VISUAL.2019.8933547",
+  "title": "Evidence for Area as the Primary Visual Cue in Pie Charts",
+  "context": "知覚の文献集め（グラフ知覚）: pie chart perception",
+  "project": "",
+  "tags": [
+   "知覚",
+   "可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T11:53:53Z"
+ },
+ {
+  "url": "https://doi.org/10.1109/TVCG.2014.2346320",
+  "title": "Four Experiments on the Perception of Bar Charts",
+  "context": "知覚の文献集め（グラフ知覚）: bar chart perception",
+  "project": "",
+  "tags": [
+   "知覚",
+   "可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T11:53:53Z"
+ },
+ {
+  "url": "https://doi.org/10.1109/TVCG.2014.2346979",
+  "title": "Ranking Visualizations of Correlation Using Weber's Law",
+  "context": "知覚の文献集め（グラフ知覚）: Weber's law, correlation perception",
+  "project": "",
+  "tags": [
+   "知覚",
+   "可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T11:53:53Z"
+ },
+ {
+  "url": "https://doi.org/10.1109/TVCG.2015.2467671",
+  "title": "Beyond Weber's Law: A Second Look at Ranking Visualizations of Correlation",
+  "context": "知覚の文献集め（グラフ知覚）: Weber's law reanalysis",
+  "project": "",
+  "tags": [
+   "知覚",
+   "可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T11:53:53Z"
+ },
+ {
+  "url": "https://doi.org/10.1111/j.1467-8659.2009.01694.x",
+  "title": "The Perception of Correlation in Scatterplots",
+  "context": "知覚の文献集め（グラフ知覚）: correlation perception, JND",
+  "project": "",
+  "tags": [
+   "知覚",
+   "可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T11:53:53Z"
+ },
+ {
+  "url": "https://doi.org/10.3758/s13423-016-1174-7",
+  "title": "The Nature of Correlation Perception in Scatterplots",
+  "context": "知覚の文献集め（グラフ知覚）: correlation perception",
+  "project": "",
+  "tags": [
+   "知覚",
+   "可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T11:53:53Z"
+ },
+ {
+  "url": "https://doi.org/10.1109/TVCG.2017.2744359",
+  "title": "Modeling Color Difference for Visualization Design",
+  "context": "知覚の文献集め（グラフ知覚）: color difference, mark size",
+  "project": "",
+  "tags": [
+   "知覚",
+   "可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T11:53:53Z"
+ },
+ {
+  "url": "https://doi.org/10.1145/3231772",
+  "title": "The Good, the Bad, and the Biased: Five Ways Visualizations Can Mislead (and How to Fix Them)",
+  "context": "知覚の文献集め（グラフ知覚）: perceptual bias",
+  "project": "",
+  "tags": [
+   "知覚",
+   "可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T11:53:53Z"
+ },
+ {
+  "url": "https://doi.org/10.1080/01621459.1988.10478598",
+  "title": "The Shape Parameter of a Two-Variable Graph",
+  "context": "知覚の文献集め（グラフ知覚）: banking to 45°",
+  "project": "",
+  "tags": [
+   "知覚",
+   "可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T11:53:53Z"
+ },
+ {
+  "url": "https://doi.org/10.1109/TVCG.2006.163",
+  "title": "Multi-Scale Banking to 45 Degrees",
+  "context": "知覚の文献集め（グラフ知覚）: multi-scale banking",
+  "project": "",
+  "tags": [
+   "知覚",
+   "可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T11:53:53Z"
+ },
+ {
+  "url": "https://doi.org/10.1109/TVCG.2011.167",
+  "title": "Arc Length-Based Aspect Ratio Selection",
+  "context": "知覚の文献集め（グラフ知覚）: aspect ratio selection",
+  "project": "",
+  "tags": [
+   "知覚",
+   "可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T11:53:53Z"
+ },
+ {
+  "url": "https://doi.org/10.1109/TVCG.2012.196",
+  "title": "An Empirical Model of Slope Ratio Comparisons",
+  "context": "知覚の文献集め（グラフ知覚）: slope perception",
+  "project": "",
+  "tags": [
+   "知覚",
+   "可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T11:53:53Z"
+ },
+ {
+  "url": "https://doi.org/10.1109/TVCG.2014.2346298",
+  "title": "Error Bars Considered Harmful: Exploring Alternate Encodings for Mean and Error",
+  "context": "知覚の文献集め（グラフ知覚）: uncertainty, within-the-bar bias",
+  "project": "",
+  "tags": [
+   "知覚",
+   "可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T11:53:53Z"
+ },
+ {
+  "url": "https://doi.org/10.1080/01621459.1987.10478448",
+  "title": "An Information-Processing Analysis of Graph Perception",
+  "context": "知覚の文献集め（グラフ知覚）: information-processing model",
+  "project": "",
+  "tags": [
+   "知覚",
+   "可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T11:53:53Z"
+ },
+ {
+  "url": "https://doi.org/10.1002/acp.2350050106",
+  "title": "Displaying Proportions and Percentages",
+  "context": "知覚の文献集め（グラフ知覚）: pie vs. bar charts",
+  "project": "",
+  "tags": [
+   "知覚",
+   "可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T11:53:53Z"
+ },
+ {
+  "url": "https://doi.org/10.1177/0049124189018002002",
+  "title": "The Perception of Statistical Graphs",
+  "context": "知覚の文献集め（グラフ知覚）: graph perception review",
+  "project": "",
+  "tags": [
+   "知覚",
+   "可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T11:53:53Z"
+ }
+]
