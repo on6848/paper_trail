@@ -1,6 +1,643 @@
 {
- "updated": "2026-12-03T11:52:30+00:00",
+ "updated": "2026-12-03T11:54:14+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:53:27Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（注意）: feature integration theory",
+     "url": "https://doi.org/10.1016/0010-0285(80)90005-5"
+    }
+   ],
+   "title": "A feature-integration theory of attention.",
+   "authors": [
+    "A. Treisman",
+    "G. Gelade"
+   ],
+   "year": 1980,
+   "venue": "Cognitive Psychology",
+   "abstract": null,
+   "tldr": "A new hypothesis about the role of focused attention is proposed, which offers a new set of criteria for distinguishing separable from integral features and a new rationale for predicting which tasks will show attention limits and which will not.",
+   "citationCount": 13230,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/20f90d4c4974692092c3ba78c4957422abea8ac2",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "20f90d4c4974692092c3ba78c4957422abea8ac2",
+    "doi": "10.1016/0010-0285(80)90005-5"
+   },
+   "key": "doi:10.1016/0010-0285(80)90005-5",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:53:27Z",
+   "lastSeen": "2026-12-03T11:53:27Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:53:27Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（注意）: guided search",
+     "url": "https://doi.org/10.1037/0096-1523.15.3.419"
+    }
+   ],
+   "title": "Guided search: An alternative to the feature integration model for visual search.",
+   "authors": [
+    "Jeremy M. Wolfe",
+    "Kyle R. Cave",
+    "Susan L. Franzel"
+   ],
+   "year": 1989,
+   "venue": "Journal of Experimental Psychology: Human Perception and Performance",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 1142,
+   "pdf": null,
+   "url": "https://doi.org/10.1037/0096-1523.15.3.419",
+   "metaSource": "crossref",
+   "ids": {
+    "doi": "10.1037/0096-1523.15.3.419"
+   },
+   "key": "doi:10.1037/0096-1523.15.3.419",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:53:27Z",
+   "lastSeen": "2026-12-03T11:53:27Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:53:27Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（注意）: guided search",
+     "url": "https://doi.org/10.3758/BF03200774"
+    }
+   ],
+   "title": "Guided Search 2.0 A revised model of visual search",
+   "authors": [
+    "Jeremy M. Wolfe"
+   ],
+   "year": 1994,
+   "venue": "Psychonomic Bulletin & Review",
+   "abstract": null,
+   "tldr": "This paper reviews the visual search literature and presents a model of human search behavior, a revision of the guided search 2.0 model in which virtually all aspects of the model have been made more explicit and/or revised in light of new data.",
+   "citationCount": 3933,
+   "pdf": "https://link.springer.com/content/pdf/10.3758/BF03200774.pdf",
+   "url": "https://www.semanticscholar.org/paper/a52b81b322087ce82e4ec4124b3a47cbb391a0eb",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "a52b81b322087ce82e4ec4124b3a47cbb391a0eb",
+    "doi": "10.3758/bf03200774"
+   },
+   "key": "doi:10.3758/bf03200774",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:53:27Z",
+   "lastSeen": "2026-12-03T11:53:27Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:53:27Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（注意）: guided search",
+     "url": "https://doi.org/10.3758/s13423-020-01859-9"
+    }
+   ],
+   "title": "Guided Search 6.0: An updated model of visual search",
+   "authors": [
+    "J. Wolfe"
+   ],
+   "year": 2021,
+   "venue": "Psychonomic Bulletin & Review",
+   "abstract": "This paper describes Guided Search 6.0 (GS6), a revised model of visual search. When we encounter a scene, we can see something everywhere. However, we cannot recognize more than a few items at a time. Attention is used to select items so that their features can be “bound” into recognizable objects. Attention is “guided” so that items can be processed in an intelligent order. In GS6, this guidance comes from five sources of preattentive information: (1) top-down and (2) bottom-up feature guidance, (3) prior history (e.g., priming), (4) reward, and (5) scene syntax and semantics. These sources are combined into a spatial “priority map,” a dynamic attentional landscape that evolves over the course of search. Selective attention is guided to the most active location in the priority map approximately 20 times per second. Guidance will not be uniform across the visual field. It will favor items near the point of fixation. Three types of functional visual field (FVFs) describe the nature of these foveal biases. There is a resolution FVF, an FVF governing exploratory eye movements, and an FVF governing covert deployments of attention. To be identified as targets or rejected as distractors, items must be compared to target templates held in memory. The binding and recognition of an attended object is modeled as a diffusion process taking > 150 ms/item. Since selection occurs more frequently than that, it follows that multiple items are undergoing recognition at the same time, though asynchronously, making GS6 a hybrid of serial and parallel processes. In GS6, if a target is not found, search terminates when an accumulating quitting signal reaches a threshold. Setting of that threshold is adaptive, allowing feedback about performance to shape subsequent searches. Simulation shows that the combination of asynchronous diffusion and a quitting signal can produce the basic patterns of response time and error data from a range of search experiments.",
+   "tldr": "This paper describes Guided Search 6.0 (GS6), a revised model of visual search that is a hybrid of serial and parallel processes, and shows that the combination of asynchronous diffusion and a quitting signal can produce the basic patterns of response time and error data from a range of search experiments.",
+   "citationCount": 632,
+   "pdf": "https://link.springer.com/content/pdf/10.3758/s13423-020-01859-9.pdf",
+   "url": "https://www.semanticscholar.org/paper/a9dc0ec5f0937f1017c3c880de68eb42acfd85d9",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "a9dc0ec5f0937f1017c3c880de68eb42acfd85d9",
+    "doi": "10.3758/s13423-020-01859-9"
+   },
+   "key": "doi:10.3758/s13423-020-01859-9",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:53:27Z",
+   "lastSeen": "2026-12-03T11:53:27Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:53:27Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（注意）: textons",
+     "url": "https://doi.org/10.1038/290091a0"
+    }
+   ],
+   "title": "Textons, the elements of texture perception, and their interactions",
+   "authors": [
+    "B. Julesz"
+   ],
+   "year": 1981,
+   "venue": "Nature",
+   "abstract": null,
+   "tldr": "Research with texture pairs having identical second-order statistics has revealed that the pre-attentive texture discrimination system cannot globally process third- and higher- order statistics, and that discrimination is the result of a few local conspicuous features, called textons.",
+   "citationCount": 1861,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/8999355e47248bc60f5768fc2168fd28295b5f27",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "8999355e47248bc60f5768fc2168fd28295b5f27",
+    "doi": "10.1038/290091a0"
+   },
+   "key": "doi:10.1038/290091a0",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:53:27Z",
+   "lastSeen": "2026-12-03T11:53:27Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:53:27Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（注意）: preattentive processing",
+     "url": "https://doi.org/10.1109/TVCG.2011.127"
+    }
+   ],
+   "title": "Attention and Visual Memory in Visualization and Computer Graphics",
+   "authors": [
+    "C. G. Healey",
+    "J. T. Enns"
+   ],
+   "year": 2012,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 327,
+   "pdf": null,
+   "url": "https://doi.org/10.1109/tvcg.2011.127",
+   "metaSource": "crossref",
+   "ids": {
+    "doi": "10.1109/tvcg.2011.127"
+   },
+   "key": "doi:10.1109/tvcg.2011.127",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:53:27Z",
+   "lastSeen": "2026-12-03T11:53:27Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:53:27Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（注意）: preattentive processing",
+     "url": "https://doi.org/10.1145/230562.230563"
+    }
+   ],
+   "title": "High-speed visual estimation using preattentive processing",
+   "authors": [
+    "Christopher G. Healey",
+    "K. Booth",
+    "J. Enns"
+   ],
+   "year": 1996,
+   "venue": "ACM Trans. Comput. Hum. Interact.",
+   "abstract": null,
+   "tldr": "It is believed that studies from preattentive vision should be used to assist in the design of visualization tools, especially those for which high-speed target detection, boundary identification, and region detection are important.",
+   "citationCount": 285,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/6e705e04cfc7f88839bec2a375538a45c81833f0",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "6e705e04cfc7f88839bec2a375538a45c81833f0",
+    "doi": "10.1145/230562.230563"
+   },
+   "key": "doi:10.1145/230562.230563",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:53:27Z",
+   "lastSeen": "2026-12-03T11:53:27Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:53:27Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（注意）: saliency map",
+     "url": "https://doi.org/10.1109/34.730558"
+    }
+   ],
+   "title": "A Model of Saliency-Based Visual Attention for Rapid Scene Analysis",
+   "authors": [
+    "L. Itti",
+    "C. Koch",
+    "E. Niebur"
+   ],
+   "year": 1998,
+   "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+   "abstract": null,
+   "tldr": "A visual attention system, inspired by the behavior and the neuronal architecture of the early primate visual system, is presented, which breaks down the complex problem of scene understanding by rapidly selecting conspicuous locations to be analyzed in detail.",
+   "citationCount": 11472,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/29842c1f1d487f0f3b9d8d2afebaff7c2f51f73c",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "29842c1f1d487f0f3b9d8d2afebaff7c2f51f73c",
+    "doi": "10.1109/34.730558"
+   },
+   "key": "doi:10.1109/34.730558",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:53:27Z",
+   "lastSeen": "2026-12-03T11:53:27Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:53:27Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（注意）: computational attention model",
+     "url": "https://doi.org/10.1038/35058500"
+    }
+   ],
+   "title": "Computational modelling of visual attention",
+   "authors": [
+    "L. Itti",
+    "C. Koch"
+   ],
+   "year": 2001,
+   "venue": "Nature Reviews Neuroscience",
+   "abstract": null,
+   "tldr": "Five important trends have emerged from recent work on computational models of focal visual attention that emphasize the bottom-up, image-based control of attentional deployment, providing a framework for a computational and neurobiological understanding of visual attention.",
+   "citationCount": 4968,
+   "pdf": "https://authors.library.caltech.edu/40408/1/391.pdf",
+   "url": "https://www.semanticscholar.org/paper/320b36777d57e772d88d278ceeccd1f5e746304c",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "320b36777d57e772d88d278ceeccd1f5e746304c",
+    "doi": "10.1038/35058500"
+   },
+   "key": "doi:10.1038/35058500",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:53:27Z",
+   "lastSeen": "2026-12-03T11:53:27Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:53:27Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（注意）: saliency-based search",
+     "url": "https://doi.org/10.1016/S0042-6989(99)00163-7"
+    }
+   ],
+   "title": "A saliency-based search mechanism for overt and covert shifts of visual attention.",
+   "authors": [
+    "L. Itti",
+    "C. Koch"
+   ],
+   "year": 2000,
+   "venue": "Vision Research",
+   "abstract": null,
+   "tldr": "A detailed computer implementation of a saliency map scheme is described, focusing on the problem of combining information across modalities, here orientation, intensity and color information, in a purely stimulus-driven manner, which is applied to common psychophysical stimuli as well as to a very demanding visual search task.",
+   "citationCount": 3427,
+   "pdf": "https://www.sciencedirect.com/science/article/pii/S0042698999001637/pdf",
+   "url": "https://www.semanticscholar.org/paper/7b4b801de1ba8a4456adcde7b1a9c5bc5cf09fc3",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "7b4b801de1ba8a4456adcde7b1a9c5bc5cf09fc3",
+    "doi": "10.1016/s0042-6989(99)00163-7"
+   },
+   "key": "doi:10.1016/s0042-6989(99)00163-7",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:53:27Z",
+   "lastSeen": "2026-12-03T11:53:27Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:53:27Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（注意）: similarity theory of search",
+     "url": "https://doi.org/10.1037/0033-295X.96.3.433"
+    }
+   ],
+   "title": "Visual search and stimulus similarity.",
+   "authors": [
+    "John S. Duncan",
+    "G. Humphreys"
+   ],
+   "year": 1989,
+   "venue": "Psychology Review",
+   "abstract": null,
+   "tldr": "A new theory of search and visual attention is presented, which accounts for harmful effects of nontargets resembling any possible target, the importance of local nontarget grouping, and many other findings.",
+   "citationCount": 3930,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/0775f31d17d29bd2ac090fa74625dfd761bf4b63",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "0775f31d17d29bd2ac090fa74625dfd761bf4b63",
+    "doi": "10.1037/0033-295x.96.3.433"
+   },
+   "key": "doi:10.1037/0033-295x.96.3.433",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:53:27Z",
+   "lastSeen": "2026-12-03T11:53:27Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:53:27Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（注意）: guiding attributes",
+     "url": "https://doi.org/10.1038/nrn1411"
+    }
+   ],
+   "title": "What attributes guide the deployment of visual attention and how do they do it?",
+   "authors": [
+    "J. Wolfe",
+    "T. Horowitz"
+   ],
+   "year": 2004,
+   "venue": "Nature Reviews Neuroscience",
+   "abstract": null,
+   "tldr": "As you drive into the centre of town, cars and trucks approach from several directions, and pedestrians swarm into the intersection, the wind blows a newspaper into the gutter and a pigeon does something unexpected on your windshield.",
+   "citationCount": 2018,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/74bd3bfd66c49d22bb1094ad4f7eb57d0f902523",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "74bd3bfd66c49d22bb1094ad4f7eb57d0f902523",
+    "doi": "10.1038/nrn1411"
+   },
+   "key": "doi:10.1038/nrn1411",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:53:27Z",
+   "lastSeen": "2026-12-03T11:53:27Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:53:27Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（注意）: guiding attributes",
+     "url": "https://doi.org/10.1038/s41562-017-0058"
+    }
+   ],
+   "title": "Five Factors that Guide Attention in Visual Search",
+   "authors": [
+    "J. Wolfe",
+    "T. Horowitz"
+   ],
+   "year": 2017,
+   "venue": "Nature Human Behaviour",
+   "abstract": "How do we find what we are looking for? Even when the desired target is in the current field of view, we need to search because fundamental limits on visual processing make it impossible to recognize everything at once. Searching involves directing attention to objects that might be the target. This deployment of attention is not random. It is guided to the most promising items and locations by five factors discussed here: bottom-up salience, top-down feature guidance, scene structure and meaning, the previous history of search over timescales ranging from milliseconds to years, and the relative value of the targets and distractors. Modern theories of visual search need to incorporate all five factors and specify how these factors combine to shape search behaviour. An understanding of the rules of guidance can be used to improve the accuracy and efficiency of socially important search tasks, from security screening to medical image perception.",
+   "tldr": null,
+   "citationCount": 863,
+   "pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9879335/",
+   "url": "https://www.semanticscholar.org/paper/2698aafcf86aeb52f96714f8a546e546875f1afb",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "2698aafcf86aeb52f96714f8a546e546875f1afb",
+    "doi": "10.1038/s41562-017-0058"
+   },
+   "key": "doi:10.1038/s41562-017-0058",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:53:27Z",
+   "lastSeen": "2026-12-03T11:53:27Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:53:27Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（注意）: attentional capture",
+     "url": "https://doi.org/10.3758/BF03211656"
+    }
+   ],
+   "title": "Perceptual selectivity for color and form",
+   "authors": [
+    "J. Theeuwes"
+   ],
+   "year": 1992,
+   "venue": "Perception & Psychophysics",
+   "abstract": null,
+   "tldr": "Three visual-search experiments tested whether the preattentive parallel stage can-selectively guide the attentive stage to a particular known-to-be-relevant target feature and revealed that selectivity depends on the relative discriminability of the stimulus dimensions.",
+   "citationCount": 1746,
+   "pdf": "https://link.springer.com/content/pdf/10.3758/BF03211656.pdf",
+   "url": "https://www.semanticscholar.org/paper/ae3c094a267da5cc8b3bf16cf486c93e8f4f9a5a",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "ae3c094a267da5cc8b3bf16cf486c93e8f4f9a5a",
+    "doi": "10.3758/bf03211656"
+   },
+   "key": "doi:10.3758/bf03211656",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:53:27Z",
+   "lastSeen": "2026-12-03T11:53:27Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:53:27Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（注意）: abrupt onset capture",
+     "url": "https://doi.org/10.1037/0096-1523.10.5.601"
+    }
+   ],
+   "title": "Abrupt visual onsets and selective attention: Evidence from visual search.",
+   "authors": [
+    "Steven Yantis",
+    "John Jonides"
+   ],
+   "year": 1984,
+   "venue": "Journal of Experimental Psychology: Human Perception and Performance",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 881,
+   "pdf": null,
+   "url": "https://doi.org/10.1037/0096-1523.10.5.601",
+   "metaSource": "crossref",
+   "ids": {
+    "doi": "10.1037/0096-1523.10.5.601"
+   },
+   "key": "doi:10.1037/0096-1523.10.5.601",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:53:27Z",
+   "lastSeen": "2026-12-03T11:53:27Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:53:27Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（注意）: spatial cueing",
+     "url": "https://doi.org/10.1080/00335558008248231"
+    }
+   ],
+   "title": "Orienting of Attention*",
+   "authors": [
+    "M. Posner"
+   ],
+   "year": 1980,
+   "venue": null,
+   "abstract": null,
+   "tldr": "This paper explores one aspect of cognition through the use of a simple model task in which human subjects are asked to commit attention to a position in visual space other than fixation by orienting a covert mechanism that seems sufficiently time locked to external events that its trajectory can be traced across the visual field in terms of momentary changes in the efficiency of detecting stimuli.",
+   "citationCount": 10223,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/e3fed6e6a33f63b946570669fefd9ce53f1092c8",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "e3fed6e6a33f63b946570669fefd9ce53f1092c8",
+    "doi": "10.1080/00335558008248231"
+   },
+   "key": "doi:10.1080/00335558008248231",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:53:27Z",
+   "lastSeen": "2026-12-03T11:53:27Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:53:27Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（注意）: visual clutter",
+     "url": "https://doi.org/10.1167/7.2.17"
+    }
+   ],
+   "title": "Measuring visual clutter.",
+   "authors": [
+    "R. Rosenholtz",
+    "Yuanzhen Li",
+    "L. Nakano"
+   ],
+   "year": 2007,
+   "venue": "Journal of Vision",
+   "abstract": "Visual clutter concerns designers of user interfaces and information visualizations. This should not surprise visual perception researchers because excess and/or disorganized display items can cause crowding, masking, decreased recognition performance due to occlusion, greater difficulty at both segmenting a scene and performing visual search, and so on. Given a reliable measure of the visual clutter in a display, designers could optimize display clutter. Furthermore, a measure of visual clutter could help generalize models like Guided Search (J. M. Wolfe, 1994) by providing a substitute for \"set size\" more easily computable on more complex and natural imagery. In this article, we present and test several measures of visual clutter, which operate on arbitrary images as input. The first is a new version of the Feature Congestion measure of visual clutter presented in R. Rosenholtz, Y. Li, S. Mansfield, and Z. Jin (2005). This Feature Congestion measure of visual clutter is based on the analogy that the more cluttered a display or scene is, the more difficult it would be to add a new item that would reliably draw attention. A second measure of visual clutter, Subband Entropy, is based on the notion that clutter is related to the visual information in the display. Finally, we test a third measure, Edge Density, used by M. L. Mack and A. Oliva (2004) as a measure of subjective visual complexity. We explore the use of these measures as stand-ins for set size in visual search models and demonstrate that they correlate well with search performance in complex imagery. This includes the search-in-clutter displays of J. M. Wolfe, A. Oliva, T. S. Horowitz, S. Butcher, and A. Bompas (2002) and Bravo and Farid (2004), as well as new search experiments. An additional experiment suggests that color variability, accounted for by Feature Congestion but not the Edge Density measure or the Subband Entropy measure, does matter for visual clutter.",
+   "tldr": "Several measures of visual clutter are presented and used as stand-ins for set size in visual search models and demonstrate that they correlate well with search performance in complex imagery.",
+   "citationCount": 920,
+   "pdf": "https://doi.org/10.1167/7.2.17",
+   "url": "https://www.semanticscholar.org/paper/c8318039383ab2963c3b7778db5f71fcb4a00f32",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "c8318039383ab2963c3b7778db5f71fcb4a00f32",
+    "doi": "10.1167/7.2.17"
+   },
+   "key": "doi:10.1167/7.2.17",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:53:27Z",
+   "lastSeen": "2026-12-03T11:53:27Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:53:27Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（注意）: crowding / summary statistics",
+     "url": "https://doi.org/10.1167/9.12.13"
+    }
+   ],
+   "title": "A summary-statistic representation in peripheral vision explains visual crowding",
+   "authors": [
+    "B. Balas",
+    "L. Nakano",
+    "R. Rosenholtz"
+   ],
+   "year": 2009,
+   "venue": "Journal of Vision",
+   "abstract": "Peripheral vision provides a less faithful representation of the visual input than foveal vision. Nonetheless, we can gain a lot of information about the world from our peripheral vision, for example in order to plan eye movements. The phenomenon of crowding shows that the reduction of information available in the periphery is not merely the result of reduced resolution. Crowding refers to visual phenomena in which identification of a target stimulus is significantly impaired by the presence of nearby stimuli, or flankers. What information is available in the periphery? We propose that the visual system locally represents peripheral stimuli by the joint statistics of responses of cells sensitive to different position, phase, orientation, and scale. This “textural” representation by summary statistics predicts the subjective “jumble” of features often associated with crowding. We show that the difficulty of performing an identification task within a single pooling region using this representation of the stimuli is correlated with peripheral identification performance under conditions of crowding. Furthermore, for a simple stimulus with no flankers, this representation can be adequate to specify the stimulus with some position invariance. This provides evidence that a unified neuronal mechanism may underlie peripheral vision, ordinary pattern recognition in central vision, and texture perception. A key component of our methodology involves creating visualizations of the information available in the summary statistics of a stimulus. We call these visualizations “mongrels” and show that they are highly useful in examining how the early visual system represents the visual input. Mongrels enable one to study the “equivalence classes” of our model, i.e., the sets of stimuli that map to the same representation according to the model.",
+   "tldr": "It is shown that the difficulty of performing an identification task within a single pooling region using this representation of the stimuli is correlated with peripheral identification performance under conditions of crowding, and provides evidence that a unified neuronal mechanism may underlie peripheral vision, ordinary pattern recognition in central vision, and texture perception.",
+   "citationCount": 399,
+   "pdf": "https://doi.org/10.1167/9.12.13",
+   "url": "https://www.semanticscholar.org/paper/6bc9175ac08569f48c8024990fe630794598cd3c",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "6bc9175ac08569f48c8024990fe630794598cd3c",
+    "doi": "10.1167/9.12.13"
+   },
+   "key": "doi:10.1167/9.12.13",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:53:27Z",
+   "lastSeen": "2026-12-03T11:53:27Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:53:27Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（注意）: crowding",
+     "url": "https://doi.org/10.1038/nn.2187"
+    }
+   ],
+   "title": "The uncrowded window of object recognition",
+   "authors": [
+    "D. Pelli",
+    "Katharine A. Tillman"
+   ],
+   "year": 2008,
+   "venue": "Nature Neuroscience",
+   "abstract": "It is now emerging that vision is usually limited by object spacing rather than size. The visual system recognizes an object by detecting and then combining its features. 'Crowding' occurs when objects are too close together and features from several objects are combined into a jumbled percept. Here, we review the explosion of studies on crowding—in grating discrimination, letter and face recognition, visual search, selective attention, and reading—and find a universal principle, the Bouma law. The critical spacing required to prevent crowding is equal for all objects, although the effect is weaker between dissimilar objects. Furthermore, critical spacing at the cortex is independent of object position, and critical spacing at the visual field is proportional to object distance from fixation. The region where object spacing exceeds critical spacing is the 'uncrowded window'. Observers cannot recognize objects outside of this window and its size limits the speed of reading and search.",
+   "tldr": "The explosion of studies on crowding is reviewed—in grating discrimination, letter and face recognition, visual search, selective attention, and reading—and a universal principle, the Bouma law is found, which is equal for all objects, although the effect is weaker between dissimilar objects.",
+   "citationCount": 692,
+   "pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2772078/",
+   "url": "https://www.semanticscholar.org/paper/06adae42f8c6bf2cd733db8515b1711cfed67ad1",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "06adae42f8c6bf2cd733db8515b1711cfed67ad1",
+    "doi": "10.1038/nn.2187"
+   },
+   "key": "doi:10.1038/nn.2187",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:53:27Z",
+   "lastSeen": "2026-12-03T11:53:27Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:53:27Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（注意）: attention capacity limits",
+     "url": "https://doi.org/10.1109/TVCG.2012.233"
+    }
+   ],
+   "title": "How Capacity Limits of Attention Influence Information Visualization Effectiveness",
+   "authors": [
+    "Steve Haroz",
+    "David Whitney"
+   ],
+   "year": 2012,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 117,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/3a1996c0192eb33b060774f84d66a6b461863b40",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "3a1996c0192eb33b060774f84d66a6b461863b40",
+    "doi": "10.1109/tvcg.2012.233"
+   },
+   "key": "doi:10.1109/tvcg.2012.233",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:53:27Z",
+   "lastSeen": "2026-12-03T11:53:27Z"
+  },
   {
    "refs": [
     {
