@@ -1,6 +1,170 @@
 {
- "updated": "2026-12-03T07:02:30+00:00",
+ "updated": "2026-12-03T07:19:56+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T07:19:14Z",
+     "source": "chat",
+     "project": null,
+     "context": "実験の本数（図の数）を検出力の式で決める根拠",
+     "url": "https://arxiv.org/abs/2411.00640"
+    }
+   ],
+   "title": "Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations",
+   "authors": [
+    "E. Miller"
+   ],
+   "year": 2024,
+   "venue": "arXiv.org",
+   "abstract": "Evaluations are critical for understanding the capabilities of large language models (LLMs). Fundamentally, evaluations are experiments; but the literature on evaluations has largely ignored the literature from other sciences on experiment analysis and planning. This article shows researchers with some training in statistics how to think about and analyze data from language model evaluations. Conceptualizing evaluation questions as having been drawn from an unseen super-population, we present formulas for analyzing evaluation data, measuring differences between two models, and planning an evaluation experiment. We make a number of specific recommendations for running language model evaluations and reporting experiment results in a way that minimizes statistical noise and maximizes informativeness.",
+   "tldr": "This article shows researchers with some training in statistics how to think about and analyze data from language model evaluations, and makes a number of specific recommendations for running language model evaluations and reporting experiment results in a way that minimizes statistical noise and maximizes informativeness.",
+   "citationCount": 242,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/4ba6a858d4c77b8b6dcd2bcf8b159eb8c1353e6b",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "4ba6a858d4c77b8b6dcd2bcf8b159eb8c1353e6b",
+    "arxiv": "2411.00640",
+    "doi": "10.48550/arxiv.2411.00640"
+   },
+   "key": "arxiv:2411.00640",
+   "verified": true,
+   "firstSeen": "2026-12-03T07:19:14Z",
+   "lastSeen": "2026-12-03T07:19:14Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T07:19:14Z",
+     "source": "chat",
+     "project": null,
+     "context": "予備実験の本数の目安（1群10〜75、Juliousの12）",
+     "url": "https://doi.org/10.1177/0962280215588241"
+    }
+   ],
+   "title": "Estimating the sample size for a pilot randomised trial to minimise the overall trial sample size for the external pilot and main trial for a continuous outcome variable",
+   "authors": [
+    "Amy L. Whitehead",
+    "S. Julious",
+    "C. Cooper",
+    "M. Campbell"
+   ],
+   "year": 2015,
+   "venue": "Statistical Methods in Medical Research",
+   "abstract": "Sample size justification is an important consideration when planning a clinical trial, not only for the main trial but also for any preliminary pilot trial. When the outcome is a continuous variable, the sample size calculation requires an accurate estimate of the standard deviation of the outcome measure. A pilot trial can be used to get an estimate of the standard deviation, which could then be used to anticipate what may be observed in the main trial. However, an important consideration is that pilot trials often estimate the standard deviation parameter imprecisely. This paper looks at how we can choose an external pilot trial sample size in order to minimise the sample size of the overall clinical trial programme, that is, the pilot and the main trial together. We produce a method of calculating the optimal solution to the required pilot trial sample size when the standardised effect size for the main trial is known. However, as it may not be possible to know the standardised effect size to be used prior to the pilot trial, approximate rules are also presented. For a main trial designed with 90% power and two-sided 5% significance, we recommend pilot trial sample sizes per treatment arm of 75, 25, 15 and 10 for standardised effect sizes that are extra small (≤0.1), small (0.2), medium (0.5) or large (0.8), respectively.",
+   "tldr": "This paper looks at how to choose an external pilot trial sample size in order to minimise the sample size of the overall clinical trial programme, that is, the pilot and the main trial together, and produces a method of calculating the optimal solution.",
+   "citationCount": 1806,
+   "pdf": "https://journals.sagepub.com/doi/pdf/10.1177/0962280215588241",
+   "url": "https://www.semanticscholar.org/paper/acf7c691cd77fce40fa8d45f63c5d2971e6ec50d",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "acf7c691cd77fce40fa8d45f63c5d2971e6ec50d",
+    "doi": "10.1177/0962280215588241"
+   },
+   "key": "doi:10.1177/0962280215588241",
+   "verified": true,
+   "firstSeen": "2026-12-03T07:19:14Z",
+   "lastSeen": "2026-12-03T07:19:14Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T07:19:14Z",
+     "source": "chat",
+     "project": null,
+     "context": "予備実験は1群12という目安の原典（未確認）",
+     "url": null
+    }
+   ],
+   "title": "Sample size of 12 per group rule of thumb for a pilot study",
+   "authors": [
+    "S. Julious"
+   ],
+   "year": 2005,
+   "venue": null,
+   "abstract": null,
+   "tldr": "When designing a clinical trial an appropriate justification for the sample size should be provided in the protocol, but there are a number of settings when undertaking a pilot trial when there is no prior information to base a sample size on.",
+   "citationCount": 3130,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/a8a0c7f3b092a0e51009c755bc19187519e0129d",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "a8a0c7f3b092a0e51009c755bc19187519e0129d",
+    "doi": "10.1002/pst.185"
+   },
+   "key": "doi:10.1002/pst.185",
+   "verified": true,
+   "firstSeen": "2026-12-03T07:19:14Z",
+   "lastSeen": "2026-12-03T07:19:14Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T07:19:14Z",
+     "source": "chat",
+     "project": null,
+     "context": "人は余白の相対でまとまりを判断するか（組の間隔の比）",
+     "url": "https://doi.org/10.1006/cogp.1997.0673"
+    }
+   ],
+   "title": "On the lawfulness of grouping by proximity.",
+   "authors": [
+    "M. Kubovy",
+    "A. Holcombe",
+    "J. Wagemans"
+   ],
+   "year": 1998,
+   "venue": "Cognitive Psychology",
+   "abstract": null,
+   "tldr": "This analysis shows that relative strength of grouping into strips of dots of a particular orientation approximates a decreasing exponential function of the relative distance between dots in that orientation.",
+   "citationCount": 205,
+   "pdf": "https://www.sciencedirect.com/science/article/pii/S0010028597906733",
+   "url": "https://www.semanticscholar.org/paper/1c85dbf8f83d14d09d271bac5d25f9ecd05b030c",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "1c85dbf8f83d14d09d271bac5d25f9ecd05b030c",
+    "doi": "10.1006/cogp.1997.0673"
+   },
+   "key": "doi:10.1006/cogp.1997.0673",
+   "verified": true,
+   "firstSeen": "2026-12-03T07:19:14Z",
+   "lastSeen": "2026-12-03T07:19:14Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T07:19:14Z",
+     "source": "chat",
+     "project": null,
+     "context": "Pure Distance Lawを相対距離として説明している二次資料",
+     "url": "https://doi.org/10.1167/jov.21.5.23"
+    }
+   ],
+   "title": "A computational model for gestalt proximity principle on dot patterns and beyond",
+   "authors": [
+    "Peng Peng",
+    "Kai-Fu Yang",
+    "Yong-Jie Li"
+   ],
+   "year": 2021,
+   "venue": "Journal of Vision",
+   "abstract": "Abstract The human visual system has the ability to group parts of stimuli into larger, inherently structured units. In this article, a computational model inspired by tolerance space theory simulating the human perceptual grouping of dot patterns is proposed. Tolerance space theory introduces a tolerance relation to a discrete set to formulate the continuity of the discrete patterns. The model proposed herein includes one- and two-reach methods based on the assumption that dot patterns can be represented in the proposed extended tolerance space (ETS). Both methods are used to construct a ratio neighborhood graph (RANG), calculate tolerance from the diagram, compute the new RANG, and then rebuild continuous structures from the new RANG with a combinatorial procedure. Experiments are conducted to show the high consistency of the proposed model with human perception for various shapes of dot patterns, its ability to simulate Gestalt proximity and similarity principles, and its potential application in computer vision. In addition, the close relationship of the proposed model with the Pure Distance Law is comprehensively revealed, and the hierarchical representation of perceptual grouping is simulated with an adaptation of the proposed model based on the ETS.",
+   "tldr": "A computational model inspired by tolerance space theory simulating the human perceptual grouping of dot patterns is proposed, and the close relationship of the proposed model with the Pure Distance Law is comprehensively revealed.",
+   "citationCount": 9,
+   "pdf": "https://doi.org/10.1167/jov.21.5.23",
+   "url": "https://www.semanticscholar.org/paper/ee51f61ee2e236cc753ae1256bcc7e6eb42b896a",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "ee51f61ee2e236cc753ae1256bcc7e6eb42b896a",
+    "doi": "10.1167/jov.21.5.23"
+   },
+   "key": "doi:10.1167/jov.21.5.23",
+   "verified": true,
+   "firstSeen": "2026-12-03T07:19:14Z",
+   "lastSeen": "2026-12-03T07:19:14Z"
+  },
   {
    "refs": [
     {
