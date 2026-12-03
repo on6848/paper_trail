@@ -1,0 +1,59 @@
+[
+ {
+  "url": "10.1109/VAST.2017.8585487",
+  "title": "The \"y\" of it Matters, Even for Storyline Visualization",
+  "context": "SVENを論文5.1節どおりに作り直し、1段目144本で動かした",
+  "project": "",
+  "tags": [
+   "storyline",
+   "レイアウト手法"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T10:37:06Z"
+ },
+ {
+  "url": "10.1007/BF01187020",
+  "title": "Edge crossings in drawings of bipartite graphs",
+  "context": "SVENが初めの並びに使う中央値法の出典。同点・偶数の中央値の決め方",
+  "project": "",
+  "tags": [
+   "レイアウト手法"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T10:37:06Z"
+ },
+ {
+  "url": "10.1016/S0166-218X(02)00205-6",
+  "title": "A note on greedy algorithms for the maximum weighted independent set problem",
+  "context": "SVENのalignmentで揃える辺を選ぶ貪欲法の出典",
+  "project": "",
+  "tags": [
+   "レイアウト手法"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T10:37:06Z"
+ },
+ {
+  "url": "10.1109/32.221135",
+  "title": "A Technique for Drawing Directed Graphs",
+  "context": "SVENの高さを決めるNetwork Simplexと中央値法の往復の出典",
+  "project": "",
+  "tags": [
+   "レイアウト手法"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T10:37:06Z"
+ },
+ {
+  "url": "10.1109/TVCG.2025.3634228",
+  "title": "F2Stories: A Modular Framework for Multi-Objective Optimization of Storylines with a Focus on Fairness",
+  "context": "交差最小モードで線の高さをどう決めるか本文を読みたい（PDF依頼中）",
+  "project": "",
+  "tags": [
+   "storyline",
+   "レイアウト手法"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T10:37:06Z"
+ }
+]
