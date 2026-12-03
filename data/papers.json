@@ -1,6 +1,254 @@
 {
- "updated": "2026-12-03T12:02:34+00:00",
+ "updated": "2026-12-03T12:16:21+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:58:11Z",
+     "source": "chat",
+     "project": null,
+     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
+     "url": "https://doi.org/10.1109/TVCG.2026.3683064"
+    },
+    {
+     "at": "2026-12-03T12:15:09Z",
+     "source": "chat",
+     "project": null,
+     "context": "起案者のPDFで本文確認。場面=EXT/INT見出し、関係は節点リンク図。評価は学生23名Likertのみ",
+     "url": "https://doi.org/10.1109/TVCG.2026.3683064"
+    }
+   ],
+   "title": "ActorVis: A Visual Analytics Approach for Script Exploration and Performance Guidance",
+   "authors": [
+    "Xiang-Yang Wu",
+    "Xiao-Mei Hu",
+    "Hong-Jie He",
+    "Wei Chen",
+    "Zhen Liu",
+    "Zhi-Guang Zhou"
+   ],
+   "year": 2026,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": "Understanding and interpreting a script is essential for effective acting. Existing visualization methods, however, primarily focus on general narrative comprehension and often neglect actors’ specific cognitive and expressive needs. To address this gap, we propose an actor-oriented visual analytics approach that automatically extracts key script features, including implicit emotions, causal relationships, and critical events, to support rapid comprehension of coherent storylines. These extracted features are integrated into a coordinated multi-view visualization, enabling actors to analyze and explore scripts comprehensively and gain deeper insights into the narrative. Furthermore, we introduce a method for structuring performance guidance, converting script events into interpretable, multi-stage recommendations that adapt to individual acting styles. Actor feedback is incorporated to iteratively refine these recommendations, ensuring alignment with personal performance traits. To demonstrate the practicality of our approach, we implement ActorVis, a system that operationalizes these methods and provides actors with interactive visualizations and adaptive performance guidance. Case studies and user evaluations confirm the approach’s effectiveness in facilitating rapid script understanding and enhancing personalized performance support.",
+   "tldr": null,
+   "citationCount": 0,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/573d6725eadf2ee4124fc7298faafaa2b50b1f15",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "573d6725eadf2ee4124fc7298faafaa2b50b1f15",
+    "doi": "10.1109/tvcg.2026.3683064"
+   },
+   "key": "doi:10.1109/tvcg.2026.3683064",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:58:11Z",
+   "lastSeen": "2026-12-03T12:15:09Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:57:57Z",
+     "source": "chat",
+     "project": null,
+     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
+     "url": "https://doi.org/10.1145/2801040.2801067"
+    },
+    {
+     "at": "2026-12-03T12:15:09Z",
+     "source": "chat",
+     "project": null,
+     "context": "起案者のPDFで本文確認。2頁ポスター。近さ=値の推移の類似。配置の式に不備、評価は事例のみ",
+     "url": "https://doi.org/10.1145/2801040.2801067"
+    }
+   ],
+   "title": "A Layout Technique for Storyline-based Visualization of Consecutive Numerical Time-varying Data",
+   "authors": [
+    "Sayaka Yagi",
+    "T. Itoh",
+    "M. Takatsuka"
+   ],
+   "year": 2015,
+   "venue": "International Symposiu on Visual Information Communication and Interaction",
+   "abstract": null,
+   "tldr": "The technique measures similarity of each elements and draw similar elements as proximity storyline and reflects differential values on storyline as a visual variable to emphasize the amount of line changes.",
+   "citationCount": 4,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/bd2e809b963d344726a625363b66a459f3ea3de9",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "bd2e809b963d344726a625363b66a459f3ea3de9",
+    "doi": "10.1145/2801040.2801067"
+   },
+   "key": "doi:10.1145/2801040.2801067",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:57:57Z",
+   "lastSeen": "2026-12-03T12:15:09Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:57:57Z",
+     "source": "chat",
+     "project": null,
+     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
+     "url": "https://doi.org/10.1109/IV51561.2020.00046"
+    },
+    {
+     "at": "2026-12-03T12:15:09Z",
+     "source": "chat",
+     "project": null,
+     "context": "起案者のPDFで本文確認。線は場所(緯度経度)で人物でない。交差のみmedian法。人の評価なし",
+     "url": "https://doi.org/10.1109/IV51561.2020.00046"
+    }
+   ],
+   "title": "Integrated Spatio-temporal Storyline Visualization with Low Crossover",
+   "authors": [
+    "Xi He",
+    "Ying Zhu"
+   ],
+   "year": 2020,
+   "venue": "International Conference on Information Visualisation",
+   "abstract": "A story is a chain of events. Each event has multiple dimensions, including time, location, characters, actions, and context. Storyline visualizations attempt to visually present the many dimensions of a story’s events and their relationships. Integrating the temporal and spatial dimension in a single visualization view is often desirable but highly challenging. One of the main reasons is that spatial data is inherently 2D while temporal data is inherently 1D. We propose a storyline visualization technique that integrate both time and location information in a single view. We have developed a timeline-based visualization method that maintains regular ordering of temporal and spatial dimensions. We also developed a heuristic method to reduce excessive line crossovers for large data sets. Through case studies, we show that this visualization method provide a good balance in integrating temporal and spatial dimensions.",
+   "tldr": null,
+   "citationCount": 2,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/f5e9ad095163be37d5c6550e255c4b9835da72d7",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "f5e9ad095163be37d5c6550e255c4b9835da72d7",
+    "doi": "10.1109/iv51561.2020.00046"
+   },
+   "key": "doi:10.1109/iv51561.2020.00046",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:57:57Z",
+   "lastSeen": "2026-12-03T12:15:09Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:57:57Z",
+     "source": "chat",
+     "project": null,
+     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
+     "url": "https://doi.org/10.1145/3638380.3638384"
+    },
+    {
+     "at": "2026-12-03T12:15:09Z",
+     "source": "chat",
+     "project": null,
+     "context": "起案者のPDFで本文確認。場面→章。関係は線の近さでなく台詞数の有向グラフ。10名形成的評価",
+     "url": "https://doi.org/10.1145/3638380.3638384"
+    }
+   ],
+   "title": "Clover Connections: Visualising Character Dynamics in Novels for Non-Experts",
+   "authors": [
+    "Natalie House",
+    "Andrew Johnston"
+   ],
+   "year": 2023,
+   "venue": "Australasian Computer-Human Interaction Conference",
+   "abstract": "Many literature enthusiasts join communities to discuss their favourite fictional characters and novels, but meaningful insights may be slow to achieve and share when attempting to recall or verify the textual basis of their personal perspectives. Information visualisations can present text-derived data to make its summarisation and exploration both accessible and intuitive, yet visualisations of literary works are mostly tailored to expert workflows. This design study addresses this gap, comprehensively detailing our process of uncovering the tasks, data, and visual design requirements to implement Clover Connections, a visualisation of text-derived data for non-experts. Its layout features clover-shaped glyphs, storylines, and arcs to visually represent and connect temporal, social and personal data on characters in novels, which we demonstrate using datasets built from two popular novels. A formative user evaluation study with non-expert participants showed Clover Connections supports multiple general character analysis tasks, and provided qualitative insights that encourage future work.",
+   "tldr": "This design study comprehensively detailing the process of uncovering the tasks, data, and visual design requirements to implement Clover Connections, a visualisation of text-derived data for non-experts.",
+   "citationCount": 1,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/6c352fd25964abe8dc4b66b55c2ffb24b52bcee9",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "6c352fd25964abe8dc4b66b55c2ffb24b52bcee9",
+    "doi": "10.1145/3638380.3638384"
+   },
+   "key": "doi:10.1145/3638380.3638384",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:57:57Z",
+   "lastSeen": "2026-12-03T12:15:09Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:57:57Z",
+     "source": "chat",
+     "project": null,
+     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
+     "url": "https://doi.org/10.1145/3726986.3726996"
+    },
+    {
+     "at": "2026-12-03T12:15:09Z",
+     "source": "chat",
+     "project": null,
+     "context": "起案者のPDFで本文確認。N=4参加者内、Q1で141.69s対272.99s、TLX軽い。評価設計を流用可",
+     "url": "https://doi.org/10.1145/3726986.3726996"
+    }
+   ],
+   "title": "Examining the Effectiveness of Storyline Visualisation for Understanding Wargame Scenarios: A Pilot Study",
+   "authors": [
+    "A. Cunningham",
+    "Steven Wark",
+    "Benjamin Volmer",
+    "Marcin Nowina-Krowicki",
+    "Wolfgang Mayer",
+    "S. Underwood",
+    "Greg O'Keefe",
+    "S. Shekh"
+   ],
+   "year": 2024,
+   "venue": "Australasian Computer-Human Interaction Conference",
+   "abstract": "Wargames are a training tool for developing strategic knowledge and approaches to complex situations. Understanding the wargame scenario for review and post-game analysis is an important aspect of the learning process. We have developed a storyline visualisation for a wargame scenario that depicts the units, their actions, and interactions overtime in a single view. We ran a quantitative pilot user study (N = 4) comparing storyline visualisation to the more common geospatial map of approached used for wargame scenarios. Our early pilot results suggest storyline visualisation was both faster and more accurate for complex questions. We also found that participants subjectively rated a lower level of effort required when using the storyline visualisation.",
+   "tldr": "A storyline visualisation for a wargame scenario that depicts the units, their actions, and interactions overtime in a single view, and it is found that participants subjectively rated a lower level of effort required when using the storyline visualisation.",
+   "citationCount": 0,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/bd39f34d3a86eab41e8a387143efad09774f4197",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "bd39f34d3a86eab41e8a387143efad09774f4197",
+    "doi": "10.1145/3726986.3726996"
+   },
+   "key": "doi:10.1145/3726986.3726996",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:57:57Z",
+   "lastSeen": "2026-12-03T12:15:09Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:57:57Z",
+     "source": "chat",
+     "project": null,
+     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
+     "url": "https://doi.org/10.1109/TVCG.2025.3634656"
+    },
+    {
+     "at": "2026-12-03T12:15:09Z",
+     "source": "chat",
+     "project": null,
+     "context": "起案者のPDFで本文確認。変化点検出で会合を作り、StoryFlow3段+領域境界のQP(式2,3)",
+     "url": "https://doi.org/10.1109/TVCG.2025.3634656"
+    }
+   ],
+   "title": "TactiVis: Towards Better Understanding of Team-Based Combat Tactics",
+   "authors": [
+    "Han-Cheng Zhang",
+    "Guo-Zheng Li",
+    "Min Lu",
+    "Jincheng Li",
+    "C. Liu"
+   ],
+   "year": 2025,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": "Team-based combat scenarios are prevalent in various real-world applications like video gaming. Analyzing tactics in these scenarios is essential for gaining insights into game processes and improving combat behaviors. The decision-making data in team-based combat include character actions, movement trajectories, and event sequences. Existing studies face challenges in visualizing and analyzing combat tactics due to the complexity and the multifaceted characteristics of the decision-making data. To address these challenges, we introduce TactiVis, a visual analytics system designed for analyzing combat decision-making behavior. Using MOBA game as a representative case of team-based combat, TactiVis adopts a macro-to-micro tactics visual analytics framework consisting of three stages: match-level analysis, event-level understanding, and character-level comparison. In the TactiVis system, we introduce the v-storyline visualization, which encodes positions along the vertical axis to reveal tactical patterns. Case studies and a usability study demonstrate the utility and usability of TactiVis for helping analysts understand combat patterns and analyze tactics.",
+   "tldr": null,
+   "citationCount": 0,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/7fd90de7feebbbaa837f4d9d18db92301089ae02",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "7fd90de7feebbbaa837f4d9d18db92301089ae02",
+    "doi": "10.1109/tvcg.2025.3634656"
+   },
+   "key": "doi:10.1109/tvcg.2025.3634656",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:57:57Z",
+   "lastSeen": "2026-12-03T12:15:09Z"
+  },
   {
    "refs": [
     {
@@ -337,42 +585,6 @@
     "arxiv": "2608.17834"
    },
    "key": "arxiv:2608.17834",
-   "verified": true,
-   "firstSeen": "2026-12-03T11:58:11Z",
-   "lastSeen": "2026-12-03T11:58:11Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-03T11:58:11Z",
-     "source": "chat",
-     "project": null,
-     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
-     "url": "https://doi.org/10.1109/TVCG.2026.3683064"
-    }
-   ],
-   "title": "ActorVis: A Visual Analytics Approach for Script Exploration and Performance Guidance",
-   "authors": [
-    "Xiang-Yang Wu",
-    "Xiao-Mei Hu",
-    "Hong-Jie He",
-    "Wei Chen",
-    "Zhen Liu",
-    "Zhi-Guang Zhou"
-   ],
-   "year": 2026,
-   "venue": "IEEE Transactions on Visualization and Computer Graphics",
-   "abstract": "Understanding and interpreting a script is essential for effective acting. Existing visualization methods, however, primarily focus on general narrative comprehension and often neglect actors’ specific cognitive and expressive needs. To address this gap, we propose an actor-oriented visual analytics approach that automatically extracts key script features, including implicit emotions, causal relationships, and critical events, to support rapid comprehension of coherent storylines. These extracted features are integrated into a coordinated multi-view visualization, enabling actors to analyze and explore scripts comprehensively and gain deeper insights into the narrative. Furthermore, we introduce a method for structuring performance guidance, converting script events into interpretable, multi-stage recommendations that adapt to individual acting styles. Actor feedback is incorporated to iteratively refine these recommendations, ensuring alignment with personal performance traits. To demonstrate the practicality of our approach, we implement ActorVis, a system that operationalizes these methods and provides actors with interactive visualizations and adaptive performance guidance. Case studies and user evaluations confirm the approach’s effectiveness in facilitating rapid script understanding and enhancing personalized performance support.",
-   "tldr": null,
-   "citationCount": 0,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/573d6725eadf2ee4124fc7298faafaa2b50b1f15",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "573d6725eadf2ee4124fc7298faafaa2b50b1f15",
-    "doi": "10.1109/tvcg.2026.3683064"
-   },
-   "key": "doi:10.1109/tvcg.2026.3683064",
    "verified": true,
    "firstSeen": "2026-12-03T11:58:11Z",
    "lastSeen": "2026-12-03T11:58:11Z"
@@ -1000,39 +1212,6 @@
      "source": "chat",
      "project": null,
      "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
-     "url": "https://doi.org/10.1145/2801040.2801067"
-    }
-   ],
-   "title": "A Layout Technique for Storyline-based Visualization of Consecutive Numerical Time-varying Data",
-   "authors": [
-    "Sayaka Yagi",
-    "T. Itoh",
-    "M. Takatsuka"
-   ],
-   "year": 2015,
-   "venue": "International Symposiu on Visual Information Communication and Interaction",
-   "abstract": null,
-   "tldr": "The technique measures similarity of each elements and draw similar elements as proximity storyline and reflects differential values on storyline as a visual variable to emphasize the amount of line changes.",
-   "citationCount": 4,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/bd2e809b963d344726a625363b66a459f3ea3de9",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "bd2e809b963d344726a625363b66a459f3ea3de9",
-    "doi": "10.1145/2801040.2801067"
-   },
-   "key": "doi:10.1145/2801040.2801067",
-   "verified": true,
-   "firstSeen": "2026-12-03T11:57:57Z",
-   "lastSeen": "2026-12-03T11:57:57Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-03T11:57:57Z",
-     "source": "chat",
-     "project": null,
-     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
      "url": "https://www.semanticscholar.org/paper/94691e46799a29aa4efdd8371ba0056fa93e87e2"
     }
    ],
@@ -1149,38 +1328,6 @@
     "s2": "bc60645310831398ad85e5042053af077cbf7a56"
    },
    "key": "s2:bc60645310831398ad85e5042053af077cbf7a56",
-   "verified": true,
-   "firstSeen": "2026-12-03T11:57:57Z",
-   "lastSeen": "2026-12-03T11:57:57Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-03T11:57:57Z",
-     "source": "chat",
-     "project": null,
-     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
-     "url": "https://doi.org/10.1109/IV51561.2020.00046"
-    }
-   ],
-   "title": "Integrated Spatio-temporal Storyline Visualization with Low Crossover",
-   "authors": [
-    "Xi He",
-    "Ying Zhu"
-   ],
-   "year": 2020,
-   "venue": "International Conference on Information Visualisation",
-   "abstract": "A story is a chain of events. Each event has multiple dimensions, including time, location, characters, actions, and context. Storyline visualizations attempt to visually present the many dimensions of a story’s events and their relationships. Integrating the temporal and spatial dimension in a single visualization view is often desirable but highly challenging. One of the main reasons is that spatial data is inherently 2D while temporal data is inherently 1D. We propose a storyline visualization technique that integrate both time and location information in a single view. We have developed a timeline-based visualization method that maintains regular ordering of temporal and spatial dimensions. We also developed a heuristic method to reduce excessive line crossovers for large data sets. Through case studies, we show that this visualization method provide a good balance in integrating temporal and spatial dimensions.",
-   "tldr": null,
-   "citationCount": 2,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/f5e9ad095163be37d5c6550e255c4b9835da72d7",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "f5e9ad095163be37d5c6550e255c4b9835da72d7",
-    "doi": "10.1109/iv51561.2020.00046"
-   },
-   "key": "doi:10.1109/iv51561.2020.00046",
    "verified": true,
    "firstSeen": "2026-12-03T11:57:57Z",
    "lastSeen": "2026-12-03T11:57:57Z"
@@ -1385,111 +1532,6 @@
     "doi": "10.30630/joiv.7.4.01608"
    },
    "key": "doi:10.30630/joiv.7.4.01608",
-   "verified": true,
-   "firstSeen": "2026-12-03T11:57:57Z",
-   "lastSeen": "2026-12-03T11:57:57Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-03T11:57:57Z",
-     "source": "chat",
-     "project": null,
-     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
-     "url": "https://doi.org/10.1145/3638380.3638384"
-    }
-   ],
-   "title": "Clover Connections: Visualising Character Dynamics in Novels for Non-Experts",
-   "authors": [
-    "Natalie House",
-    "Andrew Johnston"
-   ],
-   "year": 2023,
-   "venue": "Australasian Computer-Human Interaction Conference",
-   "abstract": "Many literature enthusiasts join communities to discuss their favourite fictional characters and novels, but meaningful insights may be slow to achieve and share when attempting to recall or verify the textual basis of their personal perspectives. Information visualisations can present text-derived data to make its summarisation and exploration both accessible and intuitive, yet visualisations of literary works are mostly tailored to expert workflows. This design study addresses this gap, comprehensively detailing our process of uncovering the tasks, data, and visual design requirements to implement Clover Connections, a visualisation of text-derived data for non-experts. Its layout features clover-shaped glyphs, storylines, and arcs to visually represent and connect temporal, social and personal data on characters in novels, which we demonstrate using datasets built from two popular novels. A formative user evaluation study with non-expert participants showed Clover Connections supports multiple general character analysis tasks, and provided qualitative insights that encourage future work.",
-   "tldr": "This design study comprehensively detailing the process of uncovering the tasks, data, and visual design requirements to implement Clover Connections, a visualisation of text-derived data for non-experts.",
-   "citationCount": 1,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/6c352fd25964abe8dc4b66b55c2ffb24b52bcee9",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "6c352fd25964abe8dc4b66b55c2ffb24b52bcee9",
-    "doi": "10.1145/3638380.3638384"
-   },
-   "key": "doi:10.1145/3638380.3638384",
-   "verified": true,
-   "firstSeen": "2026-12-03T11:57:57Z",
-   "lastSeen": "2026-12-03T11:57:57Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-03T11:57:57Z",
-     "source": "chat",
-     "project": null,
-     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
-     "url": "https://doi.org/10.1145/3726986.3726996"
-    }
-   ],
-   "title": "Examining the Effectiveness of Storyline Visualisation for Understanding Wargame Scenarios: A Pilot Study",
-   "authors": [
-    "A. Cunningham",
-    "Steven Wark",
-    "Benjamin Volmer",
-    "Marcin Nowina-Krowicki",
-    "Wolfgang Mayer",
-    "S. Underwood",
-    "Greg O'Keefe",
-    "S. Shekh"
-   ],
-   "year": 2024,
-   "venue": "Australasian Computer-Human Interaction Conference",
-   "abstract": "Wargames are a training tool for developing strategic knowledge and approaches to complex situations. Understanding the wargame scenario for review and post-game analysis is an important aspect of the learning process. We have developed a storyline visualisation for a wargame scenario that depicts the units, their actions, and interactions overtime in a single view. We ran a quantitative pilot user study (N = 4) comparing storyline visualisation to the more common geospatial map of approached used for wargame scenarios. Our early pilot results suggest storyline visualisation was both faster and more accurate for complex questions. We also found that participants subjectively rated a lower level of effort required when using the storyline visualisation.",
-   "tldr": "A storyline visualisation for a wargame scenario that depicts the units, their actions, and interactions overtime in a single view, and it is found that participants subjectively rated a lower level of effort required when using the storyline visualisation.",
-   "citationCount": 0,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/bd39f34d3a86eab41e8a387143efad09774f4197",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "bd39f34d3a86eab41e8a387143efad09774f4197",
-    "doi": "10.1145/3726986.3726996"
-   },
-   "key": "doi:10.1145/3726986.3726996",
-   "verified": true,
-   "firstSeen": "2026-12-03T11:57:57Z",
-   "lastSeen": "2026-12-03T11:57:57Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-03T11:57:57Z",
-     "source": "chat",
-     "project": null,
-     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
-     "url": "https://doi.org/10.1109/TVCG.2025.3634656"
-    }
-   ],
-   "title": "TactiVis: Towards Better Understanding of Team-Based Combat Tactics",
-   "authors": [
-    "Han-Cheng Zhang",
-    "Guo-Zheng Li",
-    "Min Lu",
-    "Jincheng Li",
-    "C. Liu"
-   ],
-   "year": 2025,
-   "venue": "IEEE Transactions on Visualization and Computer Graphics",
-   "abstract": "Team-based combat scenarios are prevalent in various real-world applications like video gaming. Analyzing tactics in these scenarios is essential for gaining insights into game processes and improving combat behaviors. The decision-making data in team-based combat include character actions, movement trajectories, and event sequences. Existing studies face challenges in visualizing and analyzing combat tactics due to the complexity and the multifaceted characteristics of the decision-making data. To address these challenges, we introduce TactiVis, a visual analytics system designed for analyzing combat decision-making behavior. Using MOBA game as a representative case of team-based combat, TactiVis adopts a macro-to-micro tactics visual analytics framework consisting of three stages: match-level analysis, event-level understanding, and character-level comparison. In the TactiVis system, we introduce the v-storyline visualization, which encodes positions along the vertical axis to reveal tactical patterns. Case studies and a usability study demonstrate the utility and usability of TactiVis for helping analysts understand combat patterns and analyze tactics.",
-   "tldr": null,
-   "citationCount": 0,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/7fd90de7feebbbaa837f4d9d18db92301089ae02",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "7fd90de7feebbbaa837f4d9d18db92301089ae02",
-    "doi": "10.1109/tvcg.2025.3634656"
-   },
-   "key": "doi:10.1109/tvcg.2025.3634656",
    "verified": true,
    "firstSeen": "2026-12-03T11:57:57Z",
    "lastSeen": "2026-12-03T11:57:57Z"
@@ -3950,6 +3992,38 @@
    "key": "doi:10.1198/tech.2002.s78",
    "verified": true,
    "firstSeen": "2026-12-03T09:52:09Z",
+   "lastSeen": "2026-12-03T11:54:06Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:06Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（グラフ知覚）: Cleveland 1985（書籍）",
+     "url": null
+    }
+   ],
+   "title": "The elements of graphing data",
+   "authors": [
+    "W. Cleveland"
+   ],
+   "year": 1986,
+   "venue": null,
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 834,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/98e8bed0a65b33bdd5077e3d70a18bfe90bdea3c",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "98e8bed0a65b33bdd5077e3d70a18bfe90bdea3c",
+    "doi": "10.2307/1422498"
+   },
+   "key": "doi:10.2307/1422498",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:06Z",
    "lastSeen": "2026-12-03T11:54:06Z"
   },
   {
