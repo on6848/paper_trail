@@ -1,0 +1,50 @@
+[
+ {
+  "url": "10.1109/VAST.2017.8585487",
+  "title": "Visual Narratives: Large-scale Hierarchical Storyline Visualization",
+  "context": "SVEN（Arendt & Pirrung 2017）。無料で動く基準の候補",
+  "project": "",
+  "tags": [
+   "storyline",
+   "レイアウト手法"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T08:01:56Z"
+ },
+ {
+  "url": "10.1109/TVCG.2025.3634228",
+  "title": "F2Stories",
+  "context": "交差を厳密に最小化するILP。無料解法で基準にできるか",
+  "project": "",
+  "tags": [
+   "storyline",
+   "レイアウト手法"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T08:01:56Z"
+ },
+ {
+  "url": "2508.19802",
+  "title": "",
+  "context": "NarratiViz。並び固定でwiggle最適、HiGHSで無料",
+  "project": "",
+  "tags": [
+   "storyline",
+   "レイアウト手法"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T08:01:56Z"
+ },
+ {
+  "url": "2409.02858",
+  "title": "",
+  "context": "Dobler 2024 交差最小のILP。Gurobi必須なので後回し",
+  "project": "",
+  "tags": [
+   "storyline",
+   "レイアウト手法"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T08:01:56Z"
+ }
+]
