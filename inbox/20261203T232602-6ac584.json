@@ -1,0 +1,86 @@
+[
+ {
+  "url": "2504.02217",
+  "title": "The Plot Thickens: Quantitative Part-by-Part Exploration of MLLM Visualization Literacy",
+  "context": "他のVLM研究の方法: 図の要素を系統的に変え20反復+回帰",
+  "project": "",
+  "tags": [
+   "可視化リテラシー",
+   "VLM評価"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T23:25:53Z"
+ },
+ {
+  "url": "2503.10857",
+  "title": "Towards Understanding Graphical Perception in Large Multimodal Models",
+  "context": "他のVLM研究の方法: 合成図・視覚要素分解・人の基準",
+  "project": "",
+  "tags": [
+   "可視化リテラシー",
+   "VLM評価"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T23:25:53Z"
+ },
+ {
+  "url": "2606.03142",
+  "title": "Disentangling Visual and Factual Correctness in LVLMs' Visualization Literacy",
+  "context": "他のVLM研究の方法: 反事実図・画像なし対照・人N=30",
+  "project": "",
+  "tags": [
+   "可視化リテラシー",
+   "VLM評価"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T23:25:53Z"
+ },
+ {
+  "url": "2507.18022",
+  "title": "Does visualization help AI understand data?",
+  "context": "他のVLM研究の方法: 空白画像・誤った図の対照条件",
+  "project": "",
+  "tags": [
+   "可視化リテラシー",
+   "VLM評価"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T23:25:53Z"
+ },
+ {
+  "url": "2407.10996",
+  "title": "Visualization Literacy of Multimodal Large Language Models: A Comparative Study",
+  "context": "VLAT等の標準テストで人と比較する系統の例",
+  "project": "",
+  "tags": [
+   "可視化リテラシー",
+   "VLM評価"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T23:25:53Z"
+ },
+ {
+  "url": "2501.16277",
+  "title": "Do LLMs Have Visualization Literacy? An Evaluation on Modified Visualizations to Test Generalization in Data Interpretation",
+  "context": "reVLAT: 事前知識を外すため値を乱数化した改変版",
+  "project": "",
+  "tags": [
+   "可視化リテラシー",
+   "VLM評価"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T23:25:53Z"
+ },
+ {
+  "url": "2504.05445",
+  "title": "Probing the Visualization Literacy of Vision Language Models",
+  "context": "VLMの可視化リテラシー診断の例",
+  "project": "",
+  "tags": [
+   "可視化リテラシー",
+   "VLM評価"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T23:25:53Z"
+ }
+]
