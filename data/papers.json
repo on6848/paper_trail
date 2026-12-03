@@ -1,6 +1,82 @@
 {
- "updated": "2026-12-03T08:21:09+00:00",
+ "updated": "2026-12-03T08:29:26+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T08:00:50Z",
+     "source": "chat",
+     "project": null,
+     "context": "StoryFlowが交差を最優先した根拠（Purchase 1997）",
+     "url": null
+    },
+    {
+     "at": "2026-12-03T08:29:03Z",
+     "source": "chat",
+     "project": null,
+     "context": "起案者からPDF。交差が読み取りに最も効くという根拠",
+     "url": "https://doi.org/10.1007/3-540-63938-1_67"
+    }
+   ],
+   "title": "Which Aesthetic has the Greatest Effect on Human Understanding?",
+   "authors": [
+    "H. Purchase"
+   ],
+   "year": 1997,
+   "venue": "International Symposium Graph Drawing and Network Visualization",
+   "abstract": null,
+   "tldr": "In the creation of graph drawing algorithms and systems, designers claim that by producing layouts that optimise certain aesthetic qualities, the graphs are easier to understand.",
+   "citationCount": 662,
+   "pdf": "https://link.springer.com/content/pdf/10.1007%2F3-540-63938-1_67.pdf",
+   "url": "https://www.semanticscholar.org/paper/2093f880868776f3e5f89bf676771bec2356ffbf",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "2093f880868776f3e5f89bf676771bec2356ffbf",
+    "doi": "10.1007/3-540-63938-1_67"
+   },
+   "key": "doi:10.1007/3-540-63938-1_67",
+   "verified": true,
+   "firstSeen": "2026-12-03T08:00:50Z",
+   "lastSeen": "2026-12-03T08:29:03Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T08:29:03Z",
+     "source": "chat",
+     "project": null,
+     "context": "起案者からPDF。束の交差という別の物差し",
+     "url": "https://doi.org/10.7155/jgaa.00443"
+    }
+   ],
+   "title": "Block Crossings in Storyline Visualizations",
+   "authors": [
+    "Thomas Van Dijk",
+    "Martin Fink",
+    "Norbert Fischer",
+    "Fabian Lipp",
+    "Peter Markfelder",
+    "Alexander Ravsky",
+    "Subhash Suri",
+    "Alexander Wolff"
+   ],
+   "year": 2017,
+   "venue": "Journal of Graph Algorithms and Applications",
+   "abstract": "Storyline visualizations help visualize encounters of the characters in a story over time. Each character is represented by an x-monotone curve that goes from left to right visualizing progression of time. A meeting is represented by having the characters that participate in the meeting run close together for some time. In order to keep the visual complexity low, rather than just minimizing pairwise crossings of curves, we propose to count block crossings, that is, pairs of intersecting bundles of lines. In a block crossing, two blocks of parallel lines intersect each other, which is less distracting than the same number of individual crossings being spread over the drawing. In this paper, we show that minimizing the number of block crossings is NP-hard, even if all meetings are of size 2. For this special case, we present a greedy heuristic, which we evaluate experimentally. We show that the general case is fixed-parameter tractable. Our main results is a constant-factor approximation algorithm for meetings of bounded size. The algorithm is based on (approximately) solving a hyperedge deletion problem on hypergraphs that may be of independent interest.",
+   "tldr": null,
+   "citationCount": 11,
+   "pdf": null,
+   "url": "https://doi.org/10.7155/jgaa.00443",
+   "metaSource": "crossref",
+   "ids": {
+    "doi": "10.7155/jgaa.00443"
+   },
+   "key": "doi:10.7155/jgaa.00443",
+   "verified": true,
+   "firstSeen": "2026-12-03T08:29:03Z",
+   "lastSeen": "2026-12-03T08:29:03Z"
+  },
   {
    "refs": [
     {
@@ -651,38 +727,6 @@
     "doi": "10.1109/32.221135"
    },
    "key": "doi:10.1109/32.221135",
-   "verified": true,
-   "firstSeen": "2026-12-03T08:00:50Z",
-   "lastSeen": "2026-12-03T08:00:50Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-03T08:00:50Z",
-     "source": "chat",
-     "project": null,
-     "context": "StoryFlowが交差を最優先した根拠（Purchase 1997）",
-     "url": null
-    }
-   ],
-   "title": "Which Aesthetic has the Greatest Effect on Human Understanding?",
-   "authors": [
-    "H. Purchase"
-   ],
-   "year": 1997,
-   "venue": "International Symposium Graph Drawing and Network Visualization",
-   "abstract": null,
-   "tldr": "In the creation of graph drawing algorithms and systems, designers claim that by producing layouts that optimise certain aesthetic qualities, the graphs are easier to understand.",
-   "citationCount": 662,
-   "pdf": "https://link.springer.com/content/pdf/10.1007%2F3-540-63938-1_67.pdf",
-   "url": "https://www.semanticscholar.org/paper/2093f880868776f3e5f89bf676771bec2356ffbf",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "2093f880868776f3e5f89bf676771bec2356ffbf",
-    "doi": "10.1007/3-540-63938-1_67"
-   },
-   "key": "doi:10.1007/3-540-63938-1_67",
    "verified": true,
    "firstSeen": "2026-12-03T08:00:50Z",
    "lastSeen": "2026-12-03T08:00:50Z"
