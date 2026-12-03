@@ -1,6 +1,1755 @@
 {
- "updated": "2026-12-03T11:56:22+00:00",
+ "updated": "2026-12-03T11:58:44+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:47Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（色）: color difference vs size",
+     "url": "https://doi.org/10.2352/cic.2014.22.1.art00045"
+    }
+   ],
+   "title": "An Engineering Model for Color Difference as a Function of Size",
+   "authors": [
+    "M. Stone",
+    "D. Szafir",
+    "Vidya Setlur"
+   ],
+   "year": 2014,
+   "venue": "International Conference on Communications in Computing",
+   "abstract": "This work describes a ﬁrst step towards the creation of an engineering model for the perception of color difference as a function of size. Our approach is to non-uniformly rescale CIELAB using data from crowdsourced experiments, such as those run on Amazon Mechanical Turk. In such experiments, the inevitable variations in viewing conditions reﬂect the environment many applications must run in. Our goal is to create a useful model for design applications where it is important to make colors distinct, but for which a small set of highly distinct colors is inadequate.",
+   "tldr": "The approach is to non-uniformly rescale CIELAB using data from crowdsourced experiments, such as those run on Amazon Mechanical Turk, to create a useful model for design applications where it is important to make colors distinct, but for which a small set of highly distinct colors is inadequate.",
+   "citationCount": 65,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/fbf7e8e8ecc47eceee4e3f86e3eecf5b489a350b",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "fbf7e8e8ecc47eceee4e3f86e3eecf5b489a350b",
+    "doi": "10.2352/cic.2014.22.1.art00045"
+   },
+   "key": "doi:10.2352/cic.2014.22.1.art00045",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:47Z",
+   "lastSeen": "2026-12-03T11:54:47Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:47Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（色）: color ramps",
+     "url": "https://doi.org/10.1109/tvcg.2019.2934284"
+    }
+   ],
+   "title": "Color Crafting: Automating the Construction of Designer Quality Color Ramps",
+   "authors": [
+    "Stephen Smart",
+    "Keke Wu",
+    "D. Szafir"
+   ],
+   "year": 2019,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": "Visualizations often encode numeric data using sequential and diverging color ramps. Effective ramps use colors that are sufficiently discriminable, align well with the data, and are aesthetically pleasing. Designers rely on years of experience to create high-quality color ramps. However, it is challenging for novice visualization developers that lack this experience to craft effective ramps as most guidelines for constructing ramps are loosely defined qualitative heuristics that are often difficult to apply. Our goal is to enable visualization developers to readily create effective color encodings using a single seed color. We do this using an algorithmic approach that models designer practices by analyzing patterns in the structure of designer-crafted color ramps. We construct these models from a corpus of 222 expert-designed color ramps, and use the results to automatically generate ramps that mimic designer practices. We evaluate our approach through an empirical study comparing the outputs of our approach with designer-crafted color ramps. Our models produce ramps that support accurate and aesthetically pleasing visualizations at least as well as designer ramps and that outperform conventional mathematical approaches.",
+   "tldr": "The goal is to enable visualization developers to readily create effective color encodings using a single seed color using an algorithmic approach that models designer practices by analyzing patterns in the structure of designer-crafted color ramps.",
+   "citationCount": 63,
+   "pdf": "https://arxiv.org/pdf/1908.00629",
+   "url": "https://www.semanticscholar.org/paper/41f8a0945181f1d9d81a3592cb886b20bd3634bc",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "41f8a0945181f1d9d81a3592cb886b20bd3634bc",
+    "arxiv": "1908.00629",
+    "doi": "10.1109/tvcg.2019.2934284"
+   },
+   "key": "arxiv:1908.00629",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:47Z",
+   "lastSeen": "2026-12-03T11:54:47Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:47Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（色）: categorical colors",
+     "url": "https://doi.org/10.1109/visual.1996.568118"
+    }
+   ],
+   "title": "Choosing effective colours for data visualization",
+   "authors": [
+    "Christopher G. Healey"
+   ],
+   "year": 1996,
+   "venue": "Proceedings of Seventh Annual IEEE Visualization '96",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 355,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/e573253e95f4203d9e752fce5497914806c608a2",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "e573253e95f4203d9e752fce5497914806c608a2",
+    "doi": "10.1109/visual.1996.568118"
+   },
+   "key": "doi:10.1109/visual.1996.568118",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:47Z",
+   "lastSeen": "2026-12-03T11:54:47Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:47Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（色）: semantic color",
+     "url": "https://doi.org/10.1111/cgf.12127"
+    }
+   ],
+   "title": "Selecting Semantically‐Resonant Colors for Data Visualization",
+   "authors": [
+    "Sharon Lin",
+    "Julie Fortuna",
+    "Chinmay Kulkarni",
+    "M. Stone",
+    "Jeffrey Heer"
+   ],
+   "year": 2013,
+   "venue": "Computer graphics forum (Print)",
+   "abstract": null,
+   "tldr": "An algorithm for automatic selection of semantically‐resonant colors to represent data (e.g., using blue for data about “oceans”, or pink for “love”) is introduced.",
+   "citationCount": 222,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/040ad282a2596645cea974e7671fd2242b773cb3",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "040ad282a2596645cea974e7671fd2242b773cb3",
+    "doi": "10.1111/cgf.12127"
+   },
+   "key": "doi:10.1111/cgf.12127",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:47Z",
+   "lastSeen": "2026-12-03T11:54:47Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:47Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（色）: categorical palettes",
+     "url": "https://doi.org/10.1109/tvcg.2016.2598918"
+    }
+   ],
+   "title": "Colorgorical: Creating discriminable and preferable color palettes for information visualization",
+   "authors": [
+    "Connor C. Gramazio",
+    "D. Laidlaw",
+    "Karen B. Schloss"
+   ],
+   "year": 2017,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 166,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/50cf7f5e77289014d78eb6ce86ca49c699052dc5",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "50cf7f5e77289014d78eb6ce86ca49c699052dc5",
+    "doi": "10.1109/tvcg.2016.2598918"
+   },
+   "key": "doi:10.1109/tvcg.2016.2598918",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:47Z",
+   "lastSeen": "2026-12-03T11:54:47Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:47Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（色）: color vision deficiency",
+     "url": "https://doi.org/10.1109/tvcg.2009.113"
+    }
+   ],
+   "title": "A Physiologically-based Model for Simulation of Color Vision Deficiency",
+   "authors": [
+    "G. Machado",
+    "Manuel M. Oliveira",
+    "L. Fernandes"
+   ],
+   "year": 2009,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": "Color vision deficiency (CVD) affects approximately 200 million people worldwide, compromising the ability of these individuals to effectively perform color and visualization-related tasks. This has a significant impact on their private and professional lives. We present a physiologically-based model for simulating color vision. Our model is based on the stage theory of human color vision and is derived from data reported in electrophysiological studies. It is the first model to consistently handle normal color vision, anomalous trichromacy, and dichromacy in a unified way. We have validated the proposed model through an experimental evaluation involving groups of color vision deficient individuals and normal color vision ones. Our model can provide insights and feedback on how to improve visualization experiences for individuals with CVD. It also provides a framework for testing hypotheses about some aspects of the retinal photoreceptors in color vision deficient individuals.",
+   "tldr": "The proposed physiologically-based model is the first model to consistently handle normal color vision, anomalous trichromacy, and dichromacy in a unified way and provides a framework for testing hypotheses about some aspects of the retinal photoreceptors in color vision deficient individuals.",
+   "citationCount": 208,
+   "pdf": "https://lume.ufrgs.br/bitstream/10183/27630/1/000751721.pdf",
+   "url": "https://www.semanticscholar.org/paper/aa4dc282682a63c907e7b57784188a4b625e7a71",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "aa4dc282682a63c907e7b57784188a4b625e7a71",
+    "doi": "10.1109/tvcg.2009.113"
+   },
+   "key": "doi:10.1109/tvcg.2009.113",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:47Z",
+   "lastSeen": "2026-12-03T11:54:47Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:47Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（色）: colormap survey",
+     "url": "https://doi.org/10.1109/tvcg.2015.2489649"
+    }
+   ],
+   "title": "A Survey of Colormaps in Visualization",
+   "authors": [
+    "Liang Zhou",
+    "C. Hansen"
+   ],
+   "year": 2015,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": "Colormaps are a vital method for users to gain insights into data in a visualization. With a good choice of colormaps, users are able to acquire information in the data more effectively and efficiently. In this survey, we attempt to provide readers with a comprehensive review of colormap generation techniques and provide readers a taxonomy which is helpful for finding appropriate techniques to use for their data and applications. Specifically, we first briefly introduce the basics of color spaces including color appearance models. In the core of our paper, we survey colormap generation techniques, including the latest advances in the field by grouping these techniques into four classes: procedural methods, user-study based methods, rule-based methods, and data-driven methods; we also include a section on methods that are beyond pure data comprehension purposes. We then classify colormapping techniques into a taxonomy for readers to quickly identify the appropriate techniques they might use. Furthermore, a representative set of visualization techniques that explicitly discuss the use of colormaps is reviewed and classified based on the nature of the data in these applications. Our paper is also intended to be a reference of colormap choices for readers when they are faced with similar data and/or tasks.",
+   "tldr": "This survey attempts to provide readers with a comprehensive review of colormap generation techniques and provides readers a taxonomy which is helpful for finding appropriate techniques to use for their data and applications.",
+   "citationCount": 157,
+   "pdf": "https://www.ncbi.nlm.nih.gov/pmc/articles/4959790",
+   "url": "https://www.semanticscholar.org/paper/a8004ae2a5cc422721e3bfd999d0399bd5bbeb39",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "a8004ae2a5cc422721e3bfd999d0399bd5bbeb39",
+    "doi": "10.1109/tvcg.2015.2489649"
+   },
+   "key": "doi:10.1109/tvcg.2015.2489649",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:47Z",
+   "lastSeen": "2026-12-03T11:54:47Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:47Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（色）: perceptually uniform colormap",
+     "url": "https://arxiv.org/abs/1509.03700"
+    }
+   ],
+   "title": "Good Colour Maps: How to Design Them",
+   "authors": [
+    "Peter Kovesi"
+   ],
+   "year": 2015,
+   "venue": "arXiv",
+   "abstract": "Many colour maps provided by vendors have highly uneven perceptual contrast over their range. It is not uncommon for colour maps to have perceptual flat spots that can hide a feature as large as one tenth of the total data range. Colour maps may also have perceptual discontinuities that induce the appearance of false features. Previous work in the design of perceptually uniform colour maps has mostly failed to recognise that CIELAB space is only designed to be perceptually uniform at very low spatial frequencies. The most important factor in designing a colour map is to ensure that the magnitude of the incremental change in perceptual lightness of the colours is uniform. The specific requirements for linear, diverging, rainbow and cyclic colour maps are developed in detail. To support this work two test images for evaluating colour maps are presented. The use of colour maps in combination with relief shading is considered and the conditions under which colour can enhance or disrupt relief shading are identified. Finally, a set of new basis colours for the construction of ternary images are presented. Unlike the RGB primaries these basis colours produce images whereby the salience of structures are consistent irrespective of the assignment of basis colours to data channels.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/1509.03700",
+   "url": "https://arxiv.org/abs/1509.03700",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "1509.03700"
+   },
+   "key": "arxiv:1509.03700",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:47Z",
+   "lastSeen": "2026-12-03T11:54:47Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:47Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（クラッタ）: visual clutter",
+     "url": "https://doi.org/10.1145/1054972.1055078"
+    }
+   ],
+   "title": "Feature congestion: a measure of display clutter",
+   "authors": [
+    "R. Rosenholtz",
+    "Yuanzhen Li",
+    "J. Mansfield",
+    "Zhen-Lan Jin"
+   ],
+   "year": 2005,
+   "venue": "International Conference on Human Factors in Computing Systems",
+   "abstract": null,
+   "tldr": "The Feature Congestion measure of display clutter is presented, based upon extensive modeling of the saliency of elements of a display, and upon a new operational definition of clutter.",
+   "citationCount": 355,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/abd1ff923d29cd05e3d663a904f66a9262a68422",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "abd1ff923d29cd05e3d663a904f66a9262a68422",
+    "doi": "10.1145/1054972.1055078"
+   },
+   "key": "doi:10.1145/1054972.1055078",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:47Z",
+   "lastSeen": "2026-12-03T11:54:47Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:47Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（クラッタ）: clutter reduction",
+     "url": "https://doi.org/10.1109/tvcg.2007.70535"
+    }
+   ],
+   "title": "A Taxonomy of Clutter Reduction for Information Visualisation",
+   "authors": [
+    "Geoffrey P. Ellis",
+    "A. Dix"
+   ],
+   "year": 2007,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": "Information visualisation is about gaining insight into data through a visual representation. This data is often multivariate and increasingly, the datasets are very large. To help us explore all this data, numerous visualisation applications, both commercial and research prototypes, have been designed using a variety of techniques and algorithms. Whether they are dedicated to geo-spatial data or skewed hierarchical data, most of the visualisations need to adopt strategies for dealing with overcrowded displays, brought about by too much data to fit in too small a display space. This paper analyses a large number of these clutter reduction methods, classifying them both in terms of how they deal with clutter reduction and more importantly, in terms of the benefits and losses. The aim of the resulting taxonomy is to act as a guide to match techniques to problems where different criteria may have different importance, and more importantly as a means to critique and hence develop existing and new techniques.",
+   "tldr": "The aim of the resulting taxonomy is to act as a guide to match techniques to problems where different criteria may have different importance, and more importantly as a means to critique and hence develop existing and new techniques.",
+   "citationCount": 464,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/788c74adcf51c74a92cf4fed44a8dad81f9e8ce7",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "788c74adcf51c74a92cf4fed44a8dad81f9e8ce7",
+    "doi": "10.1109/tvcg.2007.70535"
+   },
+   "key": "doi:10.1109/tvcg.2007.70535",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:47Z",
+   "lastSeen": "2026-12-03T11:54:47Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:47Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（クラッタ）: overplotting metrics",
+     "url": "https://doi.org/10.1007/978-3-540-24678-7_8"
+    }
+   ],
+   "title": "Quality Metrics for 2D Scatterplot Graphics: Automatically Reducing Visual Clutter",
+   "authors": [
+    "E. Bertini",
+    "G. Santucci"
+   ],
+   "year": 2004,
+   "venue": "International Symposium on Smart Graphics",
+   "abstract": null,
+   "tldr": "Through this approach, a formal model is provided to measure the visual clutter resulting from the representation of a large dataset on a physical device, obtaining some figures about the visualization decay and devising an automatic sampling strategy able to preserve relative densities.",
+   "citationCount": 52,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/a803bb6d0fbd3c3d03f95566fbef7052b92782dc",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "a803bb6d0fbd3c3d03f95566fbef7052b92782dc",
+    "doi": "10.1007/978-3-540-24678-7_8"
+   },
+   "key": "doi:10.1007/978-3-540-24678-7_8",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:47Z",
+   "lastSeen": "2026-12-03T11:54:47Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:47Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（クラッタ）: overdraw",
+     "url": "https://doi.org/10.1109/tvcg.2013.65"
+    }
+   ],
+   "title": "Splatterplots: Overcoming Overdraw in Scatter Plots",
+   "authors": [
+    "Adrian Mayorga",
+    "Michael Gleicher"
+   ],
+   "year": 2013,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": "We introduce Splatterplots, a novel presentation of scattered data that enables visualizations that scale beyond standard scatter plots. Traditional scatter plots suffer from overdraw (overlapping glyphs) as the number of points per unit area increases. Overdraw obscures outliers, hides data distributions, and makes the relationship among subgroups of the data difficult to discern. To address these issues, Splatterplots abstract away information such that the density of data shown in any unit of screen space is bounded, while allowing continuous zoom to reveal abstracted details. Abstraction automatically groups dense data points into contours and samples remaining points. We combine techniques for abstraction with perceptually based color blending to reveal the relationship between data subgroups. The resulting visualizations represent the dense regions of each subgroup of the data set as smooth closed shapes and show representative outliers explicitly. We present techniques that leverage the GPU for Splatterplot computation and rendering, enabling interaction with massive data sets. We show how Splatterplots can be an effective alternative to traditional methods of displaying scatter data communicating data trends, outliers, and data set relationships much like traditional scatter plots, but scaling to data sets of higher density and up to millions of points on the screen.",
+   "tldr": "It is shown how Splatterplots can be an effective alternative to traditional methods of displaying scatter data communicating data trends, outliers, and data set relationships much like traditional scatter plots, but scaling to data sets of higher density and up to millions of points on the screen.",
+   "citationCount": 182,
+   "pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4048834/",
+   "url": "https://www.semanticscholar.org/paper/21b5a39d1aff182916ccd3e792d6d697bf4b3a19",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "21b5a39d1aff182916ccd3e792d6d697bf4b3a19",
+    "doi": "10.1109/tvcg.2013.65"
+   },
+   "key": "doi:10.1109/tvcg.2013.65",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:47Z",
+   "lastSeen": "2026-12-03T11:54:47Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:47Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（クラッタ）: scatterplot design optimization",
+     "url": "https://doi.org/10.1109/tvcg.2017.2674978"
+    }
+   ],
+   "title": "Towards Perceptual Optimization of the Visual Design of Scatterplots",
+   "authors": [
+    "L. Micallef",
+    "Gregorio Palmas",
+    "Antti Oulasvirta",
+    "T. Weinkauf"
+   ],
+   "year": 2017,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 104,
+   "pdf": "https://research.aalto.fi/en/publications/da66f453-97e3-43bd-9d30-66eacf469e34",
+   "url": "https://www.semanticscholar.org/paper/7e3ec3639951ed11418ca3596cb432f2e8a5c985",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "7e3ec3639951ed11418ca3596cb432f2e8a5c985",
+    "doi": "10.1109/tvcg.2017.2674978"
+   },
+   "key": "doi:10.1109/tvcg.2017.2674978",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:47Z",
+   "lastSeen": "2026-12-03T11:54:47Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-10-26T15:52:54Z",
+     "source": "chat",
+     "project": null,
+     "context": "研究紹介画像の素材。インタラクションで見やすくなる例の根拠（Overview→Zoom/Filter→Details）",
+     "url": null
+    },
+    {
+     "at": "2026-12-03T09:52:09Z",
+     "source": "chat",
+     "project": null,
+     "context": "可視化の経験則ルール5（全体→絞り込み→詳細）の出典",
+     "url": "https://doi.org/10.1109/vl.1996.545307"
+    },
+    {
+     "at": "2026-12-03T11:54:39Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（対話）: overview first, zoom and filter, details on demand",
+     "url": "https://doi.org/10.1109/vl.1996.545307"
+    }
+   ],
+   "title": "The eyes have it: a task by data type taxonomy for information visualizations",
+   "authors": [
+    "B. Shneiderman"
+   ],
+   "year": 1996,
+   "venue": "Proceedings 1996 IEEE Symposium on Visual Languages",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 6448,
+   "pdf": "https://drum.lib.umd.edu/bitstreams/5f7e640d-1669-496a-90a5-85737df97e88/download",
+   "url": "https://www.semanticscholar.org/paper/1ca641a3ec2cb3445fd62a4350a73401485603fb",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "1ca641a3ec2cb3445fd62a4350a73401485603fb",
+    "doi": "10.1109/vl.1996.545307"
+   },
+   "key": "doi:10.1109/vl.1996.545307",
+   "verified": true,
+   "firstSeen": "2026-10-26T15:52:54Z",
+   "lastSeen": "2026-12-03T11:54:39Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-10-26T15:52:54Z",
+     "source": "chat",
+     "project": null,
+     "context": "研究紹介画像の素材。Gapminder型アニメーションと対話操作の効果の検証",
+     "url": null
+    },
+    {
+     "at": "2026-12-03T11:54:39Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（アニメーション）: animation vs small multiples",
+     "url": "https://doi.org/10.1109/tvcg.2008.125"
+    }
+   ],
+   "title": "Effectiveness of Animation in Trend Visualization",
+   "authors": [
+    "G. Robertson",
+    "R. Fernandez",
+    "Danyel Fisher",
+    "B. Lee",
+    "J. Stasko"
+   ],
+   "year": 2008,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 434,
+   "pdf": "http://www.cc.gatech.edu/~john.stasko/papers/infovis08-anim.pdf",
+   "url": "https://www.semanticscholar.org/paper/7a5f745b8f162fa5a2a25acafc4845b65d3f6410",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "7a5f745b8f162fa5a2a25acafc4845b65d3f6410",
+    "doi": "10.1109/tvcg.2008.125"
+   },
+   "key": "doi:10.1109/tvcg.2008.125",
+   "verified": true,
+   "firstSeen": "2026-10-26T15:52:54Z",
+   "lastSeen": "2026-12-03T11:54:39Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:39Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（メンタルマップ）: mental map",
+     "url": "https://doi.org/10.1007/978-3-642-36763-2_42"
+    }
+   ],
+   "title": "Mental Map Preservation Helps User Orientation in Dynamic Graphs",
+   "authors": [
+    "D. Archambault",
+    "H. Purchase"
+   ],
+   "year": 2012,
+   "venue": "International Symposium Graph Drawing and Network Visualization",
+   "abstract": null,
+   "tldr": "It is found that preserving the mental map for the tasks tested is significantly faster and produces fewer errors as the number of targets increase, and this result holds.",
+   "citationCount": 82,
+   "pdf": "https://link.springer.com/content/pdf/10.1007%2F978-3-642-36763-2_42.pdf",
+   "url": "https://www.semanticscholar.org/paper/1f2d508b51fce0868eef3dcd95aa1a4e3f880244",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "1f2d508b51fce0868eef3dcd95aa1a4e3f880244",
+    "doi": "10.1007/978-3-642-36763-2_42"
+   },
+   "key": "doi:10.1007/978-3-642-36763-2_42",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:39Z",
+   "lastSeen": "2026-12-03T11:54:39Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:39Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（メンタルマップ）: animation vs small multiples",
+     "url": "https://doi.org/10.1016/j.ins.2015.04.017"
+    }
+   ],
+   "title": "Can animation support the visualisation of dynamic graphs?",
+   "authors": [
+    "D. Archambault",
+    "H. Purchase"
+   ],
+   "year": 2016,
+   "venue": "Information Sciences",
+   "abstract": null,
+   "tldr": "Evidence is found that when the stability of the drawing is low and important nodes in the task cannot be highlighted throughout the time series, animation can improve task performance when compared to the use of small multiples.",
+   "citationCount": 62,
+   "pdf": "https://cronfa.swan.ac.uk/Record/cronfa20860/Download/0020860-28042015144237.pdf",
+   "url": "https://www.semanticscholar.org/paper/86970a858d82be78e932f6cd9e7cacaf04f0eaa1",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "86970a858d82be78e932f6cd9e7cacaf04f0eaa1",
+    "doi": "10.1016/j.ins.2015.04.017"
+   },
+   "key": "doi:10.1016/j.ins.2015.04.017",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:39Z",
+   "lastSeen": "2026-12-03T11:54:39Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:39Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（アニメーション）: animation effectiveness",
+     "url": "https://doi.org/10.1006/ijhc.2002.1017"
+    }
+   ],
+   "title": "Animation: can it facilitate?",
+   "authors": [
+    "B. Tversky",
+    "J. Morrison",
+    "Mireille Bétrancourt"
+   ],
+   "year": 2002,
+   "venue": "Int. J. Hum. Comput. Stud.",
+   "abstract": null,
+   "tldr": "In cases where animated graphics seem superior to static ones, scrutiny reveals lack of equivalence between animated and static graphics in content or procedures; the animated graphics convey more information or involve interactivity.",
+   "citationCount": 1940,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/2786061c9d7e0e16621a66caf7fc305cf2c8f89a",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "2786061c9d7e0e16621a66caf7fc305cf2c8f89a",
+    "doi": "10.1006/ijhc.2002.1017"
+   },
+   "key": "doi:10.1006/ijhc.2002.1017",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:39Z",
+   "lastSeen": "2026-12-03T11:54:39Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:39Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（アニメーション）: animated transitions",
+     "url": "https://doi.org/10.1109/tvcg.2007.70539"
+    }
+   ],
+   "title": "Animated Transitions in Statistical Data Graphics",
+   "authors": [
+    "Jeffrey Heer",
+    "G. Robertson"
+   ],
+   "year": 2007,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 578,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/6a0d5f734223e6cb159c1bf4d56d47cfb0d1629a",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "6a0d5f734223e6cb159c1bf4d56d47cfb0d1629a",
+    "doi": "10.1109/tvcg.2007.70539"
+   },
+   "key": "doi:10.1109/tvcg.2007.70539",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:39Z",
+   "lastSeen": "2026-12-03T11:54:39Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:39Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（アニメーション）: multiple object tracking",
+     "url": "https://doi.org/10.1163/156856888x00122"
+    }
+   ],
+   "title": "Tracking multiple independent targets: evidence for a parallel tracking mechanism.",
+   "authors": [
+    "Z. Pylyshyn",
+    "Ron W. Storm"
+   ],
+   "year": 1988,
+   "venue": "Spatial Vision",
+   "abstract": null,
+   "tldr": "Two studies are reported which suggest that, while certain aspects of attention require that locations be scanned serially, at least one operation may be carried out in parallel across several independent loci in the visual field, that is the operation of indexing features and tracking their identity.",
+   "citationCount": 2028,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/a7de1534f3e4385400611765601078aebb55ee47",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "a7de1534f3e4385400611765601078aebb55ee47",
+    "doi": "10.1163/156856888x00122"
+   },
+   "key": "doi:10.1163/156856888x00122",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:39Z",
+   "lastSeen": "2026-12-03T11:54:39Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:39Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（アニメーション）: multiple object tracking",
+     "url": "https://doi.org/10.1177/0956797610373935"
+    }
+   ],
+   "title": "Tracking Multiple Objects Is Limited Only by Object Spacing, Not by Speed, Time, or Capacity",
+   "authors": [
+    "S. Franconeri",
+    "Sumeeth V. Jonathan",
+    "Jason M. Scimeca"
+   ],
+   "year": 2010,
+   "venue": "Psychology Science",
+   "abstract": null,
+   "tldr": "In two experiments, it is found that as long as the distribution of object spacing is held constant, tracking performance is unaffected by large changes in object speed and tracking time.",
+   "citationCount": 206,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/e316eb3f561d60251e21ee4079f061cf0e417c23",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "e316eb3f561d60251e21ee4079f061cf0e417c23",
+    "doi": "10.1177/0956797610373935"
+   },
+   "key": "doi:10.1177/0956797610373935",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:39Z",
+   "lastSeen": "2026-12-03T11:54:39Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:39Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（アニメーション）: staggered animation",
+     "url": "https://doi.org/10.1109/tvcg.2014.2346424"
+    }
+   ],
+   "title": "The Not-so-Staggering Effect of Staggered Animated Transitions on Visual Tracking",
+   "authors": [
+    "Fanny Chevalier",
+    "Pierre Dragicevic",
+    "S. Franconeri"
+   ],
+   "year": 2014,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 94,
+   "pdf": "https://hal.inria.fr/hal-01054408",
+   "url": "https://www.semanticscholar.org/paper/62079dcf8783c6ab8d2124f42505b9ce718b04c6",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "62079dcf8783c6ab8d2124f42505b9ce718b04c6",
+    "doi": "10.1109/tvcg.2014.2346424"
+   },
+   "key": "doi:10.1109/tvcg.2014.2346424",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:39Z",
+   "lastSeen": "2026-12-03T11:54:39Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:39Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（メンタルマップ）: dynamic graph survey",
+     "url": "https://doi.org/10.1111/cgf.12791"
+    }
+   ],
+   "title": "A Taxonomy and Survey of Dynamic Graph Visualization",
+   "authors": [
+    "Fabian Beck",
+    "M. Burch",
+    "S. Diehl",
+    "D. Weiskopf"
+   ],
+   "year": 2017,
+   "venue": "Computer graphics forum (Print)",
+   "abstract": null,
+   "tldr": "A hierarchical taxonomy of techniques is derived by systematically categorizing and tagging publications and identifying the representation of time as the major distinguishing feature for dynamic graph visualizations.",
+   "citationCount": 375,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/0cd9b2ef1ead9bea120ac67503140df60b7d1cf6",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "0cd9b2ef1ead9bea120ac67503140df60b7d1cf6",
+    "doi": "10.1111/cgf.12791"
+   },
+   "key": "doi:10.1111/cgf.12791",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:39Z",
+   "lastSeen": "2026-12-03T11:54:39Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:39Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（メンタルマップ）: animated viewpoint",
+     "url": "https://doi.org/10.1109/infvis.1999.801854"
+    }
+   ],
+   "title": "Does animation help users build mental maps of spatial information?",
+   "authors": [
+    "B. Bederson",
+    "Angela Boltman"
+   ],
+   "year": 1999,
+   "venue": "IEEE Information Visualization Conference",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 251,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/741967344707fcc665061bd62d1e6b0763ebc5e2",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "741967344707fcc665061bd62d1e6b0763ebc5e2",
+    "doi": "10.1109/infvis.1999.801854"
+   },
+   "key": "doi:10.1109/infvis.1999.801854",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:39Z",
+   "lastSeen": "2026-12-03T11:54:39Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:39Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（対話）: response time 0.1 s",
+     "url": "https://doi.org/10.1145/108844.108874"
+    }
+   ],
+   "title": "The information visualizer, an information workspace",
+   "authors": [
+    "S. Card",
+    "G. Robertson",
+    "Jock D. Mackinlay"
+   ],
+   "year": 1991,
+   "venue": "International Conference on Human Factors in Computing Systems",
+   "abstract": null,
+   "tldr": "An experimental system, called the Information Visualizer, is described, based on the use of 3D/Rooms for increasing the capacity of immediate storage avaitable to the user, and the Cognitive Co-processor scheduler-based user interface interaction architecture for coupling the user to information agents.",
+   "citationCount": 892,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/3538739741d7dd27788ef35d9f0900adb070d6f8",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "3538739741d7dd27788ef35d9f0900adb070d6f8",
+    "doi": "10.1145/108844.108874"
+   },
+   "key": "doi:10.1145/108844.108874",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:39Z",
+   "lastSeen": "2026-12-03T11:54:39Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:39Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（対話）: focus+context",
+     "url": "https://doi.org/10.1145/22627.22342"
+    }
+   ],
+   "title": "Generalized fisheye views",
+   "authors": [
+    "G. Furnas"
+   ],
+   "year": 1986,
+   "venue": "International Conference on Human Factors in Computing Systems",
+   "abstract": null,
+   "tldr": "This paper explores fisheye views presenting, in turn, naturalistic studies, a general formalism, a specific instantiation, a resulting computer program, example displays and an evaluation.",
+   "citationCount": 2209,
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/22627.22342",
+   "url": "https://www.semanticscholar.org/paper/64dfdeb084481b5529166bfb96077e2f32d4cc55",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "64dfdeb084481b5529166bfb96077e2f32d4cc55",
+    "doi": "10.1145/22627.22342"
+   },
+   "key": "doi:10.1145/22627.22342",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:39Z",
+   "lastSeen": "2026-12-03T11:54:39Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:39Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（対話）: search-show context-expand",
+     "url": "https://doi.org/10.1109/tvcg.2009.108"
+    }
+   ],
+   "title": "“Search, Show Context, Expand on Demand”: Supporting Large Graph Exploration with Degree-of-Interest",
+   "authors": [
+    "F. van Ham",
+    "Adam Perer"
+   ],
+   "year": 2009,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 270,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/b0c7b282003ac26311ee6fd61bcfc1550e9c92f0",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "b0c7b282003ac26311ee6fd61bcfc1550e9c92f0",
+    "doi": "10.1109/tvcg.2009.108"
+   },
+   "key": "doi:10.1109/tvcg.2009.108",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:39Z",
+   "lastSeen": "2026-12-03T11:54:39Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:39Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（色）: color schemes",
+     "url": "https://doi.org/10.1179/000870403235002042"
+    }
+   ],
+   "title": "ColorBrewer.org: An Online Tool for Selecting Colour Schemes for Maps",
+   "authors": [
+    "Mark Harrower",
+    "Cynthia A. Brewer"
+   ],
+   "year": 2003,
+   "venue": null,
+   "abstract": null,
+   "tldr": "colorBrewer is an online tool designed to take some of the guesswork out of this process by helping users select appropriate colour schemes for their specific mapping needs by considering the number of data classes, nature of their data, and the end-use environment for the map.",
+   "citationCount": 1369,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/b9e0a0adf6be60db53e10adc1cb37c4e0e485e3e",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "b9e0a0adf6be60db53e10adc1cb37c4e0e485e3e",
+    "doi": "10.1179/000870403235002042"
+   },
+   "key": "doi:10.1179/000870403235002042",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:39Z",
+   "lastSeen": "2026-12-03T11:54:39Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:39Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（色）: color sequences",
+     "url": "https://doi.org/10.1109/38.7760"
+    }
+   ],
+   "title": "Color sequences for univariate maps: theory, experiments and principles",
+   "authors": [
+    "C. Ware"
+   ],
+   "year": 1988,
+   "venue": "IEEE Computer Graphics and Applications",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 357,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/1a762922b27e3221a35926155b936cdfee010610",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "1a762922b27e3221a35926155b936cdfee010610",
+    "doi": "10.1109/38.7760"
+   },
+   "key": "doi:10.1109/38.7760",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:39Z",
+   "lastSeen": "2026-12-03T11:54:39Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:39Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（色）: rainbow colormap",
+     "url": "https://doi.org/10.1109/mcg.2007.323435"
+    }
+   ],
+   "title": "Rainbow Color Map (Still) Considered Harmful",
+   "authors": [
+    "David Borland",
+    "Russell M. Taylor Ii"
+   ],
+   "year": 2007,
+   "venue": "IEEE Computer Graphics and Applications",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 370,
+   "pdf": null,
+   "url": "https://doi.org/10.1109/mcg.2007.323435",
+   "metaSource": "crossref",
+   "ids": {
+    "doi": "10.1109/mcg.2007.323435"
+   },
+   "key": "doi:10.1109/mcg.2007.323435",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:39Z",
+   "lastSeen": "2026-12-03T11:54:39Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:39Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（色）: rainbow colormap",
+     "url": "https://doi.org/10.1109/6.736450"
+    }
+   ],
+   "title": "Data visualization: the end of the rainbow",
+   "authors": [
+    "B. Rogowitz",
+    "L. Treinish"
+   ],
+   "year": 1998,
+   "venue": null,
+   "abstract": null,
+   "tldr": "A rainbow colormap is often supplied as a default in visualization software and some of the perceptual principles involved have been implemented in software developed at IBM Corp.'s Thomas J. Watson Research Center, Yorktown Heights, NY.",
+   "citationCount": 179,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/6c90134dbe9ebcf9be5af397c52d197f2a720b00",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "6c90134dbe9ebcf9be5af397c52d197f2a720b00",
+    "doi": "10.1109/6.736450"
+   },
+   "key": "doi:10.1109/6.736450",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:39Z",
+   "lastSeen": "2026-12-03T11:54:39Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:39Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（色）: diverging colormap",
+     "url": "https://doi.org/10.1007/978-3-642-10520-3_9"
+    }
+   ],
+   "title": "Diverging Color Maps for Scientific Visualization",
+   "authors": [
+    "K. Moreland"
+   ],
+   "year": 2009,
+   "venue": "International Symposium on Visual Computing",
+   "abstract": null,
+   "tldr": "Diverging color maps are explored, a diverging color map that generally performs well in scientific visualization applications is provided, and an algorithm is presented that allows users to easily generate their own customized color maps.",
+   "citationCount": 282,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/6e480adc7d01cd9700325311f5158826369c1cd6",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "6e480adc7d01cd9700325311f5158826369c1cd6",
+    "doi": "10.1007/978-3-642-10520-3_9"
+   },
+   "key": "doi:10.1007/978-3-642-10520-3_9",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:39Z",
+   "lastSeen": "2026-12-03T11:54:39Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:39Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（色）: colormap evaluation",
+     "url": "https://doi.org/10.1145/3173574.3174172"
+    }
+   ],
+   "title": "Somewhere Over the Rainbow: An Empirical Assessment of Quantitative Colormaps",
+   "authors": [
+    "Yang Liu",
+    "Jeffrey Heer"
+   ],
+   "year": 2018,
+   "venue": "International Conference on Human Factors in Computing Systems",
+   "abstract": null,
+   "tldr": "It is found that a combination of perceptual color space and color naming measures more accurately predict user performance than either alone, though the overall accuracy is poor.",
+   "citationCount": 119,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/9dd441d6cdd76095489bfedee3adc29bc693e3d0",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "9dd441d6cdd76095489bfedee3adc29bc693e3d0",
+    "doi": "10.1145/3173574.3174172"
+   },
+   "key": "doi:10.1145/3173574.3174172",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:39Z",
+   "lastSeen": "2026-12-03T11:54:39Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:26Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（記憶・ゲシュタルト）: change blindness",
+     "url": "https://doi.org/10.1016/S1364-6613(97)01080-2"
+    }
+   ],
+   "title": "Change blindness.",
+   "authors": [
+    "Daniel J. Simons",
+    "Daniel T. Levin"
+   ],
+   "year": 1997,
+   "venue": "Trends in Cognitive Sciences",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 63,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/59af306e214edb8b05abde234ec53132a4ad65fb",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "59af306e214edb8b05abde234ec53132a4ad65fb",
+    "doi": "10.1016/s1364-6613(97)01080-2"
+   },
+   "key": "doi:10.1016/s1364-6613(97)01080-2",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:26Z",
+   "lastSeen": "2026-12-03T11:54:26Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:26Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（記憶・ゲシュタルト）: change blindness review",
+     "url": "https://doi.org/10.1016/j.tics.2004.11.006"
+    }
+   ],
+   "title": "Change blindness: past, present, and future",
+   "authors": [
+    "Daniel J. Simons",
+    "Ronald A. Rensink"
+   ],
+   "year": 2005,
+   "venue": "Trends in Cognitive Sciences",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 733,
+   "pdf": null,
+   "url": "https://doi.org/10.1016/j.tics.2004.11.006",
+   "metaSource": "crossref",
+   "ids": {
+    "doi": "10.1016/j.tics.2004.11.006"
+   },
+   "key": "doi:10.1016/j.tics.2004.11.006",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:26Z",
+   "lastSeen": "2026-12-03T11:54:26Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:26Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（記憶・ゲシュタルト）: inattentional blindness（書籍）",
+     "url": "https://doi.org/10.7551/mitpress/3707.001.0001"
+    }
+   ],
+   "title": "Inattentional blindness: Perception without attention.",
+   "authors": [
+    "A. Mack",
+    "I. Rock"
+   ],
+   "year": 1998,
+   "venue": null,
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 482,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/33a8027e9b460389a5507260f4eb334d0594101c",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "33a8027e9b460389a5507260f4eb334d0594101c",
+    "doi": "10.7551/mitpress/3707.001.0001"
+   },
+   "key": "doi:10.7551/mitpress/3707.001.0001",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:26Z",
+   "lastSeen": "2026-12-03T11:54:26Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:26Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（記憶・ゲシュタルト）: ensemble mean size",
+     "url": "https://doi.org/10.1016/S0042-6989(02)00596-5"
+    }
+   ],
+   "title": "Representation of statistical properties.",
+   "authors": [
+    "S. Chong",
+    "A. Treisman"
+   ],
+   "year": 2003,
+   "venue": "Vision Research",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 622,
+   "pdf": "https://www.sciencedirect.com/science/article/pii/S0042698902005965/pdf",
+   "url": "https://www.semanticscholar.org/paper/5c285034d2fd56d88a7b9a6647563ee7b3c6a12d",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "5c285034d2fd56d88a7b9a6647563ee7b3c6a12d",
+    "doi": "10.1016/s0042-6989(02)00596-5"
+   },
+   "key": "doi:10.1016/s0042-6989(02)00596-5",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:26Z",
+   "lastSeen": "2026-12-03T11:54:26Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:26Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（記憶・ゲシュタルト）: ensemble perception review",
+     "url": "https://doi.org/10.1146/annurev-psych-010416-044232"
+    }
+   ],
+   "title": "Ensemble Perception",
+   "authors": [
+    "David Whitney",
+    "Allison Yamanashi Leib"
+   ],
+   "year": 2018,
+   "venue": "Annual Review of Psychology",
+   "abstract": null,
+   "tldr": "This review provides an operational definition of ensemble perception and demonstrates that ensemble perception spans across multiple levels of visual analysis, incorporating both low‐level visual features and high‐level social information.",
+   "citationCount": 485,
+   "pdf": "https://www.annualreviews.org/doi/pdf/10.1146/annurev-psych-010416-044232",
+   "url": "https://www.semanticscholar.org/paper/e1229b5bca49e615d4b873e66a2bb09310c7d361",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "e1229b5bca49e615d4b873e66a2bb09310c7d361",
+    "doi": "10.1146/annurev-psych-010416-044232"
+   },
+   "key": "doi:10.1146/annurev-psych-010416-044232",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:26Z",
+   "lastSeen": "2026-12-03T11:54:26Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:26Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（記憶・ゲシュタルト）: visualization perception review",
+     "url": "https://doi.org/10.1177/15291006211051956"
+    }
+   ],
+   "title": "The Science of Visual Data Communication: What Works",
+   "authors": [
+    "S. Franconeri",
+    "Lace M. K. Padilla",
+    "P. Shah",
+    "Jeffrey M. Zacks",
+    "Jessica Hullman"
+   ],
+   "year": 2021,
+   "venue": "Psychological Science in the Public Interest",
+   "abstract": "Effectively designed data visualizations allow viewers to use their powerful visual systems to understand patterns in data across science, education, health, and public policy. But ineffectively designed visualizations can cause confusion, misunderstanding, or even distrust—especially among viewers with low graphical literacy. We review research-backed guidelines for creating effective and intuitive visualizations oriented toward communicating data to students, coworkers, and the general public. We describe how the visual system can quickly extract broad statistics from a display, whereas poorly designed displays can lead to misperceptions and illusions. Extracting global statistics is fast, but comparing between subsets of values is slow. Effective graphics avoid taxing working memory, guide attention, and respect familiar conventions. Data visualizations can play a critical role in teaching and communication, provided that designers tailor those visualizations to their audience.",
+   "tldr": "It is described how the visual system can quickly extract broad statistics from a display, whereas poorly designed displays can lead to misperceptions and illusions.",
+   "citationCount": 405,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/e60d9464935582cda41becd7c1455c09392a2a93",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "e60d9464935582cda41becd7c1455c09392a2a93",
+    "doi": "10.1177/15291006211051956"
+   },
+   "key": "doi:10.1177/15291006211051956",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:26Z",
+   "lastSeen": "2026-12-03T11:54:26Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:26Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（記憶・ゲシュタルト）: visualization memorability",
+     "url": "https://doi.org/10.1109/TVCG.2013.234"
+    }
+   ],
+   "title": "What Makes a Visualization Memorable?",
+   "authors": [
+    "Michelle A. Borkin",
+    "Azalea A. Vo",
+    "Z. Bylinskii",
+    "Phillip Isola",
+    "Shashank Sunkavalli",
+    "A. Oliva",
+    "H. Pfister"
+   ],
+   "year": 2013,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 684,
+   "pdf": "http://cvcl.mit.edu/papers/Borkin_etal_MemorableVisualization_TVCG2013.pdf",
+   "url": "https://www.semanticscholar.org/paper/1febc55512d2f33686a626402145e602de2bcfdf",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "1febc55512d2f33686a626402145e602de2bcfdf",
+    "doi": "10.1109/tvcg.2013.234"
+   },
+   "key": "doi:10.1109/tvcg.2013.234",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:26Z",
+   "lastSeen": "2026-12-03T11:54:26Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:26Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（記憶・ゲシュタルト）: chartjunk & memorability",
+     "url": "https://doi.org/10.1145/1753326.1753716"
+    }
+   ],
+   "title": "Useful junk?: the effects of visual embellishment on comprehension and memorability of charts",
+   "authors": [
+    "S. Bateman",
+    "R. Mandryk",
+    "C. Gutwin",
+    "Aaron Genest",
+    "D. McDine",
+    "Christopher A. Brooks"
+   ],
+   "year": 2010,
+   "venue": "International Conference on Human Factors in Computing Systems",
+   "abstract": null,
+   "tldr": "It is found that people's accuracy in describing the embellished charts was no worse than for plain charts, and that their recall after a two-to-three-week gap was significantly better, questioning some of the premises of the minimalist approach to chart design.",
+   "citationCount": 486,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/5c1008ce672d709d41cbcce36d1e49ec08eb8c03",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "5c1008ce672d709d41cbcce36d1e49ec08eb8c03",
+    "doi": "10.1145/1753326.1753716"
+   },
+   "key": "doi:10.1145/1753326.1753716",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:26Z",
+   "lastSeen": "2026-12-03T11:54:26Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:26Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（記憶・ゲシュタルト）: image memorability",
+     "url": "https://doi.org/10.1109/CVPR.2011.5995721"
+    }
+   ],
+   "title": "What makes an image memorable?",
+   "authors": [
+    "Phillip Isola",
+    "Jian-Xiong Xiao",
+    "A. Torralba",
+    "A. Oliva"
+   ],
+   "year": 2011,
+   "venue": "Computer Vision and Pattern Recognition",
+   "abstract": "When glancing at a magazine, or browsing the Internet, we are continuously being exposed to photographs. Despite of this overflow of visual information, humans are extremely good at remembering thousands of pictures along with some of their visual details. But not all images are equal in memory. Some stitch to our minds, and other are forgotten. In this paper we focus on the problem of predicting how memorable an image will be. We show that memorability is a stable property of an image that is shared across different viewers. We introduce a database for which we have measured the probability that each picture will be remembered after a single view. We analyze image features and labels that contribute to making an image memorable, and we train a predictor based on global image descriptors. We find that predicting image memorability is a task that can be addressed with current computer vision techniques. Whereas making memorable images is a challenging task in visualization and photography, this work is a first attempt to quantify this useful quality of images.",
+   "tldr": null,
+   "citationCount": 510,
+   "pdf": "https://doi.org/10.1167/11.11.1282",
+   "url": "https://www.semanticscholar.org/paper/baae35f4de5c50b86359b4393f32072001636d70",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "baae35f4de5c50b86359b4393f32072001636d70",
+    "doi": "10.1109/cvpr.2011.5995721"
+   },
+   "key": "doi:10.1109/cvpr.2011.5995721",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:26Z",
+   "lastSeen": "2026-12-03T11:54:26Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:26Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（記憶・ゲシュタルト）: visual long-term memory",
+     "url": "https://doi.org/10.1073/pnas.0803390105"
+    }
+   ],
+   "title": "Visual long-term memory has a massive storage capacity for object details",
+   "authors": [
+    "T. Brady",
+    "Talia Konkle",
+    "G. Alvarez",
+    "A. Oliva"
+   ],
+   "year": 2008,
+   "venue": "Proceedings of the National Academy of Sciences of the United States of America",
+   "abstract": null,
+   "tldr": "It is shown that long-term memory is capable of storing a massive number of objects with details from the image, and this results have implications for cognitive models, and pose a challenge to neural models of memory storage and retrieval, which must be able to account for such a large and detailed storage capacity.",
+   "citationCount": 1165,
+   "pdf": "https://www.ncbi.nlm.nih.gov/pmc/articles/2533687",
+   "url": "https://www.semanticscholar.org/paper/98b37a4540441c2c2bdd62be1313fd2d087e0187",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "98b37a4540441c2c2bdd62be1313fd2d087e0187",
+    "doi": "10.1073/pnas.0803390105"
+   },
+   "key": "doi:10.1073/pnas.0803390105",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:26Z",
+   "lastSeen": "2026-12-03T11:54:26Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:26Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（記憶・ゲシュタルト）: scene gist",
+     "url": "https://doi.org/10.1023/A:1011139631724"
+    }
+   ],
+   "title": "Modeling the Shape of the Scene: A Holistic Representation of the Spatial Envelope",
+   "authors": [
+    "A. Oliva",
+    "A. Torralba"
+   ],
+   "year": 2001,
+   "venue": "International Journal of Computer Vision",
+   "abstract": null,
+   "tldr": "The performance of the spatial envelope model shows that specific information about object shape or identity is not a requirement for scene categorization and that modeling a holistic representation of the scene informs about its probable semantic category.",
+   "citationCount": 7238,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/869171b2f56cfeaa9b81b2626cb4956fea590a57",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "869171b2f56cfeaa9b81b2626cb4956fea590a57",
+    "doi": "10.1023/a:1011139631724"
+   },
+   "key": "doi:10.1023/a:1011139631724",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:26Z",
+   "lastSeen": "2026-12-03T11:54:26Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:26Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（記憶・ゲシュタルト）: cognitive load theory",
+     "url": "https://doi.org/10.1207/s15516709cog1202_4"
+    }
+   ],
+   "title": "Cognitive Load During Problem Solving: Effects on Learning",
+   "authors": [
+    "J. Sweller"
+   ],
+   "year": 1988,
+   "venue": "Cognitive Sciences",
+   "abstract": null,
+   "tldr": "It is suggested that a major reason for the ineffectiveness of problem solving as a learning device, is that the cognitive processes required by the two activities overlap insufficiently, and that conventional problem solving in the form of means-ends analysis requires a relatively large amount of cognitive processing capacity which is consequently unavailable for schema acquisition.",
+   "citationCount": 12262,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/d88c481743db95687bf9d2861c16cd006f67a0a1",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "d88c481743db95687bf9d2861c16cd006f67a0a1",
+    "doi": "10.1207/s15516709cog1202_4"
+   },
+   "key": "doi:10.1207/s15516709cog1202_4",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:26Z",
+   "lastSeen": "2026-12-03T11:54:26Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:26Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（記憶・ゲシュタルト）: chunking & expertise",
+     "url": "https://doi.org/10.1016/0010-0285(73)90004-2"
+    }
+   ],
+   "title": "Perception in chess",
+   "authors": [
+    "W. Chase",
+    "Herbert A. Simon"
+   ],
+   "year": 1973,
+   "venue": null,
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 2794,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/883e44aa3a2c798402c9d635c398d56a455c633d",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "883e44aa3a2c798402c9d635c398d56a455c633d",
+    "doi": "10.1016/0010-0285(73)90004-2"
+   },
+   "key": "doi:10.1016/0010-0285(73)90004-2",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:26Z",
+   "lastSeen": "2026-12-03T11:54:26Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:26Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（記憶・ゲシュタルト）: diagrammatic reasoning",
+     "url": "https://doi.org/10.1111/j.1551-6708.1987.tb00863.x"
+    }
+   ],
+   "title": "Why a Diagram is (Sometimes) Worth Ten Thousand Words",
+   "authors": [
+    "Jill H. Larkin",
+    "Herbert A. Simon"
+   ],
+   "year": 1987,
+   "venue": "Cognitive Science",
+   "abstract": "We distinguish diagrammatic from sentential paper‐and‐pencil representations of information by developing alternative models of information‐processing systems that are informationally equivalent and that can be characterized as sentential or diagrammatic. Sentential representations are sequential, like the propositions in a text. Diagrammatic representations are indexed by location in a plane. Diagrammatic representations also typically display information that is only implicit in sentential representations and that therefore has to be computed, sometimes at great cost, to make it explicit for use. We then contrast the computational efficiency of these representations for solving several illustrative problems in mathematics and physics. When two representations are informationally equivalent, their computational efficiency depends on the information‐processing operators that act on them. Two sets of operators may differ in their capabilities for recognizing patterns, in the inferences they can carry out directly, and in their control strategies (in particular, the control of search). Diagrammatic and sentential representations support operators that differ in all of these respects. Operators working on one representation may recognize features readily or make inferences directly that are difficult to realize in the other representation. Most important, however, are differences in the efficiency of search for information and in the explicitness of information. In the representations we call diagrammatic, information is organized by location, and often much of the information needed to make an inference is present and explicit at a single location. In addition, cues to the next logical step in the problem may be present at an adjacent location. Therefore problem solving can proceed through a smooth traversal of the diagram, and may require very little search or computation of elements that had been implicit.",
+   "tldr": null,
+   "citationCount": 2363,
+   "pdf": null,
+   "url": "https://doi.org/10.1111/j.1551-6708.1987.tb00863.x",
+   "metaSource": "crossref",
+   "ids": {
+    "doi": "10.1111/j.1551-6708.1987.tb00863.x"
+   },
+   "key": "doi:10.1111/j.1551-6708.1987.tb00863.x",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:26Z",
+   "lastSeen": "2026-12-03T11:54:26Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:26Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（記憶・ゲシュタルト）: InfoVis reference model（書籍）",
+     "url": null
+    }
+   ],
+   "title": "Shneiderman: readings in information visualization: using vision to think",
+   "authors": [
+    "S. Card",
+    "Jock D. Mackinlay"
+   ],
+   "year": 1999,
+   "venue": null,
+   "abstract": null,
+   "tldr": "This paper presents a meta-anatomy of human interaction in the context of data mapping, which aims to provide a scaffolding for future generations to think and act in a more holistic way.",
+   "citationCount": 5023,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/fd6ea1599df79132e675f9885acfc5bdc60968f4",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "fd6ea1599df79132e675f9885acfc5bdc60968f4"
+   },
+   "key": "s2:fd6ea1599df79132e675f9885acfc5bdc60968f4",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:26Z",
+   "lastSeen": "2026-12-03T11:54:26Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:26Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（記憶・ゲシュタルト）: information foraging",
+     "url": "https://doi.org/10.1037/0033-295X.106.4.643"
+    }
+   ],
+   "title": "Information foraging.",
+   "authors": [
+    "Peter Pirolli",
+    "Stuart Card"
+   ],
+   "year": 1999,
+   "venue": "Psychological Review",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 1329,
+   "pdf": null,
+   "url": "https://doi.org/10.1037/0033-295x.106.4.643",
+   "metaSource": "crossref",
+   "ids": {
+    "doi": "10.1037/0033-295x.106.4.643"
+   },
+   "key": "doi:10.1037/0033-295x.106.4.643",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:26Z",
+   "lastSeen": "2026-12-03T11:54:26Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:26Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（記憶・ゲシュタルト）: graph readability & cognitive load",
+     "url": "https://doi.org/10.1057/ivs.2009.10"
+    }
+   ],
+   "title": "Measuring Effectiveness of Graph Visualizations: A Cognitive Load Perspective",
+   "authors": [
+    "Wei-Dong Huang",
+    "P. Eades",
+    "Seok-Hee Hong"
+   ],
+   "year": 2009,
+   "venue": "Information Visualization",
+   "abstract": null,
+   "tldr": "The construct of cognitive load in the context of graph visualization is proposed and a model of user task performance, mental effort and cognitive load is proposed thereafter to further reveal the interacting relations between these three concepts.",
+   "citationCount": 250,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/2c01cd884bd2d6f768f81057c380834a8e100931",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "2c01cd884bd2d6f768f81057c380834a8e100931",
+    "doi": "10.1057/ivs.2009.10"
+   },
+   "key": "doi:10.1057/ivs.2009.10",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:26Z",
+   "lastSeen": "2026-12-03T11:54:26Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:26Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（メンタルマップ）: mental map",
+     "url": "https://doi.org/10.1006/jvlc.1995.1010"
+    }
+   ],
+   "title": "Layout Adjustment and the Mental Map",
+   "authors": [
+    "K. Misue",
+    "P. Eades",
+    "W. Lai",
+    "K. Sugiyama"
+   ],
+   "year": 1995,
+   "venue": "Journal of Visual Languages and Computing",
+   "abstract": null,
+   "tldr": "This paper discusses some layout adjustment methods and the preservation of the 'mental map' of the diagram, and two kinds of layout adjustments are described, an algorithm for rearranging a diagram to avoid overlapping nodes and a method aimed at changing the focus of interest of the user without destroying the mental map.",
+   "citationCount": 680,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/8f3ea4c4374a59f2625a68e9498da03195f2efc0",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "8f3ea4c4374a59f2625a68e9498da03195f2efc0",
+    "doi": "10.1006/jvlc.1995.1010"
+   },
+   "key": "doi:10.1006/jvlc.1995.1010",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:26Z",
+   "lastSeen": "2026-12-03T11:54:26Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:26Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（メンタルマップ）: mental map",
+     "url": "https://doi.org/10.1007/978-3-540-70904-6_19"
+    }
+   ],
+   "title": "How Important Is the \"Mental Map\"? - An Empirical Investigation of a Dynamic Graph Layout Algorithm",
+   "authors": [
+    "H. Purchase",
+    "E. Hoggan",
+    "Carsten Görg"
+   ],
+   "year": 2006,
+   "venue": "International Symposium Graph Drawing and Network Visualization",
+   "abstract": null,
+   "tldr": "This paper presents the first empirical analysis of a dynamic graph layout algorithm, focusing on the assumption that maintaining the \"mental map\" between time-slices assists with the comprehension of the evolving graph.",
+   "citationCount": 189,
+   "pdf": "https://link.springer.com/content/pdf/10.1007%2F978-3-540-70904-6_19.pdf",
+   "url": "https://www.semanticscholar.org/paper/0453a1285b6c0ef64e26b5b432bc1eb536db2343",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "0453a1285b6c0ef64e26b5b432bc1eb536db2343",
+    "doi": "10.1007/978-3-540-70904-6_19"
+   },
+   "key": "doi:10.1007/978-3-540-70904-6_19",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:26Z",
+   "lastSeen": "2026-12-03T11:54:26Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:26Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（メンタルマップ）: animation vs small multiples",
+     "url": "https://doi.org/10.1109/tvcg.2010.78"
+    }
+   ],
+   "title": "Animation, Small Multiples, and the Effect of Mental Map Preservation in Dynamic Graphs",
+   "authors": [
+    "D. Archambault",
+    "H. Purchase",
+    "Bruno Pinaud"
+   ],
+   "year": 2011,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 298,
+   "pdf": "https://hal.inria.fr/inria-00472423/file/smallMultAnim.pdf",
+   "url": "https://www.semanticscholar.org/paper/7fa0d8b0090289c00887ef4e66983ba6cfd3d2be",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "7fa0d8b0090289c00887ef4e66983ba6cfd3d2be",
+    "doi": "10.1109/tvcg.2010.78"
+   },
+   "key": "doi:10.1109/tvcg.2010.78",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:26Z",
+   "lastSeen": "2026-12-03T11:54:26Z"
+  },
   {
    "refs": [
     {
@@ -266,7 +2015,7 @@
    "venue": null,
    "abstract": null,
    "tldr": "The art and science of why the authors see objects the way they do are explored, and the author presents the key principles at work for a wide range of applications--resulting in visualization of improved clarity, utility, and persuasiveness.",
-   "citationCount": 1259,
+   "citationCount": 1261,
    "pdf": "",
    "url": "https://www.semanticscholar.org/paper/4cece3972628d0ce5384a5fe2ef5ceb964cba0d8",
    "metaSource": "semanticscholar",
@@ -602,6 +2351,46 @@
    "key": "doi:10.1016/s1364-6613(00)01538-2",
    "verified": true,
    "firstSeen": "2026-12-03T11:54:06Z",
+   "lastSeen": "2026-12-03T11:54:06Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T09:52:09Z",
+     "source": "chat",
+     "project": null,
+     "context": "図的一貫性・嘘ファクター・データインク比の出典",
+     "url": null
+    },
+    {
+     "at": "2026-12-03T11:54:06Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（グラフ知覚）: data-ink ratio, lie factor（書籍）",
+     "url": null
+    }
+   ],
+   "title": "The Visual Display of Quantitative Information",
+   "authors": [
+    "C. Stolp",
+    "E. Tufte"
+   ],
+   "year": 1985,
+   "venue": "Technometrics",
+   "abstract": null,
+   "tldr": "Med sin høye kompetanse innen informasjonsgrafikk blir Edward Tufte i dag sett på som en av de fremste pioneerene innen faget, og han har blitt tildelt over 40 priser for sine verker.",
+   "citationCount": 5484,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/c39a447740133f471c5cb038da2cc9d54ddd72d6",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "c39a447740133f471c5cb038da2cc9d54ddd72d6",
+    "doi": "10.1198/tech.2002.s78"
+   },
+   "key": "doi:10.1198/tech.2002.s78",
+   "verified": true,
+   "firstSeen": "2026-12-03T09:52:09Z",
    "lastSeen": "2026-12-03T11:54:06Z"
   },
   {
@@ -3979,78 +5768,6 @@
    "verified": true,
    "firstSeen": "2026-12-03T10:37:06Z",
    "lastSeen": "2026-12-03T10:37:06Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-10-26T15:52:54Z",
-     "source": "chat",
-     "project": null,
-     "context": "研究紹介画像の素材。インタラクションで見やすくなる例の根拠（Overview→Zoom/Filter→Details）",
-     "url": null
-    },
-    {
-     "at": "2026-12-03T09:52:09Z",
-     "source": "chat",
-     "project": null,
-     "context": "可視化の経験則ルール5（全体→絞り込み→詳細）の出典",
-     "url": "https://doi.org/10.1109/vl.1996.545307"
-    }
-   ],
-   "title": "The eyes have it: a task by data type taxonomy for information visualizations",
-   "authors": [
-    "B. Shneiderman"
-   ],
-   "year": 1996,
-   "venue": "Proceedings 1996 IEEE Symposium on Visual Languages",
-   "abstract": null,
-   "tldr": null,
-   "citationCount": 6447,
-   "pdf": "https://drum.lib.umd.edu/bitstreams/5f7e640d-1669-496a-90a5-85737df97e88/download",
-   "url": "https://www.semanticscholar.org/paper/1ca641a3ec2cb3445fd62a4350a73401485603fb",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "1ca641a3ec2cb3445fd62a4350a73401485603fb",
-    "doi": "10.1109/vl.1996.545307"
-   },
-   "key": "doi:10.1109/vl.1996.545307",
-   "verified": true,
-   "firstSeen": "2026-10-26T15:52:54Z",
-   "lastSeen": "2026-12-03T09:52:09Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-03T09:52:09Z",
-     "source": "chat",
-     "project": null,
-     "context": "図的一貫性・嘘ファクター・データインク比の出典",
-     "url": null
-    }
-   ],
-   "title": "The Visual Display of Quantitative Information",
-   "authors": [
-    "C. Stolp",
-    "E. Tufte"
-   ],
-   "year": 1985,
-   "venue": "Technometrics",
-   "abstract": null,
-   "tldr": "Med sin høye kompetanse innen informasjonsgrafikk blir Edward Tufte i dag sett på som en av de fremste pioneerene innen faget, og han har blitt tildelt over 40 priser for sine verker.",
-   "citationCount": 5483,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/c39a447740133f471c5cb038da2cc9d54ddd72d6",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "c39a447740133f471c5cb038da2cc9d54ddd72d6",
-    "doi": "10.1198/tech.2002.s78"
-   },
-   "key": "doi:10.1198/tech.2002.s78",
-   "verified": true,
-   "firstSeen": "2026-12-03T09:52:09Z",
-   "lastSeen": "2026-12-03T09:52:09Z"
   },
   {
    "refs": [
@@ -9906,42 +11623,6 @@
     "doi": "10.1109/tvcg.2020.3030459"
    },
    "key": "arxiv:2008.07944",
-   "verified": true,
-   "firstSeen": "2026-10-26T15:52:54Z",
-   "lastSeen": "2026-10-26T15:52:54Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-10-26T15:52:54Z",
-     "source": "chat",
-     "project": null,
-     "context": "研究紹介画像の素材。Gapminder型アニメーションと対話操作の効果の検証",
-     "url": null
-    }
-   ],
-   "title": "Effectiveness of Animation in Trend Visualization",
-   "authors": [
-    "G. Robertson",
-    "R. Fernandez",
-    "Danyel Fisher",
-    "Bongshin Lee",
-    "J. Stasko"
-   ],
-   "year": 2008,
-   "venue": "IEEE Transactions on Visualization and Computer Graphics",
-   "abstract": null,
-   "tldr": null,
-   "citationCount": 418,
-   "pdf": "http://www.cc.gatech.edu/~john.stasko/papers/infovis08-anim.pdf",
-   "url": "https://www.semanticscholar.org/paper/7a5f745b8f162fa5a2a25acafc4845b65d3f6410",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "7a5f745b8f162fa5a2a25acafc4845b65d3f6410",
-    "doi": "10.1109/tvcg.2008.125"
-   },
-   "key": "doi:10.1109/tvcg.2008.125",
    "verified": true,
    "firstSeen": "2026-10-26T15:52:54Z",
    "lastSeen": "2026-10-26T15:52:54Z"
