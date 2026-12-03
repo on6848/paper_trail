@@ -1,0 +1,72 @@
+[
+ {
+  "url": "10.1109/TVCG.2018.2864899",
+  "title": "iStoryline: Effective Convergence to Hand-drawn Storylines",
+  "context": "74人の手描きStoryline。表現の意図の見本（xkcd以外）",
+  "project": "Storyline",
+  "tags": [
+   "storyline"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T12:43:39Z"
+ },
+ {
+  "url": "2004.13896",
+  "title": "Organic Narrative Charts",
+  "context": "Ward Shelleyの手描きの物語の図の分析",
+  "project": "Storyline",
+  "tags": [
+   "storyline"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T12:43:39Z"
+ },
+ {
+  "url": "2608.10195",
+  "title": "More Accurate, Less Human: Gestalt Grouping in Vision Models",
+  "context": "VLMのまとまりの知覚を人と比較。近接は今後の課題",
+  "project": "Storyline",
+  "tags": [
+   "知覚",
+   "LLM"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T12:43:39Z"
+ },
+ {
+  "url": "2604.09942",
+  "title": "I Walk the Line: Examining the Role of Gestalt Continuity in Object Binding for Vision Transformers",
+  "context": "ViTは小片に分け注意でつなぐ。局所読みの仕組みの出典",
+  "project": "Storyline",
+  "tags": [
+   "知覚",
+   "LLM"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T12:43:39Z"
+ },
+ {
+  "url": "2611.38849",
+  "title": "TerraArt: Reading without Binding in Map and Chart Understanding",
+  "context": "VLMはラベルを最も近い要素に結びつける。近さ優先",
+  "project": "Storyline",
+  "tags": [
+   "LLM",
+   "可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T12:43:39Z"
+ },
+ {
+  "url": "2607.16105",
+  "title": "Attention-Guided Saliency Maps for Interpreting Visualization Literacy in VLMs",
+  "context": "VLMの注意は図のごく一部に集中",
+  "project": "Storyline",
+  "tags": [
+   "LLM",
+   "可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T12:43:39Z"
+ }
+]
