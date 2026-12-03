@@ -1,0 +1,29 @@
+[
+ {
+  "url": "2605.15672",
+  "title": "VLMs Trace Without Tracking: Diagnosing Failures in Visual Path Following",
+  "context": "本文で確認: 線の追跡は符号化器から崩れ、指示でも安定しない",
+  "project": "",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-03T11:26:32Z"
+ },
+ {
+  "url": "2407.06581",
+  "title": "Vision language models are blind",
+  "context": "本文で確認: 符号化器には情報があり言葉にする段で失敗",
+  "project": "",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-03T11:26:32Z"
+ },
+ {
+  "url": "",
+  "title": "On the lawfulness of grouping by proximity",
+  "context": "Pure Distance Law の原典。起案者に PDF を依頼",
+  "project": "",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-03T11:26:32Z"
+ }
+]
