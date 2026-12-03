@@ -1,6 +1,227 @@
 {
- "updated": "2026-12-03T07:19:56+00:00",
+ "updated": "2026-12-03T08:01:29+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T20:50:20Z",
+     "source": "chat",
+     "project": null,
+     "context": "源氏物語の可視化案でストーリーライン図の代表例として紹介",
+     "url": null
+    },
+    {
+     "at": "2026-09-29T21:07:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Tanahashi & Ma 2012。レイアウト最適化の基準を整理した古典",
+     "url": "https://doi.org/10.1109/tvcg.2012.212"
+    },
+    {
+     "at": "2026-12-01T15:59:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（交差・波打ち・余白の3基準を定式化）",
+     "url": "https://doi.org/10.1109/tvcg.2012.212"
+    },
+    {
+     "at": "2026-12-02T11:56:16Z",
+     "source": "chat",
+     "project": null,
+     "context": "XKCD風の図からセッション所属を読む課題の、セッション定義の根拠",
+     "url": null
+    },
+    {
+     "at": "2026-12-02T18:21:25Z",
+     "source": "chat",
+     "project": "Storyline研究",
+     "context": "交差・揺れ・余白の3基準の出典（Tanahashi & Ma, VIS 2012）",
+     "url": null
+    },
+    {
+     "at": "2026-12-03T08:00:50Z",
+     "source": "chat",
+     "project": null,
+     "context": "StoryFlowの比較相手・データの出典。線の間隔などの決め方を確認",
+     "url": "https://doi.org/10.1109/tvcg.2012.212"
+    }
+   ],
+   "title": "Design Considerations for Optimizing Storyline Visualizations",
+   "authors": [
+    "Yuzuru Tanahashi",
+    "K. Ma"
+   ],
+   "year": 2012,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 215,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/a88d7d5bed8f7b30b5ac50a1b250000ec4913f66",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "a88d7d5bed8f7b30b5ac50a1b250000ec4913f66",
+    "doi": "10.1109/tvcg.2012.212"
+   },
+   "key": "doi:10.1109/tvcg.2012.212",
+   "verified": true,
+   "firstSeen": "2026-09-29T20:50:20Z",
+   "lastSeen": "2026-12-03T08:00:50Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T21:07:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Ogawa & Ma 2010。storyline可視化を最初に論文化した研究",
+     "url": null
+    },
+    {
+     "at": "2026-09-29T21:12:24Z",
+     "source": "chat",
+     "project": null,
+     "context": "要約:開発履歴から開発者の協力関係を時系列で表示。新規性:xkcd型storylineを初めて自動生成し論文化",
+     "url": null
+    },
+    {
+     "at": "2026-12-01T15:59:25Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（最初期の自動生成）",
+     "url": "https://doi.org/10.1145/1879211.1879219"
+    },
+    {
+     "at": "2026-12-03T08:00:50Z",
+     "source": "chat",
+     "project": null,
+     "context": "StoryFlowが下敷きにした初期のストーリーライン手法",
+     "url": null
+    }
+   ],
+   "title": "Software evolution storylines",
+   "authors": [
+    "Michael Ogawa",
+    "K. Ma"
+   ],
+   "year": 2010,
+   "venue": "Software Visualization",
+   "abstract": null,
+   "tldr": "The software evolution storylines technique draws inspiration from XKCD's \"Movie Narrative Charts\" and the aesthetic design of metro maps to produce a visualization that shows more detail than animated software histories, but keeps the same focus on aesthetics and presentation.",
+   "citationCount": 150,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/93b20637a8fb4ef3db785e8bc618bfe051c779eb",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "93b20637a8fb4ef3db785e8bc618bfe051c779eb",
+    "doi": "10.1145/1879211.1879219"
+   },
+   "key": "doi:10.1145/1879211.1879219",
+   "verified": true,
+   "firstSeen": "2026-09-29T21:07:13Z",
+   "lastSeen": "2026-12-03T08:00:50Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T08:00:50Z",
+     "source": "chat",
+     "project": null,
+     "context": "StoryFlowの並び順（重心法）の元。同点・初期順・停止の決め方の確認",
+     "url": "https://doi.org/10.1109/tsmc.1981.4308636"
+    }
+   ],
+   "title": "Methods for Visual Understanding of Hierarchical System Structures",
+   "authors": [
+    "K. Sugiyama",
+    "Shojiro Tagawa",
+    "M. Toda"
+   ],
+   "year": 1981,
+   "venue": "IEEE Transactions on Systems, Man and Cybernetics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 1432,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/34c4e6af91b25f426fde84d1c4556256f07e6e81",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "34c4e6af91b25f426fde84d1c4556256f07e6e81",
+    "doi": "10.1109/tsmc.1981.4308636"
+   },
+   "key": "doi:10.1109/tsmc.1981.4308636",
+   "verified": true,
+   "firstSeen": "2026-12-03T08:00:50Z",
+   "lastSeen": "2026-12-03T08:00:50Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T08:00:50Z",
+     "source": "chat",
+     "project": null,
+     "context": "StoryFlowの往復の並べ替え（sweep）の元。決め方の確認",
+     "url": "https://doi.org/10.1109/32.221135"
+    }
+   ],
+   "title": "A Technique for Drawing Directed Graphs",
+   "authors": [
+    "E. Gansner",
+    "E. Koutsofios",
+    "S. North",
+    "Kiem-Phong Vo"
+   ],
+   "year": 1993,
+   "venue": "IEEE Trans. Software Eng.",
+   "abstract": null,
+   "tldr": "A four-pass algorithm for drawing directed graphs is presented, which creates good drawings and is fast.",
+   "citationCount": 828,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/3d41015569bf4299ac83451c3f42b13a02ce29fb",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "3d41015569bf4299ac83451c3f42b13a02ce29fb",
+    "doi": "10.1109/32.221135"
+   },
+   "key": "doi:10.1109/32.221135",
+   "verified": true,
+   "firstSeen": "2026-12-03T08:00:50Z",
+   "lastSeen": "2026-12-03T08:00:50Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T08:00:50Z",
+     "source": "chat",
+     "project": null,
+     "context": "StoryFlowが交差を最優先した根拠（Purchase 1997）",
+     "url": null
+    }
+   ],
+   "title": "Which Aesthetic has the Greatest Effect on Human Understanding?",
+   "authors": [
+    "H. Purchase"
+   ],
+   "year": 1997,
+   "venue": "International Symposium Graph Drawing and Network Visualization",
+   "abstract": null,
+   "tldr": "In the creation of graph drawing algorithms and systems, designers claim that by producing layouts that optimise certain aesthetic qualities, the graphs are easier to understand.",
+   "citationCount": 662,
+   "pdf": "https://link.springer.com/content/pdf/10.1007%2F3-540-63938-1_67.pdf",
+   "url": "https://www.semanticscholar.org/paper/2093f880868776f3e5f89bf676771bec2356ffbf",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "2093f880868776f3e5f89bf676771bec2356ffbf",
+    "doi": "10.1007/3-540-63938-1_67"
+   },
+   "key": "doi:10.1007/3-540-63938-1_67",
+   "verified": true,
+   "firstSeen": "2026-12-03T08:00:50Z",
+   "lastSeen": "2026-12-03T08:00:50Z"
+  },
   {
    "refs": [
     {
@@ -2041,67 +2262,6 @@
    "verified": true,
    "firstSeen": "2026-12-02T18:23:38Z",
    "lastSeen": "2026-12-02T18:23:38Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-09-29T20:50:20Z",
-     "source": "chat",
-     "project": null,
-     "context": "源氏物語の可視化案でストーリーライン図の代表例として紹介",
-     "url": null
-    },
-    {
-     "at": "2026-09-29T21:07:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Tanahashi & Ma 2012。レイアウト最適化の基準を整理した古典",
-     "url": "https://doi.org/10.1109/tvcg.2012.212"
-    },
-    {
-     "at": "2026-12-01T15:59:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（交差・波打ち・余白の3基準を定式化）",
-     "url": "https://doi.org/10.1109/tvcg.2012.212"
-    },
-    {
-     "at": "2026-12-02T11:56:16Z",
-     "source": "chat",
-     "project": null,
-     "context": "XKCD風の図からセッション所属を読む課題の、セッション定義の根拠",
-     "url": null
-    },
-    {
-     "at": "2026-12-02T18:21:25Z",
-     "source": "chat",
-     "project": "Storyline研究",
-     "context": "交差・揺れ・余白の3基準の出典（Tanahashi & Ma, VIS 2012）",
-     "url": null
-    }
-   ],
-   "title": "Design Considerations for Optimizing Storyline Visualizations",
-   "authors": [
-    "Yuzuru Tanahashi",
-    "K. Ma"
-   ],
-   "year": 2012,
-   "venue": "IEEE Transactions on Visualization and Computer Graphics",
-   "abstract": null,
-   "tldr": null,
-   "citationCount": 215,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/a88d7d5bed8f7b30b5ac50a1b250000ec4913f66",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "a88d7d5bed8f7b30b5ac50a1b250000ec4913f66",
-    "doi": "10.1109/tvcg.2012.212"
-   },
-   "key": "doi:10.1109/tvcg.2012.212",
-   "verified": true,
-   "firstSeen": "2026-09-29T20:50:20Z",
-   "lastSeen": "2026-12-02T18:21:25Z"
   },
   {
    "refs": [
@@ -5599,53 +5759,6 @@
    "firstSeen": "2026-09-29T21:07:13Z",
    "lastSeen": "2026-12-01T15:59:25Z",
    "matchedByTitle": true
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-09-29T21:07:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Ogawa & Ma 2010。storyline可視化を最初に論文化した研究",
-     "url": null
-    },
-    {
-     "at": "2026-09-29T21:12:24Z",
-     "source": "chat",
-     "project": null,
-     "context": "要約:開発履歴から開発者の協力関係を時系列で表示。新規性:xkcd型storylineを初めて自動生成し論文化",
-     "url": null
-    },
-    {
-     "at": "2026-12-01T15:59:25Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（最初期の自動生成）",
-     "url": "https://doi.org/10.1145/1879211.1879219"
-    }
-   ],
-   "title": "Software evolution storylines",
-   "authors": [
-    "Michael Ogawa",
-    "K. Ma"
-   ],
-   "year": 2010,
-   "venue": "Software Visualization",
-   "abstract": null,
-   "tldr": "The software evolution storylines technique draws inspiration from XKCD's \"Movie Narrative Charts\" and the aesthetic design of metro maps to produce a visualization that shows more detail than animated software histories, but keeps the same focus on aesthetics and presentation.",
-   "citationCount": 150,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/93b20637a8fb4ef3db785e8bc618bfe051c779eb",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "93b20637a8fb4ef3db785e8bc618bfe051c779eb",
-    "doi": "10.1145/1879211.1879219"
-   },
-   "key": "doi:10.1145/1879211.1879219",
-   "verified": true,
-   "firstSeen": "2026-09-29T21:07:13Z",
-   "lastSeen": "2026-12-01T15:59:25Z"
   },
   {
    "refs": [
