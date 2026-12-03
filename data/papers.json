@@ -1,6 +1,154 @@
 {
- "updated": "2026-12-03T11:14:34+00:00",
+ "updated": "2026-12-03T11:23:05+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T07:19:14Z",
+     "source": "chat",
+     "project": null,
+     "context": "Pure Distance Lawを相対距離として説明している二次資料",
+     "url": "https://doi.org/10.1167/jov.21.5.23"
+    },
+    {
+     "at": "2026-12-03T11:11:37Z",
+     "source": "chat",
+     "project": null,
+     "context": "余白の二重の意図: 少しの隙間も周り次第で別のまとまりに見える根拠",
+     "url": "https://doi.org/10.1167/jov.21.5.23"
+    },
+    {
+     "at": "2026-12-03T11:22:42Z",
+     "source": "chat",
+     "project": null,
+     "context": "人は近さを相対の距離で判断する（縦の相対）の根拠",
+     "url": "https://doi.org/10.1167/jov.21.5.23"
+    }
+   ],
+   "title": "A computational model for gestalt proximity principle on dot patterns and beyond",
+   "authors": [
+    "Peng Peng",
+    "Kai-Fu Yang",
+    "Yong-Jie Li"
+   ],
+   "year": 2021,
+   "venue": "Journal of Vision",
+   "abstract": "Abstract The human visual system has the ability to group parts of stimuli into larger, inherently structured units. In this article, a computational model inspired by tolerance space theory simulating the human perceptual grouping of dot patterns is proposed. Tolerance space theory introduces a tolerance relation to a discrete set to formulate the continuity of the discrete patterns. The model proposed herein includes one- and two-reach methods based on the assumption that dot patterns can be represented in the proposed extended tolerance space (ETS). Both methods are used to construct a ratio neighborhood graph (RANG), calculate tolerance from the diagram, compute the new RANG, and then rebuild continuous structures from the new RANG with a combinatorial procedure. Experiments are conducted to show the high consistency of the proposed model with human perception for various shapes of dot patterns, its ability to simulate Gestalt proximity and similarity principles, and its potential application in computer vision. In addition, the close relationship of the proposed model with the Pure Distance Law is comprehensively revealed, and the hierarchical representation of perceptual grouping is simulated with an adaptation of the proposed model based on the ETS.",
+   "tldr": "A computational model inspired by tolerance space theory simulating the human perceptual grouping of dot patterns is proposed, and the close relationship of the proposed model with the Pure Distance Law is comprehensively revealed.",
+   "citationCount": 9,
+   "pdf": "https://doi.org/10.1167/jov.21.5.23",
+   "url": "https://www.semanticscholar.org/paper/ee51f61ee2e236cc753ae1256bcc7e6eb42b896a",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "ee51f61ee2e236cc753ae1256bcc7e6eb42b896a",
+    "doi": "10.1167/jov.21.5.23"
+   },
+   "key": "doi:10.1167/jov.21.5.23",
+   "verified": true,
+   "firstSeen": "2026-12-03T07:19:14Z",
+   "lastSeen": "2026-12-03T11:22:42Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T12:12:18Z",
+     "source": "chat",
+     "project": "storyline-vlm-reading",
+     "context": "VLMは線の交差・経路追跡が苦手。Storyline読み取りの失敗の予想根拠",
+     "url": "https://arxiv.org/abs/2407.06581"
+    },
+    {
+     "at": "2026-12-03T06:43:12Z",
+     "source": "chat",
+     "project": null,
+     "context": "重なり・近接で失敗し、間隔を広げるとほぼ100%。被り0の動機付け",
+     "url": "https://arxiv.org/abs/2407.06581"
+    },
+    {
+     "at": "2026-12-03T11:22:42Z",
+     "source": "chat",
+     "project": null,
+     "context": "縦の相対（小さな間隔の差）を読むのが VLM は苦手という根拠",
+     "url": "https://arxiv.org/abs/2407.06581"
+    }
+   ],
+   "title": "Vision language models are blind: failing to translate detailed visual features into words",
+   "authors": [
+    "Pooyan Rahmanzadehgervi",
+    "Logan Bolton",
+    "Mohammad Reza Taesiri",
+    "A. Nguyen"
+   ],
+   "year": 2024,
+   "venue": "Communications AI & Computing",
+   "abstract": "Large language models with vision capabilities (VLMs), such as GPT-4o and Gemini 1.5 Pro, achieve impressive results on many image-text benchmarks. However, it is unclear whether they heavily rely on their language model’s knowledge to score high or actually analyze the image. To answer this question, we propose BlindTest, a benchmark of 7 simple vision tasks–including deciding whether two circles are in contact, counting intersections between lines, identifying which letter is circled in a word, and counting circles in an Olympic-style logo. Surprisingly, 8 state-of-the-art VLMs reach only 0.46 accuracy on average, Claude 3.5 Sonnet being the best with 0.78 accuracy, well below our expectation of perfect performance (1.0). We observe these failures across varying image resolutions, line thicknesses, and prompts. Even thinking models do not perform reliably on BlindTest. We observe that VLMs fail most consistently when shapes or letters overlap or lie close together, i.e., when close examination of the input image is required. In contrast, when the visual elements are spaced farther apart or simplified, VLM accuracy can rise to near-perfect accuracy. Further linear-probe analyses show that the vision encoders of VLMs do extract the necessary features to solve BlindTest. Yet, the language models fail to convert this information into correct words. We introduce BlindTest, a suite of seven visual tasks designed to probe basic visual cognitive abilities in vision language models. BlindTest exposes a gap between VLMs’ perception and what their language models can express.",
+   "tldr": "It is observed that VLMs fail most consistently when shapes or letters overlap or lie close together, i.e., when close examination of the input image is required, and when the visual elements are spaced farther apart or simplified, VLM accuracy can rise to near-perfect accuracy.",
+   "citationCount": 252,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/ad12e9233dad5408da24b5581b05558f27b183f1",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "ad12e9233dad5408da24b5581b05558f27b183f1",
+    "arxiv": "2407.06581",
+    "doi": "10.1038/s44488-026-00020-0"
+   },
+   "key": "arxiv:2407.06581",
+   "verified": true,
+   "firstSeen": "2026-12-02T12:12:18Z",
+   "lastSeen": "2026-12-03T11:22:42Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T12:12:18Z",
+     "source": "chat",
+     "project": "storyline-vlm-reading",
+     "context": "近くの線があると線の追跡が崩れる。束の中の間隔の効き目の予想",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-03T06:43:12Z",
+     "source": "chat",
+     "project": null,
+     "context": "交差なしでも近い線へ乗り移る誤り。線の間隔とAIの読み取りの根拠",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-03T11:22:42Z",
+     "source": "chat",
+     "project": null,
+     "context": "横の相対（前後の time frame）には線をたどる必要。VLM はそこが弱い根拠",
+     "url": "https://arxiv.org/abs/2605.15672"
+    }
+   ],
+   "title": "VLMs Trace Without Tracking: Diagnosing Failures in Visual Path Following",
+   "authors": [
+    "Hyesoo Hong",
+    "Minsoo Kim",
+    "Wonje Jeung",
+    "Sangyeon Yoon",
+    "Dongjae Jeon",
+    "Albert No"
+   ],
+   "year": 2026,
+   "venue": "arXiv.org",
+   "abstract": "Vision-language models (VLMs) perform strongly on multimodal benchmarks, yet their ability to reliably follow continuous visual structure remains unclear. We focus on path following, a basic operation that requires following a selected path through successive visual continuations. Before considering complex factors such as crossings or overlaps, we first test whether current VLMs can robustly follow a simple continuous line under controlled settings that remove such confounds. Across frontier models, we find that tracing is already fragile, with this vulnerability manifesting as unstable path preservation in the presence of other nearby paths. Analysis of internal representations shows that information needed to determine the correct path continuation becomes weaker, with this degradation already emerging in the visual encoding stage. Common remedies do not resolve this weakness: model scaling provides limited improvement, additional reasoning provides uneven gains at substantial cost, and explicit tracing instructions fail to stabilize performance. The same path-preservation failures and sensitivity to nearby paths persist in visually richer and more realistic settings, suggesting that current VLMs lack a robust mechanism for following a selected path.",
+   "tldr": "This work tests whether current VLMs can robustly follow a simple continuous line under controlled settings that remove such confounds, and finds that tracing is already fragile, with this vulnerability manifesting as unstable path preservation in the presence of other nearby paths.",
+   "citationCount": 1,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/8da14db068281c65704a4d0c17d1cd7d2b8a3c6b",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "8da14db068281c65704a4d0c17d1cd7d2b8a3c6b",
+    "arxiv": "2605.15672",
+    "doi": "10.48550/arxiv.2605.15672"
+   },
+   "key": "arxiv:2605.15672",
+   "verified": true,
+   "firstSeen": "2026-12-02T12:12:18Z",
+   "lastSeen": "2026-12-03T11:22:42Z"
+  },
   {
    "refs": [
     {
@@ -277,46 +425,6 @@
    "verified": true,
    "firstSeen": "2026-12-01T15:59:25Z",
    "lastSeen": "2026-12-03T11:13:51Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-03T07:19:14Z",
-     "source": "chat",
-     "project": null,
-     "context": "Pure Distance Lawを相対距離として説明している二次資料",
-     "url": "https://doi.org/10.1167/jov.21.5.23"
-    },
-    {
-     "at": "2026-12-03T11:11:37Z",
-     "source": "chat",
-     "project": null,
-     "context": "余白の二重の意図: 少しの隙間も周り次第で別のまとまりに見える根拠",
-     "url": "https://doi.org/10.1167/jov.21.5.23"
-    }
-   ],
-   "title": "A computational model for gestalt proximity principle on dot patterns and beyond",
-   "authors": [
-    "Peng Peng",
-    "Kai-Fu Yang",
-    "Yong-Jie Li"
-   ],
-   "year": 2021,
-   "venue": "Journal of Vision",
-   "abstract": "Abstract The human visual system has the ability to group parts of stimuli into larger, inherently structured units. In this article, a computational model inspired by tolerance space theory simulating the human perceptual grouping of dot patterns is proposed. Tolerance space theory introduces a tolerance relation to a discrete set to formulate the continuity of the discrete patterns. The model proposed herein includes one- and two-reach methods based on the assumption that dot patterns can be represented in the proposed extended tolerance space (ETS). Both methods are used to construct a ratio neighborhood graph (RANG), calculate tolerance from the diagram, compute the new RANG, and then rebuild continuous structures from the new RANG with a combinatorial procedure. Experiments are conducted to show the high consistency of the proposed model with human perception for various shapes of dot patterns, its ability to simulate Gestalt proximity and similarity principles, and its potential application in computer vision. In addition, the close relationship of the proposed model with the Pure Distance Law is comprehensively revealed, and the hierarchical representation of perceptual grouping is simulated with an adaptation of the proposed model based on the ETS.",
-   "tldr": "A computational model inspired by tolerance space theory simulating the human perceptual grouping of dot patterns is proposed, and the close relationship of the proposed model with the Pure Distance Law is comprehensively revealed.",
-   "citationCount": 9,
-   "pdf": "https://doi.org/10.1167/jov.21.5.23",
-   "url": "https://www.semanticscholar.org/paper/ee51f61ee2e236cc753ae1256bcc7e6eb42b896a",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "ee51f61ee2e236cc753ae1256bcc7e6eb42b896a",
-    "doi": "10.1167/jov.21.5.23"
-   },
-   "key": "doi:10.1167/jov.21.5.23",
-   "verified": true,
-   "firstSeen": "2026-12-03T07:19:14Z",
-   "lastSeen": "2026-12-03T11:11:37Z"
   },
   {
    "refs": [
@@ -1646,93 +1754,6 @@
    "firstSeen": "2026-09-29T21:07:13Z",
    "lastSeen": "2026-12-03T06:50:22Z",
    "matchedByTitle": true
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-02T12:12:18Z",
-     "source": "chat",
-     "project": "storyline-vlm-reading",
-     "context": "VLMは線の交差・経路追跡が苦手。Storyline読み取りの失敗の予想根拠",
-     "url": "https://arxiv.org/abs/2407.06581"
-    },
-    {
-     "at": "2026-12-03T06:43:12Z",
-     "source": "chat",
-     "project": null,
-     "context": "重なり・近接で失敗し、間隔を広げるとほぼ100%。被り0の動機付け",
-     "url": "https://arxiv.org/abs/2407.06581"
-    }
-   ],
-   "title": "Vision language models are blind",
-   "authors": [
-    "Pooyan Rahmanzadehgervi",
-    "Logan Bolton",
-    "Mohammad Reza Taesiri",
-    "A. Nguyen"
-   ],
-   "year": 2024,
-   "venue": "arXiv.org",
-   "abstract": "While large language models with vision capabilities (VLMs), e.g., GPT-4o and Gemini 1.5 Pro, score high on many vision-understanding benchmarks, they are still struggling with low-level vision tasks that are easy to humans. Specifically, on BlindTest, our suite of 7 very simple tasks, including identifying (a) whether two circles overlap; (b) how many times two lines intersect; (c) which letter is being circled in a word; and (d) the number of circles in an Olympic-like logo, four state-of-the-art VLMs are only 58.07% accurate on average. Claude 3.5 Sonnet performs the best at 77.84% accuracy, far from the human expected accuracy of 100%. Across different image resolutions and line widths, VLMs including slow-thinking models consistently struggle with those tasks that require precise spatial information when geometric primitives overlap or are close. Yet, VLMs perform at near-100% accuracy when much more space is added to separate shapes and letters. Linear probing experiments show that vision encoders contain sufficient visual information to solve BlindTest and that language models fail to decode this information into correct answers. Code and data are at: https://vlmsareblind.github.io",
-   "tldr": "Linear probing experiments show that vision encoders contain sufficient visual information to solve BlindTest and that language models fail to decode this information into correct answers.",
-   "citationCount": 191,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/ad12e9233dad5408da24b5581b05558f27b183f1",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "ad12e9233dad5408da24b5581b05558f27b183f1",
-    "arxiv": "2407.06581",
-    "doi": "10.48550/arxiv.2407.06581"
-   },
-   "key": "arxiv:2407.06581",
-   "verified": true,
-   "firstSeen": "2026-12-02T12:12:18Z",
-   "lastSeen": "2026-12-03T06:43:12Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-02T12:12:18Z",
-     "source": "chat",
-     "project": "storyline-vlm-reading",
-     "context": "近くの線があると線の追跡が崩れる。束の中の間隔の効き目の予想",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-03T06:43:12Z",
-     "source": "chat",
-     "project": null,
-     "context": "交差なしでも近い線へ乗り移る誤り。線の間隔とAIの読み取りの根拠",
-     "url": "https://arxiv.org/abs/2605.15672"
-    }
-   ],
-   "title": "VLMs Trace Without Tracking: Diagnosing Failures in Visual Path Following",
-   "authors": [
-    "Hyesoo Hong",
-    "Minsoo Kim",
-    "Wonje Jeung",
-    "Sangyeon Yoon",
-    "Dongjae Jeon",
-    "Albert No"
-   ],
-   "year": 2026,
-   "venue": "arXiv.org",
-   "abstract": "Vision-language models (VLMs) perform strongly on multimodal benchmarks, yet their ability to reliably follow continuous visual structure remains unclear. We focus on path following, a basic operation that requires following a selected path through successive visual continuations. Before considering complex factors such as crossings or overlaps, we first test whether current VLMs can robustly follow a simple continuous line under controlled settings that remove such confounds. Across frontier models, we find that tracing is already fragile, with this vulnerability manifesting as unstable path preservation in the presence of other nearby paths. Analysis of internal representations shows that information needed to determine the correct path continuation becomes weaker, with this degradation already emerging in the visual encoding stage. Common remedies do not resolve this weakness: model scaling provides limited improvement, additional reasoning provides uneven gains at substantial cost, and explicit tracing instructions fail to stabilize performance. The same path-preservation failures and sensitivity to nearby paths persist in visually richer and more realistic settings, suggesting that current VLMs lack a robust mechanism for following a selected path.",
-   "tldr": "This work tests whether current VLMs can robustly follow a simple continuous line under controlled settings that remove such confounds, and finds that tracing is already fragile, with this vulnerability manifesting as unstable path preservation in the presence of other nearby paths.",
-   "citationCount": 1,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/8da14db068281c65704a4d0c17d1cd7d2b8a3c6b",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "8da14db068281c65704a4d0c17d1cd7d2b8a3c6b",
-    "arxiv": "2605.15672",
-    "doi": "10.48550/arxiv.2605.15672"
-   },
-   "key": "arxiv:2605.15672",
-   "verified": true,
-   "firstSeen": "2026-12-02T12:12:18Z",
-   "lastSeen": "2026-12-03T06:43:12Z"
   },
   {
    "refs": [
