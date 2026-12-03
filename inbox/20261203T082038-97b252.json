@@ -1,0 +1,38 @@
+[
+ {
+  "url": "https://www.cs.ou.edu/~weaver/academic/publications/silvia-2015a/materials/silvia-2015a.pdf",
+  "title": "Storyline Visualization with Force Directed Layout",
+  "context": "力学モデルのストーリーライン。力の式が未記載で基準には向かない",
+  "project": "",
+  "tags": [
+   "storyline",
+   "レイアウト手法"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T08:20:28Z"
+ },
+ {
+  "url": "",
+  "title": "Visualizing Variation in Classical Text with Force Directed Storylines",
+  "context": "Silvia 2016。力学モデルの最小化手順（30回）を補う",
+  "project": "",
+  "tags": [
+   "storyline",
+   "レイアウト手法"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T08:20:28Z"
+ },
+ {
+  "url": "10.1109/VAST.2017.8585487",
+  "title": "The \"y\" of it Matters, Even for Storyline Visualization",
+  "context": "SVENの論文。起案者からPDF。線の間隔などは未記載",
+  "project": "",
+  "tags": [
+   "storyline",
+   "レイアウト手法"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T08:20:28Z"
+ }
+]
