@@ -1,6 +1,102 @@
 {
- "updated": "2026-12-03T08:01:29+00:00",
+ "updated": "2026-12-03T08:03:46+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-01T15:59:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（多目的最適化と公平性。αの重み付けに近い）",
+     "url": "https://doi.org/10.1109/tvcg.2025.3634228"
+    },
+    {
+     "at": "2026-12-02T10:10:42Z",
+     "source": "chat",
+     "project": "Storyline可視化",
+     "context": "陣営(faction)を最適化に組み込む例。複数基準の比較",
+     "url": "https://doi.org/10.1109/tvcg.2025.3634228"
+    },
+    {
+     "at": "2026-12-03T08:01:56Z",
+     "source": "chat",
+     "project": null,
+     "context": "交差を厳密に最小化するILP。無料解法で基準にできるか",
+     "url": "https://doi.org/10.1109/tvcg.2025.3634228"
+    }
+   ],
+   "title": "F2Stories: A Modular Framework for Multi-Objective Optimization of Storylines with a Focus on Fairness",
+   "authors": [
+    "Tommaso Piselli",
+    "G. Liotta",
+    "F. Montecchiani",
+    "M. Nöllenburg",
+    "Sara Di Bartolomeo"
+   ],
+   "year": 2025,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": "Storyline visualizations represent character interactions over time. When these characters belong to different groups, a new research question emerges: how can we balance optimization of readability across the groups while preserving the overall narrative structure of the story? Traditional algorithms that optimize global readability metrics (like minimizing crossings) can introduce quality biases between the different groups based on their cardinality and other aspects of the data. Visual consequences of these biases are: making characters of minority groups disproportionately harder to follow, and visually deprioritizing important characters when their curves become entangled with numerous secondary characters. We present F2Stories, a modular framework that addresses these challenges in storylines by offering three complementary optimization modes: (1) fairnessMode ensures that no group bears a disproportionate burden of visualization complexity regardless of their representation in the story; (2) focusMode allows prioritizing a group of characters while maintaining good readability for secondary characters; and (3) standardMode globally optimizes classical aesthetic metrics. Our approach is based on Mixed Integer Linear Programming (MILP), offering optimality guarantees, precise balancing of competing metrics through weighted objectives, and the flexibility to incorporate complex fairness concepts as additional constraints without the need to redesign the entire algorithm. We conducted an extensive experimental analysis to demonstrate how F2Stories enables more fair or focus group-prioritized storyline visualizations while maintaining adherence to established layout constraints. Our evaluation includes comprehensive results from a detailed case study that shows the effectiveness of our approach in real-world narrative contexts. An open access copy of this paper and all supplemental materials are available at osf.io/e2qvy.",
+   "tldr": "F2Stories is presented, a modular framework that addresses challenges in storylines by offering three complementary optimization modes: fairnessMode ensures that no group bears a disproportionate burden of visualization complexity regardless of their representation in the story; focusMode allows prioritizing a group of characters while maintaining good readability for secondary characters; and standardMode globally optimizes classical aesthetic metrics.",
+   "citationCount": 2,
+   "pdf": "https://doi.org/10.1109/tvcg.2025.3634228",
+   "url": "https://www.semanticscholar.org/paper/f46788476ecc0b299626af86fe25464fb3c9ff34",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "f46788476ecc0b299626af86fe25464fb3c9ff34",
+    "doi": "10.1109/tvcg.2025.3634228"
+   },
+   "key": "doi:10.1109/tvcg.2025.3634228",
+   "verified": true,
+   "firstSeen": "2026-12-01T15:59:13Z",
+   "lastSeen": "2026-12-03T08:01:56Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T21:07:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Arendt & Pirrung 2017。縦位置の意味づけに関する研究",
+     "url": null
+    },
+    {
+     "at": "2026-12-01T15:59:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（縦軸の意味づけ）",
+     "url": "https://doi.org/10.1109/vast.2017.8585487"
+    },
+    {
+     "at": "2026-12-03T08:01:56Z",
+     "source": "chat",
+     "project": null,
+     "context": "SVEN（Arendt & Pirrung 2017）。無料で動く基準の候補",
+     "url": "https://doi.org/10.1109/vast.2017.8585487"
+    }
+   ],
+   "title": "The “y” of it Matters, Even for Storyline Visualization",
+   "authors": [
+    "Dustin Arendt",
+    "M. Pirrung"
+   ],
+   "year": 2017,
+   "venue": "IEEE Conference on Visual Analytics Science and Technology",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 25,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/b25f098e7c1411d99797f0e558cb1c906c0bdd59",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "b25f098e7c1411d99797f0e558cb1c906c0bdd59",
+    "doi": "10.1109/vast.2017.8585487"
+   },
+   "key": "doi:10.1109/vast.2017.8585487",
+   "verified": true,
+   "firstSeen": "2026-09-29T21:07:13Z",
+   "lastSeen": "2026-12-03T08:01:56Z"
+  },
   {
    "refs": [
     {
@@ -4641,48 +4737,6 @@
   {
    "refs": [
     {
-     "at": "2026-12-01T15:59:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（多目的最適化と公平性。αの重み付けに近い）",
-     "url": "https://doi.org/10.1109/tvcg.2025.3634228"
-    },
-    {
-     "at": "2026-12-02T10:10:42Z",
-     "source": "chat",
-     "project": "Storyline可視化",
-     "context": "陣営(faction)を最適化に組み込む例。複数基準の比較",
-     "url": "https://doi.org/10.1109/tvcg.2025.3634228"
-    }
-   ],
-   "title": "F2Stories: A Modular Framework for Multi-Objective Optimization of Storylines with a Focus on Fairness",
-   "authors": [
-    "Tommaso Piselli",
-    "G. Liotta",
-    "F. Montecchiani",
-    "M. Nöllenburg",
-    "Sara Di Bartolomeo"
-   ],
-   "year": 2025,
-   "venue": "IEEE Transactions on Visualization and Computer Graphics",
-   "abstract": "Storyline visualizations represent character interactions over time. When these characters belong to different groups, a new research question emerges: how can we balance optimization of readability across the groups while preserving the overall narrative structure of the story? Traditional algorithms that optimize global readability metrics (like minimizing crossings) can introduce quality biases between the different groups based on their cardinality and other aspects of the data. Visual consequences of these biases are: making characters of minority groups disproportionately harder to follow, and visually deprioritizing important characters when their curves become entangled with numerous secondary characters. We present F2Stories, a modular framework that addresses these challenges in storylines by offering three complementary optimization modes: (1) fairnessMode ensures that no group bears a disproportionate burden of visualization complexity regardless of their representation in the story; (2) focusMode allows prioritizing a group of characters while maintaining good readability for secondary characters; and (3) standardMode globally optimizes classical aesthetic metrics. Our approach is based on Mixed Integer Linear Programming (MILP), offering optimality guarantees, precise balancing of competing metrics through weighted objectives, and the flexibility to incorporate complex fairness concepts as additional constraints without the need to redesign the entire algorithm. We conducted an extensive experimental analysis to demonstrate how F2Stories enables more fair or focus group-prioritized storyline visualizations while maintaining adherence to established layout constraints. Our evaluation includes comprehensive results from a detailed case study that shows the effectiveness of our approach in real-world narrative contexts. An open access copy of this paper and all supplemental materials are available at osf.io/e2qvy.",
-   "tldr": "F2Stories is presented, a modular framework that addresses challenges in storylines by offering three complementary optimization modes: fairnessMode ensures that no group bears a disproportionate burden of visualization complexity regardless of their representation in the story; focusMode allows prioritizing a group of characters while maintaining good readability for secondary characters; and standardMode globally optimizes classical aesthetic metrics.",
-   "citationCount": 2,
-   "pdf": "https://doi.org/10.1109/tvcg.2025.3634228",
-   "url": "https://www.semanticscholar.org/paper/f46788476ecc0b299626af86fe25464fb3c9ff34",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "f46788476ecc0b299626af86fe25464fb3c9ff34",
-    "doi": "10.1109/tvcg.2025.3634228"
-   },
-   "key": "doi:10.1109/tvcg.2025.3634228",
-   "verified": true,
-   "firstSeen": "2026-12-01T15:59:13Z",
-   "lastSeen": "2026-12-02T10:10:42Z"
-  },
-  {
-   "refs": [
-    {
      "at": "2026-09-29T21:07:13Z",
      "source": "chat",
      "project": null,
@@ -6004,46 +6058,6 @@
    "verified": true,
    "firstSeen": "2026-12-01T15:59:25Z",
    "lastSeen": "2026-12-01T15:59:25Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-09-29T21:07:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Arendt & Pirrung 2017。縦位置の意味づけに関する研究",
-     "url": null
-    },
-    {
-     "at": "2026-12-01T15:59:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（縦軸の意味づけ）",
-     "url": "https://doi.org/10.1109/vast.2017.8585487"
-    }
-   ],
-   "title": "The “y” of it Matters, Even for Storyline Visualization",
-   "authors": [
-    "Dustin Arendt",
-    "M. Pirrung"
-   ],
-   "year": 2017,
-   "venue": "IEEE Conference on Visual Analytics Science and Technology",
-   "abstract": null,
-   "tldr": null,
-   "citationCount": 25,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/b25f098e7c1411d99797f0e558cb1c906c0bdd59",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "b25f098e7c1411d99797f0e558cb1c906c0bdd59",
-    "doi": "10.1109/vast.2017.8585487"
-   },
-   "key": "doi:10.1109/vast.2017.8585487",
-   "verified": true,
-   "firstSeen": "2026-09-29T21:07:13Z",
-   "lastSeen": "2026-12-01T15:59:13Z"
   },
   {
    "refs": [
