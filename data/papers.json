@@ -1,6 +1,1565 @@
 {
- "updated": "2026-12-03T11:58:44+00:00",
+ "updated": "2026-12-03T12:02:34+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-01T15:59:33Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（他手法との比較評価）",
+     "url": "https://doi.org/10.1007/s00371-019-01789-1"
+    },
+    {
+     "at": "2026-12-03T11:58:15Z",
+     "source": "chat",
+     "project": null,
+     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
+     "url": "https://doi.org/10.1007/s00371-019-01789-1"
+    }
+   ],
+   "title": "Evaluation on visualization methods of dynamic collaborative relationships for project management",
+   "authors": [
+    "Qiang Lu",
+    "Jing Huang",
+    "Qingyu Zhang",
+    "Xiao-Hui Yuan",
+    "Jie Li"
+   ],
+   "year": 2020,
+   "venue": "The Visual Computer",
+   "abstract": null,
+   "tldr": "This work presents an evaluation system and design a task-based user evaluation experiment with the Dutch railway project data and lists three key recommendations to provide preliminary clues to visual designers that can help the designers discover faster and more accurate ways to visualize the characteristics and changes of collaborative relationships, thus promoting the smooth progress of collaborative work.",
+   "citationCount": 5,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/4a59d9e5a094b56f84376322166ce717cfad4723",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "4a59d9e5a094b56f84376322166ce717cfad4723",
+    "doi": "10.1007/s00371-019-01789-1"
+   },
+   "key": "doi:10.1007/s00371-019-01789-1",
+   "verified": true,
+   "firstSeen": "2026-12-01T15:59:33Z",
+   "lastSeen": "2026-12-03T11:58:15Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:58:15Z",
+     "source": "chat",
+     "project": null,
+     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
+     "url": "https://doi.org/10.1109/ICoSTA48221.2020.1570614056"
+    }
+   ],
+   "title": "A Survey on Visualization Techniques to Narrate Interpersonal Interactions between Sportsmen",
+   "authors": [
+    "Z. Abidin",
+    "D. H. Widyantoro",
+    "S. Akbar"
+   ],
+   "year": 2020,
+   "venue": "2020 International Conference on Smart Technology and Applications (ICoSTA)",
+   "abstract": "Technological advances have resulted in rapid growth in personal activity data documentation. Chronological activity data flowing can narrate a story. Writing a story needs the means to visualize interactions to know the relationships between characters. This article explores time-oriented data visualization techniques. Exploration aims to investigate visualizations that might be used to narrate activities about interpersonal interactions. We map data visualizations based on completeness of story elements and shape flexibility. Based on the analysis of visualization techniques, we are looking for a flow visualization technique from events that can describe the event in detail.",
+   "tldr": null,
+   "citationCount": 3,
+   "pdf": "https://repository.uin-malang.ac.id/9027/1/9027.pdf",
+   "url": "https://www.semanticscholar.org/paper/7846c29f31eb3cf01cd6a389c9767c5cb0888400",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "7846c29f31eb3cf01cd6a389c9767c5cb0888400",
+    "doi": "10.1109/icosta48221.2020.1570614056"
+   },
+   "key": "doi:10.1109/icosta48221.2020.1570614056",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:58:15Z",
+   "lastSeen": "2026-12-03T11:58:15Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:58:15Z",
+     "source": "chat",
+     "project": null,
+     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
+     "url": "https://doi.org/10.1016/j.cag.2024.104123"
+    }
+   ],
+   "title": "Me! Me! Me! Me! A study and comparison of ego network representations",
+   "authors": [
+    "H. Ehlers",
+    "Daniel Pahr",
+    "V. Filipov",
+    "Hsiang-Yun Wu",
+    "R. Raidou"
+   ],
+   "year": 2024,
+   "venue": "Computers & graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 13,
+   "pdf": "https://doi.org/10.1016/j.cag.2024.104123",
+   "url": "https://www.semanticscholar.org/paper/e8d7f52957c1dadc12d19c33d8232eeaa785744d",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "e8d7f52957c1dadc12d19c33d8232eeaa785744d",
+    "doi": "10.1016/j.cag.2024.104123"
+   },
+   "key": "doi:10.1016/j.cag.2024.104123",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:58:15Z",
+   "lastSeen": "2026-12-03T11:58:15Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:58:15Z",
+     "source": "chat",
+     "project": null,
+     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
+     "url": "https://doi.org/10.1111/cgf.15087"
+    }
+   ],
+   "title": "Improving Temporal Treemaps by Minimizing Crossings",
+   "authors": [
+    "A. Dobler",
+    "M. Nöllenburg"
+   ],
+   "year": 2024,
+   "venue": "Computer graphics forum (Print)",
+   "abstract": "Temporal trees are trees that evolve over a discrete set of time steps. Each time step is associated with a node‐weighted rooted tree and consecutive trees change by adding new nodes, removing nodes, splitting nodes, merging nodes, and changing node weights. Recently, two‐dimensional visualizations of temporal trees called temporal treemaps have been proposed, representing the temporal dimension on the x‐axis, and visualizing the tree modifications over time as temporal edges of varying thickness. The tree hierarchy at each time step is depicted as a vertical, one‐dimensional nesting relationships, similarly to standard, non‐temporal treemaps. Naturally, temporal edges can cross in the visualization, decreasing readability. Heuristics were proposed to minimize such crossings in the literature, but a formal characterization and minimization of crossings in temporal treemaps was left open. In this paper, we propose two variants of defining crossings in temporal treemaps that can be combinatorially characterized. For each variant, we propose an exact optimization algorithm based on integer linear programming and heuristics based on graph drawing techniques. In an extensive experimental evaluation, we show that on the one hand the exact algorithms reduce the number of crossings by a factor of 20 on average compared to the previous algorithms. On the other hand, our new heuristics are faster by a factor of more than 100 and still reduce the number of crossings by a factor of almost three.",
+   "tldr": "Two variants of defining crossings in temporal treemaps that can be combinatorially characterized are proposed and an exact optimization algorithm based on integer linear programming and heuristics based on graph drawing techniques are proposed.",
+   "citationCount": 6,
+   "pdf": "https://doi.org/10.1111/cgf.15087",
+   "url": "https://www.semanticscholar.org/paper/1a9b520beba7579b05ac808983ed8321e9b65d78",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "1a9b520beba7579b05ac808983ed8321e9b65d78",
+    "doi": "10.1111/cgf.15087"
+   },
+   "key": "doi:10.1111/cgf.15087",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:58:15Z",
+   "lastSeen": "2026-12-03T11:58:15Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:58:15Z",
+     "source": "chat",
+     "project": null,
+     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
+     "url": "https://doi.org/10.1371/journal.pone.0008694"
+    }
+   ],
+   "title": "Mapping Change in Large Networks",
+   "authors": [
+    "M. Rosvall",
+    "Carl T. Bergstrom"
+   ],
+   "year": 2008,
+   "venue": "PLoS ONE",
+   "abstract": "Change is a fundamental ingredient of interaction patterns in biology, technology, the economy, and science itself: Interactions within and between organisms change; transportation patterns by air, land, and sea all change; the global financial flow changes; and the frontiers of scientific research change. Networks and clustering methods have become important tools to comprehend instances of these large-scale structures, but without methods to distinguish between real trends and noisy data, these approaches are not useful for studying how networks change. Only if we can assign significance to the partitioning of single networks can we distinguish meaningful structural changes from random fluctuations. Here we show that bootstrap resampling accompanied by significance clustering provides a solution to this problem. To connect changing structures with the changing function of networks, we highlight and summarize the significant structural changes with alluvial diagrams and realize de Solla Price's vision of mapping change in science: studying the citation pattern between about 7000 scientific journals over the past decade, we find that neuroscience has transformed from an interdisciplinary specialty to a mature and stand-alone discipline.",
+   "tldr": "It is shown that bootstrap resampling accompanied by significance clustering provides a solution to the problem of distinguishing meaningful structural changes from random fluctuations and is realized de Solla Price's vision of mapping change in science.",
+   "citationCount": 670,
+   "pdf": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0008694&type=printable",
+   "url": "https://www.semanticscholar.org/paper/3514b60bdde2bbde93f80f193fbc41893b289262",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "3514b60bdde2bbde93f80f193fbc41893b289262",
+    "arxiv": "0812.1242",
+    "doi": "10.1371/journal.pone.0008694"
+   },
+   "key": "arxiv:0812.1242",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:58:15Z",
+   "lastSeen": "2026-12-03T11:58:15Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-01T15:59:33Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（文章ラベルの付与）",
+     "url": "https://doi.org/10.1109/cw.2013.36"
+    },
+    {
+     "at": "2026-12-03T11:58:11Z",
+     "source": "chat",
+     "project": null,
+     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
+     "url": "https://doi.org/10.1109/CW.2013.36"
+    }
+   ],
+   "title": "A Study on Enhancing Timeline-Like Visualization with Verbal Text",
+   "authors": [
+    "Jia-Kai Chou",
+    "Isaac Liao",
+    "K. Ma",
+    "Chuan-Kai Yang"
+   ],
+   "year": 2013,
+   "venue": "International Conference on Cyberworlds",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 2,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/9dcba93c21e3820aae1d23293b2b8ac779852244",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "9dcba93c21e3820aae1d23293b2b8ac779852244",
+    "doi": "10.1109/cw.2013.36"
+   },
+   "key": "doi:10.1109/cw.2013.36",
+   "verified": true,
+   "firstSeen": "2026-12-01T15:59:33Z",
+   "lastSeen": "2026-12-03T11:58:11Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-01T15:59:33Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（VAST Challenge 2015）",
+     "url": null
+    },
+    {
+     "at": "2026-12-03T11:58:11Z",
+     "source": "chat",
+     "project": null,
+     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
+     "url": "https://doi.org/10.1109/VAST.2015.7347658"
+    }
+   ],
+   "title": "Exploring Dinofun park happenings",
+   "authors": [
+    "Pascal Held",
+    "C. Braune",
+    "R. Kruse"
+   ],
+   "year": 2015,
+   "venue": "IEEE Conference on Visual Analytics Science and Technology",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 1,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/1fe395f85efdeafae1fa0d4994a577200e202310",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "1fe395f85efdeafae1fa0d4994a577200e202310",
+    "doi": "10.1109/vast.2015.7347658"
+   },
+   "key": "doi:10.1109/vast.2015.7347658",
+   "verified": true,
+   "firstSeen": "2026-12-01T15:59:33Z",
+   "lastSeen": "2026-12-03T11:58:11Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-01T15:59:33Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（Bundled Storylineの新提案）",
+     "url": "https://arxiv.org/abs/2601.15295"
+    },
+    {
+     "at": "2026-12-03T11:58:11Z",
+     "source": "chat",
+     "project": null,
+     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
+     "url": "https://doi.org/10.1145/3830398.3830591"
+    }
+   ],
+   "title": "Elsewise: Authoring Open-ended Interactive Narrative with Possibility Space Visualization",
+   "authors": [
+    "Yi Wang",
+    "John Joon Young Chung",
+    "Melissa Roemmele",
+    "Yu-Qian Sun",
+    "Tiffany Wang",
+    "S. Almeda",
+    "Brett A. Halperin",
+    "Yuwen Lu",
+    "M. Kreminski"
+   ],
+   "year": 2025,
+   "venue": "ACM Symposium on User Interface Software and Technology",
+   "abstract": "Interactive narrative (IN) authors craft spaces of divergent narrative possibilities for players to explore, with the player’s input determining which narrative possibilities they actually experience. Generative AI can enable new forms of IN by improvisationally expanding on pre-authored content in response to open-ended player input. However, this extrapolation risks widening the gap between author-envisioned and player-experienced stories, potentially limiting the strength of plot progression and the communication of the author’s narrative intent. To bridge the gap, we introduce Elsewise: an authoring tool for LLM-based INs that implements a novel Bundled Storyline concept to enhance authors’ perception and understanding of the narrative possibility space, allowing authors to explore similarities and differences between possible playthroughs of their IN in terms of open-ended, user-configurable narrative dimensions. A user study (n=12) shows that our approach improves author anticipation of player-experienced narrative, leading to more effective control and exploration of narrative possibility spaces.",
+   "tldr": null,
+   "citationCount": 2,
+   "pdf": "https://doi.org/10.1145/3830398.3830591",
+   "url": "https://www.semanticscholar.org/paper/567283cca03bb0cc3663d74cd0ee7f08110c7639",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "arxiv": "2601.15295",
+    "s2": "567283cca03bb0cc3663d74cd0ee7f08110c7639",
+    "doi": "10.1145/3830398.3830591"
+   },
+   "key": "arxiv:2601.15295",
+   "verified": true,
+   "firstSeen": "2026-12-01T15:59:33Z",
+   "lastSeen": "2026-12-03T11:58:11Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:58:11Z",
+     "source": "chat",
+     "project": null,
+     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
+     "url": "https://arxiv.org/abs/2608.17834"
+    }
+   ],
+   "title": "AdaLens: Interactive Storyline for Monitoring and Steering Long-Running Agentic Data Analysis",
+   "authors": [
+    "Yangtian Liu",
+    "Yan Miao",
+    "Shuhan Liu",
+    "Yunfan Zhou",
+    "Dae Hyun Kim",
+    "Di Weng",
+    "Yingcai Wu"
+   ],
+   "year": 2026,
+   "venue": "arXiv",
+   "abstract": "Large language models are pushing data science toward increasingly autonomous and agentic workflows, with recent systems already supporting multi-step and long-running analyses. As these workflows become more autonomous, conventional interfaces no longer provide adequate support for two critical requirements: observability for understanding an agent's evolving reasoning and evidence, and steerability for redirecting low-value directions or deepening promising ones during execution. Existing interactive approaches improve process visibility and open intervention points, but they remain largely designed for discrete, turn-by-turn exchanges rather than the parallel branches and evolving decision structures of long-running agentic analysis. We study this need as interactive oversight in long-running agentic data analysis and present AdaLens, an interactive system for monitoring and steering ongoing runs. AdaLens combines a storyline-based representation that unifies analytical plans, execution progress, intermediate findings, and data-column involvement with steering interactions grounded in these analytical elements for directional guidance and execution control. We evaluate AdaLens through two case studies and a user study, examining how it supports analysts in monitoring and steering long-running agentic data analysis.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2608.17834",
+   "url": "https://arxiv.org/abs/2608.17834",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2608.17834"
+   },
+   "key": "arxiv:2608.17834",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:58:11Z",
+   "lastSeen": "2026-12-03T11:58:11Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:58:11Z",
+     "source": "chat",
+     "project": null,
+     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
+     "url": "https://doi.org/10.1109/TVCG.2026.3683064"
+    }
+   ],
+   "title": "ActorVis: A Visual Analytics Approach for Script Exploration and Performance Guidance",
+   "authors": [
+    "Xiang-Yang Wu",
+    "Xiao-Mei Hu",
+    "Hong-Jie He",
+    "Wei Chen",
+    "Zhen Liu",
+    "Zhi-Guang Zhou"
+   ],
+   "year": 2026,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": "Understanding and interpreting a script is essential for effective acting. Existing visualization methods, however, primarily focus on general narrative comprehension and often neglect actors’ specific cognitive and expressive needs. To address this gap, we propose an actor-oriented visual analytics approach that automatically extracts key script features, including implicit emotions, causal relationships, and critical events, to support rapid comprehension of coherent storylines. These extracted features are integrated into a coordinated multi-view visualization, enabling actors to analyze and explore scripts comprehensively and gain deeper insights into the narrative. Furthermore, we introduce a method for structuring performance guidance, converting script events into interpretable, multi-stage recommendations that adapt to individual acting styles. Actor feedback is incorporated to iteratively refine these recommendations, ensuring alignment with personal performance traits. To demonstrate the practicality of our approach, we implement ActorVis, a system that operationalizes these methods and provides actors with interactive visualizations and adaptive performance guidance. Case studies and user evaluations confirm the approach’s effectiveness in facilitating rapid script understanding and enhancing personalized performance support.",
+   "tldr": null,
+   "citationCount": 0,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/573d6725eadf2ee4124fc7298faafaa2b50b1f15",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "573d6725eadf2ee4124fc7298faafaa2b50b1f15",
+    "doi": "10.1109/tvcg.2026.3683064"
+   },
+   "key": "doi:10.1109/tvcg.2026.3683064",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:58:11Z",
+   "lastSeen": "2026-12-03T11:58:11Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:58:11Z",
+     "source": "chat",
+     "project": null,
+     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
+     "url": "https://arxiv.org/abs/2603.08340"
+    }
+   ],
+   "title": "On the Complexity of Extending Storylines",
+   "authors": [
+    "Alexander Dobler",
+    "Siddharth Gupta",
+    "Philipp Kindermann",
+    "Fabrizio Montecchiani",
+    "Martin Nöllenburg"
+   ],
+   "year": 2026,
+   "venue": "arXiv",
+   "abstract": "Storyline layouts visualize temporal interactions by drawing each character as an x-monotone curve and enforcing that the participants of every meeting form a contiguous vertical group. We study a drawing extension variant in which a layout of a sub-storyline is fixed and has to be extended by inserting $k$ missing characters while adhering to all meeting constraints. We consider two optimization objectives: minimizing the number of additional crossings introduced to complete the storyline, and minimizing the maximum number of crossings incurred by any single character. For both variants, we analyze the parameterized complexity with respect to the natural parameter $k$ representing the size of the missing information, as well as additional structural parameters such as the number of characters $σ$ per time instant and the number of meetings $μ$ involving missing characters. We contribute a broad collection of results, most of them tight, drawing a nearly complete picture of the complexity landscape of these extension problems.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2603.08340",
+   "url": "https://arxiv.org/abs/2603.08340",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2603.08340"
+   },
+   "key": "arxiv:2603.08340",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:58:11Z",
+   "lastSeen": "2026-12-03T11:58:11Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:58:11Z",
+     "source": "chat",
+     "project": null,
+     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
+     "url": "https://doi.org/10.1016/J.CAG.2012.02.010"
+    }
+   ],
+   "title": "Applications of Geometry Processing: Visual storylines: Semantic visualization of movie sequence",
+   "authors": [
+    "Tao Chen",
+    "Ai-Dong Lu",
+    "Shi-Min Hu"
+   ],
+   "year": 2012,
+   "venue": null,
+   "abstract": null,
+   "tldr": "A video summarization approach that automatically extracts and visualizes movie storylines in a static image for the purposes of efficient representation and quick overview and can be used to assist viewers to understand video contents when they are familiar with the context of the video or when a text synopsis is provided.",
+   "citationCount": 21,
+   "pdf": "http://cg.cs.tsinghua.edu.cn/people/~taochen/papers/VisualStorylines.pdf",
+   "url": "https://www.semanticscholar.org/paper/5ca06a9f688ddb5ec1af4bc39c82e6b3b52cdc8b",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "5ca06a9f688ddb5ec1af4bc39c82e6b3b52cdc8b",
+    "doi": "10.1016/j.cag.2012.02.010"
+   },
+   "key": "doi:10.1016/j.cag.2012.02.010",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:58:11Z",
+   "lastSeen": "2026-12-03T11:58:11Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:58:11Z",
+     "source": "chat",
+     "project": null,
+     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
+     "url": "https://doi.org/10.1609/aaai.v26i1.8207"
+    }
+   ],
+   "title": "Generating Pictorial Storylines Via Minimum-Weight Connected Dominating Set Approximation in Multi-View Graphs",
+   "authors": [
+    "Ding-Ding Wang",
+    "Tao Li",
+    "M. Ogihara"
+   ],
+   "year": 2012,
+   "venue": "AAAI Conference on Artificial Intelligence",
+   "abstract": "\n \n This paper introduces a novel framework for generating pictorial storylines for given topics from text and image data on the Internet. Unlike traditional text summarization and timeline generation systems, the proposed framework combines text and image analysis and delivers a storyline containing textual, pictorial, and structural information to provide a sketch of the topic evolution. A key idea in the framework is the use of an approximate solution for the dominating set problem. Given a collection of topic-related objects consisting of images and their text descriptions, a weighted multi-view graph is first constructed to capture the contextual and temporal relationships among these objects. Then the objects are selected by solving the minimum-weighted connected dominating set problem defined on this graph. Comprehensive experiments on real-world data sets demonstrate the effectiveness of the proposed framework.\n \n",
+   "tldr": "This paper introduces a novel framework for generating pictorial storylines for given topics from text and image data on the Internet that combinestext and image analysis and delivers a storyline containing textual, pictorial, and structural information to provide a sketch of the topic evolution.",
+   "citationCount": 64,
+   "pdf": "https://doi.org/10.1609/aaai.v26i1.8207",
+   "url": "https://www.semanticscholar.org/paper/87bf74549b5f2e45889668b326a523ad1b7b4737",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "87bf74549b5f2e45889668b326a523ad1b7b4737",
+    "doi": "10.1609/aaai.v26i1.8207"
+   },
+   "key": "doi:10.1609/aaai.v26i1.8207",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:58:11Z",
+   "lastSeen": "2026-12-03T11:58:11Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:58:11Z",
+     "source": "chat",
+     "project": null,
+     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
+     "url": "https://doi.org/10.18653/v1/W15-4507"
+    }
+   ],
+   "title": "Storylines for structuring massive streams of news",
+   "authors": [
+    "P. Vossen",
+    "Tommaso Caselli",
+    "Yiota Kontzopoulou"
+   ],
+   "year": 2015,
+   "venue": null,
+   "abstract": "Stories are the most natural ways for people to deal with information about the changing world. They provide an efficient schematic structure to order and relate events according to some explanation. We describe (1) a formal model for representing storylines to handle streams of news and (2) a first implementation of a system that automatically extracts the ingredients of a storyline from news articles according to the model. Our model mimics the basic notions from narratology by adding bridging relations to timelines of events in relation to a climax point. We provide a method for defining the climax score of each event and the bridging relations between them. We generate a JSON structure for any set of news articles to represent the different stories they contain and visualize these stories on a timeline with climax and bridging relations. This visualization helps inspecting the validity of the generated structures.",
+   "tldr": "A formal model for representing storylines to handle streams of news and a first implementation of a system that automatically extracts the ingredients of a storyline from news articles according to the model are described.",
+   "citationCount": 42,
+   "pdf": "https://www.aclweb.org/anthology/W15-4507.pdf",
+   "url": "https://www.semanticscholar.org/paper/8ffeba7b0901928eceab0862bc0ced31f08b53df",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "8ffeba7b0901928eceab0862bc0ced31f08b53df",
+    "doi": "10.18653/v1/w15-4507",
+    "acl": "W15-4507"
+   },
+   "key": "doi:10.18653/v1/w15-4507",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:58:11Z",
+   "lastSeen": "2026-12-03T11:58:11Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:58:11Z",
+     "source": "chat",
+     "project": null,
+     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
+     "url": "https://arxiv.org/abs/1611.06478"
+    }
+   ],
+   "title": "Visualizing Linguistic Shift",
+   "authors": [
+    "Salman Mahmood",
+    "Rami Al-Rfou",
+    "Klaus Mueller"
+   ],
+   "year": 2016,
+   "venue": "arXiv",
+   "abstract": "Neural network based models are a very powerful tool for creating word embeddings, the objective of these models is to group similar words together. These embeddings have been used as features to improve results in various applications such as document classification, named entity recognition, etc. Neural language models are able to learn word representations which have been used to capture semantic shifts across time and geography. The objective of this paper is to first identify and then visualize how words change meaning in different text corpus. We will train a neural language model on texts from a diverse set of disciplines philosophy, religion, fiction etc. Each text will alter the embeddings of the words to represent the meaning of the word inside that text. We will present a computational technique to detect words that exhibit significant linguistic shift in meaning and usage. We then use enhanced scatterplots and storyline visualization to visualize the linguistic shift.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/1611.06478",
+   "url": "https://arxiv.org/abs/1611.06478",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "1611.06478"
+   },
+   "key": "arxiv:1611.06478",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:58:11Z",
+   "lastSeen": "2026-12-03T11:58:11Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:58:11Z",
+     "source": "chat",
+     "project": null,
+     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
+     "url": "https://doi.org/10.17885/HEIUP.345.474"
+    }
+   ],
+   "title": "Visual Linguistics : Plädoyer für ein neues Forschungsfeld",
+   "authors": [
+    "Noah Bubenhofer"
+   ],
+   "year": 2018,
+   "venue": null,
+   "abstract": "Diagramme spielen auch in der Linguistik eine große Rolle. Ob der Verständlichkeit, mit der Diagramme erstellt und verwendet werden, geht die Reflexion über die diagrammatische Praxis manchmal verloren. Der folgende Beitrag ist ein Plädoyer, diese Praxis aus drei unterschiedlichen Perspektiven zu befragen: Aus diagrammatischer, algorithmischer und wissensgeschichtlicher Perspektive. Dieses Programm einer „Visual Linguistics“ stellt Fragen nach dem Charakter von Diagrammen, dem Status von Diagrammen in Forschungsprozessen und insbesondere dazu, welchen Einfluss Digitalität auf die Visualisierung sprachlicher Phänomene ausübt. Schließlich kann mit Ludwik Fleck die diagrammatische Praxis in Beziehung zu wissenschaftlichen Denkstilen gesetzt werden. Vor dem Hintergrund dieser Überlegungen ergeben sich fünf diagrammatische Grundformen, die bei der Visualisierung von sprachlichen Daten eine wichtige Rolle spielen: Liste, Karte, Partitur, Vektoren, Graph/Netz. Listen und Partituren werden im vorliegenden Beitrag ausführlich diskutiert und es wird gezeigt, welche Rolle sie bei der Gegenstandskonstitution in der Linguistik haben.",
+   "tldr": null,
+   "citationCount": 1,
+   "pdf": "https://hal.science/hal-01775127/document",
+   "url": "https://www.semanticscholar.org/paper/9438dc417baebbce05854fca2b46070abd19d573",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "9438dc417baebbce05854fca2b46070abd19d573",
+    "doi": "10.17885/heiup.345.474"
+   },
+   "key": "doi:10.17885/heiup.345.474",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:58:11Z",
+   "lastSeen": "2026-12-03T11:58:11Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:58:11Z",
+     "source": "chat",
+     "project": null,
+     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
+     "url": "https://doi.org/10.1109/TVCG.2021.3114781"
+    }
+   ],
+   "title": "VideoModerator: A Risk-aware Framework for Multimodal Video Moderation in E-Commerce",
+   "authors": [
+    "Tan Tang",
+    "Yan-Hong Wu",
+    "Ling-Yun Yu",
+    "Yu-Hong Li",
+    "Ying-Cai Wu"
+   ],
+   "year": 2021,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": "Video moderation, which refers to remove deviant or explicit content from e-commerce livestreams, has become prevalent owing to social and engaging features. However, this task is tedious and time consuming due to the difficulties associated with watching and reviewing multimodal video content, including video frames and audio clips. To ensure effective video moderation, we propose VideoModerator, a risk-aware framework that seamlessly integrates human knowledge with machine insights. This framework incorporates a set of advanced machine learning models to extract the risk-aware features from multimodal video content and discover potentially deviant videos. Moreover, this framework introduces an interactive visualization interface with three views, namely, a video view, a frame view, and an audio view. In the video view, we adopt a segmented timeline and highlight high-risk periods that may contain deviant information. In the frame view, we present a novel visual summarization method that combines risk-aware features and video context to enable quick video navigation. In the audio view, we employ a storyline-based design to provide a multi-faceted overview which can be used to explore audio content. Furthermore, we report the usage of VideoModerator through a case scenario and conduct experiments and a controlled user study to validate its effectiveness.",
+   "tldr": "This work proposes VideoModerator, a risk-aware framework that seamlessly integrates human knowledge with machine insights to ensure effective video moderation and introduces an interactive visualization interface with three views, namely, a video view, a frame view, and an audio view.",
+   "citationCount": 39,
+   "pdf": "https://arxiv.org/pdf/2109.03479",
+   "url": "https://www.semanticscholar.org/paper/138643076fa3765604b93df051139b58f94668e5",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "138643076fa3765604b93df051139b58f94668e5",
+    "arxiv": "2109.03479",
+    "doi": "10.1109/tvcg.2021.3114781"
+   },
+   "key": "arxiv:2109.03479",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:58:11Z",
+   "lastSeen": "2026-12-03T11:58:11Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:58:11Z",
+     "source": "chat",
+     "project": null,
+     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
+     "url": "https://doi.org/10.1109/TVCG.2023.3261320"
+    }
+   ],
+   "title": "How Does Automation Shape the Process of Narrative Visualization: A Survey of Tools",
+   "authors": [
+    "Qing Chen",
+    "Shixiong Cao",
+    "Jiazhe Wang",
+    "Nan Cao"
+   ],
+   "year": 2022,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": "In recent years, narrative visualization has gained much attention. Researchers have proposed different design spaces for various narrative visualization genres and scenarios to facilitate the creation process. As users’ needs grow and automation technologies advance, increasingly more tools have been designed and developed. In this study, we summarized six genres of narrative visualization (annotated charts, infographics, timelines & storylines, data comics, scrollytelling & slideshow, and data videos) based on previous research and four types of tools (design spaces, authoring tools, ML/AI-supported tools and ML/AI-generator tools) based on the intelligence and automation level of the tools. We surveyed 105 papers and tools to study how automation can progressively engage in visualization design and narrative processes to help users easily create narrative visualizations. This research aims to provide an overview of current research and development in the automation involvement of narrative visualization tools. We discuss key research problems in each category and suggest new opportunities to encourage further research in the related domain.",
+   "tldr": "An overview of current research and development in the automation involvement of narrative visualization tools is provided and key research problems in each category are discussed and new opportunities to encourage further research are suggested.",
+   "citationCount": 82,
+   "pdf": "https://ieeexplore.ieee.org/ielx7/2945/4359476/10081398.pdf",
+   "url": "https://www.semanticscholar.org/paper/0f9e34230cb90535b0bcfead1defbdbd1703d8fe",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "0f9e34230cb90535b0bcfead1defbdbd1703d8fe",
+    "arxiv": "2206.12118",
+    "doi": "10.1109/tvcg.2023.3261320"
+   },
+   "key": "arxiv:2206.12118",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:58:11Z",
+   "lastSeen": "2026-12-03T11:58:11Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:58:11Z",
+     "source": "chat",
+     "project": null,
+     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
+     "url": "https://doi.org/10.1007/s00799-024-00401-9"
+    }
+   ],
+   "title": "Digital detection of play characters’ relationships in Shakespeare’s plays: extended cross-correlation analysis of the character appearance frequencies",
+   "authors": [
+    "Miyuki Yamada",
+    "Y. Murai",
+    "I. Kumagai"
+   ],
+   "year": 2024,
+   "venue": "International Journal on Digital Libraries",
+   "abstract": "We propose a method for visualizing literary works that quantitatively extracts the mutual relationships among play characters from the narrative of a storyline. The method first determines the cross-correlation of the appearance frequencies in the time domain between two play characters, which is calculated for all pairs of characters in each narrative. We also calculate the correlation among three play characters to find unique triangular relationships. Then we create a graphical representation of the relationships using node-link representations based on a physical potential model. The method is suitable for dramas, as demonstrated for ten famous Shakespeare plays. The resulting visualizations show good agreement with the conventional understanding of each play and also provide new insight into Shakespearean criticism.",
+   "tldr": "A method for visualizing literary works that quantitatively extracts the mutual relationships among play characters from the narrative of a storyline and creates a graphical representation of the relationships using node-link representations based on a physical potential model is proposed.",
+   "citationCount": 3,
+   "pdf": "https://link.springer.com/content/pdf/10.1007/s00799-024-00401-9.pdf",
+   "url": "https://www.semanticscholar.org/paper/03874b9c449282b63d2988e8ddbcc3f458fd9a93",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "03874b9c449282b63d2988e8ddbcc3f458fd9a93",
+    "doi": "10.1007/s00799-024-00401-9"
+   },
+   "key": "doi:10.1007/s00799-024-00401-9",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:58:11Z",
+   "lastSeen": "2026-12-03T11:58:11Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:58:11Z",
+     "source": "chat",
+     "project": null,
+     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
+     "url": "https://doi.org/10.1145/3698061.3726933"
+    }
+   ],
+   "title": "WhatIF: Branched Narrative Fiction Visualization for Authoring Emergent Narratives using Large Language Models",
+   "authors": [
+    "Aditi Mishra",
+    "Frederik Brudy",
+    "Qian Zhou",
+    "George W. Fitzmaurice",
+    "Fraser Anderson"
+   ],
+   "year": 2025,
+   "venue": "Creativity & Cognition",
+   "abstract": "Branched Narrative Fiction (BNF) are non-linear, text based narrative games, where the player of the game is an active participant shaping the story. Unlike linear narratives, BNF allows players to influence the direction, outcomes, and progression of the plot. A narrative fiction developer designs these branching storylines, creating a dynamic interaction between the player and the narrative which requires significant time and skill. In this work we build and investigate the use of a visual analytics tool to help narrative fiction developers generate and plan these parallel worlds within a BNF. We present WhatIF, a visual analytics tool that aids BNF developers to create BNF graphs, edit the graphs, obtain recommendations, visualize differences between storylines and finally verify their BNF on custom metrics. Through a formative study (3 participants) and a user study (11 participants), we observe that WhatIF helps users plan and prototype their BNF, provides avenues to support iterative refinement of narrative and also aids in removing writer’s block. Furthermore, we explore how contemporary generative AI (GenAI) tools can empower game developers to build richer and more immersive narratives.",
+   "tldr": "This work builds and investigates the use of a visual analytics tool to help narrative fiction developers generate and plan these parallel worlds within a BNF, and explores how contemporary generative AI tools can empower game developers to build richer and more immersive narratives.",
+   "citationCount": 13,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/e2e102487325b04e0d950902f8c75cf40abac1be",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "e2e102487325b04e0d950902f8c75cf40abac1be",
+    "doi": "10.1145/3698061.3726933"
+   },
+   "key": "doi:10.1145/3698061.3726933",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:58:11Z",
+   "lastSeen": "2026-12-03T11:58:11Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:58:11Z",
+     "source": "chat",
+     "project": null,
+     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
+     "url": "https://doi.org/10.1109/TVCG.2010.179"
+    }
+   ],
+   "title": "Narrative Visualization: Telling Stories with Data",
+   "authors": [
+    "Edward Segel",
+    "Jeffrey Heer"
+   ],
+   "year": 2010,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 1443,
+   "pdf": "http://vis.stanford.edu/files/2010-Narrative-InfoVis.pdf",
+   "url": "https://www.semanticscholar.org/paper/7b2972e2bdd6944338a895c97eecbd12725fdcd8",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "7b2972e2bdd6944338a895c97eecbd12725fdcd8",
+    "doi": "10.1109/tvcg.2010.179"
+   },
+   "key": "doi:10.1109/tvcg.2010.179",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:58:11Z",
+   "lastSeen": "2026-12-03T11:58:11Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:58:11Z",
+     "source": "chat",
+     "project": null,
+     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
+     "url": "https://doi.org/10.1109/TVCG.2013.221"
+    }
+   ],
+   "title": "Visual Analysis of Topic Competition on Social Media",
+   "authors": [
+    "Pan-Pan Xu",
+    "Ying-Cai Wu",
+    "Enxun Wei",
+    "T. Peng",
+    "Shi-Xia Liu",
+    "Jonathan J. H. Zhu",
+    "Hua-Min Qu"
+   ],
+   "year": 2013,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 157,
+   "pdf": "https://dr.ntu.edu.sg/bitstream/10356/100396/1/Xu%20et%20al_2013_TVCG.pdf",
+   "url": "https://www.semanticscholar.org/paper/75b5cb1b4d6fa8ca5e9728f7d33369ac1fa03b3b",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "75b5cb1b4d6fa8ca5e9728f7d33369ac1fa03b3b",
+    "doi": "10.1109/tvcg.2013.221"
+   },
+   "key": "doi:10.1109/tvcg.2013.221",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:58:11Z",
+   "lastSeen": "2026-12-03T11:58:11Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:58:11Z",
+     "source": "chat",
+     "project": null,
+     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
+     "url": "https://doi.org/10.2312/eurovisshort.20141149"
+    }
+   ],
+   "title": "The Design Space of Temporal Graph Visualisation",
+   "authors": [
+    "Natalie Kerracher",
+    "J. Kennedy",
+    "K. Chalmers"
+   ],
+   "year": 2014,
+   "venue": "Eurographics Conference on Visualization",
+   "abstract": null,
+   "tldr": "This paper's work in mapping the design space of techniques for temporal graph visualisation identifies two independent dimensions upon which the techniques can be classified: graph structural encoding and temporal encoding, and creates a matrix into which existing techniques are organised.",
+   "citationCount": 58,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/40e9d6939e54b230038ba164cd58dd18d820a8a4",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "40e9d6939e54b230038ba164cd58dd18d820a8a4",
+    "doi": "10.2312/eurovisshort.20141149"
+   },
+   "key": "doi:10.2312/eurovisshort.20141149",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:58:11Z",
+   "lastSeen": "2026-12-03T11:58:11Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:58:11Z",
+     "source": "chat",
+     "project": null,
+     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
+     "url": "https://doi.org/10.1109/TVCG.2018.2865265"
+    }
+   ],
+   "title": "Temporal Treemaps: Static Visualization of Evolving Trees",
+   "authors": [
+    "Wiebke Köpp",
+    "T. Weinkauf"
+   ],
+   "year": 2019,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": "We consider temporally evolving trees with changing topology and data: tree nodes may persist for a time range, merge or split, and the associated data may change. Essentially, one can think of this as a time series of trees with a node correspondence per hierarchy level between consecutive time steps. Existing visualization approaches for such data include animated 2D treemaps, where the dynamically changing layout makes it difficult to observe the data in its entirety. We present a method to visualize this dynamic data in a static, nested, and space-filling visualization. This is based on two major contributions: First, the layout constitutes a graph drawing problem. We approach it for the entire time span at once using a combination of a heuristic and simulated annealing. Second, we propose a rendering that emphasizes the hierarchy through an adaption of the classic cushion treemaps. We showcase the wide range of applicability using data from feature tracking in time-dependent scalar fields, evolution of file system hierarchies, and world population.",
+   "tldr": null,
+   "citationCount": 34,
+   "pdf": "http://urn.kb.se/resolve?urn=urn:nbn:se:kth:diva-240638",
+   "url": "https://www.semanticscholar.org/paper/99ca974ded582c49a38403d03a38e66180abc5ac",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "99ca974ded582c49a38403d03a38e66180abc5ac",
+    "doi": "10.1109/tvcg.2018.2865265"
+   },
+   "key": "doi:10.1109/tvcg.2018.2865265",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:58:11Z",
+   "lastSeen": "2026-12-03T11:58:11Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:58:11Z",
+     "source": "chat",
+     "project": null,
+     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
+     "url": "https://doi.org/10.1109/TVCG.2020.3030442"
+    }
+   ],
+   "title": "Sequence Braiding: Visual Overviews of Temporal Event Sequences and Attributes",
+   "authors": [
+    "Sara Di Bartolomeo",
+    "Yixuan Zhang",
+    "Fangfang Sheng",
+    "Cody Dunne"
+   ],
+   "year": 2020,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": "Temporal event sequence alignment has been used in many domains to visualize nuanced changes and interactions over time. Existing approaches align one or two sentinel events. Overview tasks require examining all alignments of interest using interaction and time or juxtaposition of many visualizations. Furthermore, any event attribute overviews are not closely tied to sequence visualizations. We present S<sc>equence</sc> B<sc>raiding,</sc> a novel overview visualization for temporal event sequences and attributes using a layered directed acyclic network. S<sc>equence</sc> B<sc>raiding</sc> visually aligns many temporal events and attribute groups simultaneously and supports arbitrary ordering, absence, and duplication of events. In a controlled experiment we compare S<sc>equence</sc> B<sc>raiding</sc> and IDMVis on user task completion time, correctness, error, and confidence. Our results provide good evidence that users of S<sc>equence</sc> B<sc>raiding</sc> can understand high-level patterns and trends faster and with similar error. A full version of this paper with all appendices; the evaluation stimuli, data, and analysis code; and source code are available at <inline-formula><tex-math notation=\"LaTeX\">$\\text{osf.io}/\\mathrm{mq}2\\mathrm{wt}$</tex-math><alternatives><graphic position=\"float\" orientation=\"portrait\" xlink:href=\"27tvcg02-bartolomeo-3030442-eqinline-1-small.tif\"/></alternatives></inline-formula>.",
+   "tldr": "The results provide good evidence that users of S<sc>equence</sc> B<sc></sc>raiding can understand high-level patterns and trends faster and with similar error.",
+   "citationCount": 34,
+   "pdf": "https://doi.org/10.31219/osf.io/mq2wt_v1",
+   "url": "https://www.semanticscholar.org/paper/acd025e59a91ba8fd1f29a3ee060d255f936ed46",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "acd025e59a91ba8fd1f29a3ee060d255f936ed46",
+    "doi": "10.1109/tvcg.2020.3030442"
+   },
+   "key": "doi:10.1109/tvcg.2020.3030442",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:58:11Z",
+   "lastSeen": "2026-12-03T11:58:11Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:57:57Z",
+     "source": "chat",
+     "project": null,
+     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
+     "url": "https://www.semanticscholar.org/paper/833fe364bb4c09bcfac5bbcfff90ba026b44ad3d"
+    }
+   ],
+   "title": "Multimodal Emotion Recognition for Visualizing Storyline in a TV Series",
+   "authors": [
+    "T. Crijns",
+    "Metehan Doyran",
+    "Maurits van der Goes",
+    "C. Herrera",
+    "H. Kaya",
+    "Osman Semih",
+    "Kayhan",
+    "Rana Klein",
+    "Vincent Koops",
+    "Casper Laugs",
+    "D. Odijk",
+    "A. A. Salah",
+    "Alexander Serebrenik",
+    "Yasemin Timar",
+    "A. Volk",
+    "Recreatie Netherlands"
+   ],
+   "year": null,
+   "venue": null,
+   "abstract": null,
+   "tldr": "Methods for developing an integrated tool for analysis and visualization of the storyline in a TV series are investigated by combining a range of technologies in affective computing and multimedia analysis.",
+   "citationCount": 1,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/833fe364bb4c09bcfac5bbcfff90ba026b44ad3d",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "833fe364bb4c09bcfac5bbcfff90ba026b44ad3d"
+   },
+   "key": "s2:833fe364bb4c09bcfac5bbcfff90ba026b44ad3d",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:57:57Z",
+   "lastSeen": "2026-12-03T11:57:57Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:57:57Z",
+     "source": "chat",
+     "project": null,
+     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
+     "url": "https://doi.org/10.1109/BigData.2013.6691715"
+    }
+   ],
+   "title": "Egocentric storylines for visual analysis of large dynamic graphs",
+   "authors": [
+    "C. Muelder",
+    "Tarik Crnovrsanin",
+    "Arnaud Sallaberry",
+    "K. Ma"
+   ],
+   "year": 2013,
+   "venue": "BigData Congress [Services Society]",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 20,
+   "pdf": "https://hal-lirmm.ccsd.cnrs.fr/lirmm-01275387",
+   "url": "https://www.semanticscholar.org/paper/a7ae1e446dc0fa122f826efe60178c6afd383873",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "a7ae1e446dc0fa122f826efe60178c6afd383873",
+    "doi": "10.1109/bigdata.2013.6691715"
+   },
+   "key": "doi:10.1109/bigdata.2013.6691715",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:57:57Z",
+   "lastSeen": "2026-12-03T11:57:57Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:57:57Z",
+     "source": "chat",
+     "project": null,
+     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
+     "url": "https://doi.org/10.3756/artsci.14.188"
+    }
+   ],
+   "title": "A Storyline-based Visualization Technique for Consecutive Numerical Time-varying Data",
+   "authors": [
+    "Sayaka Yagi",
+    "T. Itoh",
+    "M. Takatsuka"
+   ],
+   "year": 2015,
+   "venue": "The Journal of the Society for Art and Science",
+   "abstract": "Information visualization is an eﬀective approach to analyze time-varying data in our daily lives. We commonly represent time-varying values applying polyline charts or heatmaps; however, it is diﬃcult to simultaneously observe short-term features of time-varying values and cluster transitions while applying either polyline charts or heatmaps. This paper proposes a storyline-based visualization technique for consecutive numerical time-varying data. Storyline is a visualization technique to show associative features among elements over time. Our technique ﬁrst measures similarity of elements in each time-step, and divides the elements into clusters. The technique then deﬁnes the cluster layout by matching corresponding clusters between two adjacent time-steps, and draws similar elements as proximity storyline. Reﬂecting transparency on storyline as a visual variable, the technique also emphasizes the amount of line changes.",
+   "tldr": "A storyline-based visualization technique for consecutive numerical time-varying data to show associative features among elements over time and emphasizes the amount of line changes.",
+   "citationCount": 0,
+   "pdf": "https://www.jstage.jst.go.jp/article/artsci/14/5/14_188/_pdf",
+   "url": "https://www.semanticscholar.org/paper/e8db5589c9d6ff22458a9852dc701e48cab9e5e0",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "e8db5589c9d6ff22458a9852dc701e48cab9e5e0",
+    "doi": "10.3756/artsci.14.188"
+   },
+   "key": "doi:10.3756/artsci.14.188",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:57:57Z",
+   "lastSeen": "2026-12-03T11:57:57Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:57:57Z",
+     "source": "chat",
+     "project": null,
+     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
+     "url": "https://doi.org/10.1145/2801040.2801067"
+    }
+   ],
+   "title": "A Layout Technique for Storyline-based Visualization of Consecutive Numerical Time-varying Data",
+   "authors": [
+    "Sayaka Yagi",
+    "T. Itoh",
+    "M. Takatsuka"
+   ],
+   "year": 2015,
+   "venue": "International Symposiu on Visual Information Communication and Interaction",
+   "abstract": null,
+   "tldr": "The technique measures similarity of each elements and draw similar elements as proximity storyline and reflects differential values on storyline as a visual variable to emphasize the amount of line changes.",
+   "citationCount": 4,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/bd2e809b963d344726a625363b66a459f3ea3de9",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "bd2e809b963d344726a625363b66a459f3ea3de9",
+    "doi": "10.1145/2801040.2801067"
+   },
+   "key": "doi:10.1145/2801040.2801067",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:57:57Z",
+   "lastSeen": "2026-12-03T11:57:57Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:57:57Z",
+     "source": "chat",
+     "project": null,
+     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
+     "url": "https://www.semanticscholar.org/paper/94691e46799a29aa4efdd8371ba0056fa93e87e2"
+    }
+   ],
+   "title": "VariantFlow: Interactive Storyline Visualization Using Force Directed Layout",
+   "authors": [
+    "Shejuti Silvia"
+   ],
+   "year": 2016,
+   "venue": null,
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 5,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/94691e46799a29aa4efdd8371ba0056fa93e87e2",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "94691e46799a29aa4efdd8371ba0056fa93e87e2"
+   },
+   "key": "s2:94691e46799a29aa4efdd8371ba0056fa93e87e2",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:57:57Z",
+   "lastSeen": "2026-12-03T11:57:57Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:57:57Z",
+     "source": "chat",
+     "project": null,
+     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
+     "url": "https://arxiv.org/abs/1708.02214"
+    }
+   ],
+   "title": "LitStoryTeller: An Interactive System for Visual Exploration of Scientific Papers Leveraging Named entities and Comparative Sentences",
+   "authors": [
+    "Qing Ping",
+    "Chaomei Chen"
+   ],
+   "year": 2017,
+   "venue": "arXiv",
+   "abstract": "The present study proposes LitStoryTeller, an interactive system for visually exploring the semantic structure of a scientific article. We demonstrate how LitStoryTeller could be used to answer some of the most fundamental research questions, such as how a new method was built on top of existing methods, based on what theoretical proof and experimental evidences. More importantly, LitStoryTeller can assist users to understand the full and interesting story a scientific paper, with a concise outline and important details. The proposed system borrows a metaphor from screen play, and visualizes the storyline of a scientific paper by arranging its characters (scientific concepts or terminologies) and scenes (paragraphs/sentences) into a progressive and interactive storyline. Such storylines help to preserve the semantic structure and logical thinking process of a scientific paper. Semantic structures, such as scientific concepts and comparative sentences, are extracted using existing named entity recognition APIs and supervised classifiers, from a scientific paper automatically. Two supplementary views, ranked entity frequency view and entity co-occurrence network view, are provided to help users identify the \"main plot\" of such scientific storylines. When collective documents are ready, LitStoryTeller also provides a temporal entity evolution view and entity community view for collection digestion.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/1708.02214",
+   "url": "https://arxiv.org/abs/1708.02214",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "1708.02214"
+   },
+   "key": "arxiv:1708.02214",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:57:57Z",
+   "lastSeen": "2026-12-03T11:57:57Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:57:57Z",
+     "source": "chat",
+     "project": null,
+     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
+     "url": "https://doi.org/10.1007/978-3-030-33894-7_32"
+    }
+   ],
+   "title": "ShowRunner: A Tool for Storyline Execution/Visualization in 3D Game Environments",
+   "authors": [
+    "Rushit Sanghrajka",
+    "R. Young",
+    "Brian Salisbury",
+    "Eric W. Lang"
+   ],
+   "year": 2019,
+   "venue": "International Conference on Interactive Digital Storytelling",
+   "abstract": null,
+   "tldr": "ShowRunner is introduced, a tool for visualizing story world execution within a 3D game environment that takes as input an abstract, declarative specification of a story script and a set of mappings between terms in the story and data elements in the game engine.",
+   "citationCount": 0,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/9303f9a0a6955a98c16d02dfcdbaf19d567d6b0c",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "9303f9a0a6955a98c16d02dfcdbaf19d567d6b0c",
+    "doi": "10.1007/978-3-030-33894-7_32"
+   },
+   "key": "doi:10.1007/978-3-030-33894-7_32",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:57:57Z",
+   "lastSeen": "2026-12-03T11:57:57Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:57:57Z",
+     "source": "chat",
+     "project": null,
+     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
+     "url": "https://www.semanticscholar.org/paper/bc60645310831398ad85e5042053af077cbf7a56"
+    }
+   ],
+   "title": "Storyline Visualization Techniques for Linear, Non-Linear, and Diegetic Narratives.",
+   "authors": [
+    "Kalpesh Padia"
+   ],
+   "year": 2019,
+   "venue": null,
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 1,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/bc60645310831398ad85e5042053af077cbf7a56",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "bc60645310831398ad85e5042053af077cbf7a56"
+   },
+   "key": "s2:bc60645310831398ad85e5042053af077cbf7a56",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:57:57Z",
+   "lastSeen": "2026-12-03T11:57:57Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:57:57Z",
+     "source": "chat",
+     "project": null,
+     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
+     "url": "https://doi.org/10.1109/IV51561.2020.00046"
+    }
+   ],
+   "title": "Integrated Spatio-temporal Storyline Visualization with Low Crossover",
+   "authors": [
+    "Xi He",
+    "Ying Zhu"
+   ],
+   "year": 2020,
+   "venue": "International Conference on Information Visualisation",
+   "abstract": "A story is a chain of events. Each event has multiple dimensions, including time, location, characters, actions, and context. Storyline visualizations attempt to visually present the many dimensions of a story’s events and their relationships. Integrating the temporal and spatial dimension in a single visualization view is often desirable but highly challenging. One of the main reasons is that spatial data is inherently 2D while temporal data is inherently 1D. We propose a storyline visualization technique that integrate both time and location information in a single view. We have developed a timeline-based visualization method that maintains regular ordering of temporal and spatial dimensions. We also developed a heuristic method to reduce excessive line crossovers for large data sets. Through case studies, we show that this visualization method provide a good balance in integrating temporal and spatial dimensions.",
+   "tldr": null,
+   "citationCount": 2,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/f5e9ad095163be37d5c6550e255c4b9835da72d7",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "f5e9ad095163be37d5c6550e255c4b9835da72d7",
+    "doi": "10.1109/iv51561.2020.00046"
+   },
+   "key": "doi:10.1109/iv51561.2020.00046",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:57:57Z",
+   "lastSeen": "2026-12-03T11:57:57Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:57:57Z",
+     "source": "chat",
+     "project": null,
+     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
+     "url": "https://arxiv.org/abs/2004.13896"
+    }
+   ],
+   "title": "Organic Narrative Charts",
+   "authors": [
+    "Fabian Bolte",
+    "S. Bruckner"
+   ],
+   "year": 2020,
+   "venue": "Eurographics",
+   "abstract": "Storyline visualizations display the interactions of groups and entities and their development over time. Existing approaches have successfully adopted the general layout from hand-drawn illustrations to automatically create similar depictions. Ward Shelley is the author of several diagrammatic paintings that show the timeline of art-related subjects, such as Downtown Body, a history of art scenes. His drawings include many stylistic elements that are not covered by existing storyline visualizations, like links between entities, splits and merges of streams, and tags or labels to describe the individual elements. We present a visualization method that provides a visual mapping for the complex relationships in the data, creates a layout for their display, and adopts a similar styling of elements to imitate the artistic appeal of such illustrations. We compare our results to the original drawings and provide an open-source authoring tool prototype.",
+   "tldr": "This work presents a visualization method that provides a visual mapping for the complex relationships in the data, creates a layout for their display, and adopts a similar styling of elements to imitate the artistic appeal of such illustrations.",
+   "citationCount": 0,
+   "pdf": "http://arxiv.org/pdf/2004.13896",
+   "url": "https://www.semanticscholar.org/paper/24d84a1c0baf2495fe8b8b2b7d3cab49fdf77005",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "24d84a1c0baf2495fe8b8b2b7d3cab49fdf77005",
+    "arxiv": "2004.13896",
+    "doi": "10.48550/arxiv.2004.13896"
+   },
+   "key": "arxiv:2004.13896",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:57:57Z",
+   "lastSeen": "2026-12-03T11:57:57Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:57:57Z",
+     "source": "chat",
+     "project": null,
+     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
+     "url": "https://www.semanticscholar.org/paper/ed28c9684e8ea32190cc5c7898cedbde87c68870"
+    }
+   ],
+   "title": "On Block Crossing Optimal Drawings of Storylines",
+   "authors": [
+    "Peter Markfelder",
+    "D. Wol",
+    "D. Dijk"
+   ],
+   "year": 2021,
+   "venue": null,
+   "abstract": null,
+   "tldr": "This work model the storyline visualizations problem as a satis(cid:28)ability problem, and shows that the new model is superior in runtime compared to the old approach, by evaluating the model on the same real-world instances and random instances as in previous work.",
+   "citationCount": 0,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/ed28c9684e8ea32190cc5c7898cedbde87c68870",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "ed28c9684e8ea32190cc5c7898cedbde87c68870"
+   },
+   "key": "s2:ed28c9684e8ea32190cc5c7898cedbde87c68870",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:57:57Z",
+   "lastSeen": "2026-12-03T11:57:57Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:57:57Z",
+     "source": "chat",
+     "project": null,
+     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
+     "url": "https://doi.org/10.5771/9783956506611-99"
+    }
+   ],
+   "title": "Chapter 6. Modeling and Visualizing Storylines of Historical Interactions. Kubler’s Shape of Time and Rembrandt’s Night Watch",
+   "authors": [
+    "C. van den Heuvel",
+    "V. Zamborlini"
+   ],
+   "year": 2021,
+   "venue": "Linking Knowledge",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 2,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/3eef99865ca8e0a2c26490cc8e447b394a5213b4",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "3eef99865ca8e0a2c26490cc8e447b394a5213b4",
+    "doi": "10.5771/9783956506611-99"
+   },
+   "key": "doi:10.5771/9783956506611-99",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:57:57Z",
+   "lastSeen": "2026-12-03T11:57:57Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:57:57Z",
+     "source": "chat",
+     "project": null,
+     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
+     "url": "https://doi.org/10.15187/ADR.2021.02.34.1.115"
+    }
+   ],
+   "title": "A Study on Interface Design to Provide Effective Meeting Summary Information: Focused on Narrative Chart and Topic Map Visualization",
+   "authors": [
+    "Soohyun Lim",
+    "Chanhee Park",
+    "Hyunwoo Han",
+    "Jaejong Ho",
+    "Jun Hong",
+    "Soojung Lee",
+    "Kyungwon Lee"
+   ],
+   "year": 2021,
+   "venue": null,
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 2,
+   "pdf": "https://doi.org/10.15187/adr.2021.02.34.1.115",
+   "url": "https://www.semanticscholar.org/paper/1be645be4f56b234f1beedc2fb4b864d7c5a4e3f",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "1be645be4f56b234f1beedc2fb4b864d7c5a4e3f",
+    "doi": "10.15187/adr.2021.02.34.1.115"
+   },
+   "key": "doi:10.15187/adr.2021.02.34.1.115",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:57:57Z",
+   "lastSeen": "2026-12-03T11:57:57Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:57:57Z",
+     "source": "chat",
+     "project": null,
+     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
+     "url": "https://doi.org/10.1109/CONIT55038.2022.9848260"
+    }
+   ],
+   "title": "A 3D Storyline Using Unity Game Engine",
+   "authors": [
+    "Aaryan Parab",
+    "N. Rathod",
+    "Tanaya Patil",
+    "K. Deshpande",
+    "Neha S. Deshmukh"
+   ],
+   "year": 2022,
+   "venue": "2022 2nd International Conference on Intelligent Technologies (CONIT)",
+   "abstract": "Within the modern technological era, there is a growing desire for video games with compelling narratives and storylines. The popularity of e-sports has grown, and many players have found success in streaming and tournaments. With an upsurge in expansive user base, the gaming industry is taking off in wonderfulness, drawing in major innovation powerhouses to compete within the commercial center. This paper discusses a single-player game with an Indian folklore story. The purpose of this paper is to pique children's and teenagers' interest in Indian culture by portraying it as a video game. Video games are played or have been played by more than a 90percent of children, according to the study. If used correctly, it has the potential to be an extremely powerful method of disseminating information. This enables us to develop a Mahabharata-themed video game that will pique gamers' interest in the epic story. It's a fun game designed for operating systems like Windows. A player can learn about Indian mythology and respond to the game's difficulties while playing the shooter game. Unity3D software is essential for creating unique and entertaining games, as well as creating responsive video games and providing a more visual world[4]. A Computer program like Unity3D employments inventive approaches to game advancement. The Unity engine provides a comprehensive solution with interactive media installation features. It serves an important purpose in game development. Unity3D makes use of OpenGL to render 3D graphics[2] [6]. Blender is a 3D rendering and animation program widely used by professional artists to create animations, visual effects, 3D prints, interactive 3D applications, etc[2]. Although the Unity Engine and frameworks play an important role in the development process, they are not the only factors. Game creation frameworks include graphical user interfaces (GUIs) such as a level editor, script editor, sound editor, and material editor [8] that aid in the separation of functions. Blender allows users to create flexible models by providing 3D modeling, texturing, graphics editing, animating, match moving, rendering, motion graphics, video editing, and compositing. During the development of this game, Unity3D was used for the interactive game interface, while Blender software was used to create 3D characters.",
+   "tldr": null,
+   "citationCount": 3,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/7f786e9e600a5268e31d4252702b21599f75e5a0",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "7f786e9e600a5268e31d4252702b21599f75e5a0",
+    "doi": "10.1109/conit55038.2022.9848260"
+   },
+   "key": "doi:10.1109/conit55038.2022.9848260",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:57:57Z",
+   "lastSeen": "2026-12-03T11:57:57Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:57:57Z",
+     "source": "chat",
+     "project": null,
+     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
+     "url": "https://doi.org/10.30630/joiv.7.4.01608"
+    }
+   ],
+   "title": "Storychart: A Character Interaction Chart for Visualizing the Activities Flow",
+   "authors": [
+    "Z. Abidin",
+    "R. Munir",
+    "Saiful Akbar",
+    "Rila Mandala",
+    "D. H. Widyantoro"
+   ],
+   "year": 2023,
+   "venue": "JOIV: International Journal on Informatics Visualization",
+   "abstract": "Event-predicate-based storyline extraction results in a chronologically ordered activity journal. The extraction results contain complex human activities, so the activity journal requires a visualization model to describe actor interactions. This paper proposes a chart to visualize the activities' flow to describe the characters' interactions in an activity journal. This chart is called a storychart. Storycharts have an actor channel that can accept single entities or teams. The actor channel allows changing the type from single to a team or vice versa and moving members to other teams. The activity channel serves as a connector to accommodate interactions between actors. The activity channel provides a visual space for the elements of what, where, and when. Event predicates are the core of what. Therefore, the storychart visualizes the event predicate using glyphs to attract the reader’s attention. The main contribution of this paper is to introduce a team channel that can visualize the identity of team members and an activity channel that can visualize the details of events. We invited participants to discover the reader’s perception of the ease of team recognition and the integrity of the meaning of the narrative visualized by the storychart. Participants involved in the evaluation were filtered by literacy score. Evaluation of storychart reading showed that readers could easily distinguish teams from single actors, and storycharts could convey the story in the activity journal with little reduction in meaning.",
+   "tldr": "A team channel that can visualize the identity of team members and an activity channel that can visualize the details of events are introduced to introduce a team channel that can visualize the identity of team members and an activity channel that can visualize the details of events.",
+   "citationCount": 1,
+   "pdf": "https://joiv.org/index.php/joiv/article/download/1608/807",
+   "url": "https://www.semanticscholar.org/paper/9cd16d62dedb9da5134aab2a38a400b7b49fbdb5",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "9cd16d62dedb9da5134aab2a38a400b7b49fbdb5",
+    "doi": "10.30630/joiv.7.4.01608"
+   },
+   "key": "doi:10.30630/joiv.7.4.01608",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:57:57Z",
+   "lastSeen": "2026-12-03T11:57:57Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:57:57Z",
+     "source": "chat",
+     "project": null,
+     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
+     "url": "https://doi.org/10.1145/3638380.3638384"
+    }
+   ],
+   "title": "Clover Connections: Visualising Character Dynamics in Novels for Non-Experts",
+   "authors": [
+    "Natalie House",
+    "Andrew Johnston"
+   ],
+   "year": 2023,
+   "venue": "Australasian Computer-Human Interaction Conference",
+   "abstract": "Many literature enthusiasts join communities to discuss their favourite fictional characters and novels, but meaningful insights may be slow to achieve and share when attempting to recall or verify the textual basis of their personal perspectives. Information visualisations can present text-derived data to make its summarisation and exploration both accessible and intuitive, yet visualisations of literary works are mostly tailored to expert workflows. This design study addresses this gap, comprehensively detailing our process of uncovering the tasks, data, and visual design requirements to implement Clover Connections, a visualisation of text-derived data for non-experts. Its layout features clover-shaped glyphs, storylines, and arcs to visually represent and connect temporal, social and personal data on characters in novels, which we demonstrate using datasets built from two popular novels. A formative user evaluation study with non-expert participants showed Clover Connections supports multiple general character analysis tasks, and provided qualitative insights that encourage future work.",
+   "tldr": "This design study comprehensively detailing the process of uncovering the tasks, data, and visual design requirements to implement Clover Connections, a visualisation of text-derived data for non-experts.",
+   "citationCount": 1,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/6c352fd25964abe8dc4b66b55c2ffb24b52bcee9",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "6c352fd25964abe8dc4b66b55c2ffb24b52bcee9",
+    "doi": "10.1145/3638380.3638384"
+   },
+   "key": "doi:10.1145/3638380.3638384",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:57:57Z",
+   "lastSeen": "2026-12-03T11:57:57Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:57:57Z",
+     "source": "chat",
+     "project": null,
+     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
+     "url": "https://doi.org/10.1145/3726986.3726996"
+    }
+   ],
+   "title": "Examining the Effectiveness of Storyline Visualisation for Understanding Wargame Scenarios: A Pilot Study",
+   "authors": [
+    "A. Cunningham",
+    "Steven Wark",
+    "Benjamin Volmer",
+    "Marcin Nowina-Krowicki",
+    "Wolfgang Mayer",
+    "S. Underwood",
+    "Greg O'Keefe",
+    "S. Shekh"
+   ],
+   "year": 2024,
+   "venue": "Australasian Computer-Human Interaction Conference",
+   "abstract": "Wargames are a training tool for developing strategic knowledge and approaches to complex situations. Understanding the wargame scenario for review and post-game analysis is an important aspect of the learning process. We have developed a storyline visualisation for a wargame scenario that depicts the units, their actions, and interactions overtime in a single view. We ran a quantitative pilot user study (N = 4) comparing storyline visualisation to the more common geospatial map of approached used for wargame scenarios. Our early pilot results suggest storyline visualisation was both faster and more accurate for complex questions. We also found that participants subjectively rated a lower level of effort required when using the storyline visualisation.",
+   "tldr": "A storyline visualisation for a wargame scenario that depicts the units, their actions, and interactions overtime in a single view, and it is found that participants subjectively rated a lower level of effort required when using the storyline visualisation.",
+   "citationCount": 0,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/bd39f34d3a86eab41e8a387143efad09774f4197",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "bd39f34d3a86eab41e8a387143efad09774f4197",
+    "doi": "10.1145/3726986.3726996"
+   },
+   "key": "doi:10.1145/3726986.3726996",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:57:57Z",
+   "lastSeen": "2026-12-03T11:57:57Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:57:57Z",
+     "source": "chat",
+     "project": null,
+     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
+     "url": "https://doi.org/10.1109/TVCG.2025.3634656"
+    }
+   ],
+   "title": "TactiVis: Towards Better Understanding of Team-Based Combat Tactics",
+   "authors": [
+    "Han-Cheng Zhang",
+    "Guo-Zheng Li",
+    "Min Lu",
+    "Jincheng Li",
+    "C. Liu"
+   ],
+   "year": 2025,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": "Team-based combat scenarios are prevalent in various real-world applications like video gaming. Analyzing tactics in these scenarios is essential for gaining insights into game processes and improving combat behaviors. The decision-making data in team-based combat include character actions, movement trajectories, and event sequences. Existing studies face challenges in visualizing and analyzing combat tactics due to the complexity and the multifaceted characteristics of the decision-making data. To address these challenges, we introduce TactiVis, a visual analytics system designed for analyzing combat decision-making behavior. Using MOBA game as a representative case of team-based combat, TactiVis adopts a macro-to-micro tactics visual analytics framework consisting of three stages: match-level analysis, event-level understanding, and character-level comparison. In the TactiVis system, we introduce the v-storyline visualization, which encodes positions along the vertical axis to reveal tactical patterns. Case studies and a usability study demonstrate the utility and usability of TactiVis for helping analysts understand combat patterns and analyze tactics.",
+   "tldr": null,
+   "citationCount": 0,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/7fd90de7feebbbaa837f4d9d18db92301089ae02",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "7fd90de7feebbbaa837f4d9d18db92301089ae02",
+    "doi": "10.1109/tvcg.2025.3634656"
+   },
+   "key": "doi:10.1109/tvcg.2025.3634656",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:57:57Z",
+   "lastSeen": "2026-12-03T11:57:57Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:57:57Z",
+     "source": "chat",
+     "project": null,
+     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
+     "url": "https://arxiv.org/abs/2504.12776"
+    }
+   ],
+   "title": "StorySets: Ordering Curves and Dimensions for Visualizing Uncertain Sets and Multi-Dimensional Discrete Data",
+   "authors": [
+    "Markus Wallinger",
+    "Annika Bonerath",
+    "Wouter Meulemans",
+    "Martin Nöllenburg",
+    "Spehen Kobourov",
+    "Alexander Wolff"
+   ],
+   "year": 2025,
+   "venue": "arXiv",
+   "abstract": "We propose a method for visualizing uncertain set systems, which differs from previous set visualization approaches that are based on certainty (an element either belongs to a set or not). Our method is inspired by storyline visualizations and parallel coordinate plots: (a) each element is represented by a vertical glyph, subdivided into bins that represent different levels of uncertainty; (b) each set is represented by an x-monotone curve that traverses element glyphs through the bins representing the level of uncertainty of their membership. Our implementation also includes optimizations to reduce visual complexity captured by the number of turns for the set curves and the number of crossings. Although several of the natural underlying optimization problems are NP-hard in theory (e.g., optimal element order, optimal set order), in practice, we can compute near-optimal solutions with respect to curve crossings with the help of a new exact algorithm for optimally ordering set curves within each element's bins. With these optimizations, the proposed method makes it easy to see set containment (the smaller set's curve is strictly below the larger set's curve). A brief design-space exploration using uncertain set-membership data, as well as multi-dimensional discrete data, shows the flexibility of the proposed approach.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2504.12776",
+   "url": "https://arxiv.org/abs/2504.12776",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2504.12776"
+   },
+   "key": "arxiv:2504.12776",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:57:57Z",
+   "lastSeen": "2026-12-03T11:57:57Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:57:57Z",
+     "source": "chat",
+     "project": null,
+     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
+     "url": "https://doi.org/10.1109/CISP-BMEI68103.2025.11259298"
+    }
+   ],
+   "title": "A Progressive Interactive Exploration Framework for Vector Field Data Guided by Storylines",
+   "authors": [
+    "Haonan Xu"
+   ],
+   "year": 2025,
+   "venue": "2025 18th International Congress on Image and Signal Processing, BioMedical Engineering and Informatics (CISP-BMEI)",
+   "abstract": "Currently, the visual analysis of unsteady flow fields is usually carried out under the guidance of experts' prior knowledge, and it often requires repeated adjustments to the parameters of filtering algorithms to gain understanding. To reduce user's cognitive costs, we take the progressive visual analysis process guided by storylines as the main thread and construct a framework for the vortex extraction method based on the Eulerian approach with small-scale quantities. A visualization of the value range is designed to strengthen the mental maps during the user's analysis process. Based on the framework we propose, the flow field vortex structure extraction method based on physical quantities and geometry is verified on the data sets of Tornado, RV Tangora, and 3D semi-cylindrical flow around objects. The results demonstrate that our analysis method is effective in strengthening cognition in the analysis of unsteady flow fields.",
+   "tldr": null,
+   "citationCount": 0,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/3a6c936ee6bc80af0b9be0f7b144714d5a0a1ec7",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "3a6c936ee6bc80af0b9be0f7b144714d5a0a1ec7",
+    "doi": "10.1109/cisp-bmei68103.2025.11259298"
+   },
+   "key": "doi:10.1109/cisp-bmei68103.2025.11259298",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:57:57Z",
+   "lastSeen": "2026-12-03T11:57:57Z"
+  },
   {
    "refs": [
     {
@@ -10488,41 +12047,6 @@
      "at": "2026-12-01T15:59:33Z",
      "source": "chat",
      "project": null,
-     "context": "Storyline可視化の網羅調査（他手法との比較評価）",
-     "url": "https://doi.org/10.1007/s00371-019-01789-1"
-    }
-   ],
-   "title": "Evaluation on visualization methods of dynamic collaborative relationships for project management",
-   "authors": [
-    "Qiang Lu",
-    "Jing Huang",
-    "Qingyu Zhang",
-    "Xiao-Hui Yuan",
-    "Jie Li"
-   ],
-   "year": 2020,
-   "venue": "The Visual Computer",
-   "abstract": null,
-   "tldr": "This work presents an evaluation system and design a task-based user evaluation experiment with the Dutch railway project data and lists three key recommendations to provide preliminary clues to visual designers that can help the designers discover faster and more accurate ways to visualize the characteristics and changes of collaborative relationships, thus promoting the smooth progress of collaborative work.",
-   "citationCount": 5,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/4a59d9e5a094b56f84376322166ce717cfad4723",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "4a59d9e5a094b56f84376322166ce717cfad4723",
-    "doi": "10.1007/s00371-019-01789-1"
-   },
-   "key": "doi:10.1007/s00371-019-01789-1",
-   "verified": true,
-   "firstSeen": "2026-12-01T15:59:33Z",
-   "lastSeen": "2026-12-01T15:59:33Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-01T15:59:33Z",
-     "source": "chat",
-     "project": null,
      "context": "Storyline可視化の網羅調査（論文の物語化）",
      "url": "https://doi.org/10.1007/s11192-018-2803-x"
     }
@@ -10625,40 +12149,6 @@
      "at": "2026-12-01T15:59:33Z",
      "source": "chat",
      "project": null,
-     "context": "Storyline可視化の網羅調査（文章ラベルの付与）",
-     "url": "https://doi.org/10.1109/cw.2013.36"
-    }
-   ],
-   "title": "A Study on Enhancing Timeline-Like Visualization with Verbal Text",
-   "authors": [
-    "Jia-Kai Chou",
-    "Isaac Liao",
-    "K. Ma",
-    "Chuan-Kai Yang"
-   ],
-   "year": 2013,
-   "venue": "International Conference on Cyberworlds",
-   "abstract": null,
-   "tldr": null,
-   "citationCount": 2,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/9dcba93c21e3820aae1d23293b2b8ac779852244",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "9dcba93c21e3820aae1d23293b2b8ac779852244",
-    "doi": "10.1109/cw.2013.36"
-   },
-   "key": "doi:10.1109/cw.2013.36",
-   "verified": true,
-   "firstSeen": "2026-12-01T15:59:33Z",
-   "lastSeen": "2026-12-01T15:59:33Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-01T15:59:33Z",
-     "source": "chat",
-     "project": null,
      "context": "Storyline可視化の網羅調査（データ生成ツール）",
      "url": null
     }
@@ -10684,40 +12174,6 @@
     "doi": "10.1109/vast.2014.7042497"
    },
    "key": "doi:10.1109/vast.2014.7042497",
-   "verified": true,
-   "firstSeen": "2026-12-01T15:59:33Z",
-   "lastSeen": "2026-12-01T15:59:33Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-01T15:59:33Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（VAST Challenge 2015）",
-     "url": null
-    }
-   ],
-   "title": "Exploring Dinofun park happenings",
-   "authors": [
-    "Pascal Held",
-    "C. Braune",
-    "R. Kruse"
-   ],
-   "year": 2015,
-   "venue": "IEEE Conference on Visual Analytics Science and Technology",
-   "abstract": null,
-   "tldr": null,
-   "citationCount": 1,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/1fe395f85efdeafae1fa0d4994a577200e202310",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "1fe395f85efdeafae1fa0d4994a577200e202310",
-    "doi": "10.1109/vast.2015.7347658"
-   },
-   "key": "doi:10.1109/vast.2015.7347658",
    "verified": true,
    "firstSeen": "2026-12-01T15:59:33Z",
    "lastSeen": "2026-12-01T15:59:33Z"
@@ -10856,44 +12312,6 @@
     "doi": "10.23919/mipro.2017.7973532"
    },
    "key": "doi:10.23919/mipro.2017.7973532",
-   "verified": true,
-   "firstSeen": "2026-12-01T15:59:33Z",
-   "lastSeen": "2026-12-01T15:59:33Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-01T15:59:33Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（Bundled Storylineの新提案）",
-     "url": "https://arxiv.org/abs/2601.15295"
-    }
-   ],
-   "title": "Elsewise: Authoring Open-ended Interactive Narrative with Possibility Space Visualization",
-   "authors": [
-    "Yi Wang",
-    "John Joon Young Chung",
-    "Melissa Roemmele",
-    "Yuqian Sun",
-    "Tiffany Wang",
-    "Shm Garanganao Almeda",
-    "Brett A. Halperin",
-    "Yuwen Lu",
-    "Max Kreminski"
-   ],
-   "year": 2025,
-   "venue": "arXiv",
-   "abstract": "Interactive narrative (IN) authors craft spaces of divergent narrative possibilities for players to explore, with the player's input determining which narrative possibilities they actually experience. Generative AI can enable new forms of IN by improvisationally expanding on pre-authored content in response to open-ended player input. However, this extrapolation risks widening the gap between author-envisioned and player-experienced stories, potentially limiting the strength of plot progression and the communication of the author's narrative intent. To bridge the gap, we introduce Elsewise: an authoring tool for LLM-based INs that implements a novel Bundled Storyline concept to enhance author's perception and understanding of the narrative possibility space, allowing authors to explore similarities and differences between possible playthroughs of their IN in terms of open-ended, user-configurable narrative dimensions. A user study (n=12) shows that our approach improves author anticipation of player-experienced narrative, leading to more effective control and exploration of the narrative possibility spaces.",
-   "tldr": null,
-   "citationCount": null,
-   "pdf": "https://arxiv.org/pdf/2601.15295",
-   "url": "https://arxiv.org/abs/2601.15295",
-   "metaSource": "arxiv",
-   "ids": {
-    "arxiv": "2601.15295"
-   },
-   "key": "arxiv:2601.15295",
    "verified": true,
    "firstSeen": "2026-12-01T15:59:33Z",
    "lastSeen": "2026-12-01T15:59:33Z"
