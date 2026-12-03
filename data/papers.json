@@ -1,6 +1,73 @@
 {
- "updated": "2026-12-03T00:04:27+00:00",
+ "updated": "2026-12-03T00:26:44+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T00:26:16Z",
+     "source": "chat",
+     "project": null,
+     "context": "仲間はずれ探しのまとめ方（同じ分類か、場面のつながりか）の軸の根拠候補",
+     "url": null
+    }
+   ],
+   "title": "Thematic relations in adults' concepts.",
+   "authors": [
+    "Emilie L. Lin",
+    "G. Murphy"
+   ],
+   "year": 2001,
+   "venue": "Journal of experimental psychology. General",
+   "abstract": null,
+   "tldr": "It is concluded that concepts function closely with knowledge of scenes and events and that this knowledge has a role in adults' conceptual representations.",
+   "citationCount": 347,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/1a025ff3f967d3fc3e3e057ca22803c26a43bbc2",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "1a025ff3f967d3fc3e3e057ca22803c26a43bbc2",
+    "doi": "10.1037/0096-3445.130.1.3"
+   },
+   "key": "doi:10.1037/0096-3445.130.1.3",
+   "verified": true,
+   "firstSeen": "2026-12-03T00:26:16Z",
+   "lastSeen": "2026-12-03T00:26:16Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T00:26:16Z",
+     "source": "chat",
+     "project": null,
+     "context": "仲間はずれ探しのまとめ方（分類か場面か）の軸の根拠候補",
+     "url": null
+    }
+   ],
+   "title": "Thematic thinking : the apprehension and consequences of thematic relations",
+   "authors": [
+    "Z. Estes",
+    "Sabrina Golonka",
+    "Lara L. Jones"
+   ],
+   "year": 2011,
+   "venue": null,
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 198,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/6924b2db011ef731dc987424b4032916c2a828be",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "6924b2db011ef731dc987424b4032916c2a828be",
+    "doi": "10.1016/b978-0-12-385527-5.00008-5"
+   },
+   "key": "doi:10.1016/b978-0-12-385527-5.00008-5",
+   "verified": true,
+   "firstSeen": "2026-12-03T00:26:16Z",
+   "lastSeen": "2026-12-03T00:26:16Z"
+  },
   {
    "key": "title:the measurement and correlates of category width as a cognitive variable",
    "title": "The measurement and correlates of category width as a cognitive variable",
