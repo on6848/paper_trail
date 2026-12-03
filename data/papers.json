@@ -1,6 +1,285 @@
 {
- "updated": "2026-12-03T19:26:47+00:00",
+ "updated": "2026-12-03T23:23:03+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T12:12:18Z",
+     "source": "chat",
+     "project": "storyline-vlm-reading",
+     "context": "VLMは線の交差・経路追跡が苦手。Storyline読み取りの失敗の予想根拠",
+     "url": "https://arxiv.org/abs/2407.06581"
+    },
+    {
+     "at": "2026-12-03T06:43:12Z",
+     "source": "chat",
+     "project": null,
+     "context": "重なり・近接で失敗し、間隔を広げるとほぼ100%。被り0の動機付け",
+     "url": "https://arxiv.org/abs/2407.06581"
+    },
+    {
+     "at": "2026-12-03T11:22:42Z",
+     "source": "chat",
+     "project": null,
+     "context": "縦の相対（小さな間隔の差）を読むのが VLM は苦手という根拠",
+     "url": "https://arxiv.org/abs/2407.06581"
+    },
+    {
+     "at": "2026-12-03T11:26:32Z",
+     "source": "chat",
+     "project": null,
+     "context": "本文で確認: 符号化器には情報があり言葉にする段で失敗",
+     "url": "https://arxiv.org/abs/2407.06581"
+    },
+    {
+     "at": "2026-12-03T12:23:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "序論の下書きで、VLMの低次視覚課題の弱点として引用",
+     "url": "https://arxiv.org/abs/2407.06581"
+    },
+    {
+     "at": "2026-12-03T13:48:02Z",
+     "source": "chat",
+     "project": null,
+     "context": "急所1: 近い・重なる要素でVLMが崩れる（Rと辿りにくさの交絡）",
+     "url": "https://arxiv.org/abs/2407.06581"
+    },
+    {
+     "at": "2026-12-03T23:20:02Z",
+     "source": "chat",
+     "project": null,
+     "context": "線の交差の判定などでVLMが失敗する先行例（記憶から）",
+     "url": "https://arxiv.org/abs/2407.06581"
+    }
+   ],
+   "title": "Vision language models are blind: failing to translate detailed visual features into words",
+   "authors": [
+    "Pooyan Rahmanzadehgervi",
+    "Logan Bolton",
+    "Mohammad Reza Taesiri",
+    "A. Nguyen"
+   ],
+   "year": 2024,
+   "venue": "Communications AI & Computing",
+   "abstract": "Large language models with vision capabilities (VLMs), such as GPT-4o and Gemini 1.5 Pro, achieve impressive results on many image-text benchmarks. However, it is unclear whether they heavily rely on their language model’s knowledge to score high or actually analyze the image. To answer this question, we propose BlindTest, a benchmark of 7 simple vision tasks–including deciding whether two circles are in contact, counting intersections between lines, identifying which letter is circled in a word, and counting circles in an Olympic-style logo. Surprisingly, 8 state-of-the-art VLMs reach only 0.46 accuracy on average, Claude 3.5 Sonnet being the best with 0.78 accuracy, well below our expectation of perfect performance (1.0). We observe these failures across varying image resolutions, line thicknesses, and prompts. Even thinking models do not perform reliably on BlindTest. We observe that VLMs fail most consistently when shapes or letters overlap or lie close together, i.e., when close examination of the input image is required. In contrast, when the visual elements are spaced farther apart or simplified, VLM accuracy can rise to near-perfect accuracy. Further linear-probe analyses show that the vision encoders of VLMs do extract the necessary features to solve BlindTest. Yet, the language models fail to convert this information into correct words. We introduce BlindTest, a suite of seven visual tasks designed to probe basic visual cognitive abilities in vision language models. BlindTest exposes a gap between VLMs’ perception and what their language models can express.",
+   "tldr": "It is observed that VLMs fail most consistently when shapes or letters overlap or lie close together, i.e., when close examination of the input image is required, and when the visual elements are spaced farther apart or simplified, VLM accuracy can rise to near-perfect accuracy.",
+   "citationCount": 252,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/ad12e9233dad5408da24b5581b05558f27b183f1",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "ad12e9233dad5408da24b5581b05558f27b183f1",
+    "arxiv": "2407.06581",
+    "doi": "10.1038/s44488-026-00020-0"
+   },
+   "key": "arxiv:2407.06581",
+   "verified": true,
+   "firstSeen": "2026-12-02T12:12:18Z",
+   "lastSeen": "2026-12-03T23:20:02Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T12:12:18Z",
+     "source": "chat",
+     "project": "storyline-vlm-reading",
+     "context": "交差が経路追跡の主な失敗要因→入れ替わり誤りの仮説の根拠",
+     "url": "https://arxiv.org/abs/2604.10999"
+    },
+    {
+     "at": "2026-12-03T06:43:12Z",
+     "source": "chat",
+     "project": null,
+     "context": "VLMは線の交差で追跡に失敗する根拠。どのレイアウトがAIに読みやすいかの研究",
+     "url": "https://arxiv.org/abs/2604.10999"
+    },
+    {
+     "at": "2026-12-03T12:23:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "序論の下書きで、交差での線追跡の失敗として引用",
+     "url": "https://arxiv.org/abs/2604.10999"
+    },
+    {
+     "at": "2026-12-03T23:20:02Z",
+     "source": "chat",
+     "project": null,
+     "context": "線の追跡（T課題）に近い、VLMの経路追跡の評価",
+     "url": "https://arxiv.org/abs/2604.10999"
+    }
+   ],
+   "title": "TraversalBench: Challenging Paths to Follow for Vision Language Models",
+   "authors": [
+    "C. Петрова",
+    "Zhuo Chen",
+    "M. Soljačić"
+   ],
+   "year": 2026,
+   "venue": "arXiv.org",
+   "abstract": "Vision-language models (VLMs) perform strongly on multimodal benchmarks, but their ability to follow complex visual paths remains under-tested. We introduce TraversalBench, a controlled benchmark for exact visual path traversal. Each instance contains a continuous polyline with a unique start marker and labeled vertices; models must recover the ordered sequence encountered from start to finish. The benchmark balances self-intersection count, tortuosity, vertex count, and nearby confounding lines while limiting reliance on OCR, world knowledge, or open-ended planning. We find that self-intersections are the dominant source of difficulty. A first-crossing analysis localizes failures to crossing points: performance is stable before the first crossing, then drops sharply when the model must resolve the correct continuation. Nearby confounders have weaker but compounding effects, and an auxiliary reading-order benchmark reveals a consistent left-to-right bias. Together, these results characterize how VLMs perceive and fail on visual paths. Finally, we position TraversalBench as a new contribution to the growing line of sustained and precise visual grounding benchmarks for VLMs. Code, benchmark data, and rendered examples are available at https://github.com/clarapetrova/traversalbench.",
+   "tldr": "TraversalBench is introduced, a controlled benchmark for exact visual path traversal that balances self-intersection count, tortuosity, vertex count, and nearby confounding lines while limiting reliance on OCR, world knowledge, or open-ended planning.",
+   "citationCount": 1,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/2ac967e052c4d212778599aa974b52d3aa8b5e42",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "2ac967e052c4d212778599aa974b52d3aa8b5e42",
+    "arxiv": "2604.10999",
+    "doi": "10.48550/arxiv.2604.10999"
+   },
+   "key": "arxiv:2604.10999",
+   "verified": true,
+   "firstSeen": "2026-12-02T12:12:18Z",
+   "lastSeen": "2026-12-03T23:20:02Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T23:20:02Z",
+     "source": "chat",
+     "project": null,
+     "context": "画像なしでも正答する問題の診断。番号の手がかり対策の根拠",
+     "url": "https://arxiv.org/abs/2609.00868"
+    }
+   ],
+   "title": "The Visual Insensitivity Gap: Diagnosing When Vision-Language Models Fail to Use Visual Evidence",
+   "authors": [
+    "Gen-Pei Zhang"
+   ],
+   "year": 2026,
+   "venue": "arXiv.org",
+   "abstract": "Vision-language models are evaluated by aggregate accuracy on multimodal benchmarks, a practice that implicitly assumes the model uses its visual input. We show this assumption fails on 40%--97% of samples across six VLMs and three perceptual benchmarks: blurring the question-relevant visual region leaves the next-token distribution nearly unchanged. We name this phenomenon the Visual Insensitivity Gap and quantify it with a per-sample Visual Sensitivity Index (VSI). The gap is a property of samples, not of models: VSI ranks correlate across models (grand-mean Spearman rho=+0.40, permutation p<10^-3), so the same samples are flagged insensitive by VLMs sharing no architectural detail beyond a contrastively pretrained vision tower. The mechanism is concrete: on the insensitive samples, a linear probe on each model's own vision tower distinguishes perturbed from clean images at 0.72--0.79 accuracy, yet the model's argmax token changes on only 2%--11% of the same samples, an encoder--LLM gap above 0.65 on every model. Mapping VSI's diagnostic utility cell by cell surfaces a strong regime (multi-choice reasoning on capable VLMs: AUROC=0.85--0.87) and a weak regime (well-calibrated factuality, where softmax confidence already leads). VSI is not a universal best abstention signal; it is a sample-intrinsic indicator of vision-ignoring failure, best used as a conditional ensemble component.",
+   "tldr": "VSI is not a universal best abstention signal; it is a sample-intrinsic indicator of vision-ignoring failure, best used as a conditional ensemble component.",
+   "citationCount": 4,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/e93dac61938e84d0c02a5d4ecf977236559f2ef9",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "e93dac61938e84d0c02a5d4ecf977236559f2ef9",
+    "arxiv": "2609.00868",
+    "doi": "10.48550/arxiv.2609.00868"
+   },
+   "key": "arxiv:2609.00868",
+   "verified": true,
+   "firstSeen": "2026-12-03T23:20:02Z",
+   "lastSeen": "2026-12-03T23:20:02Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T23:20:02Z",
+     "source": "chat",
+     "project": null,
+     "context": "画像を見ずに答える偏りの測り方。画像なし対照の根拠",
+     "url": "https://arxiv.org/abs/2611.40609"
+    }
+   ],
+   "title": "Do VLMs Answer Without Looking? Quantifying Language Prior Bias via Shapley Attribution",
+   "authors": [
+    "Nicholas Mesa-Cucalon",
+    "Y. Wang",
+    "Ting-Yao Hu",
+    "Raviteja Vemulapalli",
+    "O. Tuzel",
+    "Nicholas Apostoloff",
+    "Jerremy Holland",
+    "F. de la Torre"
+   ],
+   "year": 2026,
+   "venue": null,
+   "abstract": "Vision-Language Models (VLMs), despite strong benchmark performance, suffer from an implicit yet critical issue: VLMs can shortcut to answers dictated by language prior statistics rather than the actual visual evidence, a phenomenon known as Language Prior Bias that leads to answers that overlook the visual input and undermines the trustworthiness of VLMs. Existing diagnostic methods detect this bias at the benchmark or modality level, but they do not quantify, token by token, how much each input pulls a prediction toward the language prior. We propose LPB, a Shapley-value-based metric that decomposes each VLM prediction into per-token contributions and scores how much it is driven by text rather than the image. To make LPB computation practical, we also introduce Seq2SHAP, an amortized Shapley estimator for autoregressive VLMs, which is 187x faster than KernelSHAP with little loss in accuracy. We show that LPB negatively correlates with correctness on VLind-Bench-LP at the sample level (Spearman rho=-0.568 pooled across nine VLMs) and signals prior-driven errors (AUROC 0.835 pooled across nine VLMs). Beyond diagnosing, our metric is also actionable as a fine-tuning objective (+4.5% average accuracy gain across eight VLMs) and as inference-time guidance to improve VLMs. Together, LPB and Seq2SHAP make language prior bias measurable for every prediction, without labels, a step toward trustworthy VLMs that answer from what they see, not from their language prior.",
+   "tldr": "LPB is proposed, a Shapley-value-based metric that decomposes each VLM prediction into per-token contributions and scores how much it is driven by text rather than the image, which makes language prior bias measurable for every prediction.",
+   "citationCount": 0,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/853c415620c3346dc54601e521d304dad85df82f",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "853c415620c3346dc54601e521d304dad85df82f",
+    "arxiv": "2611.40609"
+   },
+   "key": "arxiv:2611.40609",
+   "verified": true,
+   "firstSeen": "2026-12-03T23:20:02Z",
+   "lastSeen": "2026-12-03T23:20:02Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T23:20:02Z",
+     "source": "chat",
+     "project": null,
+     "context": "図の要因を反転させる反事実の操作。隙間操作に近い設計",
+     "url": "https://arxiv.org/abs/2601.22150"
+    }
+   ],
+   "title": "Do VLMs Perceive or Recall? Probing Visual Perception vs. Memory with Classic Visual Illusions",
+   "authors": [
+    "Xiaoxiao Sun",
+    "Mingyang Li",
+    "Kun Yuan",
+    "Min Woo Sun",
+    "Mark Endo",
+    "Shengguang Wu",
+    "Changlin Li",
+    "Yuhui Zhang",
+    "Zeyu Wang",
+    "Serena Yeung-Levy"
+   ],
+   "year": 2026,
+   "venue": "arXiv",
+   "abstract": "Large Vision-Language Models (VLMs) often answer classic visual illusions \"correctly\" on original images, yet persist with the same responses when illusion factors are inverted, even though the visual change is obvious to humans. This raises a fundamental question: do VLMs perceive visual changes or merely recall memorized patterns? While several studies have noted this phenomenon, the underlying causes remain unclear. To move from observations to systematic understanding, this paper introduces VI-Probe, a controllable visual-illusion framework with graded perturbations and matched visual controls (without illusion inducer) that disentangles visually grounded perception from language-driven recall. Unlike prior work that focuses on averaged accuracy, we measure stability and sensitivity using Polarity-Flip Consistency, Template Fixation Index, and an illusion multiplier normalized against matched controls. Experiments across different families reveal that response persistence arises from heterogeneous causes rather than a single mechanism. For instance, GPT-5 exhibits memory override, Claude-Opus-4.1 shows perception-memory competition, while Qwen variants suggest visual-processing limits. Our findings challenge single-cause views and motivate probing-based evaluation that measures both knowledge and sensitivity to controlled visual change. Data and code are available at https://sites.google.com/view/vi-probe/",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2601.22150",
+   "url": "https://arxiv.org/abs/2601.22150",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2601.22150"
+   },
+   "key": "arxiv:2601.22150",
+   "verified": true,
+   "firstSeen": "2026-12-03T23:20:02Z",
+   "lastSeen": "2026-12-03T23:20:02Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T23:20:02Z",
+     "source": "chat",
+     "project": null,
+     "context": "選択肢の位置・記号への偏り。番号の振り直しの根拠（記憶から）",
+     "url": "https://arxiv.org/abs/2309.03882"
+    }
+   ],
+   "title": "Large Language Models Are Not Robust Multiple Choice Selectors",
+   "authors": [
+    "Chujie Zheng",
+    "Hao Zhou",
+    "Fan-Dong Meng",
+    "Jie Zhou",
+    "Minlie Huang"
+   ],
+   "year": 2023,
+   "venue": "International Conference on Learning Representations",
+   "abstract": "Multiple choice questions (MCQs) serve as a common yet important task format in the evaluation of large language models (LLMs). This work shows that modern LLMs are vulnerable to option position changes in MCQs due to their inherent\"selection bias\", namely, they prefer to select specific option IDs as answers (like\"Option A\"). Through extensive empirical analyses with 20 LLMs on three benchmarks, we pinpoint that this behavioral bias primarily stems from LLMs' token bias, where the model a priori assigns more probabilistic mass to specific option ID tokens (e.g., A/B/C/D) when predicting answers from the option IDs. To mitigate selection bias, we propose a label-free, inference-time debiasing method, called PriDe, which separates the model's prior bias for option IDs from the overall prediction distribution. PriDe first estimates the prior by permutating option contents on a small number of test samples, and then applies the estimated prior to debias the remaining samples. We demonstrate that it achieves interpretable and transferable debiasing with high computational efficiency. We hope this work can draw broader research attention to the bias and robustness of modern LLMs.",
+   "tldr": "This work proposes a label-free, inference-time debiasing method, called PriDe, which separates the model's prior bias for option IDs from the overall prediction distribution, and demonstrates that it achieves interpretable and transferable debiasing with high computational efficiency.",
+   "citationCount": 798,
+   "pdf": "https://arxiv.org/pdf/2309.03882",
+   "url": "https://www.semanticscholar.org/paper/570e4fec8c8f1c96b76accbb07d40e0528aafb4a",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "570e4fec8c8f1c96b76accbb07d40e0528aafb4a",
+    "arxiv": "2309.03882",
+    "doi": "10.48550/arxiv.2309.03882"
+   },
+   "key": "arxiv:2309.03882",
+   "verified": true,
+   "firstSeen": "2026-12-03T23:20:02Z",
+   "lastSeen": "2026-12-03T23:20:02Z"
+  },
   {
    "refs": [
     {
@@ -116,77 +395,6 @@
    "key": "arxiv:2608.10195",
    "verified": true,
    "firstSeen": "2026-12-03T12:43:39Z",
-   "lastSeen": "2026-12-03T13:48:02Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-02T12:12:18Z",
-     "source": "chat",
-     "project": "storyline-vlm-reading",
-     "context": "VLMは線の交差・経路追跡が苦手。Storyline読み取りの失敗の予想根拠",
-     "url": "https://arxiv.org/abs/2407.06581"
-    },
-    {
-     "at": "2026-12-03T06:43:12Z",
-     "source": "chat",
-     "project": null,
-     "context": "重なり・近接で失敗し、間隔を広げるとほぼ100%。被り0の動機付け",
-     "url": "https://arxiv.org/abs/2407.06581"
-    },
-    {
-     "at": "2026-12-03T11:22:42Z",
-     "source": "chat",
-     "project": null,
-     "context": "縦の相対（小さな間隔の差）を読むのが VLM は苦手という根拠",
-     "url": "https://arxiv.org/abs/2407.06581"
-    },
-    {
-     "at": "2026-12-03T11:26:32Z",
-     "source": "chat",
-     "project": null,
-     "context": "本文で確認: 符号化器には情報があり言葉にする段で失敗",
-     "url": "https://arxiv.org/abs/2407.06581"
-    },
-    {
-     "at": "2026-12-03T12:23:52Z",
-     "source": "chat",
-     "project": null,
-     "context": "序論の下書きで、VLMの低次視覚課題の弱点として引用",
-     "url": "https://arxiv.org/abs/2407.06581"
-    },
-    {
-     "at": "2026-12-03T13:48:02Z",
-     "source": "chat",
-     "project": null,
-     "context": "急所1: 近い・重なる要素でVLMが崩れる（Rと辿りにくさの交絡）",
-     "url": "https://arxiv.org/abs/2407.06581"
-    }
-   ],
-   "title": "Vision language models are blind: failing to translate detailed visual features into words",
-   "authors": [
-    "Pooyan Rahmanzadehgervi",
-    "Logan Bolton",
-    "Mohammad Reza Taesiri",
-    "A. Nguyen"
-   ],
-   "year": 2024,
-   "venue": "Communications AI & Computing",
-   "abstract": "Large language models with vision capabilities (VLMs), such as GPT-4o and Gemini 1.5 Pro, achieve impressive results on many image-text benchmarks. However, it is unclear whether they heavily rely on their language model’s knowledge to score high or actually analyze the image. To answer this question, we propose BlindTest, a benchmark of 7 simple vision tasks–including deciding whether two circles are in contact, counting intersections between lines, identifying which letter is circled in a word, and counting circles in an Olympic-style logo. Surprisingly, 8 state-of-the-art VLMs reach only 0.46 accuracy on average, Claude 3.5 Sonnet being the best with 0.78 accuracy, well below our expectation of perfect performance (1.0). We observe these failures across varying image resolutions, line thicknesses, and prompts. Even thinking models do not perform reliably on BlindTest. We observe that VLMs fail most consistently when shapes or letters overlap or lie close together, i.e., when close examination of the input image is required. In contrast, when the visual elements are spaced farther apart or simplified, VLM accuracy can rise to near-perfect accuracy. Further linear-probe analyses show that the vision encoders of VLMs do extract the necessary features to solve BlindTest. Yet, the language models fail to convert this information into correct words. We introduce BlindTest, a suite of seven visual tasks designed to probe basic visual cognitive abilities in vision language models. BlindTest exposes a gap between VLMs’ perception and what their language models can express.",
-   "tldr": "It is observed that VLMs fail most consistently when shapes or letters overlap or lie close together, i.e., when close examination of the input image is required, and when the visual elements are spaced farther apart or simplified, VLM accuracy can rise to near-perfect accuracy.",
-   "citationCount": 252,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/ad12e9233dad5408da24b5581b05558f27b183f1",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "ad12e9233dad5408da24b5581b05558f27b183f1",
-    "arxiv": "2407.06581",
-    "doi": "10.1038/s44488-026-00020-0"
-   },
-   "key": "arxiv:2407.06581",
-   "verified": true,
-   "firstSeen": "2026-12-02T12:12:18Z",
    "lastSeen": "2026-12-03T13:48:02Z"
   },
   {
@@ -922,55 +1130,6 @@
    "key": "arxiv:1608.08027",
    "verified": true,
    "firstSeen": "2026-09-29T20:50:20Z",
-   "lastSeen": "2026-12-03T12:23:52Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-02T12:12:18Z",
-     "source": "chat",
-     "project": "storyline-vlm-reading",
-     "context": "交差が経路追跡の主な失敗要因→入れ替わり誤りの仮説の根拠",
-     "url": "https://arxiv.org/abs/2604.10999"
-    },
-    {
-     "at": "2026-12-03T06:43:12Z",
-     "source": "chat",
-     "project": null,
-     "context": "VLMは線の交差で追跡に失敗する根拠。どのレイアウトがAIに読みやすいかの研究",
-     "url": "https://arxiv.org/abs/2604.10999"
-    },
-    {
-     "at": "2026-12-03T12:23:52Z",
-     "source": "chat",
-     "project": null,
-     "context": "序論の下書きで、交差での線追跡の失敗として引用",
-     "url": "https://arxiv.org/abs/2604.10999"
-    }
-   ],
-   "title": "TraversalBench: Challenging Paths to Follow for Vision Language Models",
-   "authors": [
-    "C. Петрова",
-    "Zhuo Chen",
-    "M. Soljačić"
-   ],
-   "year": 2026,
-   "venue": "arXiv.org",
-   "abstract": "Vision-language models (VLMs) perform strongly on multimodal benchmarks, but their ability to follow complex visual paths remains under-tested. We introduce TraversalBench, a controlled benchmark for exact visual path traversal. Each instance contains a continuous polyline with a unique start marker and labeled vertices; models must recover the ordered sequence encountered from start to finish. The benchmark balances self-intersection count, tortuosity, vertex count, and nearby confounding lines while limiting reliance on OCR, world knowledge, or open-ended planning. We find that self-intersections are the dominant source of difficulty. A first-crossing analysis localizes failures to crossing points: performance is stable before the first crossing, then drops sharply when the model must resolve the correct continuation. Nearby confounders have weaker but compounding effects, and an auxiliary reading-order benchmark reveals a consistent left-to-right bias. Together, these results characterize how VLMs perceive and fail on visual paths. Finally, we position TraversalBench as a new contribution to the growing line of sustained and precise visual grounding benchmarks for VLMs. Code, benchmark data, and rendered examples are available at https://github.com/clarapetrova/traversalbench.",
-   "tldr": "TraversalBench is introduced, a controlled benchmark for exact visual path traversal that balances self-intersection count, tortuosity, vertex count, and nearby confounding lines while limiting reliance on OCR, world knowledge, or open-ended planning.",
-   "citationCount": 1,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/2ac967e052c4d212778599aa974b52d3aa8b5e42",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "2ac967e052c4d212778599aa974b52d3aa8b5e42",
-    "arxiv": "2604.10999",
-    "doi": "10.48550/arxiv.2604.10999"
-   },
-   "key": "arxiv:2604.10999",
-   "verified": true,
-   "firstSeen": "2026-12-02T12:12:18Z",
    "lastSeen": "2026-12-03T12:23:52Z"
   },
   {
