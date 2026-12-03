@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T23:50:32+00:00",
+ "updated": "2026-12-03T23:52:38+00:00",
  "papers": [
   {
    "refs": [
@@ -15,6 +15,13 @@
      "source": "chat",
      "project": null,
      "context": "モデルの決め方: 4区分から各1つを既存ベンチ平均で選んだ例",
+     "url": "https://arxiv.org/abs/2503.10857"
+    },
+    {
+     "at": "2026-12-03T23:51:05Z",
+     "source": "chat",
+     "project": null,
+     "context": "4区分＋ベンチで代表を選ぶ方法をstoryline向けに応用",
      "url": "https://arxiv.org/abs/2503.10857"
     }
    ],
@@ -44,7 +51,7 @@
    "key": "arxiv:2503.10857",
    "verified": true,
    "firstSeen": "2026-12-03T23:25:53Z",
-   "lastSeen": "2026-12-03T23:48:20Z"
+   "lastSeen": "2026-12-03T23:51:05Z"
   },
   {
    "refs": [
@@ -60,6 +67,13 @@
      "source": "chat",
      "project": null,
      "context": "モデルの決め方: 大手・公開をまたいで15モデルを並べた例",
+     "url": "https://arxiv.org/abs/2606.03142"
+    },
+    {
+     "at": "2026-12-03T23:51:05Z",
+     "source": "chat",
+     "project": null,
+     "context": "同系列の大きさ比較・能力での正規化を応用",
      "url": "https://arxiv.org/abs/2606.03142"
     }
    ],
@@ -90,7 +104,7 @@
    "key": "arxiv:2606.03142",
    "verified": true,
    "firstSeen": "2026-12-03T23:25:53Z",
-   "lastSeen": "2026-12-03T23:48:20Z"
+   "lastSeen": "2026-12-03T23:51:05Z"
   },
   {
    "refs": [
