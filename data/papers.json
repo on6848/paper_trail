@@ -1,6 +1,131 @@
 {
- "updated": "2026-12-03T06:44:18+00:00",
+ "updated": "2026-12-03T06:51:07+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T20:50:20Z",
+     "source": "chat",
+     "project": null,
+     "context": "並び替え最適化の厳密解（ILP）の土台として紹介",
+     "url": null
+    },
+    {
+     "at": "2026-09-29T21:07:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Gronemann et al. GD 2016。多層交差最小化として定式化",
+     "url": "https://arxiv.org/abs/1608.08027"
+    },
+    {
+     "at": "2026-12-01T15:59:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（交差最小化の厳密解法）",
+     "url": "https://arxiv.org/abs/1608.08027"
+    },
+    {
+     "at": "2026-12-02T10:10:42Z",
+     "source": "chat",
+     "project": "Storyline可視化",
+     "context": "交差削減法の比較候補（厳密解法）",
+     "url": "https://doi.org/10.1007/978-3-319-50106-2_29"
+    },
+    {
+     "at": "2026-12-03T06:50:22Z",
+     "source": "chat",
+     "project": null,
+     "context": "合成図の大きさの根拠探し。実データの層の数（Table 2）",
+     "url": "https://arxiv.org/abs/1608.08027"
+    }
+   ],
+   "title": "Crossing Minimization in Storyline Visualization",
+   "authors": [
+    "Martin Gronemann",
+    "M. Jünger",
+    "F. Liers",
+    "Francesco Mambelli"
+   ],
+   "year": 2016,
+   "venue": "International Symposium Graph Drawing and Network Visualization",
+   "abstract": "A storyline visualization is a layout that represents the temporal dynamics of social interactions along time by the convergence of chronological lines. Among the criteria oriented at improving aesthetics and legibility of a representation of this type, a small number of line crossings is the hardest to achieve. We model the crossing minimization in the storyline visualization problem as a multi-layer crossing minimization problem with tree constraints. Our algorithm can compute a layout with the minimum number of crossings of the chronological lines. Computational results demonstrate that it can solve instances with more than 100 interactions and with more than 100 chronological lines to optimality.",
+   "tldr": "The algorithm can compute a layout with the minimum number of crossings of the chronological lines in a storyline visualization problem as a multi-layer crossing minimization problem with tree constraints.",
+   "citationCount": 41,
+   "pdf": "https://arxiv.org/pdf/1608.08027",
+   "url": "https://www.semanticscholar.org/paper/ceb225d434b1c3b192e6b57b0e590eca3914e2be",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "ceb225d434b1c3b192e6b57b0e590eca3914e2be",
+    "arxiv": "1608.08027",
+    "doi": "10.1007/978-3-319-50106-2_29"
+   },
+   "key": "arxiv:1608.08027",
+   "verified": true,
+   "firstSeen": "2026-09-29T20:50:20Z",
+   "lastSeen": "2026-12-03T06:50:22Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T21:07:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "van Dijk et al. GD 2016。ブロック交差という指標の提案",
+     "url": "https://arxiv.org/abs/1609.00321"
+    },
+    {
+     "at": "2026-09-29T21:17:08Z",
+     "source": "chat",
+     "project": null,
+     "context": "要約:隣接する線の束を一度に入れ替えるブロック交差を提案。新規性:最小化の計算困難性とアルゴリズムを示した",
+     "url": "https://arxiv.org/abs/1609.00321"
+    },
+    {
+     "at": "2026-12-01T15:59:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（ブロック交差）",
+     "url": null
+    },
+    {
+     "at": "2026-12-03T06:50:22Z",
+     "source": "chat",
+     "project": null,
+     "context": "合成のStorylineの前例（人物4〜8・30、会合12〜200）",
+     "url": "https://arxiv.org/abs/1609.00321"
+    }
+   ],
+   "title": "Block Crossings in Storyline Visualizations",
+   "authors": [
+    "T. V. van Dijk",
+    "Martin Fink",
+    "Norbert Fischer",
+    "Fabian Lipp",
+    "Peter Markfelder",
+    "A. Ravsky",
+    "S. Suri",
+    "A. Wolff"
+   ],
+   "year": 2016,
+   "venue": "International Symposium Graph Drawing and Network Visualization",
+   "abstract": "Storyline visualizations help visualize encounters of the characters in a story over time. Each character is represented by an x-monotone curve that goes from left to right. A meeting is represented by having the characters that participate in the meeting run close together for some time. In order to keep the visual complexity low, rather than just minimizing pairwise crossings of curves, we propose to count block crossings, that is, pairs of intersecting bundles of lines. \nOur main results are as follows. We show that minimizing the number of block crossings is NP-hard, and we develop, for meetings of bounded size, a constant-factor approximation. We also present two fixed-parameter algorithms and, for meetings of size 2, a greedy heuristic that we evaluate experimentally.",
+   "tldr": "It is shown that minimizing the number of block crossings is NP-hard, and the model is developed, for meetings of bounded size, a constant-factor approximation and two fixed-parameter algorithms and a greedy heuristic.",
+   "citationCount": 26,
+   "pdf": "https://doi.org/10.7155/jgaa.00443",
+   "url": "https://www.semanticscholar.org/paper/cc2cfc9011a57f866ea156d364c266b3923470d6",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "arxiv": "1609.00321",
+    "s2": "cc2cfc9011a57f866ea156d364c266b3923470d6",
+    "doi": "10.1007/978-3-319-50106-2_30"
+   },
+   "key": "arxiv:1609.00321",
+   "verified": true,
+   "firstSeen": "2026-09-29T21:07:13Z",
+   "lastSeen": "2026-12-03T06:50:22Z",
+   "matchedByTitle": true
+  },
   {
    "refs": [
     {
@@ -4158,63 +4283,6 @@
   {
    "refs": [
     {
-     "at": "2026-09-29T20:50:20Z",
-     "source": "chat",
-     "project": null,
-     "context": "並び替え最適化の厳密解（ILP）の土台として紹介",
-     "url": null
-    },
-    {
-     "at": "2026-09-29T21:07:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Gronemann et al. GD 2016。多層交差最小化として定式化",
-     "url": "https://arxiv.org/abs/1608.08027"
-    },
-    {
-     "at": "2026-12-01T15:59:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（交差最小化の厳密解法）",
-     "url": "https://arxiv.org/abs/1608.08027"
-    },
-    {
-     "at": "2026-12-02T10:10:42Z",
-     "source": "chat",
-     "project": "Storyline可視化",
-     "context": "交差削減法の比較候補（厳密解法）",
-     "url": "https://doi.org/10.1007/978-3-319-50106-2_29"
-    }
-   ],
-   "title": "Crossing Minimization in Storyline Visualization",
-   "authors": [
-    "Martin Gronemann",
-    "M. Jünger",
-    "F. Liers",
-    "Francesco Mambelli"
-   ],
-   "year": 2016,
-   "venue": "International Symposium Graph Drawing and Network Visualization",
-   "abstract": "A storyline visualization is a layout that represents the temporal dynamics of social interactions along time by the convergence of chronological lines. Among the criteria oriented at improving aesthetics and legibility of a representation of this type, a small number of line crossings is the hardest to achieve. We model the crossing minimization in the storyline visualization problem as a multi-layer crossing minimization problem with tree constraints. Our algorithm can compute a layout with the minimum number of crossings of the chronological lines. Computational results demonstrate that it can solve instances with more than 100 interactions and with more than 100 chronological lines to optimality.",
-   "tldr": "The algorithm can compute a layout with the minimum number of crossings of the chronological lines in a storyline visualization problem as a multi-layer crossing minimization problem with tree constraints.",
-   "citationCount": 41,
-   "pdf": "https://arxiv.org/pdf/1608.08027",
-   "url": "https://www.semanticscholar.org/paper/ceb225d434b1c3b192e6b57b0e590eca3914e2be",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "ceb225d434b1c3b192e6b57b0e590eca3914e2be",
-    "arxiv": "1608.08027",
-    "doi": "10.1007/978-3-319-50106-2_29"
-   },
-   "key": "arxiv:1608.08027",
-   "verified": true,
-   "firstSeen": "2026-09-29T20:50:20Z",
-   "lastSeen": "2026-12-02T10:10:42Z"
-  },
-  {
-   "refs": [
-    {
      "at": "2026-12-01T15:59:13Z",
      "source": "chat",
      "project": null,
@@ -5625,60 +5693,6 @@
    "verified": true,
    "firstSeen": "2026-12-01T15:59:25Z",
    "lastSeen": "2026-12-01T15:59:25Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-09-29T21:07:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "van Dijk et al. GD 2016。ブロック交差という指標の提案",
-     "url": "https://arxiv.org/abs/1609.00321"
-    },
-    {
-     "at": "2026-09-29T21:17:08Z",
-     "source": "chat",
-     "project": null,
-     "context": "要約:隣接する線の束を一度に入れ替えるブロック交差を提案。新規性:最小化の計算困難性とアルゴリズムを示した",
-     "url": "https://arxiv.org/abs/1609.00321"
-    },
-    {
-     "at": "2026-12-01T15:59:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（ブロック交差）",
-     "url": null
-    }
-   ],
-   "title": "Block Crossings in Storyline Visualizations",
-   "authors": [
-    "T. V. van Dijk",
-    "Martin Fink",
-    "Norbert Fischer",
-    "Fabian Lipp",
-    "Peter Markfelder",
-    "A. Ravsky",
-    "S. Suri",
-    "A. Wolff"
-   ],
-   "year": 2016,
-   "venue": "International Symposium Graph Drawing and Network Visualization",
-   "abstract": "Storyline visualizations help visualize encounters of the characters in a story over time. Each character is represented by an x-monotone curve that goes from left to right. A meeting is represented by having the characters that participate in the meeting run close together for some time. In order to keep the visual complexity low, rather than just minimizing pairwise crossings of curves, we propose to count block crossings, that is, pairs of intersecting bundles of lines. \nOur main results are as follows. We show that minimizing the number of block crossings is NP-hard, and we develop, for meetings of bounded size, a constant-factor approximation. We also present two fixed-parameter algorithms and, for meetings of size 2, a greedy heuristic that we evaluate experimentally.",
-   "tldr": "It is shown that minimizing the number of block crossings is NP-hard, and the model is developed, for meetings of bounded size, a constant-factor approximation and two fixed-parameter algorithms and a greedy heuristic.",
-   "citationCount": 26,
-   "pdf": "https://doi.org/10.7155/jgaa.00443",
-   "url": "https://www.semanticscholar.org/paper/cc2cfc9011a57f866ea156d364c266b3923470d6",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "arxiv": "1609.00321",
-    "s2": "cc2cfc9011a57f866ea156d364c266b3923470d6",
-    "doi": "10.1007/978-3-319-50106-2_30"
-   },
-   "key": "arxiv:1609.00321",
-   "verified": true,
-   "firstSeen": "2026-09-29T21:07:13Z",
-   "lastSeen": "2026-12-01T15:59:13Z",
-   "matchedByTitle": true
   },
   {
    "refs": [
