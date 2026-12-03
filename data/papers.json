@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-03T08:29:26+00:00",
+ "updated": "2026-12-03T08:31:08+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T08:30:14Z",
+     "source": "chat",
+     "project": null,
+     "context": "線の曲げ方（曲線と直線）の先行実験の候補。未読",
+     "url": null
+    }
+   ],
+   "title": "A User Study on Curved Edges in Graph Visualization",
+   "authors": [
+    "Kai Xu",
+    "C. Rooney",
+    "P. Passmore",
+    "Dong-Han Ham",
+    "P. Nguyen"
+   ],
+   "year": 2012,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 81,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/97b74d8c47ac2ba3f3083e657d638c98cc1c9773",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "97b74d8c47ac2ba3f3083e657d638c98cc1c9773",
+    "doi": "10.1109/tvcg.2012.189"
+   },
+   "key": "doi:10.1109/tvcg.2012.189",
+   "verified": true,
+   "firstSeen": "2026-12-03T08:30:14Z",
+   "lastSeen": "2026-12-03T08:30:14Z"
+  },
   {
    "refs": [
     {
