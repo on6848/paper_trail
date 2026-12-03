@@ -1,6 +1,37 @@
 {
- "updated": "2026-12-03T11:40:57+00:00",
+ "updated": "2026-12-03T11:42:56+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:42:18Z",
+     "source": "chat",
+     "project": null,
+     "context": "課題の大小を段で整理。上の段の誤りは下で直せない→助言の新規性の根拠",
+     "url": "https://doi.org/10.1109/tvcg.2009.111"
+    }
+   ],
+   "title": "A Nested Model for Visualization Design and Validation",
+   "authors": [
+    "T. Munzner"
+   ],
+   "year": 2009,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 1039,
+   "pdf": "http://www.cs.ubc.ca/labs/imager/tr/2009/NestedModel/NestedModel.pdf",
+   "url": "https://www.semanticscholar.org/paper/e8cfef98279aabd43f65d465b304345aec15d9bb",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "e8cfef98279aabd43f65d465b304345aec15d9bb",
+    "doi": "10.1109/tvcg.2009.111"
+   },
+   "key": "doi:10.1109/tvcg.2009.111",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:42:18Z",
+   "lastSeen": "2026-12-03T11:42:18Z"
+  },
   {
    "refs": [
     {
