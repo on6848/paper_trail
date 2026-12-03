@@ -1,0 +1,27 @@
+[
+ {
+  "url": "10.1109/tvcg.2013.196",
+  "title": "StoryFlow: Tracking the Evolution of Stories",
+  "context": "元のコードをnet8+Mosek11で動かし、論文との違いを確認",
+  "project": "",
+  "tags": [
+   "storyline",
+   "レイアウト手法"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T09:02:56Z"
+ },
+ {
+  "url": "",
+  "title": "iStoryline: Effective Convergence to Hand-drawn Storylines",
+  "context": "StoryFlowのコードを含むリポジトリ。利用者の並べ直しの追加",
+  "project": "",
+  "tags": [
+   "storyline",
+   "レイアウト手法",
+   "対話的操作"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T09:02:56Z"
+ }
+]
