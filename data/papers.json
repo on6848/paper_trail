@@ -1,6 +1,166 @@
 {
- "updated": "2026-12-03T11:27:20+00:00",
+ "updated": "2026-12-03T11:35:57+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-01T15:59:25Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（三つ組の関係）",
+     "url": "https://doi.org/10.1145/3633519"
+    },
+    {
+     "at": "2026-12-03T11:13:51Z",
+     "source": "chat",
+     "project": null,
+     "context": "関係のあるキャラクターの線を近づける Proximity の目的（総説の説明で確認）",
+     "url": "https://doi.org/10.1145/3633519"
+    },
+    {
+     "at": "2026-12-03T11:24:26Z",
+     "source": "chat",
+     "project": null,
+     "context": "関係のある組を寄せる Proximity。関係の定義は作り手が先に決める",
+     "url": "https://doi.org/10.1145/3633519"
+    },
+    {
+     "at": "2026-12-03T11:35:04Z",
+     "source": "chat",
+     "project": null,
+     "context": "起案者のPDFで本文確認。同じevent内でtripletのentityを寄せる目的(式5)",
+     "url": "https://doi.org/10.1145/3633519"
+    }
+   ],
+   "title": "E2Storyline: Visualizing the Relationship with Triplet Entities and Event Discovery",
+   "authors": [
+    "Yunchao Wang",
+    "Guo-Dao Sun",
+    "Zi-Hao Zhu",
+    "Tong Li",
+    "Ling Chen",
+    "Rong-Hua Liang"
+   ],
+   "year": 2023,
+   "venue": "ACM Transactions on Intelligent Systems and Technology",
+   "abstract": "The narrative progression of events, evolving into a cohesive story, relies on the entity-entity relationships. Among the plethora of visualization techniques, storyline visualization has gained significant recognition for its effectiveness in offering an overview of story trends, revealing entity relationships, and facilitating visual communication. However, existing methods for storyline visualization often fall short in accurately depicting the specific relationships between entities. In this study, we present E2Storyline, a novel approach that emphasizes simplicity and aesthetics of layout while effectively conveying entity-entity relationships to users. To achieve this, we begin by extracting entity-entity relationships from textual data and representing them as subject-predicate-object (SPO) triplets, thereby obtaining structured data. By considering three types of design requirements, we establish new optimization objectives and model the layout problem using multi-objective optimization (MOO) techniques. The aforementioned SPO triplets, together with time and event information, are incorporated into the optimization model to ensure a straightforward and easily comprehensible storyline layout. Through a qualitative user study, we determine that a pixel-based view is the most suitable method for displaying the relationships between entities. Finally, we apply E2Storyline to real-world data, including movie synopses and live text commentaries. Through comprehensive case studies, we demonstrate that E2Storyline enables users to better extract information from stories and comprehend the relationships between entities.",
+   "tldr": "A novel approach that emphasizes simplicity and aesthetics of layout while effectively conveying entity-entity relationships to users is presented, and it is demonstrated that E2Storyline enables users to better extract information from stories and comprehend the relationships between entities.",
+   "citationCount": 9,
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3633519",
+   "url": "https://www.semanticscholar.org/paper/344b4cd7428e669cb7c5c38fedb07aa8b6962560",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "344b4cd7428e669cb7c5c38fedb07aa8b6962560",
+    "doi": "10.1145/3633519"
+   },
+   "key": "doi:10.1145/3633519",
+   "verified": true,
+   "firstSeen": "2026-12-01T15:59:25Z",
+   "lastSeen": "2026-12-03T11:35:04Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:35:04Z",
+     "source": "chat",
+     "project": null,
+     "context": "VLMに図を読ませ作り手の意図とずれる読みを探す先行例(storylineは対象外)",
+     "url": "https://arxiv.org/abs/2610.33997"
+    }
+   ],
+   "title": "Detecting and Understanding Ambiguity in Visualizations with Role-Playing Vision Language Model Interpretations",
+   "authors": [
+    "Garrick Chan",
+    "Yun-Hsin Kuo",
+    "Sam Yu-Te Lee",
+    "Yinuo Tang",
+    "Kwan-Liu Ma"
+   ],
+   "year": 2026,
+   "venue": "arXiv",
+   "abstract": "Communicative visualizations can support multiple chart-grounded takeaways, including divergent or conflicting ones; we refer to this variation as interpretive ambiguity. Such ambiguity can undermine a visualization's communicative goal when the supported takeaways diverge from its intended message. Evaluating visualizations with target audiences can surface this variation, but such evaluations can be costly and difficult to scale. In this work, we explore persona-conditioned Vision Language Models (VLMs) as a complementary evaluation tool for interpretive ambiguity. For a given visualization, our pipeline uses topic-relevant personas to elicit candidate contextual takeaways supported by interpretations of perceived visual patterns, such as trends and clusters. We derive a Target--Pattern--Scope framework for comparing these interpretations, use LLM judges to assign Compatible, Disjoint, or Opposing ambiguity labels to statement pairs, and summarize their distribution in an ambiguity profile. To improve chart grounding, we benchmark candidate VLMs on chart comprehension and select the highest-performing model for each chart type. We evaluate statement-pair labeling against human-authored annotations and apply the approach to real-world, public-facing visualizations curated from established datasets. Through case studies, we examine how perceived visual patterns relate to contextual takeaways and how a visualization redesign changes the sampled interpretations. Our findings show how persona-conditioned VLMs can complement human feedback by generating candidate contextual takeaways and surfacing potential ambiguity for further inspection.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2610.33997",
+   "url": "https://arxiv.org/abs/2610.33997",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2610.33997"
+   },
+   "key": "arxiv:2610.33997",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:35:04Z",
+   "lastSeen": "2026-12-03T11:35:04Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:35:04Z",
+     "source": "chat",
+     "project": null,
+     "context": "図の画像から問題を見つけ直し方を提案する先行例(見た目の直し中心)",
+     "url": "https://arxiv.org/abs/2602.20291"
+    }
+   ],
+   "title": "De-rendering, Reasoning, and Repairing Charts with Vision-Language Models",
+   "authors": [
+    "Valentin Bonas",
+    "Martin Sinnona",
+    "Viviana Siless",
+    "Emmanuel Iarussi"
+   ],
+   "year": 2026,
+   "venue": "arXiv",
+   "abstract": "Data visualizations are central to scientific communication, journalism, and everyday decision-making, yet they are frequently prone to errors that can distort interpretation or mislead audiences. Rule-based visualization linters can flag violations, but they miss context and do not suggest meaningful design changes. Directly querying general-purpose LLMs about visualization quality is unreliable: lacking training to follow visualization design principles, they often produce inconsistent or incorrect feedback. In this work, we introduce a framework that combines chart de-rendering, automated analysis, and iterative improvement to deliver actionable, interpretable feedback on visualization design. Our system reconstructs the structure of a chart from an image, identifies design flaws using vision-language reasoning, and proposes concrete modifications supported by established principles in visualization research. Users can selectively apply these improvements and re-render updated figures, creating a feedback loop that promotes both higher-quality visualizations and the development of visualization literacy. In our evaluation on 1,000 charts from the Chart2Code benchmark, the system generated 10,452 design recommendations, which clustered into 10 coherent categories (e.g., axis formatting, color accessibility, legend consistency). These results highlight the promise of LLM-driven recommendation systems for delivering structured, principle-based feedback on visualization design, opening the door to more intelligent and accessible authoring tools.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2602.20291",
+   "url": "https://arxiv.org/abs/2602.20291",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2602.20291"
+   },
+   "key": "arxiv:2602.20291",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:35:04Z",
+   "lastSeen": "2026-12-03T11:35:04Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:35:04Z",
+     "source": "chat",
+     "project": null,
+     "context": "LLMの可視化の助言の先行例。Bonásらが引用、未読",
+     "url": null
+    }
+   ],
+   "title": "How Good Is ChatGPT in Giving Advice on Your Visualization Design?",
+   "authors": [
+    "Nam Wook Kim",
+    "Yongsu Ahn",
+    "Grace Myers",
+    "Benjamin Bach"
+   ],
+   "year": 2023,
+   "venue": "ACM Trans. Comput. Hum. Interact.",
+   "abstract": "Data visualization creators often lack formal training, resulting in a knowledge gap in design practice. Large-language models such as ChatGPT, with their vast internet-scale training data, offer transformative potential to address this gap. In this study, we used both qualitative and quantitative methods to investigate how well ChatGPT can address visualization design questions. First, we quantitatively compared the ChatGPT-generated responses with anonymous online Human replies to data visualization questions on the VisGuides user forum. Next, we conducted a qualitative user study examining the reactions and attitudes of practitioners toward ChatGPT as a visualization design assistant. Participants were asked to bring their visualizations and design questions and received feedback from both Human experts and ChatGPT in randomized order. Our findings from both studies underscore ChatGPT’s strengths—particularly its ability to rapidly generate diverse design options—while also highlighting areas for improvement, such as nuanced contextual understanding and fluid interaction dynamics beyond the chat interface. Drawing on these insights, we discuss design considerations for future LLM-based design feedback systems.",
+   "tldr": "The findings from both studies underscore ChatGPT’s strengths—particularly its ability to rapidly generate diverse design options—while also highlighting areas for improvement, such as nuanced contextual understanding and fluid interaction dynamics beyond the chat interface.",
+   "citationCount": 54,
+   "pdf": "https://arxiv.org/pdf/2310.09617",
+   "url": "https://www.semanticscholar.org/paper/6f02818376fd1dccd5ffa34e489e5cd2edd436a1",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "6f02818376fd1dccd5ffa34e489e5cd2edd436a1",
+    "arxiv": "2310.09617",
+    "doi": "10.1145/3745768"
+   },
+   "key": "arxiv:2310.09617",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:35:04Z",
+   "lastSeen": "2026-12-03T11:35:04Z"
+  },
   {
    "refs": [
     {
@@ -233,56 +393,6 @@
    "firstSeen": "2026-09-29T21:07:13Z",
    "lastSeen": "2026-12-03T11:24:26Z",
    "matchedByTitle": true
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-01T15:59:25Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（三つ組の関係）",
-     "url": "https://doi.org/10.1145/3633519"
-    },
-    {
-     "at": "2026-12-03T11:13:51Z",
-     "source": "chat",
-     "project": null,
-     "context": "関係のあるキャラクターの線を近づける Proximity の目的（総説の説明で確認）",
-     "url": "https://doi.org/10.1145/3633519"
-    },
-    {
-     "at": "2026-12-03T11:24:26Z",
-     "source": "chat",
-     "project": null,
-     "context": "関係のある組を寄せる Proximity。関係の定義は作り手が先に決める",
-     "url": "https://doi.org/10.1145/3633519"
-    }
-   ],
-   "title": "E2Storyline: Visualizing the Relationship with Triplet Entities and Event Discovery",
-   "authors": [
-    "Yunchao Wang",
-    "Guo-Dao Sun",
-    "Zi-Hao Zhu",
-    "Tong Li",
-    "Ling Chen",
-    "Rong-Hua Liang"
-   ],
-   "year": 2023,
-   "venue": "ACM Transactions on Intelligent Systems and Technology",
-   "abstract": "The narrative progression of events, evolving into a cohesive story, relies on the entity-entity relationships. Among the plethora of visualization techniques, storyline visualization has gained significant recognition for its effectiveness in offering an overview of story trends, revealing entity relationships, and facilitating visual communication. However, existing methods for storyline visualization often fall short in accurately depicting the specific relationships between entities. In this study, we present E2Storyline, a novel approach that emphasizes simplicity and aesthetics of layout while effectively conveying entity-entity relationships to users. To achieve this, we begin by extracting entity-entity relationships from textual data and representing them as subject-predicate-object (SPO) triplets, thereby obtaining structured data. By considering three types of design requirements, we establish new optimization objectives and model the layout problem using multi-objective optimization (MOO) techniques. The aforementioned SPO triplets, together with time and event information, are incorporated into the optimization model to ensure a straightforward and easily comprehensible storyline layout. Through a qualitative user study, we determine that a pixel-based view is the most suitable method for displaying the relationships between entities. Finally, we apply E2Storyline to real-world data, including movie synopses and live text commentaries. Through comprehensive case studies, we demonstrate that E2Storyline enables users to better extract information from stories and comprehend the relationships between entities.",
-   "tldr": "A novel approach that emphasizes simplicity and aesthetics of layout while effectively conveying entity-entity relationships to users is presented, and it is demonstrated that E2Storyline enables users to better extract information from stories and comprehend the relationships between entities.",
-   "citationCount": 9,
-   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3633519",
-   "url": "https://www.semanticscholar.org/paper/344b4cd7428e669cb7c5c38fedb07aa8b6962560",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "344b4cd7428e669cb7c5c38fedb07aa8b6962560",
-    "doi": "10.1145/3633519"
-   },
-   "key": "doi:10.1145/3633519",
-   "verified": true,
-   "firstSeen": "2026-12-01T15:59:25Z",
-   "lastSeen": "2026-12-03T11:24:26Z"
   },
   {
    "refs": [
