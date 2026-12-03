@@ -1,0 +1,123 @@
+[
+ {
+  "url": "",
+  "title": "The story(line) so far: A survey on storyline visualization",
+  "context": "序論の下書きで、交差最小化の前提が未検証である根拠に引用",
+  "project": "",
+  "tags": [
+   "storyline"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T12:23:52Z"
+ },
+ {
+  "url": "2407.06581",
+  "title": "Vision language models are blind",
+  "context": "序論の下書きで、VLMの低次視覚課題の弱点として引用",
+  "project": "",
+  "tags": [
+   "LLM"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T12:23:52Z"
+ },
+ {
+  "url": "2604.10999",
+  "title": "TraversalBench: Challenging Paths to Follow for Vision Language Models",
+  "context": "序論の下書きで、交差での線追跡の失敗として引用",
+  "project": "",
+  "tags": [
+   "LLM"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T12:23:52Z"
+ },
+ {
+  "url": "2605.15672",
+  "title": "VLMs Trace Without Tracking: Diagnosing Failures in Visual Path Following",
+  "context": "序論の下書きで、隣の線へ乗り移る誤りとして引用",
+  "project": "",
+  "tags": [
+   "LLM"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T12:23:52Z"
+ },
+ {
+  "url": "2504.09809",
+  "title": "See or Recall: A Sanity Check for the Role of Vision in Solving Visualization Question Answer Tasks with Multimodal LLMs",
+  "context": "序論の下書きで、合成データを使う理由（記憶の交絡）として引用",
+  "project": "",
+  "tags": [
+   "LLM"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T12:23:52Z"
+ },
+ {
+  "url": "10.1109/vast.2017.8585487",
+  "title": "The “y” of it Matters, Even for Storyline Visualization",
+  "context": "序論の下書きで、縦位置の影響とSVENの出典として引用",
+  "project": "",
+  "tags": [
+   "storyline"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T12:23:52Z"
+ },
+ {
+  "url": "10.1109/tvcg.2025.3634228",
+  "title": "F2Stories: A Modular Framework for Multi-Objective Optimization of Storylines with a Focus on Fairness",
+  "context": "序論の下書きで、基準手法の1つとして引用",
+  "project": "",
+  "tags": [
+   "storyline"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T12:23:52Z"
+ },
+ {
+  "url": "",
+  "title": "StoryFlow: Tracking the evolution of stories",
+  "context": "序論の下書きで、セッションの定義と基準手法として引用",
+  "project": "",
+  "tags": [
+   "storyline"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T12:23:52Z"
+ },
+ {
+  "url": "",
+  "title": "Design considerations for optimizing storyline visualizations",
+  "context": "序論の下書きで、Storyline可視化の定義として引用",
+  "project": "",
+  "tags": [
+   "storyline"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T12:23:52Z"
+ },
+ {
+  "url": "",
+  "title": "On the lawfulness of grouping by proximity",
+  "context": "序論の下書きで、近接によるまとまりの知覚として引用",
+  "project": "",
+  "tags": [
+   "知覚"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T12:23:52Z"
+ },
+ {
+  "url": "",
+  "title": "Crossing minimization in storyline visualization",
+  "context": "序論の下書きで、交差最小化の手法として引用",
+  "project": "",
+  "tags": [
+   "storyline"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T12:23:52Z"
+ }
+]
