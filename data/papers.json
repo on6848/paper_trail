@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-03T00:26:44+00:00",
+ "updated": "2026-12-03T01:11:52+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T01:11:16Z",
+     "source": "chat",
+     "project": null,
+     "context": "仲間はずれ探しを粒度選びに使う案。人が好む中くらいの細かさ（基本レベル）の根拠",
+     "url": null
+    }
+   ],
+   "title": "Basic objects in natural categories",
+   "authors": [
+    "E. Rosch",
+    "C. Mervis",
+    "Wayne D. Gray",
+    "David M. Johnson",
+    "P. Boyes Braem"
+   ],
+   "year": 1976,
+   "venue": null,
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 5580,
+   "pdf": "http://www.cns.nyu.edu/~msl/courses/2223/Readings/Rosch-CogPsych1976.pdf",
+   "url": "https://www.semanticscholar.org/paper/2c05d131576d01668ef01156ac73e52c3152384a",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "2c05d131576d01668ef01156ac73e52c3152384a",
+    "doi": "10.1016/0010-0285(76)90013-x"
+   },
+   "key": "doi:10.1016/0010-0285(76)90013-x",
+   "verified": true,
+   "firstSeen": "2026-12-03T01:11:16Z",
+   "lastSeen": "2026-12-03T01:11:16Z"
+  },
   {
    "refs": [
     {
