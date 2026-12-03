@@ -1,6 +1,138 @@
 {
- "updated": "2026-12-03T23:29:09+00:00",
+ "updated": "2026-12-03T23:50:32+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T23:25:53Z",
+     "source": "chat",
+     "project": null,
+     "context": "他のVLM研究の方法: 合成図・視覚要素分解・人の基準",
+     "url": "https://arxiv.org/abs/2503.10857"
+    },
+    {
+     "at": "2026-12-03T23:48:20Z",
+     "source": "chat",
+     "project": null,
+     "context": "モデルの決め方: 4区分から各1つを既存ベンチ平均で選んだ例",
+     "url": "https://arxiv.org/abs/2503.10857"
+    }
+   ],
+   "title": "Towards Understanding Graphical Perception in Large Multimodal Models",
+   "authors": [
+    "Kai Zhang",
+    "Jian-Wei Yang",
+    "J. Inala",
+    "C. Singh",
+    "Jian-Feng Gao",
+    "Yu Su",
+    "Cheng-Long Wang"
+   ],
+   "year": 2025,
+   "venue": "arXiv.org",
+   "abstract": "Despite the promising results of large multimodal models (LMMs) in complex vision-language tasks that require knowledge, reasoning, and perception abilities together, we surprisingly found that these models struggle with simple tasks on infographics that require perception only. As existing benchmarks primarily focus on end tasks that require various abilities, they provide limited, fine-grained insights into the limitations of the models' perception abilities. To address this gap, we leverage the theory of graphical perception, an approach used to study how humans decode visual information encoded on charts and graphs, to develop an evaluation framework for analyzing gaps in LMMs' perception abilities in charts. With automated task generation and response evaluation designs, our framework enables comprehensive and controlled testing of LMMs' graphical perception across diverse chart types, visual elements, and task types. We apply our framework to evaluate and diagnose the perception capabilities of state-of-the-art LMMs at three granularity levels (chart, visual element, and pixel). Our findings underscore several critical limitations of current state-of-the-art LMMs, including GPT-4o: their inability to (1) generalize across chart types, (2) understand fundamental visual elements, and (3) cross reference values within a chart. These insights provide guidance for future improvements in perception abilities of LMMs. The evaluation framework and labeled data are publicly available at https://github.com/microsoft/lmm-graphical-perception.",
+   "tldr": "The theory of graphical perception, an approach used to study how humans decode visual information encoded on charts and graphs, is used to develop an evaluation framework for analyzing gaps in LMMs' perception abilities in charts, which underscores several critical limitations of current state-of-the-art LMMs, including GPT-4o.",
+   "citationCount": 6,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/dc23a07b148d74d85dfd953d79248878744723d4",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "dc23a07b148d74d85dfd953d79248878744723d4",
+    "arxiv": "2503.10857",
+    "doi": "10.48550/arxiv.2503.10857"
+   },
+   "key": "arxiv:2503.10857",
+   "verified": true,
+   "firstSeen": "2026-12-03T23:25:53Z",
+   "lastSeen": "2026-12-03T23:48:20Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T23:25:53Z",
+     "source": "chat",
+     "project": null,
+     "context": "他のVLM研究の方法: 反事実図・画像なし対照・人N=30",
+     "url": "https://arxiv.org/abs/2606.03142"
+    },
+    {
+     "at": "2026-12-03T23:48:20Z",
+     "source": "chat",
+     "project": null,
+     "context": "モデルの決め方: 大手・公開をまたいで15モデルを並べた例",
+     "url": "https://arxiv.org/abs/2606.03142"
+    }
+   ],
+   "title": "Disentangling Visual and Factual Correctness in LVLMs' Visualization Literacy",
+   "authors": [
+    "Soohyun Lee",
+    "Jaeyoung Kim",
+    "Seokhyeon Park",
+    "Sihyeon Lee",
+    "Jiwon Song",
+    "Bohyoung Kim",
+    "Hyunjoo Song",
+    "Jinwook Seo"
+   ],
+   "year": 2026,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": "Large Vision-Language Models (LVLMs) have shown remarkable capabilities in visualization interpretation, yet it remains unclear whether their responses reflect genuine reasoning over visual evidence or the influence of factual priors learned during training. Current evaluation methods mix these two sources, obscuring when correct visual interpretation is overridden by memorized factual knowledge. We present a disentanglement framework that systematically isolates visual correctness from factual correctness, revealing fundamental validity limitations in existing visualization literacy assessments. Through three complementary experiments with 15 state-of-theart LVLMs, we demonstrate that: (1) Although several models achieve human-level performance on standard tests (VLAT), such performance may reflect factual recall rather than visual understanding, whereas randomized-data tests (reVLAT) underestimate visualization literacy when visual interpretation is correct but superseded by conflicting factual priors. (2) Using our Counterfactual Visualization Literacy Assessment Test (CVLAT) alongside capability-normalized arbitration metrics, we classify models by the sign of their visual-factual reliance index (VFRI). This classification reveals a visualization-oriented majority and a factual knowledge-oriented minority, although several near-zero cases warrant cautious interpretation. The factual knowledgeoriented minority tends to override the chart with prior knowledge. A human baseline (N = 30) on the same counterfactual items confirms that people overwhelmingly follow the chart under conflict, providing a human reference point for visual-factual arbitration. (3) Prompt-based intervention can shift this prioritization, but its effectiveness is highly model-dependent and often direction-asymmetric, with some models responding strongly to only one prompt direction. Furthermore, high chart-reading capability does not predict prompt-controllability, indicating that visual-factual arbitration is not uniformly steerable. Overall, our findings demonstrate that LVLMs' high visualization accuracy is not sufficient evidence of faithful visual reasoning. We argue that reliable LVLM integration into visual analytics requires evaluating not only visualization literacy, but also how models arbitrate between visual evidence and factual priors, particularly when the two sources diverge. The CVLAT benchmark and code are available at https://github.com/JaeyoungKim-HCIL/CVLAT.",
+   "tldr": "It is argued that reliable LVLM integration into visual analytics requires evaluating not only visualization literacy, but also how models arbitrate between visual evidence and factual priors, particularly when the two sources diverge.",
+   "citationCount": 1,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/acea12127d4d9f7417d73de51221da01dea91dc4",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "acea12127d4d9f7417d73de51221da01dea91dc4",
+    "arxiv": "2606.03142",
+    "doi": "10.48550/arxiv.2606.03142"
+   },
+   "key": "arxiv:2606.03142",
+   "verified": true,
+   "firstSeen": "2026-12-03T23:25:53Z",
+   "lastSeen": "2026-12-03T23:48:20Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T23:25:53Z",
+     "source": "chat",
+     "project": null,
+     "context": "他のVLM研究の方法: 空白画像・誤った図の対照条件",
+     "url": "https://arxiv.org/abs/2507.18022"
+    },
+    {
+     "at": "2026-12-03T23:48:20Z",
+     "source": "chat",
+     "project": null,
+     "context": "モデルの決め方: 日付つきの版で固定した例",
+     "url": "https://arxiv.org/abs/2507.18022"
+    }
+   ],
+   "title": "Does visualization help AI understand data?",
+   "authors": [
+    "Victoria R. Li",
+    "Johnathan Sun",
+    "M. Wattenberg"
+   ],
+   "year": 2025,
+   "venue": "Visual ..",
+   "abstract": "Charts and graphs help people analyze data, but can they also be useful to AI systems? To investigate this question, we perform a series of experiments with two commercial vision-language models: GPT 4.1 and Claude 3.5. Across three representative analysis tasks, the two systems describe synthetic datasets more precisely and accurately when raw data is accompanied by a scatterplot, especially as datasets grow in complexity. Comparison with two baselines— providing a blank chart and a chart with mismatched data—shows that the improved performance is due to the content of the charts. Our results are initial evidence that AI systems, like humans, can benefit from visualization.",
+   "tldr": "These results are initial evidence that AI systems, like humans, can benefit from visualization, especially when raw data is accompanied by a scatterplot.",
+   "citationCount": 7,
+   "pdf": "https://arxiv.org/pdf/2507.18022",
+   "url": "https://www.semanticscholar.org/paper/ef42eb7881174c2df8c0749cb72089f0198d89f2",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "arxiv": "2507.18022",
+    "s2": "ef42eb7881174c2df8c0749cb72089f0198d89f2",
+    "doi": "10.1109/vis60296.2025.00016"
+   },
+   "key": "arxiv:2507.18022",
+   "verified": true,
+   "firstSeen": "2026-12-03T23:25:53Z",
+   "lastSeen": "2026-12-03T23:48:20Z"
+  },
   {
    "refs": [
     {
@@ -70,115 +202,6 @@
     "arxiv": "2504.02217"
    },
    "key": "arxiv:2504.02217",
-   "verified": true,
-   "firstSeen": "2026-12-03T23:25:53Z",
-   "lastSeen": "2026-12-03T23:25:53Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-03T23:25:53Z",
-     "source": "chat",
-     "project": null,
-     "context": "他のVLM研究の方法: 合成図・視覚要素分解・人の基準",
-     "url": "https://arxiv.org/abs/2503.10857"
-    }
-   ],
-   "title": "Towards Understanding Graphical Perception in Large Multimodal Models",
-   "authors": [
-    "Kai Zhang",
-    "Jian-Wei Yang",
-    "J. Inala",
-    "C. Singh",
-    "Jian-Feng Gao",
-    "Yu Su",
-    "Cheng-Long Wang"
-   ],
-   "year": 2025,
-   "venue": "arXiv.org",
-   "abstract": "Despite the promising results of large multimodal models (LMMs) in complex vision-language tasks that require knowledge, reasoning, and perception abilities together, we surprisingly found that these models struggle with simple tasks on infographics that require perception only. As existing benchmarks primarily focus on end tasks that require various abilities, they provide limited, fine-grained insights into the limitations of the models' perception abilities. To address this gap, we leverage the theory of graphical perception, an approach used to study how humans decode visual information encoded on charts and graphs, to develop an evaluation framework for analyzing gaps in LMMs' perception abilities in charts. With automated task generation and response evaluation designs, our framework enables comprehensive and controlled testing of LMMs' graphical perception across diverse chart types, visual elements, and task types. We apply our framework to evaluate and diagnose the perception capabilities of state-of-the-art LMMs at three granularity levels (chart, visual element, and pixel). Our findings underscore several critical limitations of current state-of-the-art LMMs, including GPT-4o: their inability to (1) generalize across chart types, (2) understand fundamental visual elements, and (3) cross reference values within a chart. These insights provide guidance for future improvements in perception abilities of LMMs. The evaluation framework and labeled data are publicly available at https://github.com/microsoft/lmm-graphical-perception.",
-   "tldr": "The theory of graphical perception, an approach used to study how humans decode visual information encoded on charts and graphs, is used to develop an evaluation framework for analyzing gaps in LMMs' perception abilities in charts, which underscores several critical limitations of current state-of-the-art LMMs, including GPT-4o.",
-   "citationCount": 6,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/dc23a07b148d74d85dfd953d79248878744723d4",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "dc23a07b148d74d85dfd953d79248878744723d4",
-    "arxiv": "2503.10857",
-    "doi": "10.48550/arxiv.2503.10857"
-   },
-   "key": "arxiv:2503.10857",
-   "verified": true,
-   "firstSeen": "2026-12-03T23:25:53Z",
-   "lastSeen": "2026-12-03T23:25:53Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-03T23:25:53Z",
-     "source": "chat",
-     "project": null,
-     "context": "他のVLM研究の方法: 反事実図・画像なし対照・人N=30",
-     "url": "https://arxiv.org/abs/2606.03142"
-    }
-   ],
-   "title": "Disentangling Visual and Factual Correctness in LVLMs' Visualization Literacy",
-   "authors": [
-    "Soohyun Lee",
-    "Jaeyoung Kim",
-    "Seokhyeon Park",
-    "Sihyeon Lee",
-    "Jiwon Song",
-    "Bohyoung Kim",
-    "Hyunjoo Song",
-    "Jinwook Seo"
-   ],
-   "year": 2026,
-   "venue": "IEEE Transactions on Visualization and Computer Graphics",
-   "abstract": "Large Vision-Language Models (LVLMs) have shown remarkable capabilities in visualization interpretation, yet it remains unclear whether their responses reflect genuine reasoning over visual evidence or the influence of factual priors learned during training. Current evaluation methods mix these two sources, obscuring when correct visual interpretation is overridden by memorized factual knowledge. We present a disentanglement framework that systematically isolates visual correctness from factual correctness, revealing fundamental validity limitations in existing visualization literacy assessments. Through three complementary experiments with 15 state-of-theart LVLMs, we demonstrate that: (1) Although several models achieve human-level performance on standard tests (VLAT), such performance may reflect factual recall rather than visual understanding, whereas randomized-data tests (reVLAT) underestimate visualization literacy when visual interpretation is correct but superseded by conflicting factual priors. (2) Using our Counterfactual Visualization Literacy Assessment Test (CVLAT) alongside capability-normalized arbitration metrics, we classify models by the sign of their visual-factual reliance index (VFRI). This classification reveals a visualization-oriented majority and a factual knowledge-oriented minority, although several near-zero cases warrant cautious interpretation. The factual knowledgeoriented minority tends to override the chart with prior knowledge. A human baseline (N = 30) on the same counterfactual items confirms that people overwhelmingly follow the chart under conflict, providing a human reference point for visual-factual arbitration. (3) Prompt-based intervention can shift this prioritization, but its effectiveness is highly model-dependent and often direction-asymmetric, with some models responding strongly to only one prompt direction. Furthermore, high chart-reading capability does not predict prompt-controllability, indicating that visual-factual arbitration is not uniformly steerable. Overall, our findings demonstrate that LVLMs' high visualization accuracy is not sufficient evidence of faithful visual reasoning. We argue that reliable LVLM integration into visual analytics requires evaluating not only visualization literacy, but also how models arbitrate between visual evidence and factual priors, particularly when the two sources diverge. The CVLAT benchmark and code are available at https://github.com/JaeyoungKim-HCIL/CVLAT.",
-   "tldr": "It is argued that reliable LVLM integration into visual analytics requires evaluating not only visualization literacy, but also how models arbitrate between visual evidence and factual priors, particularly when the two sources diverge.",
-   "citationCount": 1,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/acea12127d4d9f7417d73de51221da01dea91dc4",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "acea12127d4d9f7417d73de51221da01dea91dc4",
-    "arxiv": "2606.03142",
-    "doi": "10.48550/arxiv.2606.03142"
-   },
-   "key": "arxiv:2606.03142",
-   "verified": true,
-   "firstSeen": "2026-12-03T23:25:53Z",
-   "lastSeen": "2026-12-03T23:25:53Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-03T23:25:53Z",
-     "source": "chat",
-     "project": null,
-     "context": "他のVLM研究の方法: 空白画像・誤った図の対照条件",
-     "url": "https://arxiv.org/abs/2507.18022"
-    }
-   ],
-   "title": "Does visualization help AI understand data?",
-   "authors": [
-    "Victoria R. Li",
-    "Johnathan Sun",
-    "Martin Wattenberg"
-   ],
-   "year": 2025,
-   "venue": "arXiv",
-   "abstract": "Charts and graphs help people analyze data, but can they also be useful to AI systems? To investigate this question, we perform a series of experiments with two commercial vision-language models: GPT 4.1 and Claude 3.5. Across three representative analysis tasks, the two systems describe synthetic datasets more precisely and accurately when raw data is accompanied by a scatterplot, especially as datasets grow in complexity. Comparison with two baselines -- providing a blank chart and a chart with mismatched data -- shows that the improved performance is due to the content of the charts. Our results are initial evidence that AI systems, like humans, can benefit from visualization.",
-   "tldr": null,
-   "citationCount": null,
-   "pdf": "https://arxiv.org/pdf/2507.18022",
-   "url": "https://arxiv.org/abs/2507.18022",
-   "metaSource": "arxiv",
-   "ids": {
-    "arxiv": "2507.18022"
-   },
-   "key": "arxiv:2507.18022",
    "verified": true,
    "firstSeen": "2026-12-03T23:25:53Z",
    "lastSeen": "2026-12-03T23:25:53Z"
