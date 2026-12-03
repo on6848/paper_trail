@@ -1,0 +1,32 @@
+[
+ {
+  "url": "2508.06772",
+  "title": "Story Ribbons: Reimagining Storyline Visualizations with Large Language Models",
+  "context": "LLMにscene定義を決めさせ、正解なしと認めた。近さで関係を表すのはやめた先行例",
+  "project": "",
+  "tags": [
+   "storyline",
+   "LLM"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T11:24:26Z"
+ },
+ {
+  "url": "10.1145/3633519",
+  "title": "E2storyline: Visualizing the relationship with triplet entities and event discovery",
+  "context": "関係のある組を寄せる Proximity。関係の定義は作り手が先に決める",
+  "project": "",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-03T11:24:26Z"
+ },
+ {
+  "url": "2009.00249",
+  "title": "PlotThread: Creating Expressive Storyline Visualizations using Reinforcement Learning",
+  "context": "余白で関係を表す操作を作り手に渡すが、伝わるかは測っていない",
+  "project": "",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-03T11:24:26Z"
+ }
+]
