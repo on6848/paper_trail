@@ -1,6 +1,268 @@
 {
- "updated": "2026-12-03T12:42:03+00:00",
+ "updated": "2026-12-03T12:46:27+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:57:57Z",
+     "source": "chat",
+     "project": null,
+     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
+     "url": "https://arxiv.org/abs/2004.13896"
+    },
+    {
+     "at": "2026-12-03T12:43:39Z",
+     "source": "chat",
+     "project": "Storyline",
+     "context": "Ward Shelleyの手描きの物語の図の分析",
+     "url": "https://arxiv.org/abs/2004.13896"
+    }
+   ],
+   "title": "Organic Narrative Charts",
+   "authors": [
+    "Fabian Bolte",
+    "S. Bruckner"
+   ],
+   "year": 2020,
+   "venue": "Eurographics",
+   "abstract": "Storyline visualizations display the interactions of groups and entities and their development over time. Existing approaches have successfully adopted the general layout from hand-drawn illustrations to automatically create similar depictions. Ward Shelley is the author of several diagrammatic paintings that show the timeline of art-related subjects, such as Downtown Body, a history of art scenes. His drawings include many stylistic elements that are not covered by existing storyline visualizations, like links between entities, splits and merges of streams, and tags or labels to describe the individual elements. We present a visualization method that provides a visual mapping for the complex relationships in the data, creates a layout for their display, and adopts a similar styling of elements to imitate the artistic appeal of such illustrations. We compare our results to the original drawings and provide an open-source authoring tool prototype.",
+   "tldr": "This work presents a visualization method that provides a visual mapping for the complex relationships in the data, creates a layout for their display, and adopts a similar styling of elements to imitate the artistic appeal of such illustrations.",
+   "citationCount": 0,
+   "pdf": "http://arxiv.org/pdf/2004.13896",
+   "url": "https://www.semanticscholar.org/paper/24d84a1c0baf2495fe8b8b2b7d3cab49fdf77005",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "24d84a1c0baf2495fe8b8b2b7d3cab49fdf77005",
+    "arxiv": "2004.13896",
+    "doi": "10.48550/arxiv.2004.13896"
+   },
+   "key": "arxiv:2004.13896",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:57:57Z",
+   "lastSeen": "2026-12-03T12:43:39Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T21:07:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Tang et al. 2018。手描き風レイアウトへのインタラクティブ調整",
+     "url": "https://doi.org/10.1109/tvcg.2018.2864899"
+    },
+    {
+     "at": "2026-09-29T21:17:08Z",
+     "source": "chat",
+     "project": null,
+     "context": "要約:ユーザー操作を制約として最適化に取り込む。新規性:手描きに近いstorylineへ対話的に収束させる仕組み",
+     "url": "https://www.semanticscholar.org/paper/0b0549975c366abac203294099da2e3ac9e87172"
+    },
+    {
+     "at": "2026-12-01T15:59:25Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（オーサリング）",
+     "url": "https://doi.org/10.1109/tvcg.2018.2864899"
+    },
+    {
+     "at": "2026-12-02T10:10:42Z",
+     "source": "chat",
+     "project": "Storyline可視化",
+     "context": "セッション定義・編集の比較（本文未読）",
+     "url": "https://doi.org/10.1109/tvcg.2018.2864899"
+    },
+    {
+     "at": "2026-12-02T21:15:00Z",
+     "source": "chat",
+     "project": null,
+     "context": "自動配置と手描きの違い（手描きは滑らか）の根拠",
+     "url": "https://doi.org/10.1109/tvcg.2018.2864899"
+    },
+    {
+     "at": "2026-12-03T09:02:56Z",
+     "source": "chat",
+     "project": null,
+     "context": "StoryFlowのコードを含むリポジトリ。利用者の並べ直しの追加",
+     "url": null
+    },
+    {
+     "at": "2026-12-03T11:03:43Z",
+     "source": "chat",
+     "project": null,
+     "context": "手描きで隙間の大きさに意味を持たせる例があるか、次に読む",
+     "url": "https://doi.org/10.1109/tvcg.2018.2864899"
+    },
+    {
+     "at": "2026-12-03T11:13:51Z",
+     "source": "chat",
+     "project": null,
+     "context": "手描きの design space: 関係の近さは Order（並び順）として挙がる",
+     "url": "https://doi.org/10.1109/tvcg.2018.2864899"
+    },
+    {
+     "at": "2026-12-03T12:43:39Z",
+     "source": "chat",
+     "project": "Storyline",
+     "context": "74人の手描きStoryline。表現の意図の見本（xkcd以外）",
+     "url": "https://doi.org/10.1109/tvcg.2018.2864899"
+    }
+   ],
+   "title": "iStoryline: Effective Convergence to Hand-drawn Storylines",
+   "authors": [
+    "Tan Tang",
+    "Sadia Rubab",
+    "Jiewen Lai",
+    "Weiwei Cui",
+    "Ling-Yun Yu",
+    "Ying-Cai Wu"
+   ],
+   "year": 2019,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": "Storyline visualization techniques have progressed significantly to generate illustrations of complex stories automatically. However, the visual layouts of storylines are not enhanced accordingly despite the improvement in the performance and extension of its application area. Existing methods attempt to achieve several shared optimization goals, such as reducing empty space and minimizing line crossings and wiggles. However, these goals do not always produce optimal results when compared to hand-drawn storylines. We conducted a preliminary study to learn how users translate a narrative into a hand-drawn storyline and check whether the visual elements in hand-drawn illustrations can be mapped back to appropriate narrative contexts. We also compared the hand-drawn storylines with storylines generated by the state-of-the-art methods and found they have significant differences. Our findings led to a design space that summarizes 1) how artists utilize narrative elements and 2) the sequence of actions artists follow to portray expressive and attractive storylines. We developed iStoryline, an authoring tool for integrating high-level user interactions into optimization algorithms and achieving a balance between hand-drawn storylines and automatic layouts. iStoryline allows users to create novel storyline visualizations easily according to their preferences by modifying the automatically generated layouts. The effectiveness and usability of iStoryline are studied with qualitative evaluations.",
+   "tldr": null,
+   "citationCount": 60,
+   "pdf": "https://research.rug.nl/files/81367771/08440828.pdf",
+   "url": "https://www.semanticscholar.org/paper/0b0549975c366abac203294099da2e3ac9e87172",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "0b0549975c366abac203294099da2e3ac9e87172",
+    "doi": "10.1109/tvcg.2018.2864899"
+   },
+   "key": "doi:10.1109/tvcg.2018.2864899",
+   "verified": true,
+   "firstSeen": "2026-09-29T21:07:13Z",
+   "lastSeen": "2026-12-03T12:43:39Z",
+   "matchedByTitle": true
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T12:43:39Z",
+     "source": "chat",
+     "project": "Storyline",
+     "context": "VLMのまとまりの知覚を人と比較。近接は今後の課題",
+     "url": "https://arxiv.org/abs/2608.10195"
+    }
+   ],
+   "title": "More Accurate, Less Human: Gestalt Grouping in Vision Models",
+   "authors": [
+    "Sudhanva Manjunath Athreya",
+    "Sai Phani Kumar Malladi"
+   ],
+   "year": 2026,
+   "venue": "arXiv",
+   "abstract": "Human vision organizes what it sees into wholes: same-colored points group into series, similar marks cohere into categories, and shapes complete into recognizable objects. These are the Gestalt operations that visualization design builds on. Whether vision models organize visual content this way has not been systematically tested. We introduce a behavioral battery that scores models against human data from prior perception studies on four grouping tasks: mark-color odd-one-out, color-series counting, silhouette recognition, and object odd-one-out. We apply it to 45 models across five training families: supervised, self-supervised, and contrastive vision-language encoders, open-weight VLMs, and closed foundation models. The battery reveals that agreement with human responses captures aspects of perceptual organization that conventional performance metrics fail to distinguish, with several closed models exhibiting substantially lower alignment than their benchmark accuracy would suggest. Scoring against published perception data therefore gives visualization research a reusable yardstick, requiring no new user study, for auditing whether the models now entering visualization pipelines organize what they see the way their human audience does.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2608.10195",
+   "url": "https://arxiv.org/abs/2608.10195",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2608.10195"
+   },
+   "key": "arxiv:2608.10195",
+   "verified": true,
+   "firstSeen": "2026-12-03T12:43:39Z",
+   "lastSeen": "2026-12-03T12:43:39Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T12:43:39Z",
+     "source": "chat",
+     "project": "Storyline",
+     "context": "ViTは小片に分け注意でつなぐ。局所読みの仕組みの出典",
+     "url": "https://arxiv.org/abs/2604.09942"
+    }
+   ],
+   "title": "I Walk the Line: Examining the Role of Gestalt Continuity in Object Binding for Vision Transformers",
+   "authors": [
+    "Alexa R. Tartaglini",
+    "Michael A. Lepori"
+   ],
+   "year": 2026,
+   "venue": "arXiv.org",
+   "abstract": "Object binding is a foundational process in visual cognition, during which low-level perceptual features are joined into object representations. Binding has been considered a fundamental challenge for neural networks, and a major milestone on the way to artificial models with flexible visual intelligence. Recently, several investigations have demonstrated evidence that binding mechanisms emerge in pretrained vision models, enabling them to associate portions of an image that contain an object. The question remains: how are these models binding objects together? In this work, we investigate whether vision models rely on the principle of Gestalt continuity to perform object binding, over and above other principles like similarity and proximity. Using synthetic datasets, we demonstrate that binding probes are sensitive to continuity across a wide range of pretrained vision transformers. Next, we uncover particular attention heads that track continuity, and show that these heads generalize across datasets. Finally, we ablate these attention heads, and show that they often contribute to producing representations that encode object binding.",
+   "tldr": "This work investigates whether vision models rely on the principle of Gestalt continuity to perform object binding, over and above other principles like similarity and proximity, and demonstrates that binding probes are sensitive to continuity across a wide range of pretrained vision transformers.",
+   "citationCount": 4,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/b23fc432aa4fbc091c0eedd51726909bf6e527d1",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "b23fc432aa4fbc091c0eedd51726909bf6e527d1",
+    "arxiv": "2604.09942",
+    "doi": "10.48550/arxiv.2604.09942"
+   },
+   "key": "arxiv:2604.09942",
+   "verified": true,
+   "firstSeen": "2026-12-03T12:43:39Z",
+   "lastSeen": "2026-12-03T12:43:39Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T12:43:39Z",
+     "source": "chat",
+     "project": "Storyline",
+     "context": "VLMはラベルを最も近い要素に結びつける。近さ優先",
+     "url": "https://arxiv.org/abs/2611.38849"
+    }
+   ],
+   "title": "TerraArt: Reading without Binding in Map and Chart Understanding",
+   "authors": [
+    "T. Kawakatsu",
+    "N. Ly",
+    "A. Takasu"
+   ],
+   "year": 2026,
+   "venue": null,
+   "abstract": "We ask whether vision-language models (VLMs) can understand maps and charts. We take understanding to mean binding each printed number to the geometric element it labels, a line, a point or a region, and reasoning from that binding; reading the number alone is not enough. Our label-placement probes test this binding with contour plots in which every printed value stays on its own line and only which value lies nearest a query point changes. GPT-6.1 Sol answered 0.986 of the control items correctly, where the nearest label belongs to the innermost line around the query point, but only 0.586 of the conflict items, where it belongs to the next line outward; in post hoc runs, Claude Opus 5.5 fell from 0.96 to 0.48 and Claude Fable 5.2 from 0.99 to 0.75. In a post hoc analysis, conflict accuracy was below chance (one-sided, uncorrected) in 9 of the 12 open and GPT models, so most models follow the nearest label rather than guess. In most models the drop is not a misreading, since it remained on items whose two values the model had transcribed correctly. The same placement also lowered accuracy on isobar charts, scatter plots with group labels and contour maps drawn from real terrain. Not one of 11 training-free interventions and tools removed the drop in any open model, and upscaling the whole image by two left it in place in all seven open models with a significant drop. LoRA fine-tuning on contour plots removed the drop there in three of four runs but not on figure types that were not in its training data. On terrain maps, the same placement changed the answer to whether a trail crosses a given contour line in seven of the ten open models that we tested. Current VLMs thus read the labels of maps and charts but tend to bind them to the nearest element.",
+   "tldr": "Current VLMs thus read the labels of maps and charts but tend to bind them to the nearest element, and the same placement changed the answer to whether a trail crosses a given contour line in seven of the ten open models that the authors tested.",
+   "citationCount": 0,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/8a339e2cc81686e04f5060903275616d3d96039d",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "8a339e2cc81686e04f5060903275616d3d96039d",
+    "arxiv": "2611.38849"
+   },
+   "key": "arxiv:2611.38849",
+   "verified": true,
+   "firstSeen": "2026-12-03T12:43:39Z",
+   "lastSeen": "2026-12-03T12:43:39Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T12:43:39Z",
+     "source": "chat",
+     "project": "Storyline",
+     "context": "VLMの注意は図のごく一部に集中",
+     "url": "https://arxiv.org/abs/2607.16105"
+    }
+   ],
+   "title": "Attention-Guided Saliency Maps for Interpreting Visualization Literacy in VLMs",
+   "authors": [
+    "Maeve Hutchinson",
+    "Abderrahmane Wassim Mehdaoui",
+    "Pranava Madhyastha"
+   ],
+   "year": 2026,
+   "venue": "arXiv",
+   "abstract": "Understanding how vision-language models (VLMs) interpret data visualizations remains an open problem, and is increasingly important as these models are used for analytical tasks where reliable reasoning is essential. We introduce a lightweight, diagnostic saliency map method tailored for text generation over images using transformer models, the current state-of-the-art models in visualization interpretation. Our approach aggregates the language model's attention over the visual tokens across all heads and layers, then maps this attention back onto the vision encoder's patch grid to localise it over the image, producing a direct correspondence between each generated answer token and the image regions it attended to. This yields fast, gradient-free saliency maps that expose how VLMs allocate focus across visual elements during answer generation, enabling inspection of whether model attention aligns with semantically relevant components. We evaluate our approach using a deletion metric which validates the causal faithfulness of our saliency maps to the model's behavior.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2607.16105",
+   "url": "https://arxiv.org/abs/2607.16105",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2607.16105"
+   },
+   "key": "arxiv:2607.16105",
+   "verified": true,
+   "firstSeen": "2026-12-03T12:43:39Z",
+   "lastSeen": "2026-12-03T12:43:39Z"
+  },
   {
    "refs": [
     {
@@ -2126,39 +2388,6 @@
     "s2": "bc60645310831398ad85e5042053af077cbf7a56"
    },
    "key": "s2:bc60645310831398ad85e5042053af077cbf7a56",
-   "verified": true,
-   "firstSeen": "2026-12-03T11:57:57Z",
-   "lastSeen": "2026-12-03T11:57:57Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-03T11:57:57Z",
-     "source": "chat",
-     "project": null,
-     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
-     "url": "https://arxiv.org/abs/2004.13896"
-    }
-   ],
-   "title": "Organic Narrative Charts",
-   "authors": [
-    "Fabian Bolte",
-    "S. Bruckner"
-   ],
-   "year": 2020,
-   "venue": "Eurographics",
-   "abstract": "Storyline visualizations display the interactions of groups and entities and their development over time. Existing approaches have successfully adopted the general layout from hand-drawn illustrations to automatically create similar depictions. Ward Shelley is the author of several diagrammatic paintings that show the timeline of art-related subjects, such as Downtown Body, a history of art scenes. His drawings include many stylistic elements that are not covered by existing storyline visualizations, like links between entities, splits and merges of streams, and tags or labels to describe the individual elements. We present a visualization method that provides a visual mapping for the complex relationships in the data, creates a layout for their display, and adopts a similar styling of elements to imitate the artistic appeal of such illustrations. We compare our results to the original drawings and provide an open-source authoring tool prototype.",
-   "tldr": "This work presents a visualization method that provides a visual mapping for the complex relationships in the data, creates a layout for their display, and adopts a similar styling of elements to imitate the artistic appeal of such illustrations.",
-   "citationCount": 0,
-   "pdf": "http://arxiv.org/pdf/2004.13896",
-   "url": "https://www.semanticscholar.org/paper/24d84a1c0baf2495fe8b8b2b7d3cab49fdf77005",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "24d84a1c0baf2495fe8b8b2b7d3cab49fdf77005",
-    "arxiv": "2004.13896",
-    "doi": "10.48550/arxiv.2004.13896"
-   },
-   "key": "arxiv:2004.13896",
    "verified": true,
    "firstSeen": "2026-12-03T11:57:57Z",
    "lastSeen": "2026-12-03T11:57:57Z"
@@ -7468,92 +7697,6 @@
    "verified": true,
    "firstSeen": "2026-12-03T07:19:14Z",
    "lastSeen": "2026-12-03T11:22:42Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-09-29T21:07:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Tang et al. 2018。手描き風レイアウトへのインタラクティブ調整",
-     "url": "https://doi.org/10.1109/tvcg.2018.2864899"
-    },
-    {
-     "at": "2026-09-29T21:17:08Z",
-     "source": "chat",
-     "project": null,
-     "context": "要約:ユーザー操作を制約として最適化に取り込む。新規性:手描きに近いstorylineへ対話的に収束させる仕組み",
-     "url": "https://www.semanticscholar.org/paper/0b0549975c366abac203294099da2e3ac9e87172"
-    },
-    {
-     "at": "2026-12-01T15:59:25Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（オーサリング）",
-     "url": "https://doi.org/10.1109/tvcg.2018.2864899"
-    },
-    {
-     "at": "2026-12-02T10:10:42Z",
-     "source": "chat",
-     "project": "Storyline可視化",
-     "context": "セッション定義・編集の比較（本文未読）",
-     "url": "https://doi.org/10.1109/tvcg.2018.2864899"
-    },
-    {
-     "at": "2026-12-02T21:15:00Z",
-     "source": "chat",
-     "project": null,
-     "context": "自動配置と手描きの違い（手描きは滑らか）の根拠",
-     "url": "https://doi.org/10.1109/tvcg.2018.2864899"
-    },
-    {
-     "at": "2026-12-03T09:02:56Z",
-     "source": "chat",
-     "project": null,
-     "context": "StoryFlowのコードを含むリポジトリ。利用者の並べ直しの追加",
-     "url": null
-    },
-    {
-     "at": "2026-12-03T11:03:43Z",
-     "source": "chat",
-     "project": null,
-     "context": "手描きで隙間の大きさに意味を持たせる例があるか、次に読む",
-     "url": "https://doi.org/10.1109/tvcg.2018.2864899"
-    },
-    {
-     "at": "2026-12-03T11:13:51Z",
-     "source": "chat",
-     "project": null,
-     "context": "手描きの design space: 関係の近さは Order（並び順）として挙がる",
-     "url": "https://doi.org/10.1109/tvcg.2018.2864899"
-    }
-   ],
-   "title": "iStoryline: Effective Convergence to Hand-drawn Storylines",
-   "authors": [
-    "Tan Tang",
-    "Sadia Rubab",
-    "Jiewen Lai",
-    "Weiwei Cui",
-    "Ling-Yun Yu",
-    "Ying-Cai Wu"
-   ],
-   "year": 2019,
-   "venue": "IEEE Transactions on Visualization and Computer Graphics",
-   "abstract": "Storyline visualization techniques have progressed significantly to generate illustrations of complex stories automatically. However, the visual layouts of storylines are not enhanced accordingly despite the improvement in the performance and extension of its application area. Existing methods attempt to achieve several shared optimization goals, such as reducing empty space and minimizing line crossings and wiggles. However, these goals do not always produce optimal results when compared to hand-drawn storylines. We conducted a preliminary study to learn how users translate a narrative into a hand-drawn storyline and check whether the visual elements in hand-drawn illustrations can be mapped back to appropriate narrative contexts. We also compared the hand-drawn storylines with storylines generated by the state-of-the-art methods and found they have significant differences. Our findings led to a design space that summarizes 1) how artists utilize narrative elements and 2) the sequence of actions artists follow to portray expressive and attractive storylines. We developed iStoryline, an authoring tool for integrating high-level user interactions into optimization algorithms and achieving a balance between hand-drawn storylines and automatic layouts. iStoryline allows users to create novel storyline visualizations easily according to their preferences by modifying the automatically generated layouts. The effectiveness and usability of iStoryline are studied with qualitative evaluations.",
-   "tldr": null,
-   "citationCount": 60,
-   "pdf": "https://research.rug.nl/files/81367771/08440828.pdf",
-   "url": "https://www.semanticscholar.org/paper/0b0549975c366abac203294099da2e3ac9e87172",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "0b0549975c366abac203294099da2e3ac9e87172",
-    "doi": "10.1109/tvcg.2018.2864899"
-   },
-   "key": "doi:10.1109/tvcg.2018.2864899",
-   "verified": true,
-   "firstSeen": "2026-09-29T21:07:13Z",
-   "lastSeen": "2026-12-03T11:13:51Z",
-   "matchedByTitle": true
   },
   {
    "refs": [
