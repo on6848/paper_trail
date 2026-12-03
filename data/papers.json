@@ -1,6 +1,78 @@
 {
- "updated": "2026-12-03T09:03:23+00:00",
+ "updated": "2026-12-03T09:52:45+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-10-26T15:52:54Z",
+     "source": "chat",
+     "project": null,
+     "context": "研究紹介画像の素材。インタラクションで見やすくなる例の根拠（Overview→Zoom/Filter→Details）",
+     "url": null
+    },
+    {
+     "at": "2026-12-03T09:52:09Z",
+     "source": "chat",
+     "project": null,
+     "context": "可視化の経験則ルール5（全体→絞り込み→詳細）の出典",
+     "url": "https://doi.org/10.1109/vl.1996.545307"
+    }
+   ],
+   "title": "The eyes have it: a task by data type taxonomy for information visualizations",
+   "authors": [
+    "B. Shneiderman"
+   ],
+   "year": 1996,
+   "venue": "Proceedings 1996 IEEE Symposium on Visual Languages",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 6447,
+   "pdf": "https://drum.lib.umd.edu/bitstreams/5f7e640d-1669-496a-90a5-85737df97e88/download",
+   "url": "https://www.semanticscholar.org/paper/1ca641a3ec2cb3445fd62a4350a73401485603fb",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "1ca641a3ec2cb3445fd62a4350a73401485603fb",
+    "doi": "10.1109/vl.1996.545307"
+   },
+   "key": "doi:10.1109/vl.1996.545307",
+   "verified": true,
+   "firstSeen": "2026-10-26T15:52:54Z",
+   "lastSeen": "2026-12-03T09:52:09Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T09:52:09Z",
+     "source": "chat",
+     "project": null,
+     "context": "図的一貫性・嘘ファクター・データインク比の出典",
+     "url": null
+    }
+   ],
+   "title": "The Visual Display of Quantitative Information",
+   "authors": [
+    "C. Stolp",
+    "E. Tufte"
+   ],
+   "year": 1985,
+   "venue": "Technometrics",
+   "abstract": null,
+   "tldr": "Med sin høye kompetanse innen informasjonsgrafikk blir Edward Tufte i dag sett på som en av de fremste pioneerene innen faget, og han har blitt tildelt over 40 priser for sine verker.",
+   "citationCount": 5483,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/c39a447740133f471c5cb038da2cc9d54ddd72d6",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "c39a447740133f471c5cb038da2cc9d54ddd72d6",
+    "doi": "10.1198/tech.2002.s78"
+   },
+   "key": "doi:10.1198/tech.2002.s78",
+   "verified": true,
+   "firstSeen": "2026-12-03T09:52:09Z",
+   "lastSeen": "2026-12-03T09:52:09Z"
+  },
   {
    "refs": [
     {
@@ -6596,38 +6668,6 @@
     "doi": "10.1109/tvcg.2020.3030459"
    },
    "key": "arxiv:2008.07944",
-   "verified": true,
-   "firstSeen": "2026-10-26T15:52:54Z",
-   "lastSeen": "2026-10-26T15:52:54Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-10-26T15:52:54Z",
-     "source": "chat",
-     "project": null,
-     "context": "研究紹介画像の素材。インタラクションで見やすくなる例の根拠（Overview→Zoom/Filter→Details）",
-     "url": null
-    }
-   ],
-   "title": "The eyes have it: a task by data type taxonomy for information visualizations",
-   "authors": [
-    "B. Shneiderman"
-   ],
-   "year": 1996,
-   "venue": "Proceedings 1996 IEEE Symposium on Visual Languages",
-   "abstract": null,
-   "tldr": null,
-   "citationCount": 6324,
-   "pdf": "https://drum.lib.umd.edu/bitstreams/5f7e640d-1669-496a-90a5-85737df97e88/download",
-   "url": "https://www.semanticscholar.org/paper/1ca641a3ec2cb3445fd62a4350a73401485603fb",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "1ca641a3ec2cb3445fd62a4350a73401485603fb",
-    "doi": "10.1109/vl.1996.545307"
-   },
-   "key": "doi:10.1109/vl.1996.545307",
    "verified": true,
    "firstSeen": "2026-10-26T15:52:54Z",
    "lastSeen": "2026-10-26T15:52:54Z"
