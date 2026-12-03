@@ -1,6 +1,681 @@
 {
- "updated": "2026-12-03T12:16:21+00:00",
+ "updated": "2026-12-03T12:25:42+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T12:12:18Z",
+     "source": "chat",
+     "project": "storyline-vlm-reading",
+     "context": "VLMは線の交差・経路追跡が苦手。Storyline読み取りの失敗の予想根拠",
+     "url": "https://arxiv.org/abs/2407.06581"
+    },
+    {
+     "at": "2026-12-03T06:43:12Z",
+     "source": "chat",
+     "project": null,
+     "context": "重なり・近接で失敗し、間隔を広げるとほぼ100%。被り0の動機付け",
+     "url": "https://arxiv.org/abs/2407.06581"
+    },
+    {
+     "at": "2026-12-03T11:22:42Z",
+     "source": "chat",
+     "project": null,
+     "context": "縦の相対（小さな間隔の差）を読むのが VLM は苦手という根拠",
+     "url": "https://arxiv.org/abs/2407.06581"
+    },
+    {
+     "at": "2026-12-03T11:26:32Z",
+     "source": "chat",
+     "project": null,
+     "context": "本文で確認: 符号化器には情報があり言葉にする段で失敗",
+     "url": "https://arxiv.org/abs/2407.06581"
+    },
+    {
+     "at": "2026-12-03T12:23:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "序論の下書きで、VLMの低次視覚課題の弱点として引用",
+     "url": "https://arxiv.org/abs/2407.06581"
+    }
+   ],
+   "title": "Vision language models are blind: failing to translate detailed visual features into words",
+   "authors": [
+    "Pooyan Rahmanzadehgervi",
+    "Logan Bolton",
+    "Mohammad Reza Taesiri",
+    "A. Nguyen"
+   ],
+   "year": 2024,
+   "venue": "Communications AI & Computing",
+   "abstract": "Large language models with vision capabilities (VLMs), such as GPT-4o and Gemini 1.5 Pro, achieve impressive results on many image-text benchmarks. However, it is unclear whether they heavily rely on their language model’s knowledge to score high or actually analyze the image. To answer this question, we propose BlindTest, a benchmark of 7 simple vision tasks–including deciding whether two circles are in contact, counting intersections between lines, identifying which letter is circled in a word, and counting circles in an Olympic-style logo. Surprisingly, 8 state-of-the-art VLMs reach only 0.46 accuracy on average, Claude 3.5 Sonnet being the best with 0.78 accuracy, well below our expectation of perfect performance (1.0). We observe these failures across varying image resolutions, line thicknesses, and prompts. Even thinking models do not perform reliably on BlindTest. We observe that VLMs fail most consistently when shapes or letters overlap or lie close together, i.e., when close examination of the input image is required. In contrast, when the visual elements are spaced farther apart or simplified, VLM accuracy can rise to near-perfect accuracy. Further linear-probe analyses show that the vision encoders of VLMs do extract the necessary features to solve BlindTest. Yet, the language models fail to convert this information into correct words. We introduce BlindTest, a suite of seven visual tasks designed to probe basic visual cognitive abilities in vision language models. BlindTest exposes a gap between VLMs’ perception and what their language models can express.",
+   "tldr": "It is observed that VLMs fail most consistently when shapes or letters overlap or lie close together, i.e., when close examination of the input image is required, and when the visual elements are spaced farther apart or simplified, VLM accuracy can rise to near-perfect accuracy.",
+   "citationCount": 252,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/ad12e9233dad5408da24b5581b05558f27b183f1",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "ad12e9233dad5408da24b5581b05558f27b183f1",
+    "arxiv": "2407.06581",
+    "doi": "10.1038/s44488-026-00020-0"
+   },
+   "key": "arxiv:2407.06581",
+   "verified": true,
+   "firstSeen": "2026-12-02T12:12:18Z",
+   "lastSeen": "2026-12-03T12:23:52Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T12:12:18Z",
+     "source": "chat",
+     "project": "storyline-vlm-reading",
+     "context": "近くの線があると線の追跡が崩れる。束の中の間隔の効き目の予想",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-03T06:43:12Z",
+     "source": "chat",
+     "project": null,
+     "context": "交差なしでも近い線へ乗り移る誤り。線の間隔とAIの読み取りの根拠",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-03T11:22:42Z",
+     "source": "chat",
+     "project": null,
+     "context": "横の相対（前後の time frame）には線をたどる必要。VLM はそこが弱い根拠",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-03T11:26:32Z",
+     "source": "chat",
+     "project": null,
+     "context": "本文で確認: 線の追跡は符号化器から崩れ、指示でも安定しない",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-03T12:23:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "序論の下書きで、隣の線へ乗り移る誤りとして引用",
+     "url": "https://arxiv.org/abs/2605.15672"
+    }
+   ],
+   "title": "VLMs Trace Without Tracking: Diagnosing Failures in Visual Path Following",
+   "authors": [
+    "Hyesoo Hong",
+    "Minsoo Kim",
+    "Wonje Jeung",
+    "Sangyeon Yoon",
+    "Dongjae Jeon",
+    "Albert No"
+   ],
+   "year": 2026,
+   "venue": "arXiv.org",
+   "abstract": "Vision-language models (VLMs) perform strongly on multimodal benchmarks, yet their ability to reliably follow continuous visual structure remains unclear. We focus on path following, a basic operation that requires following a selected path through successive visual continuations. Before considering complex factors such as crossings or overlaps, we first test whether current VLMs can robustly follow a simple continuous line under controlled settings that remove such confounds. Across frontier models, we find that tracing is already fragile, with this vulnerability manifesting as unstable path preservation in the presence of other nearby paths. Analysis of internal representations shows that information needed to determine the correct path continuation becomes weaker, with this degradation already emerging in the visual encoding stage. Common remedies do not resolve this weakness: model scaling provides limited improvement, additional reasoning provides uneven gains at substantial cost, and explicit tracing instructions fail to stabilize performance. The same path-preservation failures and sensitivity to nearby paths persist in visually richer and more realistic settings, suggesting that current VLMs lack a robust mechanism for following a selected path.",
+   "tldr": "This work tests whether current VLMs can robustly follow a simple continuous line under controlled settings that remove such confounds, and finds that tracing is already fragile, with this vulnerability manifesting as unstable path preservation in the presence of other nearby paths.",
+   "citationCount": 1,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/8da14db068281c65704a4d0c17d1cd7d2b8a3c6b",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "8da14db068281c65704a4d0c17d1cd7d2b8a3c6b",
+    "arxiv": "2605.15672",
+    "doi": "10.48550/arxiv.2605.15672"
+   },
+   "key": "arxiv:2605.15672",
+   "verified": true,
+   "firstSeen": "2026-12-02T12:12:18Z",
+   "lastSeen": "2026-12-03T12:23:52Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T07:19:14Z",
+     "source": "chat",
+     "project": null,
+     "context": "人は余白の相対でまとまりを判断するか（組の間隔の比）",
+     "url": "https://doi.org/10.1006/cogp.1997.0673"
+    },
+    {
+     "at": "2026-12-03T11:26:32Z",
+     "source": "chat",
+     "project": null,
+     "context": "Pure Distance Law の原典。起案者に PDF を依頼",
+     "url": null
+    },
+    {
+     "at": "2026-12-03T12:23:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "序論の下書きで、近接によるまとまりの知覚として引用",
+     "url": null
+    }
+   ],
+   "title": "On the lawfulness of grouping by proximity.",
+   "authors": [
+    "M. Kubovy",
+    "A. Holcombe",
+    "J. Wagemans"
+   ],
+   "year": 1998,
+   "venue": "Cognitive Psychology",
+   "abstract": null,
+   "tldr": "This analysis shows that relative strength of grouping into strips of dots of a particular orientation approximates a decreasing exponential function of the relative distance between dots in that orientation.",
+   "citationCount": 205,
+   "pdf": "https://www.sciencedirect.com/science/article/pii/S0010028597906733",
+   "url": "https://www.semanticscholar.org/paper/1c85dbf8f83d14d09d271bac5d25f9ecd05b030c",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "1c85dbf8f83d14d09d271bac5d25f9ecd05b030c",
+    "doi": "10.1006/cogp.1997.0673"
+   },
+   "key": "doi:10.1006/cogp.1997.0673",
+   "verified": true,
+   "firstSeen": "2026-12-03T07:19:14Z",
+   "lastSeen": "2026-12-03T12:23:52Z",
+   "matchedByTitle": true
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T20:21:38+00:00",
+     "source": "manual",
+     "project": null,
+     "context": "動作確認",
+     "url": "https://doi.org/10.1109/TVCG.2013.196"
+    },
+    {
+     "at": "2026-09-29T20:48:46Z",
+     "source": "chat",
+     "project": null,
+     "context": "卒論（Storyline可視化）の先行研究として記録",
+     "url": "https://www.semanticscholar.org/paper/1fdf9a918b8f549a30db2d191cb4796e6a67c99e"
+    },
+    {
+     "at": "2026-09-29T20:50:20Z",
+     "source": "chat",
+     "project": null,
+     "context": "場所を背景の色帯にするストーリーラインの例として紹介",
+     "url": null
+    },
+    {
+     "at": "2026-09-30T03:52:35Z",
+     "source": "chat",
+     "project": null,
+     "context": "たぐり×storyline。場所の階層をレイアウトに反映する先行例として参照",
+     "url": "https://doi.org/10.1109/tvcg.2013.196"
+    },
+    {
+     "at": "2026-10-13T03:09:11Z",
+     "source": "chat",
+     "project": null,
+     "context": "エクスパンダ講義の感想。線の並び順と隣接行列・固有値を結びつける根拠",
+     "url": "https://doi.org/10.1109/tvcg.2013.196"
+    },
+    {
+     "at": "2026-12-01T15:59:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（レイアウト手法の基本）",
+     "url": "https://doi.org/10.1109/tvcg.2013.196"
+    },
+    {
+     "at": "2026-12-02T10:10:42Z",
+     "source": "chat",
+     "project": "Storyline可視化",
+     "context": "卒研のベース手法。セッション定義・場所の木の扱いの比較",
+     "url": "https://doi.org/10.1109/tvcg.2013.196"
+    },
+    {
+     "at": "2026-12-02T11:56:16Z",
+     "source": "chat",
+     "project": null,
+     "context": "図から読む課題の正解データ形式（時刻ごとのセッション）の根拠",
+     "url": "https://doi.org/10.1109/tvcg.2013.196"
+    },
+    {
+     "at": "2026-12-02T14:27:42Z",
+     "source": "chat",
+     "project": "Storyline研究",
+     "context": "卒研コードの土台。S(t)対応表で実装と比べた",
+     "url": null
+    },
+    {
+     "at": "2026-12-02T21:15:00Z",
+     "source": "chat",
+     "project": null,
+     "context": "2乗の罰が動きを小さく散らし、曲線的に見える理由の説明",
+     "url": "https://doi.org/10.1109/tvcg.2013.196"
+    },
+    {
+     "at": "2026-12-03T09:02:56Z",
+     "source": "chat",
+     "project": null,
+     "context": "元のコードをnet8+Mosek11で動かし、論文との違いを確認",
+     "url": "https://doi.org/10.1109/tvcg.2013.196"
+    },
+    {
+     "at": "2026-12-03T11:03:43Z",
+     "source": "chat",
+     "project": null,
+     "context": "背景帯に近い概念として location tree（session を含む場所の階層）を確認",
+     "url": "https://doi.org/10.1109/tvcg.2013.196"
+    },
+    {
+     "at": "2026-12-03T12:23:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "序論の下書きで、セッションの定義と基準手法として引用",
+     "url": null
+    }
+   ],
+   "title": "StoryFlow: Tracking the Evolution of Stories",
+   "authors": [
+    "Shi-Xia Liu",
+    "Ying-Cai Wu",
+    "Enxun Wei",
+    "Mengchen Liu",
+    "Yang Liu"
+   ],
+   "year": 2013,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 244,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/1fdf9a918b8f549a30db2d191cb4796e6a67c99e",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "1fdf9a918b8f549a30db2d191cb4796e6a67c99e",
+    "doi": "10.1109/tvcg.2013.196"
+   },
+   "key": "doi:10.1109/tvcg.2013.196",
+   "verified": true,
+   "firstSeen": "2026-09-29T20:21:38+00:00",
+   "lastSeen": "2026-12-03T12:23:52Z",
+   "matchedByTitle": true
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T20:50:20Z",
+     "source": "chat",
+     "project": null,
+     "context": "源氏物語の可視化案でストーリーライン図の代表例として紹介",
+     "url": null
+    },
+    {
+     "at": "2026-09-29T21:07:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Tanahashi & Ma 2012。レイアウト最適化の基準を整理した古典",
+     "url": "https://doi.org/10.1109/tvcg.2012.212"
+    },
+    {
+     "at": "2026-12-01T15:59:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（交差・波打ち・余白の3基準を定式化）",
+     "url": "https://doi.org/10.1109/tvcg.2012.212"
+    },
+    {
+     "at": "2026-12-02T11:56:16Z",
+     "source": "chat",
+     "project": null,
+     "context": "XKCD風の図からセッション所属を読む課題の、セッション定義の根拠",
+     "url": null
+    },
+    {
+     "at": "2026-12-02T18:21:25Z",
+     "source": "chat",
+     "project": "Storyline研究",
+     "context": "交差・揺れ・余白の3基準の出典（Tanahashi & Ma, VIS 2012）",
+     "url": null
+    },
+    {
+     "at": "2026-12-03T08:00:50Z",
+     "source": "chat",
+     "project": null,
+     "context": "StoryFlowの比較相手・データの出典。線の間隔などの決め方を確認",
+     "url": "https://doi.org/10.1109/tvcg.2012.212"
+    },
+    {
+     "at": "2026-12-03T11:03:43Z",
+     "source": "chat",
+     "project": null,
+     "context": "背景の contour で場所・出来事を囲む描き方の元（StoryFlow が引用）",
+     "url": null
+    },
+    {
+     "at": "2026-12-03T12:23:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "序論の下書きで、Storyline可視化の定義として引用",
+     "url": null
+    }
+   ],
+   "title": "Design Considerations for Optimizing Storyline Visualizations",
+   "authors": [
+    "Yuzuru Tanahashi",
+    "K. Ma"
+   ],
+   "year": 2012,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 215,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/a88d7d5bed8f7b30b5ac50a1b250000ec4913f66",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "a88d7d5bed8f7b30b5ac50a1b250000ec4913f66",
+    "doi": "10.1109/tvcg.2012.212"
+   },
+   "key": "doi:10.1109/tvcg.2012.212",
+   "verified": true,
+   "firstSeen": "2026-09-29T20:50:20Z",
+   "lastSeen": "2026-12-03T12:23:52Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T21:07:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Arendt & Pirrung 2017。縦位置の意味づけに関する研究",
+     "url": null
+    },
+    {
+     "at": "2026-12-01T15:59:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（縦軸の意味づけ）",
+     "url": "https://doi.org/10.1109/vast.2017.8585487"
+    },
+    {
+     "at": "2026-12-03T08:01:56Z",
+     "source": "chat",
+     "project": null,
+     "context": "SVEN（Arendt & Pirrung 2017）。無料で動く基準の候補",
+     "url": "https://doi.org/10.1109/vast.2017.8585487"
+    },
+    {
+     "at": "2026-12-03T08:20:28Z",
+     "source": "chat",
+     "project": null,
+     "context": "SVENの論文。起案者からPDF。線の間隔などは未記載",
+     "url": "https://doi.org/10.1109/vast.2017.8585487"
+    },
+    {
+     "at": "2026-12-03T10:37:06Z",
+     "source": "chat",
+     "project": null,
+     "context": "SVENを論文5.1節どおりに作り直し、1段目144本で動かした",
+     "url": "https://doi.org/10.1109/vast.2017.8585487"
+    },
+    {
+     "at": "2026-12-03T12:23:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "序論の下書きで、縦位置の影響とSVENの出典として引用",
+     "url": "https://doi.org/10.1109/vast.2017.8585487"
+    }
+   ],
+   "title": "The “y” of it Matters, Even for Storyline Visualization",
+   "authors": [
+    "Dustin Arendt",
+    "M. Pirrung"
+   ],
+   "year": 2017,
+   "venue": "IEEE Conference on Visual Analytics Science and Technology",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 25,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/b25f098e7c1411d99797f0e558cb1c906c0bdd59",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "b25f098e7c1411d99797f0e558cb1c906c0bdd59",
+    "doi": "10.1109/vast.2017.8585487"
+   },
+   "key": "doi:10.1109/vast.2017.8585487",
+   "verified": true,
+   "firstSeen": "2026-09-29T21:07:13Z",
+   "lastSeen": "2026-12-03T12:23:52Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-01T15:59:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（多目的最適化と公平性。αの重み付けに近い）",
+     "url": "https://doi.org/10.1109/tvcg.2025.3634228"
+    },
+    {
+     "at": "2026-12-02T10:10:42Z",
+     "source": "chat",
+     "project": "Storyline可視化",
+     "context": "陣営(faction)を最適化に組み込む例。複数基準の比較",
+     "url": "https://doi.org/10.1109/tvcg.2025.3634228"
+    },
+    {
+     "at": "2026-12-03T08:01:56Z",
+     "source": "chat",
+     "project": null,
+     "context": "交差を厳密に最小化するILP。無料解法で基準にできるか",
+     "url": "https://doi.org/10.1109/tvcg.2025.3634228"
+    },
+    {
+     "at": "2026-12-03T10:37:06Z",
+     "source": "chat",
+     "project": null,
+     "context": "交差最小モードで線の高さをどう決めるか本文を読みたい（PDF依頼中）",
+     "url": "https://doi.org/10.1109/tvcg.2025.3634228"
+    },
+    {
+     "at": "2026-12-03T12:23:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "序論の下書きで、基準手法の1つとして引用",
+     "url": "https://doi.org/10.1109/tvcg.2025.3634228"
+    }
+   ],
+   "title": "F2Stories: A Modular Framework for Multi-Objective Optimization of Storylines with a Focus on Fairness",
+   "authors": [
+    "Tommaso Piselli",
+    "G. Liotta",
+    "F. Montecchiani",
+    "M. Nöllenburg",
+    "Sara Di Bartolomeo"
+   ],
+   "year": 2025,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": "Storyline visualizations represent character interactions over time. When these characters belong to different groups, a new research question emerges: how can we balance optimization of readability across the groups while preserving the overall narrative structure of the story? Traditional algorithms that optimize global readability metrics (like minimizing crossings) can introduce quality biases between the different groups based on their cardinality and other aspects of the data. Visual consequences of these biases are: making characters of minority groups disproportionately harder to follow, and visually deprioritizing important characters when their curves become entangled with numerous secondary characters. We present F2Stories, a modular framework that addresses these challenges in storylines by offering three complementary optimization modes: (1) fairnessMode ensures that no group bears a disproportionate burden of visualization complexity regardless of their representation in the story; (2) focusMode allows prioritizing a group of characters while maintaining good readability for secondary characters; and (3) standardMode globally optimizes classical aesthetic metrics. Our approach is based on Mixed Integer Linear Programming (MILP), offering optimality guarantees, precise balancing of competing metrics through weighted objectives, and the flexibility to incorporate complex fairness concepts as additional constraints without the need to redesign the entire algorithm. We conducted an extensive experimental analysis to demonstrate how F2Stories enables more fair or focus group-prioritized storyline visualizations while maintaining adherence to established layout constraints. Our evaluation includes comprehensive results from a detailed case study that shows the effectiveness of our approach in real-world narrative contexts. An open access copy of this paper and all supplemental materials are available at osf.io/e2qvy.",
+   "tldr": "F2Stories is presented, a modular framework that addresses challenges in storylines by offering three complementary optimization modes: fairnessMode ensures that no group bears a disproportionate burden of visualization complexity regardless of their representation in the story; focusMode allows prioritizing a group of characters while maintaining good readability for secondary characters; and standardMode globally optimizes classical aesthetic metrics.",
+   "citationCount": 2,
+   "pdf": "https://doi.org/10.1109/tvcg.2025.3634228",
+   "url": "https://www.semanticscholar.org/paper/f46788476ecc0b299626af86fe25464fb3c9ff34",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "f46788476ecc0b299626af86fe25464fb3c9ff34",
+    "doi": "10.1109/tvcg.2025.3634228"
+   },
+   "key": "doi:10.1109/tvcg.2025.3634228",
+   "verified": true,
+   "firstSeen": "2026-12-01T15:59:13Z",
+   "lastSeen": "2026-12-03T12:23:52Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T20:50:20Z",
+     "source": "chat",
+     "project": null,
+     "context": "並び替え最適化の厳密解（ILP）の土台として紹介",
+     "url": null
+    },
+    {
+     "at": "2026-09-29T21:07:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Gronemann et al. GD 2016。多層交差最小化として定式化",
+     "url": "https://arxiv.org/abs/1608.08027"
+    },
+    {
+     "at": "2026-12-01T15:59:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（交差最小化の厳密解法）",
+     "url": "https://arxiv.org/abs/1608.08027"
+    },
+    {
+     "at": "2026-12-02T10:10:42Z",
+     "source": "chat",
+     "project": "Storyline可視化",
+     "context": "交差削減法の比較候補（厳密解法）",
+     "url": "https://doi.org/10.1007/978-3-319-50106-2_29"
+    },
+    {
+     "at": "2026-12-03T06:50:22Z",
+     "source": "chat",
+     "project": null,
+     "context": "合成図の大きさの根拠探し。実データの層の数（Table 2）",
+     "url": "https://arxiv.org/abs/1608.08027"
+    },
+    {
+     "at": "2026-12-03T12:23:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "序論の下書きで、交差最小化の手法として引用",
+     "url": null
+    }
+   ],
+   "title": "Crossing Minimization in Storyline Visualization",
+   "authors": [
+    "Martin Gronemann",
+    "M. Jünger",
+    "F. Liers",
+    "Francesco Mambelli"
+   ],
+   "year": 2016,
+   "venue": "International Symposium Graph Drawing and Network Visualization",
+   "abstract": "A storyline visualization is a layout that represents the temporal dynamics of social interactions along time by the convergence of chronological lines. Among the criteria oriented at improving aesthetics and legibility of a representation of this type, a small number of line crossings is the hardest to achieve. We model the crossing minimization in the storyline visualization problem as a multi-layer crossing minimization problem with tree constraints. Our algorithm can compute a layout with the minimum number of crossings of the chronological lines. Computational results demonstrate that it can solve instances with more than 100 interactions and with more than 100 chronological lines to optimality.",
+   "tldr": "The algorithm can compute a layout with the minimum number of crossings of the chronological lines in a storyline visualization problem as a multi-layer crossing minimization problem with tree constraints.",
+   "citationCount": 41,
+   "pdf": "https://arxiv.org/pdf/1608.08027",
+   "url": "https://www.semanticscholar.org/paper/ceb225d434b1c3b192e6b57b0e590eca3914e2be",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "ceb225d434b1c3b192e6b57b0e590eca3914e2be",
+    "arxiv": "1608.08027",
+    "doi": "10.1007/978-3-319-50106-2_29"
+   },
+   "key": "arxiv:1608.08027",
+   "verified": true,
+   "firstSeen": "2026-09-29T20:50:20Z",
+   "lastSeen": "2026-12-03T12:23:52Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T12:12:18Z",
+     "source": "chat",
+     "project": "storyline-vlm-reading",
+     "context": "交差が経路追跡の主な失敗要因→入れ替わり誤りの仮説の根拠",
+     "url": "https://arxiv.org/abs/2604.10999"
+    },
+    {
+     "at": "2026-12-03T06:43:12Z",
+     "source": "chat",
+     "project": null,
+     "context": "VLMは線の交差で追跡に失敗する根拠。どのレイアウトがAIに読みやすいかの研究",
+     "url": "https://arxiv.org/abs/2604.10999"
+    },
+    {
+     "at": "2026-12-03T12:23:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "序論の下書きで、交差での線追跡の失敗として引用",
+     "url": "https://arxiv.org/abs/2604.10999"
+    }
+   ],
+   "title": "TraversalBench: Challenging Paths to Follow for Vision Language Models",
+   "authors": [
+    "C. Петрова",
+    "Zhuo Chen",
+    "M. Soljačić"
+   ],
+   "year": 2026,
+   "venue": "arXiv.org",
+   "abstract": "Vision-language models (VLMs) perform strongly on multimodal benchmarks, but their ability to follow complex visual paths remains under-tested. We introduce TraversalBench, a controlled benchmark for exact visual path traversal. Each instance contains a continuous polyline with a unique start marker and labeled vertices; models must recover the ordered sequence encountered from start to finish. The benchmark balances self-intersection count, tortuosity, vertex count, and nearby confounding lines while limiting reliance on OCR, world knowledge, or open-ended planning. We find that self-intersections are the dominant source of difficulty. A first-crossing analysis localizes failures to crossing points: performance is stable before the first crossing, then drops sharply when the model must resolve the correct continuation. Nearby confounders have weaker but compounding effects, and an auxiliary reading-order benchmark reveals a consistent left-to-right bias. Together, these results characterize how VLMs perceive and fail on visual paths. Finally, we position TraversalBench as a new contribution to the growing line of sustained and precise visual grounding benchmarks for VLMs. Code, benchmark data, and rendered examples are available at https://github.com/clarapetrova/traversalbench.",
+   "tldr": "TraversalBench is introduced, a controlled benchmark for exact visual path traversal that balances self-intersection count, tortuosity, vertex count, and nearby confounding lines while limiting reliance on OCR, world knowledge, or open-ended planning.",
+   "citationCount": 1,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/2ac967e052c4d212778599aa974b52d3aa8b5e42",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "2ac967e052c4d212778599aa974b52d3aa8b5e42",
+    "arxiv": "2604.10999",
+    "doi": "10.48550/arxiv.2604.10999"
+   },
+   "key": "arxiv:2604.10999",
+   "verified": true,
+   "firstSeen": "2026-12-02T12:12:18Z",
+   "lastSeen": "2026-12-03T12:23:52Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T12:12:18Z",
+     "source": "chat",
+     "project": "storyline-vlm-reading",
+     "context": "XKCDの映画の図を記憶で答える交絡の先行例",
+     "url": "https://arxiv.org/abs/2504.09809"
+    },
+    {
+     "at": "2026-12-03T12:23:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "序論の下書きで、合成データを使う理由（記憶の交絡）として引用",
+     "url": "https://arxiv.org/abs/2504.09809"
+    }
+   ],
+   "title": "See or Recall: A Sanity Check for the Role of Vision in Solving Visualization Question Answer Tasks with Multimodal LLMs",
+   "authors": [
+    "Zhi-Min Li",
+    "H. Miao",
+    "Xin-Yuan Yan",
+    "V. Pascucci",
+    "Matthew Berger",
+    "Shu-Sen Liu"
+   ],
+   "year": 2025,
+   "venue": "arXiv.org",
+   "abstract": "Recent developments in multimodal large language models (MLLM) have equipped language models to reason about vision and language jointly. This permits MLLMs to both perceive and answer questions about data visualization across a variety of designs and tasks. Applying MLLMs to a broad range of visualization tasks requires us to properly evaluate their capabilities, and the most common way to conduct evaluation is through measuring a model's visualization reasoning capability, analogous to how we would evaluate human understanding of visualizations (e.g., visualization literacy). However, we found that in the context of visualization question answering (VisQA), how an MLLM perceives and reasons about visualizations can be fundamentally different from how humans approach the same problem. During the evaluation, even without visualization, the model could correctly answer a substantial portion of the visualization test questions, regardless of whether any selection options were provided. We hypothesize that the vast amount of knowledge encoded in the language model permits factual recall that supersedes the need to seek information from the visual signal. It raises concerns that the current VisQA evaluation may not fully capture the models' visualization reasoning capabilities. To address this, we propose a comprehensive sanity check framework that integrates a rule-based decision tree and a sanity check table to disentangle the effects of\"seeing\"(visual processing) and\"recall\"(reliance on prior knowledge). This validates VisQA datasets for evaluation, highlighting where models are truly\"seeing\", positively or negatively affected by the factual recall, or relying on inductive biases for question answering. Our study underscores the need for careful consideration in designing future visualization understanding studies when utilizing MLLMs.",
+   "tldr": "A comprehensive sanity check framework is proposed that integrates a rule-based decision tree and a sanity check table to disentangle the effects of\"seeing\"(visual processing) and\"recall\"(reliance on prior knowledge) and validates VisQA datasets for evaluation, highlighting where models are truly seeing, positively or negatively affected by the factual recall, or relying on inductive biases for question answering.",
+   "citationCount": 12,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/01ff6c7aab34d76a5be9c095d99fd779e68a87de",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "01ff6c7aab34d76a5be9c095d99fd779e68a87de",
+    "arxiv": "2504.09809",
+    "doi": "10.48550/arxiv.2504.09809"
+   },
+   "key": "arxiv:2504.09809",
+   "verified": true,
+   "firstSeen": "2026-12-02T12:12:18Z",
+   "lastSeen": "2026-12-03T12:23:52Z",
+   "matchedByTitle": true
+  },
   {
    "refs": [
     {
@@ -6476,162 +7151,6 @@
   {
    "refs": [
     {
-     "at": "2026-12-02T12:12:18Z",
-     "source": "chat",
-     "project": "storyline-vlm-reading",
-     "context": "VLMは線の交差・経路追跡が苦手。Storyline読み取りの失敗の予想根拠",
-     "url": "https://arxiv.org/abs/2407.06581"
-    },
-    {
-     "at": "2026-12-03T06:43:12Z",
-     "source": "chat",
-     "project": null,
-     "context": "重なり・近接で失敗し、間隔を広げるとほぼ100%。被り0の動機付け",
-     "url": "https://arxiv.org/abs/2407.06581"
-    },
-    {
-     "at": "2026-12-03T11:22:42Z",
-     "source": "chat",
-     "project": null,
-     "context": "縦の相対（小さな間隔の差）を読むのが VLM は苦手という根拠",
-     "url": "https://arxiv.org/abs/2407.06581"
-    },
-    {
-     "at": "2026-12-03T11:26:32Z",
-     "source": "chat",
-     "project": null,
-     "context": "本文で確認: 符号化器には情報があり言葉にする段で失敗",
-     "url": "https://arxiv.org/abs/2407.06581"
-    }
-   ],
-   "title": "Vision language models are blind: failing to translate detailed visual features into words",
-   "authors": [
-    "Pooyan Rahmanzadehgervi",
-    "Logan Bolton",
-    "Mohammad Reza Taesiri",
-    "A. Nguyen"
-   ],
-   "year": 2024,
-   "venue": "Communications AI & Computing",
-   "abstract": "Large language models with vision capabilities (VLMs), such as GPT-4o and Gemini 1.5 Pro, achieve impressive results on many image-text benchmarks. However, it is unclear whether they heavily rely on their language model’s knowledge to score high or actually analyze the image. To answer this question, we propose BlindTest, a benchmark of 7 simple vision tasks–including deciding whether two circles are in contact, counting intersections between lines, identifying which letter is circled in a word, and counting circles in an Olympic-style logo. Surprisingly, 8 state-of-the-art VLMs reach only 0.46 accuracy on average, Claude 3.5 Sonnet being the best with 0.78 accuracy, well below our expectation of perfect performance (1.0). We observe these failures across varying image resolutions, line thicknesses, and prompts. Even thinking models do not perform reliably on BlindTest. We observe that VLMs fail most consistently when shapes or letters overlap or lie close together, i.e., when close examination of the input image is required. In contrast, when the visual elements are spaced farther apart or simplified, VLM accuracy can rise to near-perfect accuracy. Further linear-probe analyses show that the vision encoders of VLMs do extract the necessary features to solve BlindTest. Yet, the language models fail to convert this information into correct words. We introduce BlindTest, a suite of seven visual tasks designed to probe basic visual cognitive abilities in vision language models. BlindTest exposes a gap between VLMs’ perception and what their language models can express.",
-   "tldr": "It is observed that VLMs fail most consistently when shapes or letters overlap or lie close together, i.e., when close examination of the input image is required, and when the visual elements are spaced farther apart or simplified, VLM accuracy can rise to near-perfect accuracy.",
-   "citationCount": 252,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/ad12e9233dad5408da24b5581b05558f27b183f1",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "ad12e9233dad5408da24b5581b05558f27b183f1",
-    "arxiv": "2407.06581",
-    "doi": "10.1038/s44488-026-00020-0"
-   },
-   "key": "arxiv:2407.06581",
-   "verified": true,
-   "firstSeen": "2026-12-02T12:12:18Z",
-   "lastSeen": "2026-12-03T11:26:32Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-02T12:12:18Z",
-     "source": "chat",
-     "project": "storyline-vlm-reading",
-     "context": "近くの線があると線の追跡が崩れる。束の中の間隔の効き目の予想",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-03T06:43:12Z",
-     "source": "chat",
-     "project": null,
-     "context": "交差なしでも近い線へ乗り移る誤り。線の間隔とAIの読み取りの根拠",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-03T11:22:42Z",
-     "source": "chat",
-     "project": null,
-     "context": "横の相対（前後の time frame）には線をたどる必要。VLM はそこが弱い根拠",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-03T11:26:32Z",
-     "source": "chat",
-     "project": null,
-     "context": "本文で確認: 線の追跡は符号化器から崩れ、指示でも安定しない",
-     "url": "https://arxiv.org/abs/2605.15672"
-    }
-   ],
-   "title": "VLMs Trace Without Tracking: Diagnosing Failures in Visual Path Following",
-   "authors": [
-    "Hyesoo Hong",
-    "Minsoo Kim",
-    "Wonje Jeung",
-    "Sangyeon Yoon",
-    "Dongjae Jeon",
-    "Albert No"
-   ],
-   "year": 2026,
-   "venue": "arXiv.org",
-   "abstract": "Vision-language models (VLMs) perform strongly on multimodal benchmarks, yet their ability to reliably follow continuous visual structure remains unclear. We focus on path following, a basic operation that requires following a selected path through successive visual continuations. Before considering complex factors such as crossings or overlaps, we first test whether current VLMs can robustly follow a simple continuous line under controlled settings that remove such confounds. Across frontier models, we find that tracing is already fragile, with this vulnerability manifesting as unstable path preservation in the presence of other nearby paths. Analysis of internal representations shows that information needed to determine the correct path continuation becomes weaker, with this degradation already emerging in the visual encoding stage. Common remedies do not resolve this weakness: model scaling provides limited improvement, additional reasoning provides uneven gains at substantial cost, and explicit tracing instructions fail to stabilize performance. The same path-preservation failures and sensitivity to nearby paths persist in visually richer and more realistic settings, suggesting that current VLMs lack a robust mechanism for following a selected path.",
-   "tldr": "This work tests whether current VLMs can robustly follow a simple continuous line under controlled settings that remove such confounds, and finds that tracing is already fragile, with this vulnerability manifesting as unstable path preservation in the presence of other nearby paths.",
-   "citationCount": 1,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/8da14db068281c65704a4d0c17d1cd7d2b8a3c6b",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "8da14db068281c65704a4d0c17d1cd7d2b8a3c6b",
-    "arxiv": "2605.15672",
-    "doi": "10.48550/arxiv.2605.15672"
-   },
-   "key": "arxiv:2605.15672",
-   "verified": true,
-   "firstSeen": "2026-12-02T12:12:18Z",
-   "lastSeen": "2026-12-03T11:26:32Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-03T07:19:14Z",
-     "source": "chat",
-     "project": null,
-     "context": "人は余白の相対でまとまりを判断するか（組の間隔の比）",
-     "url": "https://doi.org/10.1006/cogp.1997.0673"
-    },
-    {
-     "at": "2026-12-03T11:26:32Z",
-     "source": "chat",
-     "project": null,
-     "context": "Pure Distance Law の原典。起案者に PDF を依頼",
-     "url": null
-    }
-   ],
-   "title": "On the lawfulness of grouping by proximity.",
-   "authors": [
-    "M. Kubovy",
-    "A. Holcombe",
-    "J. Wagemans"
-   ],
-   "year": 1998,
-   "venue": "Cognitive Psychology",
-   "abstract": null,
-   "tldr": "This analysis shows that relative strength of grouping into strips of dots of a particular orientation approximates a decreasing exponential function of the relative distance between dots in that orientation.",
-   "citationCount": 205,
-   "pdf": "https://www.sciencedirect.com/science/article/pii/S0010028597906733",
-   "url": "https://www.semanticscholar.org/paper/1c85dbf8f83d14d09d271bac5d25f9ecd05b030c",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "1c85dbf8f83d14d09d271bac5d25f9ecd05b030c",
-    "doi": "10.1006/cogp.1997.0673"
-   },
-   "key": "doi:10.1006/cogp.1997.0673",
-   "verified": true,
-   "firstSeen": "2026-12-03T07:19:14Z",
-   "lastSeen": "2026-12-03T11:26:32Z",
-   "matchedByTitle": true
-  },
-  {
-   "refs": [
-    {
      "at": "2026-09-29T21:07:13Z",
      "source": "chat",
      "project": null,
@@ -6990,311 +7509,6 @@
    "verified": true,
    "firstSeen": "2026-09-29T20:50:20Z",
    "lastSeen": "2026-12-03T11:13:51Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-09-29T20:21:38+00:00",
-     "source": "manual",
-     "project": null,
-     "context": "動作確認",
-     "url": "https://doi.org/10.1109/TVCG.2013.196"
-    },
-    {
-     "at": "2026-09-29T20:48:46Z",
-     "source": "chat",
-     "project": null,
-     "context": "卒論（Storyline可視化）の先行研究として記録",
-     "url": "https://www.semanticscholar.org/paper/1fdf9a918b8f549a30db2d191cb4796e6a67c99e"
-    },
-    {
-     "at": "2026-09-29T20:50:20Z",
-     "source": "chat",
-     "project": null,
-     "context": "場所を背景の色帯にするストーリーラインの例として紹介",
-     "url": null
-    },
-    {
-     "at": "2026-09-30T03:52:35Z",
-     "source": "chat",
-     "project": null,
-     "context": "たぐり×storyline。場所の階層をレイアウトに反映する先行例として参照",
-     "url": "https://doi.org/10.1109/tvcg.2013.196"
-    },
-    {
-     "at": "2026-10-13T03:09:11Z",
-     "source": "chat",
-     "project": null,
-     "context": "エクスパンダ講義の感想。線の並び順と隣接行列・固有値を結びつける根拠",
-     "url": "https://doi.org/10.1109/tvcg.2013.196"
-    },
-    {
-     "at": "2026-12-01T15:59:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（レイアウト手法の基本）",
-     "url": "https://doi.org/10.1109/tvcg.2013.196"
-    },
-    {
-     "at": "2026-12-02T10:10:42Z",
-     "source": "chat",
-     "project": "Storyline可視化",
-     "context": "卒研のベース手法。セッション定義・場所の木の扱いの比較",
-     "url": "https://doi.org/10.1109/tvcg.2013.196"
-    },
-    {
-     "at": "2026-12-02T11:56:16Z",
-     "source": "chat",
-     "project": null,
-     "context": "図から読む課題の正解データ形式（時刻ごとのセッション）の根拠",
-     "url": "https://doi.org/10.1109/tvcg.2013.196"
-    },
-    {
-     "at": "2026-12-02T14:27:42Z",
-     "source": "chat",
-     "project": "Storyline研究",
-     "context": "卒研コードの土台。S(t)対応表で実装と比べた",
-     "url": null
-    },
-    {
-     "at": "2026-12-02T21:15:00Z",
-     "source": "chat",
-     "project": null,
-     "context": "2乗の罰が動きを小さく散らし、曲線的に見える理由の説明",
-     "url": "https://doi.org/10.1109/tvcg.2013.196"
-    },
-    {
-     "at": "2026-12-03T09:02:56Z",
-     "source": "chat",
-     "project": null,
-     "context": "元のコードをnet8+Mosek11で動かし、論文との違いを確認",
-     "url": "https://doi.org/10.1109/tvcg.2013.196"
-    },
-    {
-     "at": "2026-12-03T11:03:43Z",
-     "source": "chat",
-     "project": null,
-     "context": "背景帯に近い概念として location tree（session を含む場所の階層）を確認",
-     "url": "https://doi.org/10.1109/tvcg.2013.196"
-    }
-   ],
-   "title": "StoryFlow: Tracking the Evolution of Stories",
-   "authors": [
-    "Shi-Xia Liu",
-    "Ying-Cai Wu",
-    "Enxun Wei",
-    "Mengchen Liu",
-    "Yang Liu"
-   ],
-   "year": 2013,
-   "venue": "IEEE Transactions on Visualization and Computer Graphics",
-   "abstract": null,
-   "tldr": null,
-   "citationCount": 244,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/1fdf9a918b8f549a30db2d191cb4796e6a67c99e",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "1fdf9a918b8f549a30db2d191cb4796e6a67c99e",
-    "doi": "10.1109/tvcg.2013.196"
-   },
-   "key": "doi:10.1109/tvcg.2013.196",
-   "verified": true,
-   "firstSeen": "2026-09-29T20:21:38+00:00",
-   "lastSeen": "2026-12-03T11:03:43Z",
-   "matchedByTitle": true
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-09-29T20:50:20Z",
-     "source": "chat",
-     "project": null,
-     "context": "源氏物語の可視化案でストーリーライン図の代表例として紹介",
-     "url": null
-    },
-    {
-     "at": "2026-09-29T21:07:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Tanahashi & Ma 2012。レイアウト最適化の基準を整理した古典",
-     "url": "https://doi.org/10.1109/tvcg.2012.212"
-    },
-    {
-     "at": "2026-12-01T15:59:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（交差・波打ち・余白の3基準を定式化）",
-     "url": "https://doi.org/10.1109/tvcg.2012.212"
-    },
-    {
-     "at": "2026-12-02T11:56:16Z",
-     "source": "chat",
-     "project": null,
-     "context": "XKCD風の図からセッション所属を読む課題の、セッション定義の根拠",
-     "url": null
-    },
-    {
-     "at": "2026-12-02T18:21:25Z",
-     "source": "chat",
-     "project": "Storyline研究",
-     "context": "交差・揺れ・余白の3基準の出典（Tanahashi & Ma, VIS 2012）",
-     "url": null
-    },
-    {
-     "at": "2026-12-03T08:00:50Z",
-     "source": "chat",
-     "project": null,
-     "context": "StoryFlowの比較相手・データの出典。線の間隔などの決め方を確認",
-     "url": "https://doi.org/10.1109/tvcg.2012.212"
-    },
-    {
-     "at": "2026-12-03T11:03:43Z",
-     "source": "chat",
-     "project": null,
-     "context": "背景の contour で場所・出来事を囲む描き方の元（StoryFlow が引用）",
-     "url": null
-    }
-   ],
-   "title": "Design Considerations for Optimizing Storyline Visualizations",
-   "authors": [
-    "Yuzuru Tanahashi",
-    "K. Ma"
-   ],
-   "year": 2012,
-   "venue": "IEEE Transactions on Visualization and Computer Graphics",
-   "abstract": null,
-   "tldr": null,
-   "citationCount": 215,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/a88d7d5bed8f7b30b5ac50a1b250000ec4913f66",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "a88d7d5bed8f7b30b5ac50a1b250000ec4913f66",
-    "doi": "10.1109/tvcg.2012.212"
-   },
-   "key": "doi:10.1109/tvcg.2012.212",
-   "verified": true,
-   "firstSeen": "2026-09-29T20:50:20Z",
-   "lastSeen": "2026-12-03T11:03:43Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-09-29T21:07:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Arendt & Pirrung 2017。縦位置の意味づけに関する研究",
-     "url": null
-    },
-    {
-     "at": "2026-12-01T15:59:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（縦軸の意味づけ）",
-     "url": "https://doi.org/10.1109/vast.2017.8585487"
-    },
-    {
-     "at": "2026-12-03T08:01:56Z",
-     "source": "chat",
-     "project": null,
-     "context": "SVEN（Arendt & Pirrung 2017）。無料で動く基準の候補",
-     "url": "https://doi.org/10.1109/vast.2017.8585487"
-    },
-    {
-     "at": "2026-12-03T08:20:28Z",
-     "source": "chat",
-     "project": null,
-     "context": "SVENの論文。起案者からPDF。線の間隔などは未記載",
-     "url": "https://doi.org/10.1109/vast.2017.8585487"
-    },
-    {
-     "at": "2026-12-03T10:37:06Z",
-     "source": "chat",
-     "project": null,
-     "context": "SVENを論文5.1節どおりに作り直し、1段目144本で動かした",
-     "url": "https://doi.org/10.1109/vast.2017.8585487"
-    }
-   ],
-   "title": "The “y” of it Matters, Even for Storyline Visualization",
-   "authors": [
-    "Dustin Arendt",
-    "M. Pirrung"
-   ],
-   "year": 2017,
-   "venue": "IEEE Conference on Visual Analytics Science and Technology",
-   "abstract": null,
-   "tldr": null,
-   "citationCount": 25,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/b25f098e7c1411d99797f0e558cb1c906c0bdd59",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "b25f098e7c1411d99797f0e558cb1c906c0bdd59",
-    "doi": "10.1109/vast.2017.8585487"
-   },
-   "key": "doi:10.1109/vast.2017.8585487",
-   "verified": true,
-   "firstSeen": "2026-09-29T21:07:13Z",
-   "lastSeen": "2026-12-03T10:37:06Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-01T15:59:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（多目的最適化と公平性。αの重み付けに近い）",
-     "url": "https://doi.org/10.1109/tvcg.2025.3634228"
-    },
-    {
-     "at": "2026-12-02T10:10:42Z",
-     "source": "chat",
-     "project": "Storyline可視化",
-     "context": "陣営(faction)を最適化に組み込む例。複数基準の比較",
-     "url": "https://doi.org/10.1109/tvcg.2025.3634228"
-    },
-    {
-     "at": "2026-12-03T08:01:56Z",
-     "source": "chat",
-     "project": null,
-     "context": "交差を厳密に最小化するILP。無料解法で基準にできるか",
-     "url": "https://doi.org/10.1109/tvcg.2025.3634228"
-    },
-    {
-     "at": "2026-12-03T10:37:06Z",
-     "source": "chat",
-     "project": null,
-     "context": "交差最小モードで線の高さをどう決めるか本文を読みたい（PDF依頼中）",
-     "url": "https://doi.org/10.1109/tvcg.2025.3634228"
-    }
-   ],
-   "title": "F2Stories: A Modular Framework for Multi-Objective Optimization of Storylines with a Focus on Fairness",
-   "authors": [
-    "Tommaso Piselli",
-    "G. Liotta",
-    "F. Montecchiani",
-    "M. Nöllenburg",
-    "Sara Di Bartolomeo"
-   ],
-   "year": 2025,
-   "venue": "IEEE Transactions on Visualization and Computer Graphics",
-   "abstract": "Storyline visualizations represent character interactions over time. When these characters belong to different groups, a new research question emerges: how can we balance optimization of readability across the groups while preserving the overall narrative structure of the story? Traditional algorithms that optimize global readability metrics (like minimizing crossings) can introduce quality biases between the different groups based on their cardinality and other aspects of the data. Visual consequences of these biases are: making characters of minority groups disproportionately harder to follow, and visually deprioritizing important characters when their curves become entangled with numerous secondary characters. We present F2Stories, a modular framework that addresses these challenges in storylines by offering three complementary optimization modes: (1) fairnessMode ensures that no group bears a disproportionate burden of visualization complexity regardless of their representation in the story; (2) focusMode allows prioritizing a group of characters while maintaining good readability for secondary characters; and (3) standardMode globally optimizes classical aesthetic metrics. Our approach is based on Mixed Integer Linear Programming (MILP), offering optimality guarantees, precise balancing of competing metrics through weighted objectives, and the flexibility to incorporate complex fairness concepts as additional constraints without the need to redesign the entire algorithm. We conducted an extensive experimental analysis to demonstrate how F2Stories enables more fair or focus group-prioritized storyline visualizations while maintaining adherence to established layout constraints. Our evaluation includes comprehensive results from a detailed case study that shows the effectiveness of our approach in real-world narrative contexts. An open access copy of this paper and all supplemental materials are available at osf.io/e2qvy.",
-   "tldr": "F2Stories is presented, a modular framework that addresses challenges in storylines by offering three complementary optimization modes: fairnessMode ensures that no group bears a disproportionate burden of visualization complexity regardless of their representation in the story; focusMode allows prioritizing a group of characters while maintaining good readability for secondary characters; and standardMode globally optimizes classical aesthetic metrics.",
-   "citationCount": 2,
-   "pdf": "https://doi.org/10.1109/tvcg.2025.3634228",
-   "url": "https://www.semanticscholar.org/paper/f46788476ecc0b299626af86fe25464fb3c9ff34",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "f46788476ecc0b299626af86fe25464fb3c9ff34",
-    "doi": "10.1109/tvcg.2025.3634228"
-   },
-   "key": "doi:10.1109/tvcg.2025.3634228",
-   "verified": true,
-   "firstSeen": "2026-12-01T15:59:13Z",
-   "lastSeen": "2026-12-03T10:37:06Z"
   },
   {
    "refs": [
@@ -8093,70 +8307,6 @@
   {
    "refs": [
     {
-     "at": "2026-09-29T20:50:20Z",
-     "source": "chat",
-     "project": null,
-     "context": "並び替え最適化の厳密解（ILP）の土台として紹介",
-     "url": null
-    },
-    {
-     "at": "2026-09-29T21:07:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Gronemann et al. GD 2016。多層交差最小化として定式化",
-     "url": "https://arxiv.org/abs/1608.08027"
-    },
-    {
-     "at": "2026-12-01T15:59:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（交差最小化の厳密解法）",
-     "url": "https://arxiv.org/abs/1608.08027"
-    },
-    {
-     "at": "2026-12-02T10:10:42Z",
-     "source": "chat",
-     "project": "Storyline可視化",
-     "context": "交差削減法の比較候補（厳密解法）",
-     "url": "https://doi.org/10.1007/978-3-319-50106-2_29"
-    },
-    {
-     "at": "2026-12-03T06:50:22Z",
-     "source": "chat",
-     "project": null,
-     "context": "合成図の大きさの根拠探し。実データの層の数（Table 2）",
-     "url": "https://arxiv.org/abs/1608.08027"
-    }
-   ],
-   "title": "Crossing Minimization in Storyline Visualization",
-   "authors": [
-    "Martin Gronemann",
-    "M. Jünger",
-    "F. Liers",
-    "Francesco Mambelli"
-   ],
-   "year": 2016,
-   "venue": "International Symposium Graph Drawing and Network Visualization",
-   "abstract": "A storyline visualization is a layout that represents the temporal dynamics of social interactions along time by the convergence of chronological lines. Among the criteria oriented at improving aesthetics and legibility of a representation of this type, a small number of line crossings is the hardest to achieve. We model the crossing minimization in the storyline visualization problem as a multi-layer crossing minimization problem with tree constraints. Our algorithm can compute a layout with the minimum number of crossings of the chronological lines. Computational results demonstrate that it can solve instances with more than 100 interactions and with more than 100 chronological lines to optimality.",
-   "tldr": "The algorithm can compute a layout with the minimum number of crossings of the chronological lines in a storyline visualization problem as a multi-layer crossing minimization problem with tree constraints.",
-   "citationCount": 41,
-   "pdf": "https://arxiv.org/pdf/1608.08027",
-   "url": "https://www.semanticscholar.org/paper/ceb225d434b1c3b192e6b57b0e590eca3914e2be",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "ceb225d434b1c3b192e6b57b0e590eca3914e2be",
-    "arxiv": "1608.08027",
-    "doi": "10.1007/978-3-319-50106-2_29"
-   },
-   "key": "arxiv:1608.08027",
-   "verified": true,
-   "firstSeen": "2026-09-29T20:50:20Z",
-   "lastSeen": "2026-12-03T06:50:22Z"
-  },
-  {
-   "refs": [
-    {
      "at": "2026-09-29T21:07:13Z",
      "source": "chat",
      "project": null,
@@ -8214,48 +8364,6 @@
    "firstSeen": "2026-09-29T21:07:13Z",
    "lastSeen": "2026-12-03T06:50:22Z",
    "matchedByTitle": true
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-02T12:12:18Z",
-     "source": "chat",
-     "project": "storyline-vlm-reading",
-     "context": "交差が経路追跡の主な失敗要因→入れ替わり誤りの仮説の根拠",
-     "url": "https://arxiv.org/abs/2604.10999"
-    },
-    {
-     "at": "2026-12-03T06:43:12Z",
-     "source": "chat",
-     "project": null,
-     "context": "VLMは線の交差で追跡に失敗する根拠。どのレイアウトがAIに読みやすいかの研究",
-     "url": "https://arxiv.org/abs/2604.10999"
-    }
-   ],
-   "title": "TraversalBench: Challenging Paths to Follow for Vision Language Models",
-   "authors": [
-    "C. Петрова",
-    "Zhuo Chen",
-    "M. Soljačić"
-   ],
-   "year": 2026,
-   "venue": "arXiv.org",
-   "abstract": "Vision-language models (VLMs) perform strongly on multimodal benchmarks, but their ability to follow complex visual paths remains under-tested. We introduce TraversalBench, a controlled benchmark for exact visual path traversal. Each instance contains a continuous polyline with a unique start marker and labeled vertices; models must recover the ordered sequence encountered from start to finish. The benchmark balances self-intersection count, tortuosity, vertex count, and nearby confounding lines while limiting reliance on OCR, world knowledge, or open-ended planning. We find that self-intersections are the dominant source of difficulty. A first-crossing analysis localizes failures to crossing points: performance is stable before the first crossing, then drops sharply when the model must resolve the correct continuation. Nearby confounders have weaker but compounding effects, and an auxiliary reading-order benchmark reveals a consistent left-to-right bias. Together, these results characterize how VLMs perceive and fail on visual paths. Finally, we position TraversalBench as a new contribution to the growing line of sustained and precise visual grounding benchmarks for VLMs. Code, benchmark data, and rendered examples are available at https://github.com/clarapetrova/traversalbench.",
-   "tldr": "TraversalBench is introduced, a controlled benchmark for exact visual path traversal that balances self-intersection count, tortuosity, vertex count, and nearby confounding lines while limiting reliance on OCR, world knowledge, or open-ended planning.",
-   "citationCount": 1,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/2ac967e052c4d212778599aa974b52d3aa8b5e42",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "2ac967e052c4d212778599aa974b52d3aa8b5e42",
-    "arxiv": "2604.10999",
-    "doi": "10.48550/arxiv.2604.10999"
-   },
-   "key": "arxiv:2604.10999",
-   "verified": true,
-   "firstSeen": "2026-12-02T12:12:18Z",
-   "lastSeen": "2026-12-03T06:43:12Z"
   },
   {
    "refs": [
@@ -11217,44 +11325,6 @@
    "verified": true,
    "firstSeen": "2026-12-02T12:12:18Z",
    "lastSeen": "2026-12-02T12:12:18Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-02T12:12:18Z",
-     "source": "chat",
-     "project": "storyline-vlm-reading",
-     "context": "XKCDの映画の図を記憶で答える交絡の先行例",
-     "url": "https://arxiv.org/abs/2504.09809"
-    }
-   ],
-   "title": "See or Recall: A Sanity Check for the Role of Vision in Solving Visualization Question Answer Tasks with Multimodal LLMs",
-   "authors": [
-    "Zhi-Min Li",
-    "H. Miao",
-    "Xin-Yuan Yan",
-    "V. Pascucci",
-    "Matthew Berger",
-    "Shu-Sen Liu"
-   ],
-   "year": 2025,
-   "venue": "arXiv.org",
-   "abstract": "Recent developments in multimodal large language models (MLLM) have equipped language models to reason about vision and language jointly. This permits MLLMs to both perceive and answer questions about data visualization across a variety of designs and tasks. Applying MLLMs to a broad range of visualization tasks requires us to properly evaluate their capabilities, and the most common way to conduct evaluation is through measuring a model's visualization reasoning capability, analogous to how we would evaluate human understanding of visualizations (e.g., visualization literacy). However, we found that in the context of visualization question answering (VisQA), how an MLLM perceives and reasons about visualizations can be fundamentally different from how humans approach the same problem. During the evaluation, even without visualization, the model could correctly answer a substantial portion of the visualization test questions, regardless of whether any selection options were provided. We hypothesize that the vast amount of knowledge encoded in the language model permits factual recall that supersedes the need to seek information from the visual signal. It raises concerns that the current VisQA evaluation may not fully capture the models' visualization reasoning capabilities. To address this, we propose a comprehensive sanity check framework that integrates a rule-based decision tree and a sanity check table to disentangle the effects of\"seeing\"(visual processing) and\"recall\"(reliance on prior knowledge). This validates VisQA datasets for evaluation, highlighting where models are truly\"seeing\", positively or negatively affected by the factual recall, or relying on inductive biases for question answering. Our study underscores the need for careful consideration in designing future visualization understanding studies when utilizing MLLMs.",
-   "tldr": "A comprehensive sanity check framework is proposed that integrates a rule-based decision tree and a sanity check table to disentangle the effects of\"seeing\"(visual processing) and\"recall\"(reliance on prior knowledge) and validates VisQA datasets for evaluation, highlighting where models are truly seeing, positively or negatively affected by the factual recall, or relying on inductive biases for question answering.",
-   "citationCount": 12,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/01ff6c7aab34d76a5be9c095d99fd779e68a87de",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "01ff6c7aab34d76a5be9c095d99fd779e68a87de",
-    "arxiv": "2504.09809",
-    "doi": "10.48550/arxiv.2504.09809"
-   },
-   "key": "arxiv:2504.09809",
-   "verified": true,
-   "firstSeen": "2026-12-02T12:12:18Z",
-   "lastSeen": "2026-12-02T12:12:18Z",
-   "matchedByTitle": true
   },
   {
    "refs": [
