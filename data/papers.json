@@ -1,6 +1,65 @@
 {
- "updated": "2026-12-02T23:57:11+00:00",
+ "updated": "2026-12-03T00:04:27+00:00",
  "papers": [
+  {
+   "key": "title:the measurement and correlates of category width as a cognitive variable",
+   "title": "The measurement and correlates of category width as a cognitive variable",
+   "authors": [],
+   "year": null,
+   "venue": null,
+   "abstract": null,
+   "tldr": null,
+   "citationCount": null,
+   "pdf": null,
+   "url": null,
+   "ids": {
+    "title": "the measurement and correlates of category width as a cognitive variable"
+   },
+   "verified": false,
+   "refs": [
+    {
+     "at": "2026-12-03T00:04:03Z",
+     "source": "chat",
+     "project": null,
+     "context": "なんちゃって性格診断の軸候補：グループの大きさ＝カテゴリーの幅",
+     "url": null
+    }
+   ],
+   "firstSeen": "2026-12-03T00:04:03Z",
+   "lastSeen": "2026-12-03T00:04:03Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T00:04:03Z",
+     "source": "chat",
+     "project": null,
+     "context": "なんちゃって性格診断の軸候補：「選べない」など曖昧さへの耐性",
+     "url": null
+    }
+   ],
+   "title": "Intolerance of ambiguity as a personality variable.",
+   "authors": [
+    "S. Budner"
+   ],
+   "year": 1962,
+   "venue": "Journal of Personality",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 1955,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/1eabb4756367c4b5c74891e1f070c3408626f941",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "1eabb4756367c4b5c74891e1f070c3408626f941",
+    "doi": "10.1111/j.1467-6494.1962.tb02303.x"
+   },
+   "key": "doi:10.1111/j.1467-6494.1962.tb02303.x",
+   "verified": true,
+   "firstSeen": "2026-12-03T00:04:03Z",
+   "lastSeen": "2026-12-03T00:04:03Z"
+  },
   {
    "refs": [
     {
