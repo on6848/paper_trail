@@ -1,6 +1,43 @@
 {
- "updated": "2026-12-03T11:35:57+00:00",
+ "updated": "2026-12-03T11:40:57+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:40:33Z",
+     "source": "chat",
+     "project": null,
+     "context": "Pure Distance Law を原典の代わりに本文で確認。間隔の比約1.5でまとまりが消える",
+     "url": "https://doi.org/10.1037/a0029333"
+    }
+   ],
+   "title": "A Century of Gestalt Psychology in Visual Perception I. Perceptual Grouping and Figure-Ground Organization",
+   "authors": [
+    "J. Wagemans",
+    "J. Elder",
+    "M. Kubovy",
+    "S. Palmer",
+    "Mary A. Peterson",
+    "Manish Singh",
+    "R. von der Heydt"
+   ],
+   "year": 2012,
+   "venue": "Psychological bulletin",
+   "abstract": "In 1912, Max Wertheimer published his paper on phi motion, widely recognized as the start of Gestalt psychology. Because of its continued relevance in modern psychology, this centennial anniversary is an excellent opportunity to take stock of what Gestalt psychology has offered and how it has changed since its inception. We first introduce the key findings and ideas in the Berlin school of Gestalt psychology, and then briefly sketch its development, rise, and fall. Next, we discuss its empirical and conceptual problems, and indicate how they are addressed in contemporary research on perceptual grouping and figure-ground organization. In particular, we review the principles of grouping, both classical (e.g., proximity, similarity, common fate, good continuation, closure, symmetry, parallelism) and new (e.g., synchrony, common region, element and uniform connectedness), and their role in contour integration and completion. We then review classic and new image-based principles of figure-ground organization, how it is influenced by past experience and attention, and how it relates to shape and depth perception. After an integrated review of the neural mechanisms involved in contour grouping, border-ownership, and figure-ground perception, we conclude by evaluating what modern vision science has offered compared to traditional Gestalt psychology, whether we can speak of a Gestalt revival, and where the remaining limitations and challenges lie. A better integration of this research tradition with the rest of vision science requires further progress regarding the conceptual and theoretical foundations of the Gestalt approach, which will be the focus of a second review paper.",
+   "tldr": "An integrated review of the neural mechanisms involved in contour grouping, border ownership, and figure-ground perception is concluded by evaluating what modern vision science has offered compared to traditional Gestalt psychology, whether the authors can speak of a Gestalt revival, and where the remaining limitations and challenges lie.",
+   "citationCount": 1551,
+   "pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3482144/",
+   "url": "https://www.semanticscholar.org/paper/43c9ad9d3f0e17cc486ebd5f5bceb6611ad7b068",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "43c9ad9d3f0e17cc486ebd5f5bceb6611ad7b068",
+    "doi": "10.1037/a0029333"
+   },
+   "key": "doi:10.1037/a0029333",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:40:33Z",
+   "lastSeen": "2026-12-03T11:40:33Z"
+  },
   {
    "refs": [
     {
