@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T08:31:08+00:00",
+ "updated": "2026-12-03T08:39:16+00:00",
  "papers": [
   {
    "refs": [
@@ -9,6 +9,13 @@
      "project": null,
      "context": "線の曲げ方（曲線と直線）の先行実験の候補。未読",
      "url": null
+    },
+    {
+     "at": "2026-12-03T08:38:48Z",
+     "source": "chat",
+     "project": null,
+     "context": "起案者からPDF。直線は曲線より速く正確さ同じ、曲げ方の先行研究",
+     "url": "https://doi.org/10.1109/tvcg.2012.189"
     }
    ],
    "title": "A User Study on Curved Edges in Graph Visualization",
@@ -34,6 +41,33 @@
    },
    "key": "doi:10.1109/tvcg.2012.189",
    "verified": true,
+   "firstSeen": "2026-12-03T08:30:14Z",
+   "lastSeen": "2026-12-03T08:38:48Z"
+  },
+  {
+   "key": "title:underground maps: curvilinear versus octilinear",
+   "title": "Underground maps: Curvilinear versus octilinear",
+   "authors": [],
+   "year": null,
+   "venue": null,
+   "abstract": null,
+   "tldr": null,
+   "citationCount": null,
+   "pdf": null,
+   "url": null,
+   "ids": {
+    "title": "underground maps: curvilinear versus octilinear"
+   },
+   "verified": false,
+   "refs": [
+    {
+     "at": "2026-12-03T08:30:14Z",
+     "source": "chat",
+     "project": null,
+     "context": "路線図の曲線と折れ線の比較。曲げ方の先行研究の候補。未読",
+     "url": null
+    }
+   ],
    "firstSeen": "2026-12-03T08:30:14Z",
    "lastSeen": "2026-12-03T08:30:14Z"
   },
