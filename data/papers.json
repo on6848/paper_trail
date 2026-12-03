@@ -1,6 +1,256 @@
 {
- "updated": "2026-12-03T23:23:03+00:00",
+ "updated": "2026-12-03T23:29:09+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T12:12:18Z",
+     "source": "chat",
+     "project": "storyline-vlm-reading",
+     "context": "VLMの可視化リテラシー評価。関連研究",
+     "url": "https://doi.org/10.1109/tvcg.2025.3634791"
+    },
+    {
+     "at": "2026-12-03T23:25:53Z",
+     "source": "chat",
+     "project": null,
+     "context": "VLMの可視化リテラシー診断の例",
+     "url": "https://arxiv.org/abs/2504.05445"
+    }
+   ],
+   "title": "Probing the Visualization Literacy of Vision Language Models: The Good, the Bad, and the Ugly",
+   "authors": [
+    "Li Dong",
+    "Anamaria Crisan"
+   ],
+   "year": 2025,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": "Vision Language Models (VLMs) demonstrate promising chart comprehension capabilities. Yet, prior explorations of their visualization literacy have been limited to assessing their response correctness and fail to explore their internal reasoning. To address this gap, we adapted attention-guided class activation maps (AG-CAM) for VLMs, to visualize the influence and importance of input features (image and text) on model responses. Using this approach, we conducted an examination of four open-source (ChartGemma, Janus 1B and 7B, and LLaVA) and two closed-source (GPT-4o, Gemini) models comparing their performance and, for the open-source models, their AG-CAM results. Overall, we found that ChartGemma, a 3B parameter VLM fine-tuned for chart question-answering (QA), outperformed other open-source models and exhibited performance on par with significantly larger closed-source VLMs. We also found that VLMs exhibit spatial reasoning by accurately localizing key chart features, and semantic reasoning by associating visual elements with corresponding data values and query tokens. Our approach is the first to demonstrate the use of AG-CAM on early fusion VLM architectures, which are widely used, and for chart QA. We also show preliminary evidence that these results can align with human reasoning. Our promising open-source VLMs results pave the way for transparent and reproducible research in AI visualization literacy. Code and Supplemental Materials: https://osf.io/fp3rg",
+   "tldr": "This approach is the first to demonstrate the use of AG-CAM on early fusion VLM architectures, which are widely used, and for chart QA, and shows preliminary evidence that these results can align with human reasoning.",
+   "citationCount": 18,
+   "pdf": "https://arxiv.org/pdf/2504.05445",
+   "url": "https://www.semanticscholar.org/paper/69b4415049d43c7adcac0dc1f65678683c362d1a",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "69b4415049d43c7adcac0dc1f65678683c362d1a",
+    "arxiv": "2504.05445",
+    "doi": "10.1109/tvcg.2025.3634791"
+   },
+   "key": "arxiv:2504.05445",
+   "verified": true,
+   "firstSeen": "2026-12-02T12:12:18Z",
+   "lastSeen": "2026-12-03T23:25:53Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T23:25:53Z",
+     "source": "chat",
+     "project": null,
+     "context": "他のVLM研究の方法: 図の要素を系統的に変え20反復+回帰",
+     "url": "https://arxiv.org/abs/2504.02217"
+    }
+   ],
+   "title": "The Plot Thickens: Quantitative Part-by-Part Exploration of MLLM Visualization Literacy",
+   "authors": [
+    "Matheus Valentim",
+    "Vaishali Dhanoa",
+    "Gabriela Molina León",
+    "Niklas Elmqvist"
+   ],
+   "year": 2025,
+   "venue": "arXiv",
+   "abstract": "Multimodal Large Language Models (MLLMs) can interpret data visualizations, but what makes a visualization understandable to these models? Do factors like color, shape, and text influence legibility, and how does this compare to human perception? In this paper, we build on prior work to systematically assess which visualization characteristics impact MLLM interpretability. We expanded the Visualization Literacy Assessment Test (VLAT) test set from 12 to 380 visualizations by varying plot types, colors, and titles. This allowed us to statistically analyze how these features affect model performance. Our findings suggest that while color palettes have no significant impact on accuracy, plot types and the type of title significantly affect MLLM performance. We observe similar trends for model omissions. Based on these insights, we look into which plot types are beneficial for MLLMs in different tasks and propose visualization design principles that enhance MLLM readability. Additionally, we make the extended VLAT test set, VLAT ex, publicly available on https://osf.io/ermwx/ together with our supplemental material for future model testing and evaluation.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2504.02217",
+   "url": "https://arxiv.org/abs/2504.02217",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2504.02217"
+   },
+   "key": "arxiv:2504.02217",
+   "verified": true,
+   "firstSeen": "2026-12-03T23:25:53Z",
+   "lastSeen": "2026-12-03T23:25:53Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T23:25:53Z",
+     "source": "chat",
+     "project": null,
+     "context": "他のVLM研究の方法: 合成図・視覚要素分解・人の基準",
+     "url": "https://arxiv.org/abs/2503.10857"
+    }
+   ],
+   "title": "Towards Understanding Graphical Perception in Large Multimodal Models",
+   "authors": [
+    "Kai Zhang",
+    "Jian-Wei Yang",
+    "J. Inala",
+    "C. Singh",
+    "Jian-Feng Gao",
+    "Yu Su",
+    "Cheng-Long Wang"
+   ],
+   "year": 2025,
+   "venue": "arXiv.org",
+   "abstract": "Despite the promising results of large multimodal models (LMMs) in complex vision-language tasks that require knowledge, reasoning, and perception abilities together, we surprisingly found that these models struggle with simple tasks on infographics that require perception only. As existing benchmarks primarily focus on end tasks that require various abilities, they provide limited, fine-grained insights into the limitations of the models' perception abilities. To address this gap, we leverage the theory of graphical perception, an approach used to study how humans decode visual information encoded on charts and graphs, to develop an evaluation framework for analyzing gaps in LMMs' perception abilities in charts. With automated task generation and response evaluation designs, our framework enables comprehensive and controlled testing of LMMs' graphical perception across diverse chart types, visual elements, and task types. We apply our framework to evaluate and diagnose the perception capabilities of state-of-the-art LMMs at three granularity levels (chart, visual element, and pixel). Our findings underscore several critical limitations of current state-of-the-art LMMs, including GPT-4o: their inability to (1) generalize across chart types, (2) understand fundamental visual elements, and (3) cross reference values within a chart. These insights provide guidance for future improvements in perception abilities of LMMs. The evaluation framework and labeled data are publicly available at https://github.com/microsoft/lmm-graphical-perception.",
+   "tldr": "The theory of graphical perception, an approach used to study how humans decode visual information encoded on charts and graphs, is used to develop an evaluation framework for analyzing gaps in LMMs' perception abilities in charts, which underscores several critical limitations of current state-of-the-art LMMs, including GPT-4o.",
+   "citationCount": 6,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/dc23a07b148d74d85dfd953d79248878744723d4",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "dc23a07b148d74d85dfd953d79248878744723d4",
+    "arxiv": "2503.10857",
+    "doi": "10.48550/arxiv.2503.10857"
+   },
+   "key": "arxiv:2503.10857",
+   "verified": true,
+   "firstSeen": "2026-12-03T23:25:53Z",
+   "lastSeen": "2026-12-03T23:25:53Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T23:25:53Z",
+     "source": "chat",
+     "project": null,
+     "context": "他のVLM研究の方法: 反事実図・画像なし対照・人N=30",
+     "url": "https://arxiv.org/abs/2606.03142"
+    }
+   ],
+   "title": "Disentangling Visual and Factual Correctness in LVLMs' Visualization Literacy",
+   "authors": [
+    "Soohyun Lee",
+    "Jaeyoung Kim",
+    "Seokhyeon Park",
+    "Sihyeon Lee",
+    "Jiwon Song",
+    "Bohyoung Kim",
+    "Hyunjoo Song",
+    "Jinwook Seo"
+   ],
+   "year": 2026,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": "Large Vision-Language Models (LVLMs) have shown remarkable capabilities in visualization interpretation, yet it remains unclear whether their responses reflect genuine reasoning over visual evidence or the influence of factual priors learned during training. Current evaluation methods mix these two sources, obscuring when correct visual interpretation is overridden by memorized factual knowledge. We present a disentanglement framework that systematically isolates visual correctness from factual correctness, revealing fundamental validity limitations in existing visualization literacy assessments. Through three complementary experiments with 15 state-of-theart LVLMs, we demonstrate that: (1) Although several models achieve human-level performance on standard tests (VLAT), such performance may reflect factual recall rather than visual understanding, whereas randomized-data tests (reVLAT) underestimate visualization literacy when visual interpretation is correct but superseded by conflicting factual priors. (2) Using our Counterfactual Visualization Literacy Assessment Test (CVLAT) alongside capability-normalized arbitration metrics, we classify models by the sign of their visual-factual reliance index (VFRI). This classification reveals a visualization-oriented majority and a factual knowledge-oriented minority, although several near-zero cases warrant cautious interpretation. The factual knowledgeoriented minority tends to override the chart with prior knowledge. A human baseline (N = 30) on the same counterfactual items confirms that people overwhelmingly follow the chart under conflict, providing a human reference point for visual-factual arbitration. (3) Prompt-based intervention can shift this prioritization, but its effectiveness is highly model-dependent and often direction-asymmetric, with some models responding strongly to only one prompt direction. Furthermore, high chart-reading capability does not predict prompt-controllability, indicating that visual-factual arbitration is not uniformly steerable. Overall, our findings demonstrate that LVLMs' high visualization accuracy is not sufficient evidence of faithful visual reasoning. We argue that reliable LVLM integration into visual analytics requires evaluating not only visualization literacy, but also how models arbitrate between visual evidence and factual priors, particularly when the two sources diverge. The CVLAT benchmark and code are available at https://github.com/JaeyoungKim-HCIL/CVLAT.",
+   "tldr": "It is argued that reliable LVLM integration into visual analytics requires evaluating not only visualization literacy, but also how models arbitrate between visual evidence and factual priors, particularly when the two sources diverge.",
+   "citationCount": 1,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/acea12127d4d9f7417d73de51221da01dea91dc4",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "acea12127d4d9f7417d73de51221da01dea91dc4",
+    "arxiv": "2606.03142",
+    "doi": "10.48550/arxiv.2606.03142"
+   },
+   "key": "arxiv:2606.03142",
+   "verified": true,
+   "firstSeen": "2026-12-03T23:25:53Z",
+   "lastSeen": "2026-12-03T23:25:53Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T23:25:53Z",
+     "source": "chat",
+     "project": null,
+     "context": "他のVLM研究の方法: 空白画像・誤った図の対照条件",
+     "url": "https://arxiv.org/abs/2507.18022"
+    }
+   ],
+   "title": "Does visualization help AI understand data?",
+   "authors": [
+    "Victoria R. Li",
+    "Johnathan Sun",
+    "Martin Wattenberg"
+   ],
+   "year": 2025,
+   "venue": "arXiv",
+   "abstract": "Charts and graphs help people analyze data, but can they also be useful to AI systems? To investigate this question, we perform a series of experiments with two commercial vision-language models: GPT 4.1 and Claude 3.5. Across three representative analysis tasks, the two systems describe synthetic datasets more precisely and accurately when raw data is accompanied by a scatterplot, especially as datasets grow in complexity. Comparison with two baselines -- providing a blank chart and a chart with mismatched data -- shows that the improved performance is due to the content of the charts. Our results are initial evidence that AI systems, like humans, can benefit from visualization.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2507.18022",
+   "url": "https://arxiv.org/abs/2507.18022",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2507.18022"
+   },
+   "key": "arxiv:2507.18022",
+   "verified": true,
+   "firstSeen": "2026-12-03T23:25:53Z",
+   "lastSeen": "2026-12-03T23:25:53Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T23:25:53Z",
+     "source": "chat",
+     "project": null,
+     "context": "VLAT等の標準テストで人と比較する系統の例",
+     "url": "https://arxiv.org/abs/2407.10996"
+    }
+   ],
+   "title": "Visualization Literacy of Multimodal Large Language Models: A Comparative Study",
+   "authors": [
+    "Zhimin Li",
+    "Haichao Miao",
+    "Valerio Pascucci",
+    "Shusen Liu"
+   ],
+   "year": 2024,
+   "venue": "arXiv",
+   "abstract": "The recent introduction of multimodal large language models (MLLMs) combine the inherent power of large language models (LLMs) with the renewed capabilities to reason about the multimodal context. The potential usage scenarios for MLLMs significantly outpace their text-only counterparts. Many recent works in visualization have demonstrated MLLMs' capability to understand and interpret visualization results and explain the content of the visualization to users in natural language. In the machine learning community, the general vision capabilities of MLLMs have been evaluated and tested through various visual understanding benchmarks. However, the ability of MLLMs to accomplish specific visualization tasks based on visual perception has not been properly explored and evaluated, particularly, from a visualization-centric perspective. In this work, we aim to fill the gap by utilizing the concept of visualization literacy to evaluate MLLMs. We assess MLLMs' performance over two popular visualization literacy evaluation datasets (VLAT and mini-VLAT). Under the framework of visualization literacy, we develop a general setup to compare different multimodal large language models (e.g., GPT4-o, Claude 3 Opus, Gemini 1.5 Pro) as well as against existing human baselines. Our study demonstrates MLLMs' competitive performance in visualization literacy, where they outperform humans in certain tasks such as identifying correlations, clusters, and hierarchical structures.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2407.10996",
+   "url": "https://arxiv.org/abs/2407.10996",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2407.10996"
+   },
+   "key": "arxiv:2407.10996",
+   "verified": true,
+   "firstSeen": "2026-12-03T23:25:53Z",
+   "lastSeen": "2026-12-03T23:25:53Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T23:25:53Z",
+     "source": "chat",
+     "project": null,
+     "context": "reVLAT: 事前知識を外すため値を乱数化した改変版",
+     "url": "https://arxiv.org/abs/2501.16277"
+    }
+   ],
+   "title": "Do LLMs Have Visualization Literacy? An Evaluation on Modified Visualizations to Test Generalization in Data Interpretation",
+   "authors": [
+    "Jia-Yi Hong",
+    "Christian Seto",
+    "Arlen Fan",
+    "R. Maciejewski"
+   ],
+   "year": 2025,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": "In this article, we assess the visualization literacy of two prominent Large Language Models (LLMs): OpenAI’s Generative Pretrained Transformers (GPT), the backend of ChatGPT, and Google’s Gemini, previously known as Bard, to establish benchmarks for assessing their visualization capabilities. While LLMs have shown promise in generating chart descriptions, captions, and design suggestions, their potential for evaluating visualizations remains under-explored. Collecting data from humans for evaluations has been a bottleneck for visualization research in terms of both time and money, and if LLMs were able to serve, even in some limited role, as evaluators, they could be a significant resource. To investigate the feasibility of using LLMs in the visualization evaluation process, we explore the extent to which LLMs possess visualization literacy—a crucial factor for their effective utility in the field. We conducted a series of experiments using a modified 53-item Visualization Literacy Assessment Test (VLAT) for and . Our findings indicate that the LLMs we explored currently fail to achieve the same levels of visualization literacy when compared to data from the general public reported in VLAT, and LLMs heavily relied on their pre-existing knowledge to answer questions instead of utilizing the information provided by the visualization when answering questions.",
+   "tldr": "The findings indicate that the LLMs explored currently fail to achieve the same levels of visualization literacy when compared to data from the general public reported in VLAT, and LLMs heavily relied on their pre-existing knowledge to answer questions instead of utilizing the information provided by the visualization when answering questions.",
+   "citationCount": 66,
+   "pdf": "https://arxiv.org/pdf/2501.16277",
+   "url": "https://www.semanticscholar.org/paper/7eb00d0293e98fc8e68f6d941a16ad7b63b28619",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "7eb00d0293e98fc8e68f6d941a16ad7b63b28619",
+    "arxiv": "2501.16277",
+    "doi": "10.1109/tvcg.2025.3536358"
+   },
+   "key": "arxiv:2501.16277",
+   "verified": true,
+   "firstSeen": "2026-12-03T23:25:53Z",
+   "lastSeen": "2026-12-03T23:25:53Z"
+  },
   {
    "refs": [
     {
@@ -11711,39 +11961,6 @@
     "doi": "10.18653/v1/2025.findings-emnlp.1266"
    },
    "key": "doi:10.18653/v1/2025.findings-emnlp.1266",
-   "verified": true,
-   "firstSeen": "2026-12-02T12:12:18Z",
-   "lastSeen": "2026-12-02T12:12:18Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-02T12:12:18Z",
-     "source": "chat",
-     "project": "storyline-vlm-reading",
-     "context": "VLMの可視化リテラシー評価。関連研究",
-     "url": "https://doi.org/10.1109/tvcg.2025.3634791"
-    }
-   ],
-   "title": "Probing the Visualization Literacy of Vision Language Models: The Good, the Bad, and the Ugly",
-   "authors": [
-    "Li Dong",
-    "Anamaria Crisan"
-   ],
-   "year": 2025,
-   "venue": "IEEE Transactions on Visualization and Computer Graphics",
-   "abstract": "Vision Language Models (VLMs) demonstrate promising chart comprehension capabilities. Yet, prior explorations of their visualization literacy have been limited to assessing their response correctness and fail to explore their internal reasoning. To address this gap, we adapted attention-guided class activation maps (AG-CAM) for VLMs, to visualize the influence and importance of input features (image and text) on model responses. Using this approach, we conducted an examination of four open-source (ChartGemma, Janus 1B and 7B, and LLaVA) and two closed-source (GPT-4o, Gemini) models comparing their performance and, for the open-source models, their AG-CAM results. Overall, we found that ChartGemma, a 3B parameter VLM fine-tuned for chart question-answering (QA), outperformed other open-source models and exhibited performance on par with significantly larger closed-source VLMs. We also found that VLMs exhibit spatial reasoning by accurately localizing key chart features, and semantic reasoning by associating visual elements with corresponding data values and query tokens. Our approach is the first to demonstrate the use of AG-CAM on early fusion VLM architectures, which are widely used, and for chart QA. We also show preliminary evidence that these results can align with human reasoning. Our promising open-source VLMs results pave the way for transparent and reproducible research in AI visualization literacy. Code and Supplemental Materials: https://osf.io/fp3rg",
-   "tldr": "This approach is the first to demonstrate the use of AG-CAM on early fusion VLM architectures, which are widely used, and for chart QA, and shows preliminary evidence that these results can align with human reasoning.",
-   "citationCount": 18,
-   "pdf": "https://arxiv.org/pdf/2504.05445",
-   "url": "https://www.semanticscholar.org/paper/69b4415049d43c7adcac0dc1f65678683c362d1a",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "69b4415049d43c7adcac0dc1f65678683c362d1a",
-    "arxiv": "2504.05445",
-    "doi": "10.1109/tvcg.2025.3634791"
-   },
-   "key": "arxiv:2504.05445",
    "verified": true,
    "firstSeen": "2026-12-02T12:12:18Z",
    "lastSeen": "2026-12-02T12:12:18Z"
