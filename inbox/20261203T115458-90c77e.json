@@ -1,0 +1,159 @@
+[
+ {
+  "url": "https://doi.org/10.2352/cic.2014.22.1.art00045",
+  "title": "An Engineering Model for Color Difference as a Function of Size",
+  "context": "知覚の文献集め（色）: color difference vs size",
+  "project": "",
+  "tags": [
+   "知覚",
+   "可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T11:54:47Z"
+ },
+ {
+  "url": "https://doi.org/10.1109/tvcg.2019.2934284",
+  "title": "Color Crafting: Automating the Construction of Designer Quality Color Ramps",
+  "context": "知覚の文献集め（色）: color ramps",
+  "project": "",
+  "tags": [
+   "知覚",
+   "可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T11:54:47Z"
+ },
+ {
+  "url": "https://doi.org/10.1109/visual.1996.568118",
+  "title": "Choosing effective colours for data visualization",
+  "context": "知覚の文献集め（色）: categorical colors",
+  "project": "",
+  "tags": [
+   "知覚",
+   "可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T11:54:47Z"
+ },
+ {
+  "url": "https://doi.org/10.1111/cgf.12127",
+  "title": "Selecting Semantically-Resonant Colors for Data Visualization",
+  "context": "知覚の文献集め（色）: semantic color",
+  "project": "",
+  "tags": [
+   "知覚",
+   "可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T11:54:47Z"
+ },
+ {
+  "url": "https://doi.org/10.1109/tvcg.2016.2598918",
+  "title": "Colorgorical: Creating discriminable and preferable color palettes for information visualization",
+  "context": "知覚の文献集め（色）: categorical palettes",
+  "project": "",
+  "tags": [
+   "知覚",
+   "可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T11:54:47Z"
+ },
+ {
+  "url": "https://doi.org/10.1109/tvcg.2009.113",
+  "title": "A Physiologically-based Model for Simulation of Color Vision Deficiency",
+  "context": "知覚の文献集め（色）: color vision deficiency",
+  "project": "",
+  "tags": [
+   "知覚",
+   "可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T11:54:47Z"
+ },
+ {
+  "url": "https://doi.org/10.1109/tvcg.2015.2489649",
+  "title": "A Survey of Colormaps in Visualization",
+  "context": "知覚の文献集め（色）: colormap survey",
+  "project": "",
+  "tags": [
+   "知覚",
+   "可視化",
+   "サーベイ"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T11:54:47Z"
+ },
+ {
+  "url": "1509.03700",
+  "title": "Good Colour Maps: How to Design Them",
+  "context": "知覚の文献集め（色）: perceptually uniform colormap",
+  "project": "",
+  "tags": [
+   "知覚",
+   "可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T11:54:47Z"
+ },
+ {
+  "url": "https://doi.org/10.1145/1054972.1055078",
+  "title": "Feature congestion: a measure of display clutter",
+  "context": "知覚の文献集め（クラッタ）: visual clutter",
+  "project": "",
+  "tags": [
+   "知覚",
+   "可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T11:54:47Z"
+ },
+ {
+  "url": "https://doi.org/10.1109/tvcg.2007.70535",
+  "title": "A Taxonomy of Clutter Reduction for Information Visualisation",
+  "context": "知覚の文献集め（クラッタ）: clutter reduction",
+  "project": "",
+  "tags": [
+   "知覚",
+   "可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T11:54:47Z"
+ },
+ {
+  "url": "https://doi.org/10.1007/978-3-540-24678-7_8",
+  "title": "Quality Metrics for 2D Scatterplot Graphics: Automatically Reducing Visual Clutter",
+  "context": "知覚の文献集め（クラッタ）: overplotting metrics",
+  "project": "",
+  "tags": [
+   "知覚",
+   "可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T11:54:47Z"
+ },
+ {
+  "url": "https://doi.org/10.1109/tvcg.2013.65",
+  "title": "Splatterplots: Overcoming Overdraw in Scatter Plots",
+  "context": "知覚の文献集め（クラッタ）: overdraw",
+  "project": "",
+  "tags": [
+   "知覚",
+   "可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T11:54:47Z"
+ },
+ {
+  "url": "https://doi.org/10.1109/tvcg.2017.2674978",
+  "title": "Towards Perceptual Optimization of the Visual Design of Scatterplots",
+  "context": "知覚の文献集め（クラッタ）: scatterplot design optimization",
+  "project": "",
+  "tags": [
+   "知覚",
+   "可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T11:54:47Z"
+ }
+]
