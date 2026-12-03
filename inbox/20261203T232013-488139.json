@@ -1,0 +1,68 @@
+[
+ {
+  "url": "2604.10999",
+  "title": "TraversalBench: Challenging Paths to Follow for Vision Language Models",
+  "context": "線の追跡（T課題）に近い、VLMの経路追跡の評価",
+  "project": "",
+  "tags": [
+   "LLM"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T23:20:02Z"
+ },
+ {
+  "url": "2609.00868",
+  "title": "The Visual Insensitivity Gap: Diagnosing When Vision-Language Models Fail to Use Visual Evidence",
+  "context": "画像なしでも正答する問題の診断。番号の手がかり対策の根拠",
+  "project": "",
+  "tags": [
+   "LLM"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T23:20:02Z"
+ },
+ {
+  "url": "2611.40609",
+  "title": "Do VLMs Answer Without Looking? Quantifying Language Prior Bias via Shapley Attribution",
+  "context": "画像を見ずに答える偏りの測り方。画像なし対照の根拠",
+  "project": "",
+  "tags": [
+   "LLM"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T23:20:02Z"
+ },
+ {
+  "url": "2601.22150",
+  "title": "Do VLMs Perceive or Recall? Probing Visual Perception vs. Memory with Classic Visual Illusions",
+  "context": "図の要因を反転させる反事実の操作。隙間操作に近い設計",
+  "project": "",
+  "tags": [
+   "LLM"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T23:20:02Z"
+ },
+ {
+  "url": "2407.06581",
+  "title": "Vision language models are blind",
+  "context": "線の交差の判定などでVLMが失敗する先行例（記憶から）",
+  "project": "",
+  "tags": [
+   "LLM"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T23:20:02Z"
+ },
+ {
+  "url": "2309.03882",
+  "title": "Large Language Models Are Not Robust Multiple Choice Selectors",
+  "context": "選択肢の位置・記号への偏り。番号の振り直しの根拠（記憶から）",
+  "project": "",
+  "tags": [
+   "LLM"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T23:20:02Z"
+ }
+]
