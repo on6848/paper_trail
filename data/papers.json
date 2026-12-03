@@ -1,6 +1,1911 @@
 {
- "updated": "2026-12-03T11:54:14+00:00",
+ "updated": "2026-12-03T11:56:22+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:40:33Z",
+     "source": "chat",
+     "project": null,
+     "context": "Pure Distance Law を原典の代わりに本文で確認。間隔の比約1.5でまとまりが消える",
+     "url": "https://doi.org/10.1037/a0029333"
+    },
+    {
+     "at": "2026-12-03T11:54:06Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（記憶・ゲシュタルト）: perceptual grouping review",
+     "url": "https://doi.org/10.1037/a0029333"
+    }
+   ],
+   "title": "A Century of Gestalt Psychology in Visual Perception I. Perceptual Grouping and Figure-Ground Organization",
+   "authors": [
+    "J. Wagemans",
+    "J. Elder",
+    "M. Kubovy",
+    "S. Palmer",
+    "Mary A. Peterson",
+    "Manish Singh",
+    "R. von der Heydt"
+   ],
+   "year": 2012,
+   "venue": "Psychological bulletin",
+   "abstract": "In 1912, Max Wertheimer published his paper on phi motion, widely recognized as the start of Gestalt psychology. Because of its continued relevance in modern psychology, this centennial anniversary is an excellent opportunity to take stock of what Gestalt psychology has offered and how it has changed since its inception. We first introduce the key findings and ideas in the Berlin school of Gestalt psychology, and then briefly sketch its development, rise, and fall. Next, we discuss its empirical and conceptual problems, and indicate how they are addressed in contemporary research on perceptual grouping and figure-ground organization. In particular, we review the principles of grouping, both classical (e.g., proximity, similarity, common fate, good continuation, closure, symmetry, parallelism) and new (e.g., synchrony, common region, element and uniform connectedness), and their role in contour integration and completion. We then review classic and new image-based principles of figure-ground organization, how it is influenced by past experience and attention, and how it relates to shape and depth perception. After an integrated review of the neural mechanisms involved in contour grouping, border-ownership, and figure-ground perception, we conclude by evaluating what modern vision science has offered compared to traditional Gestalt psychology, whether we can speak of a Gestalt revival, and where the remaining limitations and challenges lie. A better integration of this research tradition with the rest of vision science requires further progress regarding the conceptual and theoretical foundations of the Gestalt approach, which will be the focus of a second review paper.",
+   "tldr": "An integrated review of the neural mechanisms involved in contour grouping, border ownership, and figure-ground perception is concluded by evaluating what modern vision science has offered compared to traditional Gestalt psychology, whether the authors can speak of a Gestalt revival, and where the remaining limitations and challenges lie.",
+   "citationCount": 1551,
+   "pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3482144/",
+   "url": "https://www.semanticscholar.org/paper/43c9ad9d3f0e17cc486ebd5f5bceb6611ad7b068",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "43c9ad9d3f0e17cc486ebd5f5bceb6611ad7b068",
+    "doi": "10.1037/a0029333"
+   },
+   "key": "doi:10.1037/a0029333",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:40:33Z",
+   "lastSeen": "2026-12-03T11:54:06Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:06Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（グラフ知覚）: bar-line message",
+     "url": "https://doi.org/10.3758/BF03201236"
+    }
+   ],
+   "title": "Bars and lines: A study of graphic communication",
+   "authors": [
+    "Jeffrey M. Zacks",
+    "B. Tversky"
+   ],
+   "year": 1999,
+   "venue": "Memory & Cognition",
+   "abstract": null,
+   "tldr": "These predictions predict that people should more readily associate bars with discrete comparisons between data points because bars are discrete entities and facilitate point estimates.",
+   "citationCount": 336,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/467a337884e2efcc2253aa0e4adc1a7651ee97d5",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "467a337884e2efcc2253aa0e4adc1a7651ee97d5",
+    "doi": "10.3758/bf03201236"
+   },
+   "key": "doi:10.3758/bf03201236",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:06Z",
+   "lastSeen": "2026-12-03T11:54:06Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:06Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（グラフ知覚）: graph comprehension review",
+     "url": "https://doi.org/10.1023/A:1013180410169"
+    }
+   ],
+   "title": "Review of Graph Comprehension Research: Implications for Instruction",
+   "authors": [
+    "P. Shah",
+    "James H. Hoeffner"
+   ],
+   "year": 2002,
+   "venue": null,
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 445,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/02491e2c97a4323dba5f4fee412f1b687777e748",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "02491e2c97a4323dba5f4fee412f1b687777e748",
+    "doi": "10.1023/a:1013180410169"
+   },
+   "key": "doi:10.1023/a:1013180410169",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:06Z",
+   "lastSeen": "2026-12-03T11:54:06Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:06Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（グラフ知覚）: chart size, horizon graphs",
+     "url": "https://doi.org/10.1145/1518701.1518897"
+    }
+   ],
+   "title": "Sizing the horizon: the effects of chart size and layering on the graphical perception of time series visualizations",
+   "authors": [
+    "Jeffrey Heer",
+    "Nicholas Kong",
+    "M. Agrawala"
+   ],
+   "year": 2009,
+   "venue": "International Conference on Human Factors in Computing Systems",
+   "abstract": "We investigate techniques for visualizing time series data and evaluate their effect in value comparison tasks. We compare line charts with horizon graphs - a space-efficient time series visualization technique - across a range of chart sizes, measuring the speed and accuracy of subjects' estimates of value differences between charts. We identify transition points at which reducing the chart height results in significantly differing drops in estimation accuracy across the compared chart types, and we find optimal positions in the speed-accuracy tradeoff curve at which viewers performed quickly without attendant drops in accuracy. Based on these results, we propose approaches for increasing data density that optimize graphical perception.",
+   "tldr": "This work identifies transition points at which reducing the chart height results in significantly differing drops in estimation accuracy across the compared chart types, and finds optimal positions in the speed-accuracy tradeoff curve.",
+   "citationCount": 377,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/097ab740c8c6e3482bf39255e192894d12147f68",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "097ab740c8c6e3482bf39255e192894d12147f68",
+    "doi": "10.1145/1518701.1518897"
+   },
+   "key": "doi:10.1145/1518701.1518897",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:06Z",
+   "lastSeen": "2026-12-03T11:54:06Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:06Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（グラフ知覚）: JND in charts",
+     "url": "https://doi.org/10.1109/TVCG.2021.3114874"
+    }
+   ],
+   "title": "Modeling Just Noticeable Differences in Charts",
+   "authors": [
+    "Min Lu",
+    "Joel Lanir",
+    "Chu-Feng Wang",
+    "Yucong Yao",
+    "Wen Zhang",
+    "O. Deussen",
+    "Hui Huang"
+   ],
+   "year": 2021,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": "One of the fundamental tasks in visualization is to compare two or more visual elements. However, it is often difficult to visually differentiate graphical elements encoding a small difference in value, such as the heights of similar bars in bar chart or angles of similar sections in pie chart. Perceptual laws can be used in order to model when and how we perceive this difference. In this work, we model the perception of Just Noticeable Differences (JNDs), the minimum difference in visual attributes that allow faithfully comparing similar elements, in charts. Specifically, we explore the relation between JNDs and two major visual variables: the intensity of visual elements and the distance between them, and study it in three charts: bar chart, pie chart and bubble chart. Through an empirical study, we identify main effects on JND for distance in bar charts, intensity in pie charts, and both distance and intensity in bubble charts. By fitting a linear mixed effects model, we model JND and find that JND grows as the exponential function of variables. We highlight several usage scenarios that make use of the JND modeling in which elements below the fitted JND are detected and enhanced with secondary visual cues for better discrimination.",
+   "tldr": null,
+   "citationCount": 26,
+   "pdf": "https://kops.uni-konstanz.de/bitstreams/43aba014-7810-4d2e-be39-90635100c392/download",
+   "url": "https://www.semanticscholar.org/paper/1fa20f951f39490355d6bb370cb094aba9a69956",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "1fa20f951f39490355d6bb370cb094aba9a69956",
+    "doi": "10.1109/tvcg.2021.3114874"
+   },
+   "key": "doi:10.1109/tvcg.2021.3114874",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:06Z",
+   "lastSeen": "2026-12-03T11:54:06Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:06Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（グラフ知覚）: individual differences",
+     "url": "https://doi.org/10.1109/TVCG.2022.3226463"
+    }
+   ],
+   "title": "The Risks of Ranking: Revisiting Graphical Perception to Model Individual Differences in Visualization Performance",
+   "authors": [
+    "R. Davis",
+    "Xiaoying Pu",
+    "Yiren Ding",
+    "Brian D. Hall",
+    "Karen Bonilla",
+    "Mi Feng",
+    "M. Kay",
+    "Lane T. Harrison"
+   ],
+   "year": 2022,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": "Graphical perception studies typically measure visualization encoding effectiveness using the error of an “average observer”, leading to canonical rankings of encodings for numerical attributes: e.g., position <inline-formula><tex-math notation=\"LaTeX\">$>$</tex-math><alternatives><mml:math><mml:mo>></mml:mo></mml:math><inline-graphic xlink:href=\"ding-ieq1-3226463.gif\"/></alternatives></inline-formula> area <inline-formula><tex-math notation=\"LaTeX\">$>$</tex-math><alternatives><mml:math><mml:mo>></mml:mo></mml:math><inline-graphic xlink:href=\"ding-ieq2-3226463.gif\"/></alternatives></inline-formula> angle <inline-formula><tex-math notation=\"LaTeX\">$>$</tex-math><alternatives><mml:math><mml:mo>></mml:mo></mml:math><inline-graphic xlink:href=\"ding-ieq3-3226463.gif\"/></alternatives></inline-formula> volume. Yet different people may vary in their ability to read different visualization types, leading to variance in this ranking across individuals not captured by population-level metrics using “average observer” models. One way we can bridge this gap is by recasting classic visual perception tasks as tools for assessing individual performance, in addition to overall visualization performance. In this article we replicate and extend Cleveland and McGill's graphical comparison experiment using Bayesian multilevel regression, using these models to explore individual differences in visualization skill from multiple perspectives. The results from experiments and modeling indicate that some people show patterns of accuracy that credibly deviate from the canonical rankings of visualization effectiveness. We discuss implications of these findings, such as a need for new ways to communicate visualization effectiveness to designers, how patterns in individuals’ responses may show systematic biases and strategies in visualization judgment, and how recasting classic visual perception tasks as tools for assessing individual performance may offer new ways to quantify aspects of visualization literacy. Experiment data, source code, and analysis scripts are available at the following repository: <uri>https://osf.io/8ub7t/?view_only=9be4798797404a4397be3c6fc2a68cc0</uri>.",
+   "tldr": "Significant findings are discussed, such as a need for new ways to communicate visualization effectiveness to designers, how patterns in individuals’ responses may show systematic biases and strategies in visualization judgment, and how recasting classic visual perception tasks as tools for assessing individual performance may offer new ways to quantify aspects of visualization literacy.",
+   "citationCount": 43,
+   "pdf": "https://arxiv.org/pdf/2212.10533",
+   "url": "https://www.semanticscholar.org/paper/efa8411bc78b3dc8870c9a951144ce3eadc3dd1f",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "efa8411bc78b3dc8870c9a951144ce3eadc3dd1f",
+    "arxiv": "2212.10533",
+    "doi": "10.1109/tvcg.2022.3226463"
+   },
+   "key": "arxiv:2212.10533",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:06Z",
+   "lastSeen": "2026-12-03T11:54:06Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:06Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（グラフ知覚）: channel effectiveness ranking（書籍）",
+     "url": "https://doi.org/10.1201/b17511"
+    }
+   ],
+   "title": "Visualization Analysis and Design",
+   "authors": [
+    "Tamara Munzner"
+   ],
+   "year": 2014,
+   "venue": null,
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 1224,
+   "pdf": null,
+   "url": "https://doi.org/10.1201/b17511",
+   "metaSource": "crossref",
+   "ids": {
+    "doi": "10.1201/b17511"
+   },
+   "key": "doi:10.1201/b17511",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:06Z",
+   "lastSeen": "2026-12-03T11:54:06Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:06Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（グラフ知覚）: perception for design（書籍、第4版）",
+     "url": null
+    }
+   ],
+   "title": "Information Visualization: Perception for Design",
+   "authors": [
+    "C. Ware"
+   ],
+   "year": 2000,
+   "venue": null,
+   "abstract": null,
+   "tldr": "The art and science of why the authors see objects the way they do are explored, and the author presents the key principles at work for a wide range of applications--resulting in visualization of improved clarity, utility, and persuasiveness.",
+   "citationCount": 1259,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/4cece3972628d0ce5384a5fe2ef5ceb964cba0d8",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "4cece3972628d0ce5384a5fe2ef5ceb964cba0d8"
+   },
+   "key": "s2:4cece3972628d0ce5384a5fe2ef5ceb964cba0d8",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:06Z",
+   "lastSeen": "2026-12-03T11:54:06Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:06Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（グラフ知覚）: Cleveland 1993、banking to 45°（書籍）",
+     "url": null
+    }
+   ],
+   "title": "Visualizing Data",
+   "authors": [
+    "J. Unpingco"
+   ],
+   "year": 2021,
+   "venue": "Python Programming for Data Analysis",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 0,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/ea041ecc3814c1bc7b3fc11a1366b01a0cf75a11",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "ea041ecc3814c1bc7b3fc11a1366b01a0cf75a11",
+    "doi": "10.1007/978-3-030-68952-0_6"
+   },
+   "key": "doi:10.1007/978-3-030-68952-0_6",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:06Z",
+   "lastSeen": "2026-12-03T11:54:06Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:06Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（記憶・ゲシュタルト）: Gestalt grouping laws",
+     "url": "https://doi.org/10.1007/BF00410640"
+    }
+   ],
+   "title": "Untersuchungen zur Lehre von der Gestalt. II",
+   "authors": [
+    "M. Wertheimer"
+   ],
+   "year": null,
+   "venue": null,
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 1878,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/caea865ab08c8defb93a4559cbcf47d424814635",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "caea865ab08c8defb93a4559cbcf47d424814635",
+    "doi": "10.1007/bf00410640"
+   },
+   "key": "doi:10.1007/bf00410640",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:06Z",
+   "lastSeen": "2026-12-03T11:54:06Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:06Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（記憶・ゲシュタルト）: Gestalt theory review",
+     "url": "https://doi.org/10.1037/a0029334"
+    }
+   ],
+   "title": "A Century of Gestalt Psychology in Visual Perception II. Conceptual and Theoretical Foundations",
+   "authors": [
+    "J. Wagemans",
+    "J. Feldman",
+    "S. Gepshtein",
+    "Ruth Kimchi",
+    "J. R. Pomerantz",
+    "P. A. van der Helm",
+    "C. van Leeuwen"
+   ],
+   "year": 2012,
+   "venue": "Psychological bulletin",
+   "abstract": "Our first review paper on the occasion of the centennial anniversary of Gestalt psychology focused on perceptual grouping and figure-ground organization. It concluded that further progress requires a reconsideration of the conceptual and theoretical foundations of the Gestalt approach, which is provided here. In particular, we review contemporary formulations of holism within an information-processing framework, allowing for operational definitions (e.g., integral dimensions, emergent features, configural superiority, global precedence, primacy of holistic/configural properties) and a refined understanding of its psychological implications (e.g., at the level of attention, perception, and decision). We also review four lines of theoretical progress regarding the law of Prägnanz—the brain’s tendency of being attracted towards states corresponding to the simplest possible organization, given the available stimulation. The first considers the brain as a complex adaptive system and explains how self-organization solves the conundrum of trading between robustness and flexibility of perceptual states. The second specifies the economy principle in terms of optimization of neural resources, showing that elementary sensors working independently to minimize uncertainty can respond optimally at the system level. The third considers how Gestalt percepts (e.g., groups, objects) are optimal given the available stimulation, with optimality specified in Bayesian terms. Fourth, Structural Information Theory explains how a Gestaltist visual system that focuses on internal coding efficiency yields external veridicality as a side-effect. To answer the fundamental question of why things look as they do, a further synthesis of these complementary perspectives is required.",
+   "tldr": null,
+   "citationCount": 590,
+   "pdf": "http://europepmc.org/articles/PMC3728284",
+   "url": "https://www.semanticscholar.org/paper/25b6d4915220ad3edf5a8cad943caceafdbece89",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "25b6d4915220ad3edf5a8cad943caceafdbece89",
+    "doi": "10.1037/a0029334"
+   },
+   "key": "doi:10.1037/a0029334",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:06Z",
+   "lastSeen": "2026-12-03T11:54:06Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:06Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（記憶・ゲシュタルト）: common region",
+     "url": "https://doi.org/10.1016/0010-0285(92)90014-S"
+    }
+   ],
+   "title": "Common region: a new principle of perceptual grouping.",
+   "authors": [
+    "S. Palmer"
+   ],
+   "year": 1992,
+   "venue": "Cognitive Psychology",
+   "abstract": null,
+   "tldr": "Demonstrations analogous to Wertheimer's original displays show that this factor strongly influences perceived grouping and is capable of overcoming the effects of other powerful grouping factors such as proximity and similarity.",
+   "citationCount": 337,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/be61827f45f151a967eba27c58b7826d8e230d49",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "be61827f45f151a967eba27c58b7826d8e230d49",
+    "doi": "10.1016/0010-0285(92)90014-s"
+   },
+   "key": "doi:10.1016/0010-0285(92)90014-s",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:06Z",
+   "lastSeen": "2026-12-03T11:54:06Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:06Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（記憶・ゲシュタルト）: uniform connectedness",
+     "url": "https://doi.org/10.3758/BF03200760"
+    }
+   ],
+   "title": "Rethinking perceptual organization: The role of uniform connectedness",
+   "authors": [
+    "S. Palmer",
+    "I. Rock"
+   ],
+   "year": 1994,
+   "venue": "Psychonomic Bulletin & Review",
+   "abstract": null,
+   "tldr": "It is argued that UC cannot be reduced to such grouping principles, because it is not a form of grouping at all, and a theoretical framework within which UC accounts for the initial (orentry level) organization of the visual field into primitive units is proposed.",
+   "citationCount": 722,
+   "pdf": "https://link.springer.com/content/pdf/10.3758/BF03200760.pdf",
+   "url": "https://www.semanticscholar.org/paper/1ee35bc10eb526fdfc86204eeab6660141327afe",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "1ee35bc10eb526fdfc86204eeab6660141327afe",
+    "doi": "10.3758/bf03200760"
+   },
+   "key": "doi:10.3758/bf03200760",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:06Z",
+   "lastSeen": "2026-12-03T11:54:06Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:06Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（記憶・ゲシュタルト）: visual working memory capacity",
+     "url": "https://doi.org/10.1038/36846"
+    }
+   ],
+   "title": "The capacity of visual working memory for features and conjunctions",
+   "authors": [
+    "R. Brambilla",
+    "N. Gnesutta",
+    "L. Minichiello",
+    "A. J. Roylance",
+    "C. Herron",
+    "D. Wolfer",
+    "C. Rossi-Arnaud"
+   ],
+   "year": 1997,
+   "venue": "Nature",
+   "abstract": null,
+   "tldr": "It is demonstrated that it is possible to retain information about only four colours or orientations in visual working memory at one time, but it is also possible to retaining both the colour and the orientation of four objects, indicating that visual workingMemory stores integrated objects rather than individual features.",
+   "citationCount": 4316,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/b418eca76c6557eccfd97caa8bb5a5c4cdc0a9a5",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "b418eca76c6557eccfd97caa8bb5a5c4cdc0a9a5",
+    "doi": "10.1038/36846"
+   },
+   "key": "doi:10.1038/36846",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:06Z",
+   "lastSeen": "2026-12-03T11:54:06Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:06Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（記憶・ゲシュタルト）: working memory capacity",
+     "url": "https://doi.org/10.1017/S0140525X01003922"
+    }
+   ],
+   "title": "The magical number 4 in short-term memory: A reconsideration of mental storage capacity",
+   "authors": [
+    "N. Cowan"
+   ],
+   "year": 2001,
+   "venue": "Behavioral and Brain Sciences",
+   "abstract": "Miller (1956) summarized evidence that people can remember about seven chunks in short-term memory (STM) tasks. However, that number was meant more as a rough estimate and a rhetorical device than as a real capacity limit. Others have since suggested that there is a more precise capacity limit, but that it is only three to five chunks. The present target article brings together a wide variety of data on capacity limits suggesting that the smaller capacity limit is real. Capacity limits will be useful in analyses of information processing only if the boundary conditions for observing them can be carefully described. Four basic conditions in which chunks can be identified and capacity limits can accordingly be observed are: (1) when information overload limits chunks to individual stimulus items, (2) when other steps are taken specifically to block the recoding of stimulus items into larger chunks, (3) in performance discontinuities caused by the capacity limit, and (4) in various indirect effects of the capacity limit. Under these conditions, rehearsal and long-term memory cannot be used to combine stimulus items into chunks of an unknown size; nor can storage mechanisms that are not capacity-limited, such as sensory memory, allow the capacity-limited storage mechanism to be refilled during recall. A single, central capacity limit averaging about four chunks is implicated along with other, noncapacity-limited sources. The pure STM capacity limit expressed in chunks is distinguished from compound STM limits obtained when the number of separately held chunks is unclear. Reasons why pure capacity estimates fall within a narrow range are discussed and a capacity limit for the focus of attention is proposed.",
+   "tldr": "A wide variety of data on capacity limits suggesting that the smaller capacity limit in short-term memory tasks is real is brought together and a capacity limit for the focus of attention is proposed.",
+   "citationCount": 6852,
+   "pdf": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/44023F1147D4A1D44BDC0AD226838496/S0140525X01003922a.pdf/div-class-title-the-magical-number-4-in-short-term-memory-a-reconsideration-of-mental-storage-capacity-div.pdf",
+   "url": "https://www.semanticscholar.org/paper/c8f359b3967ddef8e6d7f6ad58213a543d33ea22",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "c8f359b3967ddef8e6d7f6ad58213a543d33ea22",
+    "doi": "10.1017/s0140525x01003922"
+   },
+   "key": "doi:10.1017/s0140525x01003922",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:06Z",
+   "lastSeen": "2026-12-03T11:54:06Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:06Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（記憶・ゲシュタルト）: 7±2 / chunking",
+     "url": "https://doi.org/10.1037/h0043158"
+    }
+   ],
+   "title": "The magical number seven plus or minus two: some limits on our capacity for processing information.",
+   "authors": [
+    "G. Miller"
+   ],
+   "year": 1956,
+   "venue": "Psychology Review",
+   "abstract": null,
+   "tldr": "The theory provides us with a yardstick for calibrating the authors' stimulus materials and for measuring the performance of their subjects, and the concepts and measures provided by the theory provide a quantitative way of getting at some of these questions.",
+   "citationCount": 23427,
+   "pdf": "http://www.sns.ias.edu/%7Etlusty/courses/InfoInBio/Papers/Miller1956.pdf",
+   "url": "https://www.semanticscholar.org/paper/a15174ed603bae1b101c4655111bb511787b95b4",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "a15174ed603bae1b101c4655111bb511787b95b4",
+    "doi": "10.1037/h0043158"
+   },
+   "key": "doi:10.1037/h0043158",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:06Z",
+   "lastSeen": "2026-12-03T11:54:06Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:06Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（記憶・ゲシュタルト）: Baddeley & Hitch 1974",
+     "url": "https://doi.org/10.1016/S0079-7421(08)60452-1"
+    }
+   ],
+   "title": "Working Memory",
+   "authors": [
+    "A. Baddeley",
+    "G. Hitch"
+   ],
+   "year": 1974,
+   "venue": "The psychology of learning and motivation",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 0,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/72449bb497c4245fba527a8622f3566fda6b91fe",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "72449bb497c4245fba527a8622f3566fda6b91fe",
+    "doi": "10.1016/s0079-7421(08)60452-1"
+   },
+   "key": "doi:10.1016/s0079-7421(08)60452-1",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:06Z",
+   "lastSeen": "2026-12-03T11:54:06Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:06Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（記憶・ゲシュタルト）: episodic buffer",
+     "url": "https://doi.org/10.1016/S1364-6613(00)01538-2"
+    }
+   ],
+   "title": "The episodic buffer: a new component of working memory?",
+   "authors": [
+    "A. Baddeley"
+   ],
+   "year": 2000,
+   "venue": "Trends in Cognitive Sciences",
+   "abstract": null,
+   "tldr": "The revised model differs from the old principally in focussing attention on the processes of integrating information, rather than on the isolation of the subsystems, which provides a better basis for tackling the more complex aspects of executive control in working memory.",
+   "citationCount": 7405,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/5881d5ba77287246ff903f56690912bb0e174ed4",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "5881d5ba77287246ff903f56690912bb0e174ed4",
+    "doi": "10.1016/s1364-6613(00)01538-2"
+   },
+   "key": "doi:10.1016/s1364-6613(00)01538-2",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:06Z",
+   "lastSeen": "2026-12-03T11:54:06Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:53:53Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（グラフ知覚）: expressiveness/effectiveness ranking (APT)",
+     "url": "https://doi.org/10.1145/22949.22950"
+    }
+   ],
+   "title": "Automating the design of graphical presentations of relational information",
+   "authors": [
+    "Jock D. Mackinlay"
+   ],
+   "year": 1986,
+   "venue": "ACM Transactions on Graphics",
+   "abstract": null,
+   "tldr": "The goal of the research described in this paper is to develop an application-independent presentation tool that automatically designs effective graphical presentations (such as bar charts, scatter plots, and connected graphs) of relational information.",
+   "citationCount": 2057,
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/22949.22950",
+   "url": "https://www.semanticscholar.org/paper/f03eb469a1c83d97559960f8c4509423e4481b68",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "f03eb469a1c83d97559960f8c4509423e4481b68",
+    "doi": "10.1145/22949.22950"
+   },
+   "key": "doi:10.1145/22949.22950",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:53:53Z",
+   "lastSeen": "2026-12-03T11:53:53Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:53:53Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（グラフ知覚）: visual variables（書籍）",
+     "url": null
+    }
+   ],
+   "title": "Semiology of Graphics - Diagrams, Networks, Maps",
+   "authors": [
+    "J. Bertin",
+    "W. Berg"
+   ],
+   "year": 2010,
+   "venue": null,
+   "abstract": null,
+   "tldr": "This work is an unprecedented attempt to synthesize principles of graphic communication with the logic of standard rules applied to writing and topography in an array of more than 1,000 maps and diagrams.",
+   "citationCount": 1282,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/22be1cebc94d9eedc2cc6c000bee5222a37a9fd0",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "22be1cebc94d9eedc2cc6c000bee5222a37a9fd0"
+   },
+   "key": "s2:22be1cebc94d9eedc2cc6c000bee5222a37a9fd0",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:53:53Z",
+   "lastSeen": "2026-12-03T11:53:53Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:53:53Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（グラフ知覚）: pie chart perception",
+     "url": "https://doi.org/10.2312/eurovisshort.20161167"
+    }
+   ],
+   "title": "Judgment Error in Pie Chart Variations",
+   "authors": [
+    "R. Kosara",
+    "Drew Skau"
+   ],
+   "year": 2016,
+   "venue": "Eurographics Conference on Visualization",
+   "abstract": null,
+   "tldr": "This paper tests several pie chart variations that are popular in information graphics: exploded pie chart, pie with larger slice, elliptical pie, and square pie to find that even variants that do not distort central angle cause greater error than regular pie charts.",
+   "citationCount": 33,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/39facd1fdde846c655fa6d468839814d9384c744",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "39facd1fdde846c655fa6d468839814d9384c744",
+    "doi": "10.2312/eurovisshort.20161167"
+   },
+   "key": "doi:10.2312/eurovisshort.20161167",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:53:53Z",
+   "lastSeen": "2026-12-03T11:53:53Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:53:53Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（グラフ知覚）: pie chart perception",
+     "url": "https://doi.org/10.1111/cgf.12888"
+    }
+   ],
+   "title": "Arcs, Angles, or Areas: Individual Data Encodings in Pie and Donut Charts",
+   "authors": [
+    "Drew Skau",
+    "R. Kosara"
+   ],
+   "year": 2016,
+   "venue": "Computer graphics forum (Print)",
+   "abstract": null,
+   "tldr": "Variations of pie charts are designed to test the importance of individual encodings for reading accuracy and point to angle being the least important visual cue for both charts, and the donut chart being as accurate as the traditional pie chart.",
+   "citationCount": 102,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/b38583deeb48bf3f90fc0ae49a471dd8a3b430a3",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "b38583deeb48bf3f90fc0ae49a471dd8a3b430a3",
+    "doi": "10.1111/cgf.12888"
+   },
+   "key": "doi:10.1111/cgf.12888",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:53:53Z",
+   "lastSeen": "2026-12-03T11:53:53Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:53:53Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（グラフ知覚）: pie chart perception",
+     "url": "https://doi.org/10.1109/VISUAL.2019.8933547"
+    }
+   ],
+   "title": "Evidence for Area as the Primary Visual Cue in Pie Charts",
+   "authors": [
+    "R. Kosara"
+   ],
+   "year": 2019,
+   "venue": "Visual ..",
+   "abstract": "The long-standing assumption of angle as the primary visual cue used to read pie charts has recently been called into question. We conducted a controlled, preregistered study using parallel-projected 3D pie charts. Angle, area, and arc length differ dramatically when projected and change over a large range of values. Modeling these changes and comparing them to study participants’ estimates allows us to rank the different visual cues by model fit. Area emerges as the most likely cue used to read pie charts.",
+   "tldr": "Area emerges as the most likely cue used to read pie charts in a controlled, preregistered study using parallel-projected 3D pie charts.",
+   "citationCount": 29,
+   "pdf": "https://osf.io/7y842",
+   "url": "https://www.semanticscholar.org/paper/597f7f1afacbb90e982e9f9c8f288de1a2da6766",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "597f7f1afacbb90e982e9f9c8f288de1a2da6766",
+    "doi": "10.1109/visual.2019.8933547"
+   },
+   "key": "doi:10.1109/visual.2019.8933547",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:53:53Z",
+   "lastSeen": "2026-12-03T11:53:53Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:53:53Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（グラフ知覚）: bar chart perception",
+     "url": "https://doi.org/10.1109/TVCG.2014.2346320"
+    }
+   ],
+   "title": "Four Experiments on the Perception of Bar Charts",
+   "authors": [
+    "Justin Talbot",
+    "Vidya Setlur",
+    "Anushka Anand"
+   ],
+   "year": 2014,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 155,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/52f556b99da76ca7c597d1a0b274805fa6314d8a",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "52f556b99da76ca7c597d1a0b274805fa6314d8a",
+    "doi": "10.1109/tvcg.2014.2346320"
+   },
+   "key": "doi:10.1109/tvcg.2014.2346320",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:53:53Z",
+   "lastSeen": "2026-12-03T11:53:53Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:53:53Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（グラフ知覚）: Weber's law, correlation perception",
+     "url": "https://doi.org/10.1109/TVCG.2014.2346979"
+    }
+   ],
+   "title": "Ranking Visualizations of Correlation Using Weber's Law",
+   "authors": [
+    "Lane T. Harrison",
+    "Fu-Meng Yang",
+    "S. Franconeri",
+    "R. Chang"
+   ],
+   "year": 2014,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 242,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/b443c6c47a5263a7902c8207bf0a40707234412a",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "b443c6c47a5263a7902c8207bf0a40707234412a",
+    "doi": "10.1109/tvcg.2014.2346979"
+   },
+   "key": "doi:10.1109/tvcg.2014.2346979",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:53:53Z",
+   "lastSeen": "2026-12-03T11:53:53Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:53:53Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（グラフ知覚）: Weber's law reanalysis",
+     "url": "https://doi.org/10.1109/TVCG.2015.2467671"
+    }
+   ],
+   "title": "Beyond Weber's Law: A Second Look at Ranking Visualizations of Correlation",
+   "authors": [
+    "Matthew Kay",
+    "Jeffrey Heer"
+   ],
+   "year": 2016,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 128,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/9b586e52e41be41dfb5a28d89a6b95427cdab22e",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "9b586e52e41be41dfb5a28d89a6b95427cdab22e",
+    "doi": "10.1109/tvcg.2015.2467671"
+   },
+   "key": "doi:10.1109/tvcg.2015.2467671",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:53:53Z",
+   "lastSeen": "2026-12-03T11:53:53Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:53:53Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（グラフ知覚）: correlation perception, JND",
+     "url": "https://doi.org/10.1111/j.1467-8659.2009.01694.x"
+    }
+   ],
+   "title": "The Perception of Correlation in Scatterplots",
+   "authors": [
+    "Ronald A. Rensink",
+    "Gideon Baldridge"
+   ],
+   "year": 2010,
+   "venue": "Computer graphics forum (Print)",
+   "abstract": null,
+   "tldr": "A rigorous way to evaluate the visual perception of correlation in scatterplots is presented, based on classical psychophysical methods originally developed for simple properties such as brightness.",
+   "citationCount": 182,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/69feaf368666804f3f2bb9a121dd070a981966db",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "69feaf368666804f3f2bb9a121dd070a981966db",
+    "doi": "10.1111/j.1467-8659.2009.01694.x"
+   },
+   "key": "doi:10.1111/j.1467-8659.2009.01694.x",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:53:53Z",
+   "lastSeen": "2026-12-03T11:53:53Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:53:53Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（グラフ知覚）: correlation perception",
+     "url": "https://doi.org/10.3758/s13423-016-1174-7"
+    }
+   ],
+   "title": "The nature of correlation perception in scatterplots",
+   "authors": [
+    "Ronald A. Rensink"
+   ],
+   "year": 2016,
+   "venue": "Psychonomic Bulletin & Review",
+   "abstract": "For scatterplots with gaussian distributions of dots, the perception of Pearson correlation r can be described by two simple laws: a linear one for discrimination, and a logarithmic one for perceived magnitude (Rensink & Baldridge, 2010). The underlying perceptual mechanisms, however, remain poorly understood. To cast light on these, four different distributions of datapoints were examined. The first had 100 points with equal variance in both dimensions. Consistent with earlier results, just noticeable difference (JND) was a linear function of the distance away from r = 1, and the magnitude of perceived correlation a logarithmic function of this quantity. In addition, these laws were linked, with the intercept of the JND line being the inverse of the bias in perceived magnitude. Three other conditions were also examined: a dot cloud with 25 points, a horizontal compression of the cloud, and a cloud with a uniform distribution of dots. Performance was found to be similar in all conditions. The generality and form of these laws suggest that what underlies correlation perception is not a geometric structure such as the shape of the dot cloud, but the shape of the probability distribution of the dots, likely inferred via a form of ensemble coding. It is suggested that this reflects the ability of observers to perceive the information entropy in an image, with this quantity used as a proxy for Pearson correlation.",
+   "tldr": "The generality and form of these laws suggest that what underlies correlation perception is not a geometric structure such as the shape of the dot cloud, but theshape of the probability distribution of the dots, likely inferred via a form of ensemble coding.",
+   "citationCount": 71,
+   "pdf": "https://link.springer.com/content/pdf/10.3758/s13423-016-1174-7.pdf",
+   "url": "https://www.semanticscholar.org/paper/ad89d074b444951e173d2338259aba11fe879873",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "ad89d074b444951e173d2338259aba11fe879873",
+    "doi": "10.3758/s13423-016-1174-7"
+   },
+   "key": "doi:10.3758/s13423-016-1174-7",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:53:53Z",
+   "lastSeen": "2026-12-03T11:53:53Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:53:53Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（グラフ知覚）: color difference, mark size",
+     "url": "https://doi.org/10.1109/TVCG.2017.2744359"
+    }
+   ],
+   "title": "Modeling Color Difference for Visualization Design",
+   "authors": [
+    "D. Szafir"
+   ],
+   "year": 2018,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 224,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/6c8bb037129f0397711ccb4f7f5285097bf394c7",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "6c8bb037129f0397711ccb4f7f5285097bf394c7",
+    "doi": "10.1109/tvcg.2017.2744359"
+   },
+   "key": "doi:10.1109/tvcg.2017.2744359",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:53:53Z",
+   "lastSeen": "2026-12-03T11:53:53Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:53:53Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（グラフ知覚）: perceptual bias",
+     "url": "https://doi.org/10.1145/3231772"
+    }
+   ],
+   "title": "The good, the bad, and the biased",
+   "authors": [
+    "D. Szafir"
+   ],
+   "year": 2018,
+   "venue": "Interactions",
+   "abstract": "→ Visualizations allow people to readily analyze and communicate data. However, many common visualization designs lead to engaging imagery but false conclusions. → By understanding what people see when they look at a visualization, we can design visualizations that support more accurate data analysis and avoid unnecessary biases. to help people see what matters. This article reviews common visualization practices that may inhibit effective analysis, why these designs are problematic, and how to avoid them. The discussion illustrates a need to better understand how visualizations can support flexible and accurate data analysis while mitigating potential sources of bias. Glancing at the bar chart in Figure 1 will likely convince you that one method performs twice as well as the other. However, this visualization is misleading: The true difference between methods is only 5 percent. Talks and articles frequently feature flashy visualizations like this—visualizations Data visualizations allow people to readily explore and communicate knowledge drawn from data. Visualization methods range from standard scatterplots and line graphs to intricate interactive systems for analyzing large data volumes at a glance. But how can we craft visualizations that effectively communicate the right information from our data? What aspects of data and design need to come together to develop accurate insights? The answer lies in the way we see the world: People use their visual and cognitive systems (i.e., our eyes and brain) to extract meaning from visualized data. However, flashy visualizations are not always optimized The Good, the Bad, and the Biased: Five Ways Visualizations Can Mislead (and How to Fix Them)",
+   "tldr": "Common visualization practices that may inhibit effective analysis are reviewed, why these designs are problematic, and how to avoid them.",
+   "citationCount": 40,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/82f2c4b0b93db3523f17a7b8516a4c056a3d9835",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "82f2c4b0b93db3523f17a7b8516a4c056a3d9835",
+    "doi": "10.1145/3231772"
+   },
+   "key": "doi:10.1145/3231772",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:53:53Z",
+   "lastSeen": "2026-12-03T11:53:53Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:53:53Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（グラフ知覚）: banking to 45°",
+     "url": "https://doi.org/10.1080/01621459.1988.10478598"
+    }
+   ],
+   "title": "The Shape Parameter of a Two-Variable Graph",
+   "authors": [
+    "W. Cleveland",
+    "M. E. Mcgill",
+    "R. McGill"
+   ],
+   "year": 1988,
+   "venue": null,
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 94,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/3cce7292df500bd034d821936a8f4bc2bb7b51e9",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "3cce7292df500bd034d821936a8f4bc2bb7b51e9",
+    "doi": "10.1080/01621459.1988.10478598"
+   },
+   "key": "doi:10.1080/01621459.1988.10478598",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:53:53Z",
+   "lastSeen": "2026-12-03T11:53:53Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:53:53Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（グラフ知覚）: multi-scale banking",
+     "url": "https://doi.org/10.1109/TVCG.2006.163"
+    }
+   ],
+   "title": "Multi-Scale Banking to 45 Degrees",
+   "authors": [
+    "Jeffrey Heer",
+    "M. Agrawala"
+   ],
+   "year": 2006,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 74,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/63fe1cf45afae35a9120d67e825fc11e893bfb64",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "63fe1cf45afae35a9120d67e825fc11e893bfb64",
+    "doi": "10.1109/tvcg.2006.163"
+   },
+   "key": "doi:10.1109/tvcg.2006.163",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:53:53Z",
+   "lastSeen": "2026-12-03T11:53:53Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:53:53Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（グラフ知覚）: aspect ratio selection",
+     "url": "https://doi.org/10.1109/TVCG.2011.167"
+    }
+   ],
+   "title": "Arc Length-Based Aspect Ratio Selection",
+   "authors": [
+    "Justin Talbot",
+    "J. Gerth",
+    "P. Hanrahan"
+   ],
+   "year": 2011,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 34,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/2b4360b4f2067cc058d663d0050f39df9b0b8a12",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "2b4360b4f2067cc058d663d0050f39df9b0b8a12",
+    "doi": "10.1109/tvcg.2011.167"
+   },
+   "key": "doi:10.1109/tvcg.2011.167",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:53:53Z",
+   "lastSeen": "2026-12-03T11:53:53Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:53:53Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（グラフ知覚）: slope perception",
+     "url": "https://doi.org/10.1109/TVCG.2012.196"
+    }
+   ],
+   "title": "An Empirical Model of Slope Ratio Comparisons",
+   "authors": [
+    "Justin Talbot",
+    "J. Gerth",
+    "P. Hanrahan"
+   ],
+   "year": 2012,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 58,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/88548dc06bf61d456886e8888e423637ae603ec6",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "88548dc06bf61d456886e8888e423637ae603ec6",
+    "doi": "10.1109/tvcg.2012.196"
+   },
+   "key": "doi:10.1109/tvcg.2012.196",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:53:53Z",
+   "lastSeen": "2026-12-03T11:53:53Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:53:53Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（グラフ知覚）: uncertainty, within-the-bar bias",
+     "url": "https://doi.org/10.1109/TVCG.2014.2346298"
+    }
+   ],
+   "title": "Error Bars Considered Harmful: Exploring Alternate Encodings for Mean and Error",
+   "authors": [
+    "Michael Correll",
+    "Michael Gleicher"
+   ],
+   "year": 2014,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": "When making an inference or comparison with uncertain, noisy, or incomplete data, measurement error and confidence intervals can be as important for judgment as the actual mean values of different groups. These often misunderstood statistical quantities are frequently represented by bar charts with error bars. This paper investigates drawbacks with this standard encoding, and considers a set of alternatives designed to more effectively communicate the implications of mean and error data to a general audience, drawing from lessons learned from the use of visual statistics in the information visualization community. We present a series of crowd-sourced experiments that confirm that the encoding of mean and error significantly changes how viewers make decisions about uncertain data. Careful consideration of design tradeoffs in the visual presentation of data results in human reasoning that is more consistently aligned with statistical inferences. We suggest the use of gradient plots (which use transparency to encode uncertainty) and violin plots (which use width) as better alternatives for inferential tasks than bar charts with error bars.",
+   "tldr": "It is confirmed that the encoding of mean and error significantly changes how viewers make decisions about uncertain data, and the use of gradient plots and violin plots are suggested as better alternatives for inferential tasks than bar charts with error bars.",
+   "citationCount": 273,
+   "pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6214189/",
+   "url": "https://www.semanticscholar.org/paper/d070b5c773240609ff6edf66b511b2e7f225e45b",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "d070b5c773240609ff6edf66b511b2e7f225e45b",
+    "doi": "10.1109/tvcg.2014.2346298"
+   },
+   "key": "doi:10.1109/tvcg.2014.2346298",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:53:53Z",
+   "lastSeen": "2026-12-03T11:53:53Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:53:53Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（グラフ知覚）: information-processing model",
+     "url": "https://doi.org/10.1080/01621459.1987.10478448"
+    }
+   ],
+   "title": "An Information-Processing Analysis of Graph Perception",
+   "authors": [
+    "David K. Simkin",
+    "R. Hastie"
+   ],
+   "year": 1987,
+   "venue": null,
+   "abstract": null,
+   "tldr": "This work began its investigations by gathering evidence that people have generic expectations about what types of information will be the major messages in various types of graphs, and suggested how graph type and judgment type would interact to determine the speed and accuracy of quantitative information extraction.",
+   "citationCount": 348,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/05c5960461a28f6b149c21127ebd849b32035bc3",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "05c5960461a28f6b149c21127ebd849b32035bc3",
+    "doi": "10.1080/01621459.1987.10478448"
+   },
+   "key": "doi:10.1080/01621459.1987.10478448",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:53:53Z",
+   "lastSeen": "2026-12-03T11:53:53Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:53:53Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（グラフ知覚）: pie vs. bar charts",
+     "url": "https://doi.org/10.1002/acp.2350050106"
+    }
+   ],
+   "title": "Displaying proportions and percentages",
+   "authors": [
+    "I. Spence",
+    "S. Lewandowsky"
+   ],
+   "year": 1991,
+   "venue": null,
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 183,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/292b2fa1bbb7373679882439c35353e64ee52337",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "292b2fa1bbb7373679882439c35353e64ee52337",
+    "doi": "10.1002/acp.2350050106"
+   },
+   "key": "doi:10.1002/acp.2350050106",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:53:53Z",
+   "lastSeen": "2026-12-03T11:53:53Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:53:53Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（グラフ知覚）: graph perception review",
+     "url": "https://doi.org/10.1177/0049124189018002002"
+    }
+   ],
+   "title": "The Perception of Statistical Graphs",
+   "authors": [
+    "S. Lewandowsky",
+    "I. Spence"
+   ],
+   "year": 1989,
+   "venue": null,
+   "abstract": null,
+   "tldr": "Several empirical studies designed to explore the suitability of various graphs for a variety of purposes are reviewed, and the relevant theoretical psychological literature is discussed.",
+   "citationCount": 108,
+   "pdf": "https://shareok.org/bitstreams/2595994e-1118-4005-9f98-5cd2f7a1046a/download",
+   "url": "https://www.semanticscholar.org/paper/5789805c6885deea09ee917214d9273c9d8fb93e",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "5789805c6885deea09ee917214d9273c9d8fb93e",
+    "doi": "10.1177/0049124189018002002"
+   },
+   "key": "doi:10.1177/0049124189018002002",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:53:53Z",
+   "lastSeen": "2026-12-03T11:53:53Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:53:40Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（注意）: inattentional blindness",
+     "url": "https://doi.org/10.1068/p281059"
+    }
+   ],
+   "title": "Gorillas in Our Midst: Sustained Inattentional Blindness for Dynamic Events",
+   "authors": [
+    "D. Simons",
+    "C. Chabris"
+   ],
+   "year": 1999,
+   "venue": "Perception",
+   "abstract": null,
+   "tldr": "A new study builds on classic studies of divided visual attention to examine inattentional blindness for complex objects and events in dynamic scenes and suggests that the likelihood of noticing an unexpected object depends on the similarity of that object to other objects in the display and on how difficult the priming monitoring task is.",
+   "citationCount": 2993,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/819c8ebdf35f0966b6dc041624d5bfa87f850efa",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "819c8ebdf35f0966b6dc041624d5bfa87f850efa",
+    "doi": "10.1068/p281059"
+   },
+   "key": "doi:10.1068/p281059",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:53:40Z",
+   "lastSeen": "2026-12-03T11:53:40Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:53:40Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（注意）: useful field of view",
+     "url": "https://doi.org/10.1364/JOSAA.5.002210"
+    }
+   ],
+   "title": "Age and visual search: expanding the useful field of view.",
+   "authors": [
+    "K. Ball",
+    "B. L. Beard",
+    "D. Roenker",
+    "Richard Miller",
+    "David S. Griggs"
+   ],
+   "year": 1988,
+   "venue": "Journal of the Optical Society of America. A, Optics and image science",
+   "abstract": null,
+   "tldr": "A model incorporating the effects of distractors and secondary task demands was developed to aid in predicting visual search performance and found a reduction in the size of the field as a function of age.",
+   "citationCount": 898,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/e050cd562736c50da65e1138125e785cb50bf161",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "e050cd562736c50da65e1138125e785cb50bf161",
+    "doi": "10.1364/josaa.5.002210"
+   },
+   "key": "doi:10.1364/josaa.5.002210",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:53:40Z",
+   "lastSeen": "2026-12-03T11:53:40Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:53:40Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（注意）: preattentive processing",
+     "url": "https://doi.org/10.1016/S0734-189X(85)80004-9"
+    }
+   ],
+   "title": "Preattentive processing in vision",
+   "authors": [
+    "A. Treisman"
+   ],
+   "year": 1985,
+   "venue": "Computer Vision Graphics and Image Processing",
+   "abstract": null,
+   "tldr": "Visual analysis appears to be functionally divided between an early preattentive level of processing at which simple features are coded spatially in parallel and a later stage at which focused attention is required to conjoin the separate features into coherent objects.",
+   "citationCount": 1092,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/77f3da5da09923ad44e225f75c0aa6b5e946d534",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "77f3da5da09923ad44e225f75c0aa6b5e946d534",
+    "doi": "10.1016/s0734-189x(85)80004-9"
+   },
+   "key": "doi:10.1016/s0734-189x(85)80004-9",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:53:40Z",
+   "lastSeen": "2026-12-03T11:53:40Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:53:40Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（注意）: change blindness",
+     "url": "https://doi.org/10.1111/j.1467-9280.1997.tb00427.x"
+    }
+   ],
+   "title": "TO SEE OR NOT TO SEE: The Need for Attention to Perceive Changes in Scenes",
+   "authors": [
+    "Ronald A. Rensink",
+    "J. O'Regan",
+    "James J. Clark"
+   ],
+   "year": 1997,
+   "venue": null,
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 415,
+   "pdf": "https://philpapers.org/archive/RENTSO.pdf",
+   "url": "https://www.semanticscholar.org/paper/644145f29d1463647821378536994e03f4fe4964",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "644145f29d1463647821378536994e03f4fe4964",
+    "doi": "10.1111/j.1467-9280.1997.tb00427.x"
+   },
+   "key": "doi:10.1111/j.1467-9280.1997.tb00427.x",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:53:40Z",
+   "lastSeen": "2026-12-03T11:53:40Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:53:40Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（注意）: ensemble coding",
+     "url": "https://doi.org/10.1167/16.5.11"
+    }
+   ],
+   "title": "Four types of ensemble coding in data visualizations.",
+   "authors": [
+    "D. Szafir",
+    "Steve Haroz",
+    "Michael Gleicher",
+    "S. Franconeri"
+   ],
+   "year": 2016,
+   "venue": "Journal of Vision",
+   "abstract": "Ensemble coding supports rapid extraction of visual statistics about distributed visual information. Researchers typically study this ability with the goal of drawing conclusions about how such coding extracts information from natural scenes. Here we argue that a second domain can serve as another strong inspiration for understanding ensemble coding: graphs, maps, and other visual presentations of data. Data visualizations allow observers to leverage their ability to perform visual ensemble statistics on distributions of spatial or featural visual information to estimate actual statistics on data. We survey the types of visual statistical tasks that occur within data visualizations across everyday examples, such as scatterplots, and more specialized images, such as weather maps or depictions of patterns in text. We divide these tasks into four categories: identification of sets of values, summarization across those values, segmentation of collections, and estimation of structure. We point to unanswered questions for each category and give examples of such cross-pollination in the current literature. Increased collaboration between the data visualization and perceptual psychology research communities can inspire new solutions to challenges in visualization while simultaneously exposing unsolved problems in perception research.",
+   "tldr": "It is argued that a second domain can serve as another strong inspiration for understanding ensemble coding: graphs, maps, and other visual presentations of data.",
+   "citationCount": 135,
+   "pdf": "https://jov.arvojournals.org/arvo/content_public/journal/jov/935062/i1534-7362-16-5-11.pdf",
+   "url": "https://www.semanticscholar.org/paper/12c4aa26fe219e10b660359392392a5083e5ec01",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "12c4aa26fe219e10b660359392392a5083e5ec01",
+    "doi": "10.1167/16.5.11"
+   },
+   "key": "doi:10.1167/16.5.11",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:53:40Z",
+   "lastSeen": "2026-12-03T11:53:40Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:53:40Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（注意）: ensemble perception in visualization",
+     "url": "https://doi.org/10.1109/TVCG.2013.183"
+    }
+   ],
+   "title": "Perception of Average Value in Multiclass Scatterplots",
+   "authors": [
+    "Michael Gleicher",
+    "Michael Correll",
+    "Christine E. Nothelfer",
+    "S. Franconeri"
+   ],
+   "year": 2013,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": "The visual system can make highly efficient aggregate judgements about a set of objects, with speed roughly independent of the number of objects considered. While there is a rich literature on these mechanisms and their ramifications for visual summarization tasks, this prior work rarely considers more complex tasks requiring multiple judgements over long periods of time, and has not considered certain critical aggregation types, such as the localization of the mean value of a set of points. In this paper, we explore these questions using a common visualization task as a case study: relative mean value judgements within multi-class scatterplots. We describe how the perception literature provides a set of expected constraints on the task, and evaluate these predictions with a large-scale perceptual study with crowd-sourced participants. Judgements are no harder when each set contains more points, redundant and conflicting encodings, as well as additional sets, do not strongly affect performance, and judgements are harder when using less salient encodings. These results have concrete ramifications for the design of scatterplots.",
+   "tldr": "How the perception literature provides a set of expected constraints on the task is described, and predictions are evaluated with a large-scale perceptual study with crowd-sourced participants, which has concrete ramifications for the design of scatterplots.",
+   "citationCount": 120,
+   "pdf": "http://europepmc.org/articles/PMC4007001",
+   "url": "https://www.semanticscholar.org/paper/678c3e8c2ca983ee53107a4510aab7eba239d542",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "678c3e8c2ca983ee53107a4510aab7eba239d542",
+    "doi": "10.1109/tvcg.2013.183"
+   },
+   "key": "doi:10.1109/tvcg.2013.183",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:53:40Z",
+   "lastSeen": "2026-12-03T11:53:40Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:53:40Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（注意）: saliency model for visualization",
+     "url": "https://doi.org/10.1109/TVCG.2017.2743939"
+    }
+   ],
+   "title": "Data Visualization Saliency Model: A Tool for Evaluating Abstract Data Visualizations",
+   "authors": [
+    "L. Matzen",
+    "Michael J. Haass",
+    "Kristin M. Divis",
+    "Zhiyuan Wang",
+    "Andrew T. Wilson"
+   ],
+   "year": 2018,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 77,
+   "pdf": "https://www.osti.gov/servlets/purl/1377597",
+   "url": "https://www.semanticscholar.org/paper/6587631a579de49695ff3f4b8d8f60f7e8ad4105",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "6587631a579de49695ff3f4b8d8f60f7e8ad4105",
+    "doi": "10.1109/tvcg.2017.2743939"
+   },
+   "key": "doi:10.1109/tvcg.2017.2743939",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:53:40Z",
+   "lastSeen": "2026-12-03T11:53:40Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:53:40Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（注意）: visual attention in visualization (eye tracking)",
+     "url": "https://doi.org/10.1109/TVCG.2015.2467732"
+    }
+   ],
+   "title": "Beyond Memorability: Visualization Recognition and Recall",
+   "authors": [
+    "Michelle A. Borkin",
+    "Z. Bylinskii",
+    "Nam Wook Kim",
+    "Constance M. Bainbridge",
+    "Chelsea S. Yeh",
+    "Daniel Borkin",
+    "H. Pfister",
+    "A. Oliva"
+   ],
+   "year": 2016,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 395,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/00a176e6dd7fdcea0a1b55f574048994724dfa32",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "00a176e6dd7fdcea0a1b55f574048994724dfa32",
+    "doi": "10.1109/tvcg.2015.2467732"
+   },
+   "key": "doi:10.1109/tvcg.2015.2467732",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:53:40Z",
+   "lastSeen": "2026-12-03T11:53:40Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:53:40Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（注意）: visual importance prediction",
+     "url": "https://doi.org/10.1145/3126594.3126653"
+    }
+   ],
+   "title": "Learning Visual Importance for Graphic Designs and Data Visualizations",
+   "authors": [
+    "Z. Bylinskii",
+    "Nam Wook Kim",
+    "Peter O'Donovan",
+    "Sami Alsheikh",
+    "Spandan Madan",
+    "H. Pfister",
+    "F. Durand",
+    "Bryan C. Russell",
+    "A. Hertzmann"
+   ],
+   "year": 2017,
+   "venue": "ACM Symposium on User Interface Software and Technology",
+   "abstract": "Knowing where people look and click on visual designs can provide clues about how the designs are perceived, and where the most important or relevant content lies. The most important content of a visual design can be used for effective summarization or to facilitate retrieval from a database. We present automated models that predict the relative importance of different elements in data visualizations and graphic designs. Our models are neural networks trained on human clicks and importance annotations on hundreds of designs. We collected a new dataset of crowdsourced importance, and analyzed the predictions of our models with respect to ground truth importance and human eye movements. We demonstrate how such predictions of importance can be used for automatic design retargeting and thumbnailing. User studies with hundreds of MTurk participants validate that, with limited post-processing, our importance-driven applications are on par with, or outperform, current state-of-the-art methods, including natural image saliency. We also provide a demonstration of how our importance predictions can be built into interactive design tools to offer immediate feedback during the design process.",
+   "tldr": "An automated models that predict the relative importance of different elements in data visualizations and graphic designs and how such predictions of importance can be used for automatic design retargeting and thumbnailing are presented.",
+   "citationCount": 191,
+   "pdf": "https://arxiv.org/pdf/1708.02660",
+   "url": "https://www.semanticscholar.org/paper/3342f13fa0809c0429866f6126cb5bc3281b91ae",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "3342f13fa0809c0429866f6126cb5bc3281b91ae",
+    "arxiv": "1708.02660",
+    "doi": "10.1145/3126594.3126653"
+   },
+   "key": "arxiv:1708.02660",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:53:40Z",
+   "lastSeen": "2026-12-03T11:53:40Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:53:40Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（注意）: peripheral vision",
+     "url": "https://doi.org/10.1146/annurev-vision-082114-035733"
+    }
+   ],
+   "title": "Capabilities and Limitations of Peripheral Vision.",
+   "authors": [
+    "R. Rosenholtz"
+   ],
+   "year": 2016,
+   "venue": "Annual Review of Vision Science",
+   "abstract": null,
+   "tldr": "This finding suggests that the visual system may be more stable, and less dynamically changing as a function of attention, than previously assumed.",
+   "citationCount": 380,
+   "pdf": "https://www.annualreviews.org/doi/pdf/10.1146/annurev-vision-082114-035733",
+   "url": "https://www.semanticscholar.org/paper/20a6a3c123cd6fdb2ffb495fb55ff8c33c40b767",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "20a6a3c123cd6fdb2ffb495fb55ff8c33c40b767",
+    "doi": "10.1146/annurev-vision-082114-035733"
+   },
+   "key": "doi:10.1146/annurev-vision-082114-035733",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:53:40Z",
+   "lastSeen": "2026-12-03T11:53:40Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:53:40Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（注意）: crowding",
+     "url": "https://doi.org/10.1016/j.tics.2011.02.005"
+    }
+   ],
+   "title": "Visual Crowding: a fundamental limit on conscious perception and object recognition",
+   "authors": [
+    "David Whitney",
+    "D. Levi"
+   ],
+   "year": 2011,
+   "venue": "Trends in Cognitive Sciences",
+   "abstract": "Crowding, the inability to recognize objects in clutter, sets a fundamental limit on conscious visual perception and object recognition throughout most of the visual field. Despite how widespread and essential it is to object recognition, reading, and visually guided action, a solid operational definition of what crowding is has only recently become clear. The goal of this review is to provide a broad-based synthesis of the most recent findings in this area, to define what crowding is and is not, and to set the stage for future work that will extend crowding well beyond low-level vision. Here we define five diagnostic criteria for what counts as crowding, and further describe factors that both escape and break crowding. All of these lead to the conclusion that crowding occurs at multiple stages in the visual hierarchy.",
+   "tldr": "The goal of this review is to provide a broad-based synthesis of the most recent findings in crowding, to define what crowding is and is not, and to set the stage for future work that will extend the understanding of crowding well beyond low-level vision.",
+   "citationCount": 905,
+   "pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3070834/",
+   "url": "https://www.semanticscholar.org/paper/d818ef42035cda37144d0412201c8020a15264f6",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "d818ef42035cda37144d0412201c8020a15264f6",
+    "doi": "10.1016/j.tics.2011.02.005"
+   },
+   "key": "doi:10.1016/j.tics.2011.02.005",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:53:40Z",
+   "lastSeen": "2026-12-03T11:53:40Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:53:40Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（注意）: contingent capture",
+     "url": "https://doi.org/10.1037/0096-1523.18.4.1030"
+    }
+   ],
+   "title": "Involuntary covert orienting is contingent on attentional control settings.",
+   "authors": [
+    "C. Folk",
+    "R. Remington",
+    "J. C. Johnston"
+   ],
+   "year": 1992,
+   "venue": "Journal of Experimental Psychology: Human Perception and Performance",
+   "abstract": null,
+   "tldr": "Four experiments tested a new hypothesis that involuntary attention shifts are contingent on the relationship between the properties of the eliciting event and the properties required for task performance through a variant of the spatial cuing paradigm.",
+   "citationCount": 2878,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/ab2b5f2c0539bd11393f98c18aeb1c303fe2408e",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "ab2b5f2c0539bd11393f98c18aeb1c303fe2408e",
+    "doi": "10.1037/0096-1523.18.4.1030"
+   },
+   "key": "doi:10.1037/0096-1523.18.4.1030",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:53:40Z",
+   "lastSeen": "2026-12-03T11:53:40Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:53:40Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（注意）: search asymmetry",
+     "url": "https://doi.org/10.1037/0033-295X.95.1.15"
+    }
+   ],
+   "title": "Feature analysis in early vision: evidence from search asymmetries.",
+   "authors": [
+    "A. Treisman",
+    "Stephen Gormican"
+   ],
+   "year": 1988,
+   "venue": "Psychology Review",
+   "abstract": null,
+   "tldr": "The results of a series of search experiments are interpreted as evidence that focused attention to single items or to groups is required to reduce background activity when the Weber fraction distinguishing the pooled feature activity with displayscontaining a target and with displays containing only distractors is too small to allow reliable discrimination.",
+   "citationCount": 2483,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/74257ff0d6645ab73650fdc9faaf8fe1a6a430b5",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "74257ff0d6645ab73650fdc9faaf8fe1a6a430b5",
+    "doi": "10.1037/0033-295x.95.1.15"
+   },
+   "key": "doi:10.1037/0033-295x.95.1.15",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:53:40Z",
+   "lastSeen": "2026-12-03T11:53:40Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:53:40Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（注意）: ensemble representation",
+     "url": "https://doi.org/10.1016/j.tics.2011.01.003"
+    }
+   ],
+   "title": "Representing multiple objects as an ensemble enhances visual cognition.",
+   "authors": [
+    "G. Alvarez"
+   ],
+   "year": 2011,
+   "venue": "Trends in Cognitive Sciences",
+   "abstract": null,
+   "tldr": "It is established that the visual system computes accurate ensemble representations across a variety of feature domains and current research aims to determine how these representations are computed, why they are computed and where they are coded in the brain.",
+   "citationCount": 592,
+   "pdf": "https://dash.harvard.edu/server/api/core/bitstreams/d6a6f0c6-89a7-4e33-827b-d03c31cd0c8b/content",
+   "url": "https://www.semanticscholar.org/paper/bd03b0e7c6b5aa6f3c1847d03df2b9ec2fb51893",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "bd03b0e7c6b5aa6f3c1847d03df2b9ec2fb51893",
+    "doi": "10.1016/j.tics.2011.01.003"
+   },
+   "key": "doi:10.1016/j.tics.2011.01.003",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:53:40Z",
+   "lastSeen": "2026-12-03T11:53:40Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:53:40Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（注意）: statistical summary perception",
+     "url": "https://doi.org/10.1111/1467-9280.00327"
+    }
+   ],
+   "title": "Seeing Sets: Representation by Statistical Properties",
+   "authors": [
+    "D. Ariely"
+   ],
+   "year": 2001,
+   "venue": "Psychology Science",
+   "abstract": null,
+   "tldr": "Three experiments showed that observers know a set's mean quite accurately but know little about the individual items, except their range, which suggests that the visual system represents the overall statistical, and not individual, properties of sets.",
+   "citationCount": 929,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/5494c4ca523c5ef1999941e27c5248cea907c7af",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "5494c4ca523c5ef1999941e27c5248cea907c7af",
+    "doi": "10.1111/1467-9280.00327"
+   },
+   "key": "doi:10.1111/1467-9280.00327",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:53:40Z",
+   "lastSeen": "2026-12-03T11:53:40Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:53:40Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（グラフ知覚）: graphical perception ranking",
+     "url": "https://doi.org/10.1080/01621459.1984.10478080"
+    }
+   ],
+   "title": "Graphical Perception: Theory, Experimentation, and Application to the Development of Graphical Methods",
+   "authors": [
+    "W. Cleveland",
+    "R. McGill"
+   ],
+   "year": 1984,
+   "venue": null,
+   "abstract": null,
+   "tldr": "The approach is based on graphical perception—the visual decoding of information encoded on graphs—and it includes both theory and experimentation to test the theory, providing a guideline for graph construction.",
+   "citationCount": 2035,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/fa459de6552f5cd0cbe28539c0c7c65bc112a164",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "fa459de6552f5cd0cbe28539c0c7c65bc112a164",
+    "doi": "10.1080/01621459.1984.10478080"
+   },
+   "key": "doi:10.1080/01621459.1984.10478080",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:53:40Z",
+   "lastSeen": "2026-12-03T11:53:40Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:53:40Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（グラフ知覚）: graphical perception ranking",
+     "url": "https://doi.org/10.1126/science.229.4716.828"
+    }
+   ],
+   "title": "Graphical Perception and Graphical Methods for Analyzing Scientific Data",
+   "authors": [
+    "W. Cleveland",
+    "R. McGill"
+   ],
+   "year": 1985,
+   "venue": "Science",
+   "abstract": null,
+   "tldr": "The computer graphics revolution has stimulated the invention of many graphical methods for analyzing and presenting scientific data, such as box plots, two-tiered error bars, scatterplot smoothing, dot charts, and graphing on a log base 2 scale.",
+   "citationCount": 627,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/565d843c2c0e60915709268ac4224894469d82d5",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "565d843c2c0e60915709268ac4224894469d82d5",
+    "doi": "10.1126/science.229.4716.828"
+   },
+   "key": "doi:10.1126/science.229.4716.828",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:53:40Z",
+   "lastSeen": "2026-12-03T11:53:40Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:53:40Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（グラフ知覚）: crowdsourced perception experiments",
+     "url": "https://doi.org/10.1145/1753326.1753357"
+    }
+   ],
+   "title": "Crowdsourcing graphical perception: using mechanical turk to assess visualization design",
+   "authors": [
+    "Jeffrey Heer",
+    "M. Bostock"
+   ],
+   "year": 2010,
+   "venue": "International Conference on Human Factors in Computing Systems",
+   "abstract": null,
+   "tldr": "The viability of Amazon's Mechanical Turk as a platform for graphical perception experiments is assessed and cost and performance data are reported and recommendations for the design of crowdsourced studies are distill.",
+   "citationCount": 962,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/55d3281f6b34c50df975b7261044689bf73ec610",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "55d3281f6b34c50df975b7261044689bf73ec610",
+    "doi": "10.1145/1753326.1753357"
+   },
+   "key": "doi:10.1145/1753326.1753357",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:53:40Z",
+   "lastSeen": "2026-12-03T11:53:40Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:53:40Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（グラフ知覚）: Stevens' power law",
+     "url": "https://doi.org/10.1037/h0046162"
+    }
+   ],
+   "title": "On the psychophysical law.",
+   "authors": [
+    "S. Stevens"
+   ],
+   "year": 1957,
+   "venue": "Psychology Review",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 3577,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/3ac241c19071de24318392245f4a38ad4ecb82aa",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "3ac241c19071de24318392245f4a38ad4ecb82aa",
+    "doi": "10.1037/h0046162"
+   },
+   "key": "doi:10.1037/h0046162",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:53:40Z",
+   "lastSeen": "2026-12-03T11:53:40Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:53:40Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（グラフ知覚）: Weber–Fechner law / JND（書籍）",
+     "url": "https://doi.org/10.3931/e-rara-10879"
+    }
+   ],
+   "title": "Elemente der Psychophysik",
+   "authors": [
+    "G. Fechner"
+   ],
+   "year": 1998,
+   "venue": null,
+   "abstract": "The first attempt to establish an exact science of the functional relationship between mental and physical phenomena.",
+   "tldr": null,
+   "citationCount": 1187,
+   "pdf": "https://archive.org/download/jstor-1411906/1411906.pdf",
+   "url": "https://www.semanticscholar.org/paper/4600eb6fb7101624823606bff926aaf931de7e84",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "4600eb6fb7101624823606bff926aaf931de7e84",
+    "doi": "10.2307/1411906"
+   },
+   "key": "doi:10.2307/1411906",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:53:40Z",
+   "lastSeen": "2026-12-03T11:53:40Z"
+  },
   {
    "refs": [
     {
@@ -985,43 +2890,6 @@
    "verified": true,
    "firstSeen": "2026-12-03T11:42:18Z",
    "lastSeen": "2026-12-03T11:42:18Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-03T11:40:33Z",
-     "source": "chat",
-     "project": null,
-     "context": "Pure Distance Law を原典の代わりに本文で確認。間隔の比約1.5でまとまりが消える",
-     "url": "https://doi.org/10.1037/a0029333"
-    }
-   ],
-   "title": "A Century of Gestalt Psychology in Visual Perception I. Perceptual Grouping and Figure-Ground Organization",
-   "authors": [
-    "J. Wagemans",
-    "J. Elder",
-    "M. Kubovy",
-    "S. Palmer",
-    "Mary A. Peterson",
-    "Manish Singh",
-    "R. von der Heydt"
-   ],
-   "year": 2012,
-   "venue": "Psychological bulletin",
-   "abstract": "In 1912, Max Wertheimer published his paper on phi motion, widely recognized as the start of Gestalt psychology. Because of its continued relevance in modern psychology, this centennial anniversary is an excellent opportunity to take stock of what Gestalt psychology has offered and how it has changed since its inception. We first introduce the key findings and ideas in the Berlin school of Gestalt psychology, and then briefly sketch its development, rise, and fall. Next, we discuss its empirical and conceptual problems, and indicate how they are addressed in contemporary research on perceptual grouping and figure-ground organization. In particular, we review the principles of grouping, both classical (e.g., proximity, similarity, common fate, good continuation, closure, symmetry, parallelism) and new (e.g., synchrony, common region, element and uniform connectedness), and their role in contour integration and completion. We then review classic and new image-based principles of figure-ground organization, how it is influenced by past experience and attention, and how it relates to shape and depth perception. After an integrated review of the neural mechanisms involved in contour grouping, border-ownership, and figure-ground perception, we conclude by evaluating what modern vision science has offered compared to traditional Gestalt psychology, whether we can speak of a Gestalt revival, and where the remaining limitations and challenges lie. A better integration of this research tradition with the rest of vision science requires further progress regarding the conceptual and theoretical foundations of the Gestalt approach, which will be the focus of a second review paper.",
-   "tldr": "An integrated review of the neural mechanisms involved in contour grouping, border ownership, and figure-ground perception is concluded by evaluating what modern vision science has offered compared to traditional Gestalt psychology, whether the authors can speak of a Gestalt revival, and where the remaining limitations and challenges lie.",
-   "citationCount": 1551,
-   "pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3482144/",
-   "url": "https://www.semanticscholar.org/paper/43c9ad9d3f0e17cc486ebd5f5bceb6611ad7b068",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "43c9ad9d3f0e17cc486ebd5f5bceb6611ad7b068",
-    "doi": "10.1037/a0029333"
-   },
-   "key": "doi:10.1037/a0029333",
-   "verified": true,
-   "firstSeen": "2026-12-03T11:40:33Z",
-   "lastSeen": "2026-12-03T11:40:33Z"
   },
   {
    "refs": [
