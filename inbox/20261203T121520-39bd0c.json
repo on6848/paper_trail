@@ -1,0 +1,78 @@
+[
+ {
+  "url": "https://doi.org/10.1109/TVCG.2026.3683064",
+  "title": "ActorVis: A Visual Analytics Approach for Script Exploration and Performance Guidance",
+  "context": "起案者のPDFで本文確認。場面=EXT/INT見出し、関係は節点リンク図。評価は学生23名Likertのみ",
+  "project": "",
+  "tags": [
+   "storyline",
+   "演劇",
+   "LLM"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T12:15:09Z"
+ },
+ {
+  "url": "https://doi.org/10.1145/3726986.3726996",
+  "title": "Examining the Effectiveness of Storyline Visualisation for Understanding Wargame Scenarios: A Pilot Study",
+  "context": "起案者のPDFで本文確認。N=4参加者内、Q1で141.69s対272.99s、TLX軽い。評価設計を流用可",
+  "project": "",
+  "tags": [
+   "storyline",
+   "ユーザー評価"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T12:15:09Z"
+ },
+ {
+  "url": "https://doi.org/10.1145/3638380.3638384",
+  "title": "Clover Connections: Visualising Character Dynamics in Novels for Non-Experts",
+  "context": "起案者のPDFで本文確認。場面→章。関係は線の近さでなく台詞数の有向グラフ。10名形成的評価",
+  "project": "",
+  "tags": [
+   "storyline",
+   "物語・テキスト",
+   "ユーザー評価"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T12:15:09Z"
+ },
+ {
+  "url": "https://doi.org/10.1109/TVCG.2025.3634656",
+  "title": "TactiVis: Towards Better Understanding of Team-Based Combat Tactics",
+  "context": "起案者のPDFで本文確認。変化点検出で会合を作り、StoryFlow3段+領域境界のQP(式2,3)",
+  "project": "",
+  "tags": [
+   "storyline",
+   "レイアウト手法",
+   "応用"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T12:15:09Z"
+ },
+ {
+  "url": "https://doi.org/10.1109/IV51561.2020.00046",
+  "title": "Integrated Spatio-temporal Storyline Visualization with Low Crossover",
+  "context": "起案者のPDFで本文確認。線は場所(緯度経度)で人物でない。交差のみmedian法。人の評価なし",
+  "project": "",
+  "tags": [
+   "storyline",
+   "地理",
+   "交差最小化"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T12:15:09Z"
+ },
+ {
+  "url": "https://doi.org/10.1145/2801040.2801067",
+  "title": "A Layout Technique for Storyline-based Visualization of Consecutive Numerical Time-varying Data",
+  "context": "起案者のPDFで本文確認。2頁ポスター。近さ=値の推移の類似。配置の式に不備、評価は事例のみ",
+  "project": "",
+  "tags": [
+   "storyline",
+   "レイアウト手法"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T12:15:09Z"
+ }
+]
