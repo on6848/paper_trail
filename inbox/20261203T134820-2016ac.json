@@ -1,0 +1,50 @@
+[
+ {
+  "url": "2605.15672",
+  "title": "VLMs Trace Without Tracking: Diagnosing Failures in Visual Path Following",
+  "context": "急所1: 画像の誤りが線の追跡の失敗か意味の取り違えかの切り分け",
+  "project": "",
+  "tags": [
+   "ベンチマーク",
+   "LLM"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T13:48:02Z"
+ },
+ {
+  "url": "2407.06581",
+  "title": "Vision language models are blind: failing to translate detailed visual features into words",
+  "context": "急所1: 近い・重なる要素でVLMが崩れる（Rと辿りにくさの交絡）",
+  "project": "",
+  "tags": [
+   "ベンチマーク",
+   "LLM"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T13:48:02Z"
+ },
+ {
+  "url": "10.1109/tvcg.2012.212",
+  "title": "Design Considerations for Optimizing Storyline Visualizations",
+  "context": "急所2: 実データ（Star Wars・Matrix・Inception）の出どころ",
+  "project": "",
+  "tags": [
+   "storyline",
+   "レイアウト手法"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T13:48:02Z"
+ },
+ {
+  "url": "2608.10195",
+  "title": "More Accurate, Less Human: Gestalt Grouping in Vision Models",
+  "context": "急所4: 人の基準の参考（VLMと人のまとまりの比較）",
+  "project": "",
+  "tags": [
+   "知覚",
+   "LLM"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T13:48:02Z"
+ }
+]
