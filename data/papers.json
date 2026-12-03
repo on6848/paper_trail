@@ -1,6 +1,143 @@
 {
- "updated": "2026-12-03T08:16:46+00:00",
+ "updated": "2026-12-03T08:21:09+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T21:07:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Arendt & Pirrung 2017。縦位置の意味づけに関する研究",
+     "url": null
+    },
+    {
+     "at": "2026-12-01T15:59:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（縦軸の意味づけ）",
+     "url": "https://doi.org/10.1109/vast.2017.8585487"
+    },
+    {
+     "at": "2026-12-03T08:01:56Z",
+     "source": "chat",
+     "project": null,
+     "context": "SVEN（Arendt & Pirrung 2017）。無料で動く基準の候補",
+     "url": "https://doi.org/10.1109/vast.2017.8585487"
+    },
+    {
+     "at": "2026-12-03T08:20:28Z",
+     "source": "chat",
+     "project": null,
+     "context": "SVENの論文。起案者からPDF。線の間隔などは未記載",
+     "url": "https://doi.org/10.1109/vast.2017.8585487"
+    }
+   ],
+   "title": "The “y” of it Matters, Even for Storyline Visualization",
+   "authors": [
+    "Dustin Arendt",
+    "M. Pirrung"
+   ],
+   "year": 2017,
+   "venue": "IEEE Conference on Visual Analytics Science and Technology",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 25,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/b25f098e7c1411d99797f0e558cb1c906c0bdd59",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "b25f098e7c1411d99797f0e558cb1c906c0bdd59",
+    "doi": "10.1109/vast.2017.8585487"
+   },
+   "key": "doi:10.1109/vast.2017.8585487",
+   "verified": true,
+   "firstSeen": "2026-09-29T21:07:13Z",
+   "lastSeen": "2026-12-03T08:20:28Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-01T15:59:25Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（古典テキストの異同）",
+     "url": null
+    },
+    {
+     "at": "2026-12-03T08:20:28Z",
+     "source": "chat",
+     "project": null,
+     "context": "Silvia 2016。力学モデルの最小化手順（30回）を補う",
+     "url": null
+    }
+   ],
+   "title": "Visualizing Variation in Classical Text with Force Directed Storylines",
+   "authors": [
+    "Shejuti Silvia",
+    "R. Etemadpour",
+    "June M. Abbas",
+    "S. Huskey",
+    "Chris E. Weaver"
+   ],
+   "year": null,
+   "venue": null,
+   "abstract": null,
+   "tldr": "An initial force directed layout algorithm is contributed that dynamically reﬂows storyline layouts with best effort response to internal and coordinated interactions, and is anticipate that the characteristics of the layout algorithm will allow for graceful response to a wide variety of interaction types, speeds, and patterns.",
+   "citationCount": 17,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/7b6d3a55ec6b2098ba2f8811e3fa41994a14e80a",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "7b6d3a55ec6b2098ba2f8811e3fa41994a14e80a"
+   },
+   "key": "s2:7b6d3a55ec6b2098ba2f8811e3fa41994a14e80a",
+   "verified": true,
+   "firstSeen": "2026-12-01T15:59:25Z",
+   "lastSeen": "2026-12-03T08:20:28Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-01T15:59:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（力学モデルによる配置）",
+     "url": null
+    },
+    {
+     "at": "2026-12-03T08:20:28Z",
+     "source": "chat",
+     "project": null,
+     "context": "力学モデルのストーリーライン。力の式が未記載で基準には向かない",
+     "url": "https://www.cs.ou.edu/~weaver/academic/publications/silvia-2015a/materials/silvia-2015a.pdf"
+    }
+   ],
+   "title": "Storyline Visualization with Force Directed Layout",
+   "authors": [
+    "Shejuti Silvia",
+    "June M. Abbas",
+    "S. Huskey",
+    "Chris E. Weaver"
+   ],
+   "year": 2015,
+   "venue": null,
+   "abstract": null,
+   "tldr": "This work presents work in progress on a new approach that uses force directed layout to dynamically position storyline elements in an agile, legible fashion in real time and outlines how this approach can support appealing layout even in response to diverse user interactions.",
+   "citationCount": 5,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/ce71833ff1f5a08b7746f10f1a5cbb61e1d3b5b7",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "ce71833ff1f5a08b7746f10f1a5cbb61e1d3b5b7"
+   },
+   "key": "s2:ce71833ff1f5a08b7746f10f1a5cbb61e1d3b5b7",
+   "verified": true,
+   "firstSeen": "2026-12-01T15:59:13Z",
+   "lastSeen": "2026-12-03T08:20:28Z"
+  },
   {
    "refs": [
     {
@@ -226,53 +363,6 @@
    "key": "doi:10.1109/tvcg.2025.3634228",
    "verified": true,
    "firstSeen": "2026-12-01T15:59:13Z",
-   "lastSeen": "2026-12-03T08:01:56Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-09-29T21:07:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Arendt & Pirrung 2017。縦位置の意味づけに関する研究",
-     "url": null
-    },
-    {
-     "at": "2026-12-01T15:59:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（縦軸の意味づけ）",
-     "url": "https://doi.org/10.1109/vast.2017.8585487"
-    },
-    {
-     "at": "2026-12-03T08:01:56Z",
-     "source": "chat",
-     "project": null,
-     "context": "SVEN（Arendt & Pirrung 2017）。無料で動く基準の候補",
-     "url": "https://doi.org/10.1109/vast.2017.8585487"
-    }
-   ],
-   "title": "The “y” of it Matters, Even for Storyline Visualization",
-   "authors": [
-    "Dustin Arendt",
-    "M. Pirrung"
-   ],
-   "year": 2017,
-   "venue": "IEEE Conference on Visual Analytics Science and Technology",
-   "abstract": null,
-   "tldr": null,
-   "citationCount": 25,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/b25f098e7c1411d99797f0e558cb1c906c0bdd59",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "b25f098e7c1411d99797f0e558cb1c906c0bdd59",
-    "doi": "10.1109/vast.2017.8585487"
-   },
-   "key": "doi:10.1109/vast.2017.8585487",
-   "verified": true,
-   "firstSeen": "2026-09-29T21:07:13Z",
    "lastSeen": "2026-12-03T08:01:56Z"
   },
   {
@@ -6136,41 +6226,6 @@
   {
    "refs": [
     {
-     "at": "2026-12-01T15:59:25Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（古典テキストの異同）",
-     "url": null
-    }
-   ],
-   "title": "Visualizing Variation in Classical Text with Force Directed Storylines",
-   "authors": [
-    "Shejuti Silvia",
-    "R. Etemadpour",
-    "June M. Abbas",
-    "S. Huskey",
-    "Chris E. Weaver"
-   ],
-   "year": null,
-   "venue": null,
-   "abstract": null,
-   "tldr": "An initial force directed layout algorithm is contributed that dynamically reﬂows storyline layouts with best effort response to internal and coordinated interactions, and is anticipate that the characteristics of the layout algorithm will allow for graceful response to a wide variety of interaction types, speeds, and patterns.",
-   "citationCount": 17,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/7b6d3a55ec6b2098ba2f8811e3fa41994a14e80a",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "7b6d3a55ec6b2098ba2f8811e3fa41994a14e80a"
-   },
-   "key": "s2:7b6d3a55ec6b2098ba2f8811e3fa41994a14e80a",
-   "verified": true,
-   "firstSeen": "2026-12-01T15:59:25Z",
-   "lastSeen": "2026-12-01T15:59:25Z"
-  },
-  {
-   "refs": [
-    {
      "at": "2026-09-29T20:50:20Z",
      "source": "chat",
      "project": null,
@@ -6279,40 +6334,6 @@
     "doi": "10.1007/978-3-319-27261-0_48"
    },
    "key": "doi:10.1007/978-3-319-27261-0_48",
-   "verified": true,
-   "firstSeen": "2026-12-01T15:59:13Z",
-   "lastSeen": "2026-12-01T15:59:13Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-01T15:59:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（力学モデルによる配置）",
-     "url": null
-    }
-   ],
-   "title": "Storyline Visualization with Force Directed Layout",
-   "authors": [
-    "Shejuti Silvia",
-    "June M. Abbas",
-    "S. Huskey",
-    "Chris E. Weaver"
-   ],
-   "year": 2015,
-   "venue": null,
-   "abstract": null,
-   "tldr": "This work presents work in progress on a new approach that uses force directed layout to dynamically position storyline elements in an agile, legible fashion in real time and outlines how this approach can support appealing layout even in response to diverse user interactions.",
-   "citationCount": 5,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/ce71833ff1f5a08b7746f10f1a5cbb61e1d3b5b7",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "ce71833ff1f5a08b7746f10f1a5cbb61e1d3b5b7"
-   },
-   "key": "s2:ce71833ff1f5a08b7746f10f1a5cbb61e1d3b5b7",
    "verified": true,
    "firstSeen": "2026-12-01T15:59:13Z",
    "lastSeen": "2026-12-01T15:59:13Z"
