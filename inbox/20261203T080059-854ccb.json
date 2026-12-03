@@ -1,0 +1,59 @@
+[
+ {
+  "url": "10.1109/TSMC.1981.4308636",
+  "title": "Methods for Visual Understanding of Hierarchical System Structures",
+  "context": "StoryFlowの並び順（重心法）の元。同点・初期順・停止の決め方の確認",
+  "project": "",
+  "tags": [
+   "レイアウト手法"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T08:00:50Z"
+ },
+ {
+  "url": "10.1109/32.221135",
+  "title": "A Technique for Drawing Directed Graphs",
+  "context": "StoryFlowの往復の並べ替え（sweep）の元。決め方の確認",
+  "project": "",
+  "tags": [
+   "レイアウト手法"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T08:00:50Z"
+ },
+ {
+  "url": "",
+  "title": "Software Evolution Storylines",
+  "context": "StoryFlowが下敷きにした初期のストーリーライン手法",
+  "project": "",
+  "tags": [
+   "storyline",
+   "レイアウト手法"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T08:00:50Z"
+ },
+ {
+  "url": "",
+  "title": "Which Aesthetic Has the Greatest Effect on Human Understanding?",
+  "context": "StoryFlowが交差を最優先した根拠（Purchase 1997）",
+  "project": "",
+  "tags": [
+   "storyline"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T08:00:50Z"
+ },
+ {
+  "url": "10.1109/TVCG.2012.212",
+  "title": "Design Considerations for Optimizing Storyline Visualizations",
+  "context": "StoryFlowの比較相手・データの出典。線の間隔などの決め方を確認",
+  "project": "",
+  "tags": [
+   "storyline",
+   "レイアウト手法"
+  ],
+  "source": "chat",
+  "at": "2026-12-03T08:00:50Z"
+ }
+]
