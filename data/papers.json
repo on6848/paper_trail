@@ -1,6 +1,40 @@
 {
- "updated": "2026-12-03T06:51:07+00:00",
+ "updated": "2026-12-03T07:02:30+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T07:02:08Z",
+     "source": "chat",
+     "project": null,
+     "context": "映画の登場人物の数を調べる材料（映画1.5万本の人物ネットワーク）",
+     "url": "https://arxiv.org/abs/1903.06469"
+    }
+   ],
+   "title": "Using data science to understand the film industry’s gender gap",
+   "authors": [
+    "Dima Kagan",
+    "T. Chesney",
+    "Michael Fire"
+   ],
+   "year": 2019,
+   "venue": "Palgrave Communications",
+   "abstract": "Data science can offer answers to a wide range of social science questions. Here we turn attention to the portrayal of women in movies, an industry that has a significant influence on society, impacting such aspects of life as self-esteem and career choice. To this end, we fused data from the online movie database IMDb with a dataset of movie dialogue subtitles to create the largest available corpus of movie social networks (15,540 networks). Analyzing this data, we investigated gender bias in on-screen female characters over the past century. We find a trend of improvement in all aspects of women‘s roles in movies, including a constant rise in the centrality of female characters. There has also been an increase in the number of movies that pass the well-known Bechdel test, a popular—albeit flawed—measure of women in fiction. Here we propose a new and better alternative to this test for evaluating female roles in movies. Our study introduces fresh data, an open-code framework, and novel techniques that present new opportunities in the research and analysis of movies.",
+   "tldr": "This study fused data from the online movie database IMDb with a dataset of movie dialogue subtitles to create the largest available corpus of movie social networks, and investigated gender bias in on-screen female characters over the past century.",
+   "citationCount": 42,
+   "pdf": "https://www.nature.com/articles/s41599-020-0436-1.pdf",
+   "url": "https://www.semanticscholar.org/paper/11cd429a5b34e905ac9d98bde447d780c0ebbe30",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "11cd429a5b34e905ac9d98bde447d780c0ebbe30",
+    "arxiv": "1903.06469",
+    "doi": "10.1057/s41599-020-0436-1"
+   },
+   "key": "arxiv:1903.06469",
+   "verified": true,
+   "firstSeen": "2026-12-03T07:02:08Z",
+   "lastSeen": "2026-12-03T07:02:08Z"
+  },
   {
    "refs": [
     {
