@@ -1,6 +1,224 @@
 {
- "updated": "2026-12-03T11:42:56+00:00",
+ "updated": "2026-12-03T11:52:01+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:50:58Z",
+     "source": "chat",
+     "project": null,
+     "context": "図から元データを復元できるかで設定を選ぶ。往復の考えの最も近い先行(見せ方のみ)",
+     "url": "https://arxiv.org/abs/2603.16873"
+    }
+   ],
+   "title": "The Truth, the Whole Truth, and Nothing but the Truth: Automatic Visualization Evaluation from Reconstruction Quality",
+   "authors": [
+    "R. Bujack",
+    "Li-Ta Lo",
+    "Ethan Stam",
+    "Ayan Biswas",
+    "D. Rogers"
+   ],
+   "year": 2026,
+   "venue": "Computer graphics forum (Print)",
+   "abstract": "\n Recent advances in AI enable the automatic generation of visualizations directly from textual prompts using agentic workflows. However, visualizations produced via one‐shot generative methods often suffer from insufficient quality, typically requiring a human in the loop to refine the outputs. Human evaluation, though effective, is costly and impractical at scale. To alleviate this problem, we propose an automated metric that evaluates visualization quality without relying on extensive human‐labeled datasets. Instead, our approach uses the original underlying data as implicit ground truth. Specifically, we introduce a method that measures visualization quality by assessing the reconstruction accuracy of the original data from the visualization itself. This reconstruction‐based metric provides an autonomous and scalable proxy for thorough human evaluation, facilitating more efficient and reliable AI‐driven visualization workflows.",
+   "tldr": "This work introduces a method that measures visualization quality by assessing the reconstruction accuracy of the original data from the visualization itself, and provides an autonomous and scalable proxy for thorough human evaluation, facilitating more efficient and reliable AI‐driven visualization workflows.",
+   "citationCount": 1,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/686a956f27222d33bde3e3e4a959b468725f2829",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "686a956f27222d33bde3e3e4a959b468725f2829",
+    "arxiv": "2603.16873",
+    "doi": "10.48550/arxiv.2603.16873"
+   },
+   "key": "arxiv:2603.16873",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:50:58Z",
+   "lastSeen": "2026-12-03T11:50:58Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:50:58Z",
+     "source": "chat",
+     "project": null,
+     "context": "正解のないまとまりに人の見え方を正解とする先行(抜粋のみ)",
+     "url": null
+    }
+   ],
+   "title": "Toward Perception-Based Evaluation of Clustering Techniques for Visual Analytics",
+   "authors": [
+    "Michaël Aupetit",
+    "M. Sedlmair",
+    "M. Abbas",
+    "Abdelkader Baggag",
+    "H. Bensmail"
+   ],
+   "year": 2019,
+   "venue": "Visual ..",
+   "abstract": "Automatic clustering techniques play a central role in Visual Analytics by helping analysts to discover interesting patterns in high-dimensional data. Evaluating these clustering techniques, however, is difficult due to the lack of universal ground truth. Instead, clustering approaches are usually evaluated based on a subjective visual judgment of low-dimensional scatterplots of different datasets. As clustering is an inherent human-in-the-loop task, we propose a more systematic way of evaluating clustering algorithms based on quantification of human perception of clusters in 2D scatterplots. The core question we are asking is in how far existing clustering techniques align with clusters perceived by humans. To do so, we build on a dataset from a previous study [1], in which 34 human subjects la-beled 1000 synthetic scatterplots in terms of whether they could see one or more than one cluster. Here, we use this dataset to benchmark state-of-the-art clustering techniques in terms of how far they agree with these human judgments. More specifically, we assess 1437 variants of K-means, Gaussian Mixture Models, CLIQUE, DBSCAN, and Agglomerative Clustering techniques on these benchmarks data. We get unexpected results. For instance, CLIQUE and DBSCAN are at best in slight agreement on this basic cluster counting task, while model-agnostic Agglomerative clustering can be up to a substantial agreement with human subjects depending on the variants. We discuss how to extend this perception-based clustering benchmark approach, and how it could lead to the design of perception-based clustering techniques that would better support more trustworthy and explainable models of cluster patterns.",
+   "tldr": null,
+   "citationCount": 22,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/c960116f140526a350551a2d1e83b1af8b805799",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "c960116f140526a350551a2d1e83b1af8b805799",
+    "doi": "10.1109/visual.2019.8933620"
+   },
+   "key": "doi:10.1109/visual.2019.8933620",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:50:58Z",
+   "lastSeen": "2026-12-03T11:50:58Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:50:58Z",
+     "source": "chat",
+     "project": null,
+     "context": "物語のscene定義と注釈者一致で正解を作る(抜粋のみ)",
+     "url": "https://aclanthology.org/2021.eacl-main.276"
+    }
+   ],
+   "title": "Detecting Scenes in Fiction: A new Segmentation Task",
+   "authors": [
+    "Albin Zehe",
+    "Leonard Konle",
+    "L. Dümpelmann",
+    "E. Gius",
+    "A. Hotho",
+    "Fotis Jannidis",
+    "Lucas Kaufmann",
+    "Markus Krug",
+    "F. Puppe",
+    "Nils Reiter",
+    "A. Schreiber",
+    "Nathalie Wiedmer"
+   ],
+   "year": 2021,
+   "venue": "Conference of the European Chapter of the Association for Computational Linguistics",
+   "abstract": "This paper introduces the novel task of scene segmentation on narrative texts and provides an annotated corpus, a discussion of the linguistic and narrative properties of the task and baseline experiments towards automatic solutions. A scene here is a segment of the text where time and discourse time are more or less equal, the narration focuses on one action and location and character constellations stay the same. The corpus we describe consists of German-language dime novels (550k tokens) that have been annotated in parallel, achieving an inter-annotator agreement of gamma = 0.7. Baseline experiments using BERT achieve an F1 score of 24%, showing that the task is very challenging. An automatic scene segmentation paves the way towards processing longer narrative texts like tales or novels by breaking them down into smaller, coherent and meaningful parts, which is an important stepping stone towards the reconstruction of plot in Computational Literary Studies but also can serve to improve tasks like coreference resolution.",
+   "tldr": "The novel task of scene segmentation on narrative texts is introduced and an annotated corpus is provided, a discussion of the linguistic and narrative properties of the task and baseline experiments towards automatic solutions are conducted.",
+   "citationCount": 38,
+   "pdf": "https://aclanthology.org/2021.eacl-main.276.pdf",
+   "url": "https://www.semanticscholar.org/paper/39d937b8c409c17c2c799521b55b333a52cdb5e4",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "39d937b8c409c17c2c799521b55b333a52cdb5e4",
+    "doi": "10.18653/v1/2021.eacl-main.276",
+    "acl": "2021.eacl-main.276"
+   },
+   "key": "doi:10.18653/v1/2021.eacl-main.276",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:50:58Z",
+   "lastSeen": "2026-12-03T11:50:58Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:50:58Z",
+     "source": "chat",
+     "project": null,
+     "context": "confuser/hallucinator。分け方が図から読み戻せるかの理論的根拠",
+     "url": null
+    }
+   ],
+   "title": "An Algebraic Process for Visualization Design",
+   "authors": [
+    "G. Kindlmann",
+    "C. Scheidegger"
+   ],
+   "year": 2014,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 154,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/847976a5526bbdf2f9995121e1d71de81edae776",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "847976a5526bbdf2f9995121e1d71de81edae776",
+    "doi": "10.1109/tvcg.2014.2346325"
+   },
+   "key": "doi:10.1109/tvcg.2014.2346325",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:50:58Z",
+   "lastSeen": "2026-12-03T11:50:58Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:50:58Z",
+     "source": "chat",
+     "project": null,
+     "context": "可視化を通信路とみる。往復のずれの理論的枠組み",
+     "url": "https://doi.org/10.1109/tvcg.2010.132"
+    }
+   ],
+   "title": "An Information-theoretic Framework for Visualization",
+   "authors": [
+    "Min Chen",
+    "Heike Jäenicke"
+   ],
+   "year": 2010,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 182,
+   "pdf": "https://ora.ox.ac.uk/objects/uuid:dd6a0fba-545a-41aa-9247-55a0bfe129a4/files/ma54a4965f8ed4b673a859296daeb4d19",
+   "url": "https://www.semanticscholar.org/paper/ad5f75e812174561abd3c0b5e9b60c9e95e40b07",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "ad5f75e812174561abd3c0b5e9b60c9e95e40b07",
+    "doi": "10.1109/tvcg.2010.132"
+   },
+   "key": "doi:10.1109/tvcg.2010.132",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:50:58Z",
+   "lastSeen": "2026-12-03T11:50:58Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:50:58Z",
+     "source": "chat",
+     "project": null,
+     "context": "物語可視化の順序を好みで選ぶ。データの分割ではない",
+     "url": null
+    }
+   ],
+   "title": "A Deeper Understanding of Sequence in Narrative Visualization",
+   "authors": [
+    "Jessica Hullman",
+    "S. Drucker",
+    "N. Riche",
+    "B. Lee",
+    "Danyel Fisher",
+    "Eytan Adar"
+   ],
+   "year": 2013,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 260,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/ef96938202d4b338b4b6b265c8305c7d056a5815",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "ef96938202d4b338b4b6b265c8305c7d056a5815",
+    "doi": "10.1109/tvcg.2013.119"
+   },
+   "key": "doi:10.1109/tvcg.2013.119",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:50:58Z",
+   "lastSeen": "2026-12-03T11:50:58Z"
+  },
   {
    "refs": [
     {
