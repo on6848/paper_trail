@@ -1,0 +1,29 @@
+[
+ {
+  "url": "2503.10857",
+  "title": "Towards Understanding Graphical Perception in Large Multimodal Models",
+  "context": "モデルの決め方: 4区分から各1つを既存ベンチ平均で選んだ例",
+  "project": "",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-03T23:48:20Z"
+ },
+ {
+  "url": "2606.03142",
+  "title": "Disentangling Visual and Factual Correctness in LVLMs' Visualization Literacy",
+  "context": "モデルの決め方: 大手・公開をまたいで15モデルを並べた例",
+  "project": "",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-03T23:48:20Z"
+ },
+ {
+  "url": "2507.18022",
+  "title": "Does visualization help AI understand data?",
+  "context": "モデルの決め方: 日付つきの版で固定した例",
+  "project": "",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-03T23:48:20Z"
+ }
+]
