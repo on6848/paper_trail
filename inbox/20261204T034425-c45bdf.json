@@ -1,0 +1,135 @@
+[
+ {
+  "url": "10.1109/tvcg.2012.212",
+  "title": "Design Considerations for Optimizing Storyline Visualizations",
+  "context": "storylineの最適化手法の整理（遺伝的アルゴリズム）",
+  "project": "",
+  "tags": [
+   "storyline",
+   "レイアウト手法"
+  ],
+  "source": "chat",
+  "at": "2026-12-04T03:44:16Z"
+ },
+ {
+  "url": "10.1109/tvcg.2013.196",
+  "title": "StoryFlow: Tracking the Evolution of Stories",
+  "context": "storylineの最適化手法の整理（順序・整列・圧縮の段階的最適化）",
+  "project": "",
+  "tags": [
+   "storyline",
+   "レイアウト手法"
+  ],
+  "source": "chat",
+  "at": "2026-12-04T03:44:16Z"
+ },
+ {
+  "url": "1608.08027",
+  "title": "Crossing Minimization in Storyline Visualization",
+  "context": "storylineの最適化手法の整理（整数計画による交差数の厳密最小化）",
+  "project": "",
+  "tags": [
+   "storyline",
+   "交差最小化"
+  ],
+  "source": "chat",
+  "at": "2026-12-04T03:44:16Z"
+ },
+ {
+  "url": "",
+  "title": "On Block Crossing Optimal Drawings of Storylines",
+  "context": "storylineの最適化手法の整理（ブロック交差のSAT定式化）",
+  "project": "",
+  "tags": [
+   "storyline",
+   "交差最小化"
+  ],
+  "source": "chat",
+  "at": "2026-12-04T03:44:16Z"
+ },
+ {
+  "url": "10.1109/tvcg.2018.2864899",
+  "title": "iStoryline: Effective Convergence to Hand-drawn Storylines",
+  "context": "storylineの最適化手法の整理（利用者の制約を加えた最適化）",
+  "project": "",
+  "tags": [
+   "storyline",
+   "レイアウト手法"
+  ],
+  "source": "chat",
+  "at": "2026-12-04T03:44:16Z"
+ },
+ {
+  "url": "2009.00249",
+  "title": "PlotThread: Creating Expressive Storyline Visualizations using Reinforcement Learning",
+  "context": "storylineの最適化手法の整理（強化学習）",
+  "project": "",
+  "tags": [
+   "storyline",
+   "レイアウト手法"
+  ],
+  "source": "chat",
+  "at": "2026-12-04T03:44:16Z"
+ },
+ {
+  "url": "",
+  "title": "Storyline Visualization with Force Directed Layout",
+  "context": "storylineの最適化手法の整理（力学モデル）",
+  "project": "",
+  "tags": [
+   "storyline",
+   "レイアウト手法"
+  ],
+  "source": "chat",
+  "at": "2026-12-04T03:44:16Z"
+ },
+ {
+  "url": "10.1109/tvcg.2025.3634228",
+  "title": "F2Stories: A Modular Framework for Multi-Objective Optimization of Storylines with a Focus on Fairness",
+  "context": "storylineの最適化手法の整理（多目的最適化）",
+  "project": "",
+  "tags": [
+   "storyline",
+   "レイアウト手法"
+  ],
+  "source": "chat",
+  "at": "2026-12-04T03:44:16Z"
+ },
+ {
+  "url": "10.1111/cgf.70499",
+  "title": "The Story(line) So Far: A Survey on Storyline Visualization",
+  "context": "storylineの最適化手法の整理（サーベイ）",
+  "project": "",
+  "tags": [
+   "storyline",
+   "サーベイ"
+  ],
+  "source": "chat",
+  "at": "2026-12-04T03:44:16Z"
+ },
+ {
+  "url": "",
+  "title": "Visualizing Storylines with Interactions",
+  "context": "storylineの最適化手法の整理（遺伝的アルゴリズムの初期例）",
+  "project": "",
+  "tags": [
+   "storyline",
+   "レイアウト手法"
+  ],
+  "source": "chat",
+  "at": "2026-12-04T03:44:16Z"
+ },
+ {
+  "url": "",
+  "title": "On Minimizing Crossings in Storyline Visualizations",
+  "context": "交差最小化がNP困難である根拠",
+  "project": "",
+  "tags": [
+   "storyline",
+   "交差最小化",
+   "理論・アルゴリズム"
+  ],
+  "source": "chat",
+  "at": "2026-12-04T03:44:16Z"
+ }
+]
