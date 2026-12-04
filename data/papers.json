@@ -1,6 +1,169 @@
 {
- "updated": "2026-12-04T03:45:23+00:00",
+ "updated": "2026-12-04T09:04:50+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T23:25:53Z",
+     "source": "chat",
+     "project": null,
+     "context": "他のVLM研究の方法: 空白画像・誤った図の対照条件",
+     "url": "https://arxiv.org/abs/2507.18022"
+    },
+    {
+     "at": "2026-12-03T23:48:20Z",
+     "source": "chat",
+     "project": null,
+     "context": "モデルの決め方: 日付つきの版で固定した例",
+     "url": "https://arxiv.org/abs/2507.18022"
+    },
+    {
+     "at": "2026-12-04T09:03:36Z",
+     "source": "chat",
+     "project": null,
+     "context": "対照に白い画像を使う根拠",
+     "url": "https://arxiv.org/abs/2507.18022"
+    }
+   ],
+   "title": "Does visualization help AI understand data?",
+   "authors": [
+    "Victoria R. Li",
+    "Johnathan Sun",
+    "M. Wattenberg"
+   ],
+   "year": 2025,
+   "venue": "Visual ..",
+   "abstract": "Charts and graphs help people analyze data, but can they also be useful to AI systems? To investigate this question, we perform a series of experiments with two commercial vision-language models: GPT 4.1 and Claude 3.5. Across three representative analysis tasks, the two systems describe synthetic datasets more precisely and accurately when raw data is accompanied by a scatterplot, especially as datasets grow in complexity. Comparison with two baselines— providing a blank chart and a chart with mismatched data—shows that the improved performance is due to the content of the charts. Our results are initial evidence that AI systems, like humans, can benefit from visualization.",
+   "tldr": "These results are initial evidence that AI systems, like humans, can benefit from visualization, especially when raw data is accompanied by a scatterplot.",
+   "citationCount": 7,
+   "pdf": "https://arxiv.org/pdf/2507.18022",
+   "url": "https://www.semanticscholar.org/paper/ef42eb7881174c2df8c0749cb72089f0198d89f2",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "arxiv": "2507.18022",
+    "s2": "ef42eb7881174c2df8c0749cb72089f0198d89f2",
+    "doi": "10.1109/vis60296.2025.00016"
+   },
+   "key": "arxiv:2507.18022",
+   "verified": true,
+   "firstSeen": "2026-12-03T23:25:53Z",
+   "lastSeen": "2026-12-04T09:03:36Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-04T09:03:36Z",
+     "source": "chat",
+     "project": null,
+     "context": "読み手の思考の強さの根拠: 知覚課題ではCoTが少し下げる",
+     "url": "https://arxiv.org/abs/2606.22565"
+    }
+   ],
+   "title": "Look Light, Think Heavy: What Multimodal Chain-of-Thought Reasoning Can and Cannot Do",
+   "authors": [
+    "Zhuo-Ran Jin",
+    "Ke-Jian Zhu",
+    "Hong-Bang Yuan",
+    "Yu-Pu Hao",
+    "Pengfei Cao",
+    "Yubo Chen",
+    "Kang Liu",
+    "Jun Zhao"
+   ],
+   "year": 2026,
+   "venue": "Annual Meeting of the Association for Computational Linguistics",
+   "abstract": "Chain-of-Thought (CoT) has become a standard method for improving reasoning capabilities in large language models (LLMs) by eliciting step-by-step thinking, but its effectiveness in multimodal tasks remains unclear. In this paper, we aim to systematically investigate the key question: What can multimodal Chain-of-Thought reasoning do, and where and why does it fall short? To this end, we evaluate 12 multimodal tasks across perception and reasoning categories using both 14 non-reasoning models and 8 reasoning models. Our analysis reveals several important findings: (1) CoT is not a free lunch and should be used selectively depending on the specific requirements of each task. For perception tasks, CoT can lead to undesirable side effects, such as reduced performance in visual grounding and object counting. In contrast, it proves effective for reasoning tasks involving mathematical, scientific, and multi-image reasoning; (2) Compared to original models, existing open-source multimodal reasoning models often yield only marginal overall improvements, possibly due to an overemphasis on mathematical reasoning at the expense of broader capabilities; (3) Visual reasoning remains a key bottleneck for current multimodal CoT, as models exhibit a Look Light, Think Heavy pattern where verbal reflection rises and falls during reasoning, whereas visual reflection consistently diminishes. These findings suggest that while multimodal CoT handles verbal reflection relatively well, it lacks the ability to maintain deep visual introspection throughout the reasoning process.",
+   "tldr": "It is suggested that while multimodal CoT handles verbal reflection relatively well, it lacks the ability to maintain deep visual introspection throughout the reasoning process.",
+   "citationCount": 13,
+   "pdf": "https://aclanthology.org/2026.acl-long.387.pdf",
+   "url": "https://www.semanticscholar.org/paper/dc4f7f0ce9dc0fc732888b52889a3b61973366d3",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "dc4f7f0ce9dc0fc732888b52889a3b61973366d3",
+    "arxiv": "2606.22565",
+    "doi": "10.18653/v1/2026.acl-long.387"
+   },
+   "key": "arxiv:2606.22565",
+   "verified": true,
+   "firstSeen": "2026-12-04T09:03:36Z",
+   "lastSeen": "2026-12-04T09:03:36Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-04T09:03:36Z",
+     "source": "chat",
+     "project": null,
+     "context": "読み手の思考の強さの根拠: 考える設定で正答↑・形の崩れ↓",
+     "url": "https://arxiv.org/abs/2608.12781"
+    }
+   ],
+   "title": "Beyond Correctness: Benchmarking and Aligning Response Behaviors in Hybrid-Thinking MLLMs",
+   "authors": [
+    "Xinming Wang",
+    "Weinong Wang",
+    "Hongming Yang",
+    "Yansong Lin",
+    "Zheng Ruan",
+    "Shangpin Peng",
+    "Qiming Peng",
+    "Nan Qiao",
+    "Fengyuan Lu",
+    "Guoqing Ma",
+    "Marito Li",
+    "Songyang Zhang",
+    "Saiyong Yang",
+    "Han Hu",
+    "Yonglong Tian",
+    "Xu-Yao Zhang"
+   ],
+   "year": 2026,
+   "venue": "arXiv",
+   "abstract": "Hybrid-thinking multimodal large language models (MLLMs) allow a single model to alternate between deliberative thinking and latency-efficient non-thinking inference. Although these modes differ in reasoning budget, their delivered responses should satisfy the same user-facing standard. Correctness alone may not characterize this response quality; we therefore evaluate task accuracy and response-pattern failures as complementary outcomes. We study this gap through \\textbf{response-pattern alignment}: whether thinking and non-thinking interfaces preserve acceptable final-response behavior. We introduce \\textbf{PatternEval}, a failure-enriched diagnostic benchmark comprising 2,415 multimodal prompts spanning visual perception and grounding, structured image understanding, and multimodal knowledge reasoning. PatternEval tests four recurrent failures: chain-of-thought leakage, response repetition, logical contradiction, and performative reasoning. Response-pattern failures are widespread across models from different providers, with non-thinking inference exhibiting substantially higher failure rates and thereby creating systematic misalignment between thinking and non-thinking interfaces. Motivated by this diagnosis, we develop \\textbf{PatternRM}, a response-level reward model, and \\textbf{PatternRL}, which introduces pattern-specific penalties during reinforcement learning. Experiments on Qwen3-VL-4B and Qwen3-VL-8B show that incorporating pattern-specific penalties into reinforcement learning can mitigate cross-mode misalignment while incurring a marginal task performance trade-off. Together, PatternEval and PatternRL provide an evaluation-and-training framework for aligning user-visible response patterns across hybrid-thinking interfaces.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2608.12781",
+   "url": "https://arxiv.org/abs/2608.12781",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2608.12781"
+   },
+   "key": "arxiv:2608.12781",
+   "verified": true,
+   "firstSeen": "2026-12-04T09:03:36Z",
+   "lastSeen": "2026-12-04T09:03:36Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-04T09:03:36Z",
+     "source": "chat",
+     "project": null,
+     "context": "図の誤りは推論より読み取り・対応づけで起きる",
+     "url": "https://arxiv.org/abs/2608.13766"
+    }
+   ],
+   "title": "ChartProbe: A Diagnostic Study on Visual Reasoning through Perception, Grounding, and Simple Reasoning",
+   "authors": [
+    "Mahsa Khoshnoodi",
+    "Sarah Adel Bargal"
+   ],
+   "year": 2026,
+   "venue": "arXiv",
+   "abstract": "Vision-language models (VLMs) remain unreliable on chart questions that require reasoning over visual quantities, and this weakness is usually attributed to a reasoning deficit and addressed with more reasoning supervision. We ask whether the difficulty lies in reasoning itself, or in the simpler skills that reasoning operates on: reading the plotted elements (\\emph{perception}), locating them and binding them to their labels (\\emph{grounding}), and performing single-step computations such as ranking, totals, and differences (\\emph{simple reasoning}). We introduce \\textbf{ChartProbe}, a diagnostic framework whose probes are generated directly from the code that renders each chart, so every gold answer is exact by construction, needs no human annotation, and attributes each failure to a single skill. ChartProbe enables an intervention prior work does not attempt: instead of synthesizing complex-reasoning data, we withhold complex questions and reasoning traces entirely, fine-tune on one simple skill at a time, and measure transfer to held-out complex-reasoning questions. Across three open-weight VLMs, supervising the simpler skills alone produces large gains on complex-reasoning questions the model never trained on: where these skills are weak and the model can be taught to read the image, training them recovers much of complex reasoning at no reasoning-data cost. The gains hold across three out-of-distribution settings: an unseen chart type (pie charts), a human-written benchmark disjoint from our images and templates (ChartQA), and a non-chart visual domain (CLEVR). Complex visual reasoning can therefore improve without complex-reasoning supervision.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2608.13766",
+   "url": "https://arxiv.org/abs/2608.13766",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2608.13766"
+   },
+   "key": "arxiv:2608.13766",
+   "verified": true,
+   "firstSeen": "2026-12-04T09:03:36Z",
+   "lastSeen": "2026-12-04T09:03:36Z"
+  },
   {
    "refs": [
     {
@@ -932,47 +1095,6 @@
    "verified": true,
    "firstSeen": "2026-12-03T23:25:53Z",
    "lastSeen": "2026-12-03T23:51:05Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-03T23:25:53Z",
-     "source": "chat",
-     "project": null,
-     "context": "他のVLM研究の方法: 空白画像・誤った図の対照条件",
-     "url": "https://arxiv.org/abs/2507.18022"
-    },
-    {
-     "at": "2026-12-03T23:48:20Z",
-     "source": "chat",
-     "project": null,
-     "context": "モデルの決め方: 日付つきの版で固定した例",
-     "url": "https://arxiv.org/abs/2507.18022"
-    }
-   ],
-   "title": "Does visualization help AI understand data?",
-   "authors": [
-    "Victoria R. Li",
-    "Johnathan Sun",
-    "M. Wattenberg"
-   ],
-   "year": 2025,
-   "venue": "Visual ..",
-   "abstract": "Charts and graphs help people analyze data, but can they also be useful to AI systems? To investigate this question, we perform a series of experiments with two commercial vision-language models: GPT 4.1 and Claude 3.5. Across three representative analysis tasks, the two systems describe synthetic datasets more precisely and accurately when raw data is accompanied by a scatterplot, especially as datasets grow in complexity. Comparison with two baselines— providing a blank chart and a chart with mismatched data—shows that the improved performance is due to the content of the charts. Our results are initial evidence that AI systems, like humans, can benefit from visualization.",
-   "tldr": "These results are initial evidence that AI systems, like humans, can benefit from visualization, especially when raw data is accompanied by a scatterplot.",
-   "citationCount": 7,
-   "pdf": "https://arxiv.org/pdf/2507.18022",
-   "url": "https://www.semanticscholar.org/paper/ef42eb7881174c2df8c0749cb72089f0198d89f2",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "arxiv": "2507.18022",
-    "s2": "ef42eb7881174c2df8c0749cb72089f0198d89f2",
-    "doi": "10.1109/vis60296.2025.00016"
-   },
-   "key": "arxiv:2507.18022",
-   "verified": true,
-   "firstSeen": "2026-12-03T23:25:53Z",
-   "lastSeen": "2026-12-03T23:48:20Z"
   },
   {
    "refs": [
