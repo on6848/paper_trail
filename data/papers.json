@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T09:04:50+00:00",
+ "updated": "2026-12-04T09:21:01+00:00",
  "papers": [
   {
    "refs": [
@@ -22,6 +22,13 @@
      "source": "chat",
      "project": null,
      "context": "対照に白い画像を使う根拠",
+     "url": "https://arxiv.org/abs/2507.18022"
+    },
+    {
+     "at": "2026-12-04T09:20:02Z",
+     "source": "chat",
+     "project": null,
+     "context": "geo1 の白い画像の対照の根拠（空白画像で図を見たか確かめる）",
      "url": "https://arxiv.org/abs/2507.18022"
     }
    ],
@@ -47,7 +54,7 @@
    "key": "arxiv:2507.18022",
    "verified": true,
    "firstSeen": "2026-12-03T23:25:53Z",
-   "lastSeen": "2026-12-04T09:03:36Z"
+   "lastSeen": "2026-12-04T09:20:02Z"
   },
   {
    "refs": [
@@ -56,6 +63,13 @@
      "source": "chat",
      "project": null,
      "context": "読み手の思考の強さの根拠: 知覚課題ではCoTが少し下げる",
+     "url": "https://arxiv.org/abs/2606.22565"
+    },
+    {
+     "at": "2026-12-04T09:20:02Z",
+     "source": "chat",
+     "project": null,
+     "context": "思考の強さを high にした根拠（CoT が知覚課題を下げる）",
      "url": "https://arxiv.org/abs/2606.22565"
     }
    ],
@@ -86,7 +100,7 @@
    "key": "arxiv:2606.22565",
    "verified": true,
    "firstSeen": "2026-12-04T09:03:36Z",
-   "lastSeen": "2026-12-04T09:03:36Z"
+   "lastSeen": "2026-12-04T09:20:02Z"
   },
   {
    "refs": [
@@ -95,6 +109,13 @@
      "source": "chat",
      "project": null,
      "context": "読み手の思考の強さの根拠: 考える設定で正答↑・形の崩れ↓",
+     "url": "https://arxiv.org/abs/2608.12781"
+    },
+    {
+     "at": "2026-12-04T09:20:02Z",
+     "source": "chat",
+     "project": null,
+     "context": "思考モードで図の読み取りが上がる根拠",
      "url": "https://arxiv.org/abs/2608.12781"
     }
    ],
@@ -131,7 +152,7 @@
    "key": "arxiv:2608.12781",
    "verified": true,
    "firstSeen": "2026-12-04T09:03:36Z",
-   "lastSeen": "2026-12-04T09:03:36Z"
+   "lastSeen": "2026-12-04T09:20:02Z"
   },
   {
    "refs": [
