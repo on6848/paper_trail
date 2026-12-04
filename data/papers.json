@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T23:56:57+00:00",
+ "updated": "2026-12-04T03:45:23+00:00",
  "papers": [
   {
    "refs": [
@@ -100,6 +100,13 @@
      "project": null,
      "context": "卒論コード index_region_alpha_demo.html の5.2〜5.4節の下敷き",
      "url": "https://doi.org/10.1109/tvcg.2013.196"
+    },
+    {
+     "at": "2026-12-04T03:44:16Z",
+     "source": "chat",
+     "project": null,
+     "context": "storylineの最適化手法の整理（順序・整列・圧縮の段階的最適化）",
+     "url": "https://doi.org/10.1109/tvcg.2013.196"
     }
    ],
    "title": "StoryFlow: Tracking the Evolution of Stories",
@@ -125,8 +132,701 @@
    "key": "doi:10.1109/tvcg.2013.196",
    "verified": true,
    "firstSeen": "2026-09-29T20:21:38+00:00",
-   "lastSeen": "2026-12-03T23:56:35Z",
+   "lastSeen": "2026-12-04T03:44:16Z",
    "matchedByTitle": true
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T20:50:20Z",
+     "source": "chat",
+     "project": null,
+     "context": "源氏物語の可視化案でストーリーライン図の代表例として紹介",
+     "url": null
+    },
+    {
+     "at": "2026-09-29T21:07:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Tanahashi & Ma 2012。レイアウト最適化の基準を整理した古典",
+     "url": "https://doi.org/10.1109/tvcg.2012.212"
+    },
+    {
+     "at": "2026-12-01T15:59:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（交差・波打ち・余白の3基準を定式化）",
+     "url": "https://doi.org/10.1109/tvcg.2012.212"
+    },
+    {
+     "at": "2026-12-02T11:56:16Z",
+     "source": "chat",
+     "project": null,
+     "context": "XKCD風の図からセッション所属を読む課題の、セッション定義の根拠",
+     "url": null
+    },
+    {
+     "at": "2026-12-02T18:21:25Z",
+     "source": "chat",
+     "project": "Storyline研究",
+     "context": "交差・揺れ・余白の3基準の出典（Tanahashi & Ma, VIS 2012）",
+     "url": null
+    },
+    {
+     "at": "2026-12-03T08:00:50Z",
+     "source": "chat",
+     "project": null,
+     "context": "StoryFlowの比較相手・データの出典。線の間隔などの決め方を確認",
+     "url": "https://doi.org/10.1109/tvcg.2012.212"
+    },
+    {
+     "at": "2026-12-03T11:03:43Z",
+     "source": "chat",
+     "project": null,
+     "context": "背景の contour で場所・出来事を囲む描き方の元（StoryFlow が引用）",
+     "url": null
+    },
+    {
+     "at": "2026-12-03T12:23:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "序論の下書きで、Storyline可視化の定義として引用",
+     "url": null
+    },
+    {
+     "at": "2026-12-03T13:48:02Z",
+     "source": "chat",
+     "project": null,
+     "context": "急所2: 実データ（Star Wars・Matrix・Inception）の出どころ",
+     "url": "https://doi.org/10.1109/tvcg.2012.212"
+    },
+    {
+     "at": "2026-12-04T03:44:16Z",
+     "source": "chat",
+     "project": null,
+     "context": "storylineの最適化手法の整理（遺伝的アルゴリズム）",
+     "url": "https://doi.org/10.1109/tvcg.2012.212"
+    }
+   ],
+   "title": "Design Considerations for Optimizing Storyline Visualizations",
+   "authors": [
+    "Yuzuru Tanahashi",
+    "K. Ma"
+   ],
+   "year": 2012,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 215,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/a88d7d5bed8f7b30b5ac50a1b250000ec4913f66",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "a88d7d5bed8f7b30b5ac50a1b250000ec4913f66",
+    "doi": "10.1109/tvcg.2012.212"
+   },
+   "key": "doi:10.1109/tvcg.2012.212",
+   "verified": true,
+   "firstSeen": "2026-09-29T20:50:20Z",
+   "lastSeen": "2026-12-04T03:44:16Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T21:07:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Tang et al. 2018。手描き風レイアウトへのインタラクティブ調整",
+     "url": "https://doi.org/10.1109/tvcg.2018.2864899"
+    },
+    {
+     "at": "2026-09-29T21:17:08Z",
+     "source": "chat",
+     "project": null,
+     "context": "要約:ユーザー操作を制約として最適化に取り込む。新規性:手描きに近いstorylineへ対話的に収束させる仕組み",
+     "url": "https://www.semanticscholar.org/paper/0b0549975c366abac203294099da2e3ac9e87172"
+    },
+    {
+     "at": "2026-12-01T15:59:25Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（オーサリング）",
+     "url": "https://doi.org/10.1109/tvcg.2018.2864899"
+    },
+    {
+     "at": "2026-12-02T10:10:42Z",
+     "source": "chat",
+     "project": "Storyline可視化",
+     "context": "セッション定義・編集の比較（本文未読）",
+     "url": "https://doi.org/10.1109/tvcg.2018.2864899"
+    },
+    {
+     "at": "2026-12-02T21:15:00Z",
+     "source": "chat",
+     "project": null,
+     "context": "自動配置と手描きの違い（手描きは滑らか）の根拠",
+     "url": "https://doi.org/10.1109/tvcg.2018.2864899"
+    },
+    {
+     "at": "2026-12-03T09:02:56Z",
+     "source": "chat",
+     "project": null,
+     "context": "StoryFlowのコードを含むリポジトリ。利用者の並べ直しの追加",
+     "url": null
+    },
+    {
+     "at": "2026-12-03T11:03:43Z",
+     "source": "chat",
+     "project": null,
+     "context": "手描きで隙間の大きさに意味を持たせる例があるか、次に読む",
+     "url": "https://doi.org/10.1109/tvcg.2018.2864899"
+    },
+    {
+     "at": "2026-12-03T11:13:51Z",
+     "source": "chat",
+     "project": null,
+     "context": "手描きの design space: 関係の近さは Order（並び順）として挙がる",
+     "url": "https://doi.org/10.1109/tvcg.2018.2864899"
+    },
+    {
+     "at": "2026-12-03T12:43:39Z",
+     "source": "chat",
+     "project": "Storyline",
+     "context": "74人の手描きStoryline。表現の意図の見本（xkcd以外）",
+     "url": "https://doi.org/10.1109/tvcg.2018.2864899"
+    },
+    {
+     "at": "2026-12-04T03:44:16Z",
+     "source": "chat",
+     "project": null,
+     "context": "storylineの最適化手法の整理（利用者の制約を加えた最適化）",
+     "url": "https://doi.org/10.1109/tvcg.2018.2864899"
+    }
+   ],
+   "title": "iStoryline: Effective Convergence to Hand-drawn Storylines",
+   "authors": [
+    "Tan Tang",
+    "Sadia Rubab",
+    "Jiewen Lai",
+    "Weiwei Cui",
+    "Ling-Yun Yu",
+    "Ying-Cai Wu"
+   ],
+   "year": 2019,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": "Storyline visualization techniques have progressed significantly to generate illustrations of complex stories automatically. However, the visual layouts of storylines are not enhanced accordingly despite the improvement in the performance and extension of its application area. Existing methods attempt to achieve several shared optimization goals, such as reducing empty space and minimizing line crossings and wiggles. However, these goals do not always produce optimal results when compared to hand-drawn storylines. We conducted a preliminary study to learn how users translate a narrative into a hand-drawn storyline and check whether the visual elements in hand-drawn illustrations can be mapped back to appropriate narrative contexts. We also compared the hand-drawn storylines with storylines generated by the state-of-the-art methods and found they have significant differences. Our findings led to a design space that summarizes 1) how artists utilize narrative elements and 2) the sequence of actions artists follow to portray expressive and attractive storylines. We developed iStoryline, an authoring tool for integrating high-level user interactions into optimization algorithms and achieving a balance between hand-drawn storylines and automatic layouts. iStoryline allows users to create novel storyline visualizations easily according to their preferences by modifying the automatically generated layouts. The effectiveness and usability of iStoryline are studied with qualitative evaluations.",
+   "tldr": null,
+   "citationCount": 60,
+   "pdf": "https://research.rug.nl/files/81367771/08440828.pdf",
+   "url": "https://www.semanticscholar.org/paper/0b0549975c366abac203294099da2e3ac9e87172",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "0b0549975c366abac203294099da2e3ac9e87172",
+    "doi": "10.1109/tvcg.2018.2864899"
+   },
+   "key": "doi:10.1109/tvcg.2018.2864899",
+   "verified": true,
+   "firstSeen": "2026-09-29T21:07:13Z",
+   "lastSeen": "2026-12-04T03:44:16Z",
+   "matchedByTitle": true
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-01T15:59:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（多目的最適化と公平性。αの重み付けに近い）",
+     "url": "https://doi.org/10.1109/tvcg.2025.3634228"
+    },
+    {
+     "at": "2026-12-02T10:10:42Z",
+     "source": "chat",
+     "project": "Storyline可視化",
+     "context": "陣営(faction)を最適化に組み込む例。複数基準の比較",
+     "url": "https://doi.org/10.1109/tvcg.2025.3634228"
+    },
+    {
+     "at": "2026-12-03T08:01:56Z",
+     "source": "chat",
+     "project": null,
+     "context": "交差を厳密に最小化するILP。無料解法で基準にできるか",
+     "url": "https://doi.org/10.1109/tvcg.2025.3634228"
+    },
+    {
+     "at": "2026-12-03T10:37:06Z",
+     "source": "chat",
+     "project": null,
+     "context": "交差最小モードで線の高さをどう決めるか本文を読みたい（PDF依頼中）",
+     "url": "https://doi.org/10.1109/tvcg.2025.3634228"
+    },
+    {
+     "at": "2026-12-03T12:23:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "序論の下書きで、基準手法の1つとして引用",
+     "url": "https://doi.org/10.1109/tvcg.2025.3634228"
+    },
+    {
+     "at": "2026-12-04T03:44:16Z",
+     "source": "chat",
+     "project": null,
+     "context": "storylineの最適化手法の整理（多目的最適化）",
+     "url": "https://doi.org/10.1109/tvcg.2025.3634228"
+    }
+   ],
+   "title": "F2Stories: A Modular Framework for Multi-Objective Optimization of Storylines with a Focus on Fairness",
+   "authors": [
+    "Tommaso Piselli",
+    "G. Liotta",
+    "F. Montecchiani",
+    "M. Nöllenburg",
+    "Sara Di Bartolomeo"
+   ],
+   "year": 2025,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": "Storyline visualizations represent character interactions over time. When these characters belong to different groups, a new research question emerges: how can we balance optimization of readability across the groups while preserving the overall narrative structure of the story? Traditional algorithms that optimize global readability metrics (like minimizing crossings) can introduce quality biases between the different groups based on their cardinality and other aspects of the data. Visual consequences of these biases are: making characters of minority groups disproportionately harder to follow, and visually deprioritizing important characters when their curves become entangled with numerous secondary characters. We present F2Stories, a modular framework that addresses these challenges in storylines by offering three complementary optimization modes: (1) fairnessMode ensures that no group bears a disproportionate burden of visualization complexity regardless of their representation in the story; (2) focusMode allows prioritizing a group of characters while maintaining good readability for secondary characters; and (3) standardMode globally optimizes classical aesthetic metrics. Our approach is based on Mixed Integer Linear Programming (MILP), offering optimality guarantees, precise balancing of competing metrics through weighted objectives, and the flexibility to incorporate complex fairness concepts as additional constraints without the need to redesign the entire algorithm. We conducted an extensive experimental analysis to demonstrate how F2Stories enables more fair or focus group-prioritized storyline visualizations while maintaining adherence to established layout constraints. Our evaluation includes comprehensive results from a detailed case study that shows the effectiveness of our approach in real-world narrative contexts. An open access copy of this paper and all supplemental materials are available at osf.io/e2qvy.",
+   "tldr": "F2Stories is presented, a modular framework that addresses challenges in storylines by offering three complementary optimization modes: fairnessMode ensures that no group bears a disproportionate burden of visualization complexity regardless of their representation in the story; focusMode allows prioritizing a group of characters while maintaining good readability for secondary characters; and standardMode globally optimizes classical aesthetic metrics.",
+   "citationCount": 2,
+   "pdf": "https://doi.org/10.1109/tvcg.2025.3634228",
+   "url": "https://www.semanticscholar.org/paper/f46788476ecc0b299626af86fe25464fb3c9ff34",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "f46788476ecc0b299626af86fe25464fb3c9ff34",
+    "doi": "10.1109/tvcg.2025.3634228"
+   },
+   "key": "doi:10.1109/tvcg.2025.3634228",
+   "verified": true,
+   "firstSeen": "2026-12-01T15:59:13Z",
+   "lastSeen": "2026-12-04T03:44:16Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T20:50:20Z",
+     "source": "chat",
+     "project": null,
+     "context": "並び替え最適化の厳密解（ILP）の土台として紹介",
+     "url": null
+    },
+    {
+     "at": "2026-09-29T21:07:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Gronemann et al. GD 2016。多層交差最小化として定式化",
+     "url": "https://arxiv.org/abs/1608.08027"
+    },
+    {
+     "at": "2026-12-01T15:59:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（交差最小化の厳密解法）",
+     "url": "https://arxiv.org/abs/1608.08027"
+    },
+    {
+     "at": "2026-12-02T10:10:42Z",
+     "source": "chat",
+     "project": "Storyline可視化",
+     "context": "交差削減法の比較候補（厳密解法）",
+     "url": "https://doi.org/10.1007/978-3-319-50106-2_29"
+    },
+    {
+     "at": "2026-12-03T06:50:22Z",
+     "source": "chat",
+     "project": null,
+     "context": "合成図の大きさの根拠探し。実データの層の数（Table 2）",
+     "url": "https://arxiv.org/abs/1608.08027"
+    },
+    {
+     "at": "2026-12-03T12:23:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "序論の下書きで、交差最小化の手法として引用",
+     "url": null
+    },
+    {
+     "at": "2026-12-04T03:44:16Z",
+     "source": "chat",
+     "project": null,
+     "context": "storylineの最適化手法の整理（整数計画による交差数の厳密最小化）",
+     "url": "https://arxiv.org/abs/1608.08027"
+    }
+   ],
+   "title": "Crossing Minimization in Storyline Visualization",
+   "authors": [
+    "Martin Gronemann",
+    "M. Jünger",
+    "F. Liers",
+    "Francesco Mambelli"
+   ],
+   "year": 2016,
+   "venue": "International Symposium Graph Drawing and Network Visualization",
+   "abstract": "A storyline visualization is a layout that represents the temporal dynamics of social interactions along time by the convergence of chronological lines. Among the criteria oriented at improving aesthetics and legibility of a representation of this type, a small number of line crossings is the hardest to achieve. We model the crossing minimization in the storyline visualization problem as a multi-layer crossing minimization problem with tree constraints. Our algorithm can compute a layout with the minimum number of crossings of the chronological lines. Computational results demonstrate that it can solve instances with more than 100 interactions and with more than 100 chronological lines to optimality.",
+   "tldr": "The algorithm can compute a layout with the minimum number of crossings of the chronological lines in a storyline visualization problem as a multi-layer crossing minimization problem with tree constraints.",
+   "citationCount": 41,
+   "pdf": "https://arxiv.org/pdf/1608.08027",
+   "url": "https://www.semanticscholar.org/paper/ceb225d434b1c3b192e6b57b0e590eca3914e2be",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "ceb225d434b1c3b192e6b57b0e590eca3914e2be",
+    "arxiv": "1608.08027",
+    "doi": "10.1007/978-3-319-50106-2_29"
+   },
+   "key": "arxiv:1608.08027",
+   "verified": true,
+   "firstSeen": "2026-09-29T20:50:20Z",
+   "lastSeen": "2026-12-04T03:44:16Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T20:50:20Z",
+     "source": "chat",
+     "project": null,
+     "context": "ストーリーライン可視化の最新サーベイ（CGF 2026）として紹介",
+     "url": null
+    },
+    {
+     "at": "2026-09-29T21:07:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の最新サーベイ（2026）。文献全体の地図として",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-01T15:59:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査の土台（EuroVis 2026 STAR、53本を分類）",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-02T10:10:42Z",
+     "source": "chat",
+     "project": "Storyline可視化",
+     "context": "セッション用語・階層・粒度の整理に使ったサーベイ",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-02T14:27:42Z",
+     "source": "chat",
+     "project": "Storyline研究",
+     "context": "Storylineサーベイ。Stratilineを安定性の例として紹介",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-03T08:15:55Z",
+     "source": "chat",
+     "project": null,
+     "context": "起案者から受け取った総説PDF。手法の分類の元",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-03T11:13:51Z",
+     "source": "chat",
+     "project": null,
+     "context": "近さが social な関係も表すと書く。Spacing と Proximity の目的の区別",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-03T12:23:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "序論の下書きで、交差最小化の前提が未検証である根拠に引用",
+     "url": null
+    },
+    {
+     "at": "2026-12-04T03:44:16Z",
+     "source": "chat",
+     "project": null,
+     "context": "storylineの最適化手法の整理（サーベイ）",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    }
+   ],
+   "title": "The\n Story(line)\n So Far: A Survey on Storyline Visualization",
+   "authors": [
+    "S. Di Bartolomeo",
+    "A. Dobler",
+    "V. Filipov",
+    "M. Nöllenburg",
+    "H. Ehlers"
+   ],
+   "year": 2026,
+   "venue": "Computer graphics forum (Print)",
+   "abstract": "\n Storyline visualizations model narratives as temporal networks, using x‐monotone lines to represent entities and their interactions over time. This technique offers an intuitive way to reveal structural patterns over time, such as character co‐occurrence and narrative flow. Storylines represent a visualization approach with growing interest from the visualization community and applications in diverse contexts. Researchers have developed various layout algorithms and formalized a set of optimization objectives with the goal of automating their generation and balancing their readability, graph aesthetics, and efficiency. These methods vary in their algorithmic formulations and implementations as well as the visual elements they support, such as labels, grouping, or continuity preservation across time. This state‐of‐the‐art report maps the current landscape of storyline visualization approaches, with a specific focus on the visual structures, optimization objectives, and the characteristic of the layout algorithms that generate these.",
+   "tldr": "This state‐of‐the‐art report maps the current landscape of storyline visualization approaches, with a specific focus on the visual structures, optimization objectives, and the characteristic of the layout algorithms that generate these.",
+   "citationCount": 1,
+   "pdf": "https://doi.org/10.1111/cgf.70499",
+   "url": "https://www.semanticscholar.org/paper/584c01df65dc14b6a7f9f3ecfd72e5d9417e89db",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "584c01df65dc14b6a7f9f3ecfd72e5d9417e89db",
+    "doi": "10.1111/cgf.70499"
+   },
+   "key": "doi:10.1111/cgf.70499",
+   "verified": true,
+   "firstSeen": "2026-09-29T20:50:20Z",
+   "lastSeen": "2026-12-04T03:44:16Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:57:57Z",
+     "source": "chat",
+     "project": null,
+     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
+     "url": "https://www.semanticscholar.org/paper/ed28c9684e8ea32190cc5c7898cedbde87c68870"
+    },
+    {
+     "at": "2026-12-04T03:44:16Z",
+     "source": "chat",
+     "project": null,
+     "context": "storylineの最適化手法の整理（ブロック交差のSAT定式化）",
+     "url": null
+    }
+   ],
+   "title": "On Block Crossing Optimal Drawings of Storylines",
+   "authors": [
+    "Peter Markfelder",
+    "D. Wol",
+    "D. Dijk"
+   ],
+   "year": 2021,
+   "venue": null,
+   "abstract": null,
+   "tldr": "This work model the storyline visualizations problem as a satis(cid:28)ability problem, and shows that the new model is superior in runtime compared to the old approach, by evaluating the model on the same real-world instances and random instances as in previous work.",
+   "citationCount": 0,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/ed28c9684e8ea32190cc5c7898cedbde87c68870",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "ed28c9684e8ea32190cc5c7898cedbde87c68870"
+   },
+   "key": "s2:ed28c9684e8ea32190cc5c7898cedbde87c68870",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:57:57Z",
+   "lastSeen": "2026-12-04T03:44:16Z",
+   "matchedByTitle": true
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T21:07:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Tang et al. 2020。強化学習によるレイアウト生成",
+     "url": "https://doi.org/10.1109/tvcg.2020.3030467"
+    },
+    {
+     "at": "2026-09-29T21:17:08Z",
+     "source": "chat",
+     "project": null,
+     "context": "要約:強化学習エージェントがレイアウト作成を補助。新規性:AIと人が協調して表現豊かなstorylineを作るツール",
+     "url": "https://www.semanticscholar.org/paper/392a2b92a0be230f8bb2a26c0e70cebc11ad6ff9"
+    },
+    {
+     "at": "2026-12-01T15:59:25Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（強化学習による作成支援）",
+     "url": "https://doi.org/10.1109/tvcg.2020.3030467"
+    },
+    {
+     "at": "2026-12-02T10:10:42Z",
+     "source": "chat",
+     "project": "Storyline可視化",
+     "context": "story script準備の負担をどう扱うかの比較",
+     "url": "https://arxiv.org/abs/2009.00249"
+    },
+    {
+     "at": "2026-12-03T11:13:51Z",
+     "source": "chat",
+     "project": null,
+     "context": "Attracting/Repelling で線のまとまりどうしの近さを指定できる先行例",
+     "url": "https://arxiv.org/abs/2009.00249"
+    },
+    {
+     "at": "2026-12-03T11:24:26Z",
+     "source": "chat",
+     "project": null,
+     "context": "余白で関係を表す操作を作り手に渡すが、伝わるかは測っていない",
+     "url": "https://arxiv.org/abs/2009.00249"
+    },
+    {
+     "at": "2026-12-04T03:44:16Z",
+     "source": "chat",
+     "project": null,
+     "context": "storylineの最適化手法の整理（強化学習）",
+     "url": "https://arxiv.org/abs/2009.00249"
+    }
+   ],
+   "title": "PlotThread: Creating Expressive Storyline Visualizations using Reinforcement Learning",
+   "authors": [
+    "Tan Tang",
+    "Ren-Zhong Li",
+    "Xin-Ke Wu",
+    "Shu-Han Liu",
+    "Johannes Knittel",
+    "S. Koch",
+    "T. Ertl",
+    "Ling-Yun Yu",
+    "Pei-Ran Ren",
+    "Ying-Cai Wu"
+   ],
+   "year": 2020,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": "Storyline visualizations are an effective means to present the evolution of plots and reveal the scenic interactions among characters. However, the design of storyline visualizations is a difficult task as users need to balance between aesthetic goals and narrative constraints. Despite that the optimization-based methods have been improved significantly in terms of producing aesthetic and legible layouts, the existing (semi-) automatic methods are still limited regarding 1) efficient exploration of the storyline design space and 2) flexible customization of storyline layouts. In this work, we propose a reinforcement learning framework to train an AI agent that assists users in exploring the design space efficiently and generating well-optimized storylines. Based on the framework, we introduce PlotThread, an authoring tool that integrates a set of flexible interactions to support easy customization of storyline visualizations. To seamlessly integrate the AI agent into the authoring process, we employ a mixed-initiative approach where both the agent and designers work on the same canvas to boost the collaborative design of storylines. We evaluate the reinforcement learning model through qualitative and quantitative experiments and demonstrate the usage of PlotThread using a collection of use cases.",
+   "tldr": "This work proposes a reinforcement learning framework to train an AI agent that assists users in exploring the design space efficiently and generating well-optimized storylines and introduces PlotThread, an authoring tool that integrates a set of flexible interactions to support easy customization of storyline visualizations.",
+   "citationCount": 68,
+   "pdf": "https://arxiv.org/pdf/2009.00249",
+   "url": "https://www.semanticscholar.org/paper/392a2b92a0be230f8bb2a26c0e70cebc11ad6ff9",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "392a2b92a0be230f8bb2a26c0e70cebc11ad6ff9",
+    "arxiv": "2009.00249",
+    "doi": "10.1109/tvcg.2020.3030467"
+   },
+   "key": "arxiv:2009.00249",
+   "verified": true,
+   "firstSeen": "2026-09-29T21:07:13Z",
+   "lastSeen": "2026-12-04T03:44:16Z",
+   "matchedByTitle": true
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-01T15:59:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（力学モデルによる配置）",
+     "url": null
+    },
+    {
+     "at": "2026-12-03T08:20:28Z",
+     "source": "chat",
+     "project": null,
+     "context": "力学モデルのストーリーライン。力の式が未記載で基準には向かない",
+     "url": "https://www.cs.ou.edu/~weaver/academic/publications/silvia-2015a/materials/silvia-2015a.pdf"
+    },
+    {
+     "at": "2026-12-04T03:44:16Z",
+     "source": "chat",
+     "project": null,
+     "context": "storylineの最適化手法の整理（力学モデル）",
+     "url": null
+    }
+   ],
+   "title": "Storyline Visualization with Force Directed Layout",
+   "authors": [
+    "Shejuti Silvia",
+    "June M. Abbas",
+    "S. Huskey",
+    "Chris E. Weaver"
+   ],
+   "year": 2015,
+   "venue": null,
+   "abstract": null,
+   "tldr": "This work presents work in progress on a new approach that uses force directed layout to dynamically position storyline elements in an agile, legible fashion in real time and outlines how this approach can support appealing layout even in response to diverse user interactions.",
+   "citationCount": 5,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/ce71833ff1f5a08b7746f10f1a5cbb61e1d3b5b7",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "ce71833ff1f5a08b7746f10f1a5cbb61e1d3b5b7"
+   },
+   "key": "s2:ce71833ff1f5a08b7746f10f1a5cbb61e1d3b5b7",
+   "verified": true,
+   "firstSeen": "2026-12-01T15:59:13Z",
+   "lastSeen": "2026-12-04T03:44:16Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T20:50:20Z",
+     "source": "chat",
+     "project": null,
+     "context": "縦線の長さを間の人数で数えるコスト定義の先行例",
+     "url": null
+    },
+    {
+     "at": "2026-09-29T21:07:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Kostitsyna et al. GD 2015。交差最小化の理論的研究",
+     "url": null
+    },
+    {
+     "at": "2026-12-01T15:59:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（交差最小化の理論）",
+     "url": null
+    },
+    {
+     "at": "2026-12-04T03:44:16Z",
+     "source": "chat",
+     "project": null,
+     "context": "交差最小化がNP困難である根拠",
+     "url": null
+    }
+   ],
+   "title": "On Minimizing Crossings in Storyline Visualizations",
+   "authors": [
+    "I. Kostitsyna",
+    "M. Nöllenburg",
+    "Valentin Polishchuk",
+    "André Schulz",
+    "Darren Strash"
+   ],
+   "year": 2015,
+   "venue": "International Symposium Graph Drawing and Network Visualization",
+   "abstract": "In a storyline visualization, we visualize a collection of interacting characters e.g., in a movie, play, etc. by x-monotone curves that converge for each interaction, and diverge otherwise. Given a storyline with n characters, we show tight lower and upper bounds on the number of crossings required in any storyline visualization for a restricted case. In particular, we show that if 1 each meeting consists of exactly two characters and 2 the meetings can be modeled as a tree, then we can always find a storyline visualization with $$On\\log n$$ crossings. Furthermore, we show that there exist storylines in this restricted case that require $$\\varOmega n\\log n$$ crossings. Lastly, we show that, in the general case, minimizing the number of crossings in a storyline visualization is fixed-parameter tractable, when parameterized on the number of characters k. Our algorithm runs in time $$Ok!^2k\\log k + k!^2m$$, where m is the number of meetings.",
+   "tldr": "This work shows tight lower and upper bounds on the number of crossings required in any storyline visualization for a restricted case, and shows that, in the general case, minimizing theNumber of crossings in a storyline visualization is fixed-parameter tractable, when parameterized on thenumber of characters k.",
+   "citationCount": 29,
+   "pdf": "https://link.springer.com/content/pdf/10.1007/978-3-319-27261-0_16.pdf",
+   "url": "https://www.semanticscholar.org/paper/106e7ffc2ebe1decc52a01fca9e1d9b864e762b4",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "106e7ffc2ebe1decc52a01fca9e1d9b864e762b4",
+    "arxiv": "1509.00442",
+    "doi": "10.1007/978-3-319-27261-0_16"
+   },
+   "key": "arxiv:1509.00442",
+   "verified": true,
+   "firstSeen": "2026-09-29T20:50:20Z",
+   "lastSeen": "2026-12-04T03:44:16Z"
+  },
+  {
+   "key": "title:visualizing storylines with interactions",
+   "title": "Visualizing Storylines with Interactions",
+   "authors": [],
+   "year": null,
+   "venue": null,
+   "abstract": null,
+   "tldr": null,
+   "citationCount": null,
+   "pdf": null,
+   "url": null,
+   "ids": {
+    "title": "visualizing storylines with interactions"
+   },
+   "verified": false,
+   "refs": [
+    {
+     "at": "2026-12-04T03:44:16Z",
+     "source": "chat",
+     "project": null,
+     "context": "storylineの最適化手法の整理（遺伝的アルゴリズムの初期例）",
+     "url": null
+    }
+   ],
+   "firstSeen": "2026-12-04T03:44:16Z",
+   "lastSeen": "2026-12-04T03:44:16Z"
   },
   {
    "refs": [
@@ -814,95 +1514,6 @@
   {
    "refs": [
     {
-     "at": "2026-09-29T20:50:20Z",
-     "source": "chat",
-     "project": null,
-     "context": "源氏物語の可視化案でストーリーライン図の代表例として紹介",
-     "url": null
-    },
-    {
-     "at": "2026-09-29T21:07:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Tanahashi & Ma 2012。レイアウト最適化の基準を整理した古典",
-     "url": "https://doi.org/10.1109/tvcg.2012.212"
-    },
-    {
-     "at": "2026-12-01T15:59:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（交差・波打ち・余白の3基準を定式化）",
-     "url": "https://doi.org/10.1109/tvcg.2012.212"
-    },
-    {
-     "at": "2026-12-02T11:56:16Z",
-     "source": "chat",
-     "project": null,
-     "context": "XKCD風の図からセッション所属を読む課題の、セッション定義の根拠",
-     "url": null
-    },
-    {
-     "at": "2026-12-02T18:21:25Z",
-     "source": "chat",
-     "project": "Storyline研究",
-     "context": "交差・揺れ・余白の3基準の出典（Tanahashi & Ma, VIS 2012）",
-     "url": null
-    },
-    {
-     "at": "2026-12-03T08:00:50Z",
-     "source": "chat",
-     "project": null,
-     "context": "StoryFlowの比較相手・データの出典。線の間隔などの決め方を確認",
-     "url": "https://doi.org/10.1109/tvcg.2012.212"
-    },
-    {
-     "at": "2026-12-03T11:03:43Z",
-     "source": "chat",
-     "project": null,
-     "context": "背景の contour で場所・出来事を囲む描き方の元（StoryFlow が引用）",
-     "url": null
-    },
-    {
-     "at": "2026-12-03T12:23:52Z",
-     "source": "chat",
-     "project": null,
-     "context": "序論の下書きで、Storyline可視化の定義として引用",
-     "url": null
-    },
-    {
-     "at": "2026-12-03T13:48:02Z",
-     "source": "chat",
-     "project": null,
-     "context": "急所2: 実データ（Star Wars・Matrix・Inception）の出どころ",
-     "url": "https://doi.org/10.1109/tvcg.2012.212"
-    }
-   ],
-   "title": "Design Considerations for Optimizing Storyline Visualizations",
-   "authors": [
-    "Yuzuru Tanahashi",
-    "K. Ma"
-   ],
-   "year": 2012,
-   "venue": "IEEE Transactions on Visualization and Computer Graphics",
-   "abstract": null,
-   "tldr": null,
-   "citationCount": 215,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/a88d7d5bed8f7b30b5ac50a1b250000ec4913f66",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "a88d7d5bed8f7b30b5ac50a1b250000ec4913f66",
-    "doi": "10.1109/tvcg.2012.212"
-   },
-   "key": "doi:10.1109/tvcg.2012.212",
-   "verified": true,
-   "firstSeen": "2026-09-29T20:50:20Z",
-   "lastSeen": "2026-12-03T13:48:02Z"
-  },
-  {
-   "refs": [
-    {
      "at": "2026-12-03T12:40:03Z",
      "source": "chat",
      "project": "Storyline",
@@ -984,99 +1595,6 @@
    "verified": true,
    "firstSeen": "2026-12-03T11:57:57Z",
    "lastSeen": "2026-12-03T12:43:39Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-09-29T21:07:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Tang et al. 2018。手描き風レイアウトへのインタラクティブ調整",
-     "url": "https://doi.org/10.1109/tvcg.2018.2864899"
-    },
-    {
-     "at": "2026-09-29T21:17:08Z",
-     "source": "chat",
-     "project": null,
-     "context": "要約:ユーザー操作を制約として最適化に取り込む。新規性:手描きに近いstorylineへ対話的に収束させる仕組み",
-     "url": "https://www.semanticscholar.org/paper/0b0549975c366abac203294099da2e3ac9e87172"
-    },
-    {
-     "at": "2026-12-01T15:59:25Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（オーサリング）",
-     "url": "https://doi.org/10.1109/tvcg.2018.2864899"
-    },
-    {
-     "at": "2026-12-02T10:10:42Z",
-     "source": "chat",
-     "project": "Storyline可視化",
-     "context": "セッション定義・編集の比較（本文未読）",
-     "url": "https://doi.org/10.1109/tvcg.2018.2864899"
-    },
-    {
-     "at": "2026-12-02T21:15:00Z",
-     "source": "chat",
-     "project": null,
-     "context": "自動配置と手描きの違い（手描きは滑らか）の根拠",
-     "url": "https://doi.org/10.1109/tvcg.2018.2864899"
-    },
-    {
-     "at": "2026-12-03T09:02:56Z",
-     "source": "chat",
-     "project": null,
-     "context": "StoryFlowのコードを含むリポジトリ。利用者の並べ直しの追加",
-     "url": null
-    },
-    {
-     "at": "2026-12-03T11:03:43Z",
-     "source": "chat",
-     "project": null,
-     "context": "手描きで隙間の大きさに意味を持たせる例があるか、次に読む",
-     "url": "https://doi.org/10.1109/tvcg.2018.2864899"
-    },
-    {
-     "at": "2026-12-03T11:13:51Z",
-     "source": "chat",
-     "project": null,
-     "context": "手描きの design space: 関係の近さは Order（並び順）として挙がる",
-     "url": "https://doi.org/10.1109/tvcg.2018.2864899"
-    },
-    {
-     "at": "2026-12-03T12:43:39Z",
-     "source": "chat",
-     "project": "Storyline",
-     "context": "74人の手描きStoryline。表現の意図の見本（xkcd以外）",
-     "url": "https://doi.org/10.1109/tvcg.2018.2864899"
-    }
-   ],
-   "title": "iStoryline: Effective Convergence to Hand-drawn Storylines",
-   "authors": [
-    "Tan Tang",
-    "Sadia Rubab",
-    "Jiewen Lai",
-    "Weiwei Cui",
-    "Ling-Yun Yu",
-    "Ying-Cai Wu"
-   ],
-   "year": 2019,
-   "venue": "IEEE Transactions on Visualization and Computer Graphics",
-   "abstract": "Storyline visualization techniques have progressed significantly to generate illustrations of complex stories automatically. However, the visual layouts of storylines are not enhanced accordingly despite the improvement in the performance and extension of its application area. Existing methods attempt to achieve several shared optimization goals, such as reducing empty space and minimizing line crossings and wiggles. However, these goals do not always produce optimal results when compared to hand-drawn storylines. We conducted a preliminary study to learn how users translate a narrative into a hand-drawn storyline and check whether the visual elements in hand-drawn illustrations can be mapped back to appropriate narrative contexts. We also compared the hand-drawn storylines with storylines generated by the state-of-the-art methods and found they have significant differences. Our findings led to a design space that summarizes 1) how artists utilize narrative elements and 2) the sequence of actions artists follow to portray expressive and attractive storylines. We developed iStoryline, an authoring tool for integrating high-level user interactions into optimization algorithms and achieving a balance between hand-drawn storylines and automatic layouts. iStoryline allows users to create novel storyline visualizations easily according to their preferences by modifying the automatically generated layouts. The effectiveness and usability of iStoryline are studied with qualitative evaluations.",
-   "tldr": null,
-   "citationCount": 60,
-   "pdf": "https://research.rug.nl/files/81367771/08440828.pdf",
-   "url": "https://www.semanticscholar.org/paper/0b0549975c366abac203294099da2e3ac9e87172",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "0b0549975c366abac203294099da2e3ac9e87172",
-    "doi": "10.1109/tvcg.2018.2864899"
-   },
-   "key": "doi:10.1109/tvcg.2018.2864899",
-   "verified": true,
-   "firstSeen": "2026-09-29T21:07:13Z",
-   "lastSeen": "2026-12-03T12:43:39Z",
-   "matchedByTitle": true
   },
   {
    "refs": [
@@ -1295,140 +1813,6 @@
   {
    "refs": [
     {
-     "at": "2026-12-01T15:59:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（多目的最適化と公平性。αの重み付けに近い）",
-     "url": "https://doi.org/10.1109/tvcg.2025.3634228"
-    },
-    {
-     "at": "2026-12-02T10:10:42Z",
-     "source": "chat",
-     "project": "Storyline可視化",
-     "context": "陣営(faction)を最適化に組み込む例。複数基準の比較",
-     "url": "https://doi.org/10.1109/tvcg.2025.3634228"
-    },
-    {
-     "at": "2026-12-03T08:01:56Z",
-     "source": "chat",
-     "project": null,
-     "context": "交差を厳密に最小化するILP。無料解法で基準にできるか",
-     "url": "https://doi.org/10.1109/tvcg.2025.3634228"
-    },
-    {
-     "at": "2026-12-03T10:37:06Z",
-     "source": "chat",
-     "project": null,
-     "context": "交差最小モードで線の高さをどう決めるか本文を読みたい（PDF依頼中）",
-     "url": "https://doi.org/10.1109/tvcg.2025.3634228"
-    },
-    {
-     "at": "2026-12-03T12:23:52Z",
-     "source": "chat",
-     "project": null,
-     "context": "序論の下書きで、基準手法の1つとして引用",
-     "url": "https://doi.org/10.1109/tvcg.2025.3634228"
-    }
-   ],
-   "title": "F2Stories: A Modular Framework for Multi-Objective Optimization of Storylines with a Focus on Fairness",
-   "authors": [
-    "Tommaso Piselli",
-    "G. Liotta",
-    "F. Montecchiani",
-    "M. Nöllenburg",
-    "Sara Di Bartolomeo"
-   ],
-   "year": 2025,
-   "venue": "IEEE Transactions on Visualization and Computer Graphics",
-   "abstract": "Storyline visualizations represent character interactions over time. When these characters belong to different groups, a new research question emerges: how can we balance optimization of readability across the groups while preserving the overall narrative structure of the story? Traditional algorithms that optimize global readability metrics (like minimizing crossings) can introduce quality biases between the different groups based on their cardinality and other aspects of the data. Visual consequences of these biases are: making characters of minority groups disproportionately harder to follow, and visually deprioritizing important characters when their curves become entangled with numerous secondary characters. We present F2Stories, a modular framework that addresses these challenges in storylines by offering three complementary optimization modes: (1) fairnessMode ensures that no group bears a disproportionate burden of visualization complexity regardless of their representation in the story; (2) focusMode allows prioritizing a group of characters while maintaining good readability for secondary characters; and (3) standardMode globally optimizes classical aesthetic metrics. Our approach is based on Mixed Integer Linear Programming (MILP), offering optimality guarantees, precise balancing of competing metrics through weighted objectives, and the flexibility to incorporate complex fairness concepts as additional constraints without the need to redesign the entire algorithm. We conducted an extensive experimental analysis to demonstrate how F2Stories enables more fair or focus group-prioritized storyline visualizations while maintaining adherence to established layout constraints. Our evaluation includes comprehensive results from a detailed case study that shows the effectiveness of our approach in real-world narrative contexts. An open access copy of this paper and all supplemental materials are available at osf.io/e2qvy.",
-   "tldr": "F2Stories is presented, a modular framework that addresses challenges in storylines by offering three complementary optimization modes: fairnessMode ensures that no group bears a disproportionate burden of visualization complexity regardless of their representation in the story; focusMode allows prioritizing a group of characters while maintaining good readability for secondary characters; and standardMode globally optimizes classical aesthetic metrics.",
-   "citationCount": 2,
-   "pdf": "https://doi.org/10.1109/tvcg.2025.3634228",
-   "url": "https://www.semanticscholar.org/paper/f46788476ecc0b299626af86fe25464fb3c9ff34",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "f46788476ecc0b299626af86fe25464fb3c9ff34",
-    "doi": "10.1109/tvcg.2025.3634228"
-   },
-   "key": "doi:10.1109/tvcg.2025.3634228",
-   "verified": true,
-   "firstSeen": "2026-12-01T15:59:13Z",
-   "lastSeen": "2026-12-03T12:23:52Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-09-29T20:50:20Z",
-     "source": "chat",
-     "project": null,
-     "context": "並び替え最適化の厳密解（ILP）の土台として紹介",
-     "url": null
-    },
-    {
-     "at": "2026-09-29T21:07:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Gronemann et al. GD 2016。多層交差最小化として定式化",
-     "url": "https://arxiv.org/abs/1608.08027"
-    },
-    {
-     "at": "2026-12-01T15:59:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（交差最小化の厳密解法）",
-     "url": "https://arxiv.org/abs/1608.08027"
-    },
-    {
-     "at": "2026-12-02T10:10:42Z",
-     "source": "chat",
-     "project": "Storyline可視化",
-     "context": "交差削減法の比較候補（厳密解法）",
-     "url": "https://doi.org/10.1007/978-3-319-50106-2_29"
-    },
-    {
-     "at": "2026-12-03T06:50:22Z",
-     "source": "chat",
-     "project": null,
-     "context": "合成図の大きさの根拠探し。実データの層の数（Table 2）",
-     "url": "https://arxiv.org/abs/1608.08027"
-    },
-    {
-     "at": "2026-12-03T12:23:52Z",
-     "source": "chat",
-     "project": null,
-     "context": "序論の下書きで、交差最小化の手法として引用",
-     "url": null
-    }
-   ],
-   "title": "Crossing Minimization in Storyline Visualization",
-   "authors": [
-    "Martin Gronemann",
-    "M. Jünger",
-    "F. Liers",
-    "Francesco Mambelli"
-   ],
-   "year": 2016,
-   "venue": "International Symposium Graph Drawing and Network Visualization",
-   "abstract": "A storyline visualization is a layout that represents the temporal dynamics of social interactions along time by the convergence of chronological lines. Among the criteria oriented at improving aesthetics and legibility of a representation of this type, a small number of line crossings is the hardest to achieve. We model the crossing minimization in the storyline visualization problem as a multi-layer crossing minimization problem with tree constraints. Our algorithm can compute a layout with the minimum number of crossings of the chronological lines. Computational results demonstrate that it can solve instances with more than 100 interactions and with more than 100 chronological lines to optimality.",
-   "tldr": "The algorithm can compute a layout with the minimum number of crossings of the chronological lines in a storyline visualization problem as a multi-layer crossing minimization problem with tree constraints.",
-   "citationCount": 41,
-   "pdf": "https://arxiv.org/pdf/1608.08027",
-   "url": "https://www.semanticscholar.org/paper/ceb225d434b1c3b192e6b57b0e590eca3914e2be",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "ceb225d434b1c3b192e6b57b0e590eca3914e2be",
-    "arxiv": "1608.08027",
-    "doi": "10.1007/978-3-319-50106-2_29"
-   },
-   "key": "arxiv:1608.08027",
-   "verified": true,
-   "firstSeen": "2026-09-29T20:50:20Z",
-   "lastSeen": "2026-12-03T12:23:52Z"
-  },
-  {
-   "refs": [
-    {
      "at": "2026-12-02T12:12:18Z",
      "source": "chat",
      "project": "storyline-vlm-reading",
@@ -1470,91 +1854,6 @@
    "firstSeen": "2026-12-02T12:12:18Z",
    "lastSeen": "2026-12-03T12:23:52Z",
    "matchedByTitle": true
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-09-29T20:50:20Z",
-     "source": "chat",
-     "project": null,
-     "context": "ストーリーライン可視化の最新サーベイ（CGF 2026）として紹介",
-     "url": null
-    },
-    {
-     "at": "2026-09-29T21:07:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の最新サーベイ（2026）。文献全体の地図として",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-01T15:59:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査の土台（EuroVis 2026 STAR、53本を分類）",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-02T10:10:42Z",
-     "source": "chat",
-     "project": "Storyline可視化",
-     "context": "セッション用語・階層・粒度の整理に使ったサーベイ",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-02T14:27:42Z",
-     "source": "chat",
-     "project": "Storyline研究",
-     "context": "Storylineサーベイ。Stratilineを安定性の例として紹介",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-03T08:15:55Z",
-     "source": "chat",
-     "project": null,
-     "context": "起案者から受け取った総説PDF。手法の分類の元",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-03T11:13:51Z",
-     "source": "chat",
-     "project": null,
-     "context": "近さが social な関係も表すと書く。Spacing と Proximity の目的の区別",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-03T12:23:52Z",
-     "source": "chat",
-     "project": null,
-     "context": "序論の下書きで、交差最小化の前提が未検証である根拠に引用",
-     "url": null
-    }
-   ],
-   "title": "The\n Story(line)\n So Far: A Survey on Storyline Visualization",
-   "authors": [
-    "S. Di Bartolomeo",
-    "A. Dobler",
-    "V. Filipov",
-    "M. Nöllenburg",
-    "H. Ehlers"
-   ],
-   "year": 2026,
-   "venue": "Computer graphics forum (Print)",
-   "abstract": "\n Storyline visualizations model narratives as temporal networks, using x‐monotone lines to represent entities and their interactions over time. This technique offers an intuitive way to reveal structural patterns over time, such as character co‐occurrence and narrative flow. Storylines represent a visualization approach with growing interest from the visualization community and applications in diverse contexts. Researchers have developed various layout algorithms and formalized a set of optimization objectives with the goal of automating their generation and balancing their readability, graph aesthetics, and efficiency. These methods vary in their algorithmic formulations and implementations as well as the visual elements they support, such as labels, grouping, or continuity preservation across time. This state‐of‐the‐art report maps the current landscape of storyline visualization approaches, with a specific focus on the visual structures, optimization objectives, and the characteristic of the layout algorithms that generate these.",
-   "tldr": "This state‐of‐the‐art report maps the current landscape of storyline visualization approaches, with a specific focus on the visual structures, optimization objectives, and the characteristic of the layout algorithms that generate these.",
-   "citationCount": 1,
-   "pdf": "https://doi.org/10.1111/cgf.70499",
-   "url": "https://www.semanticscholar.org/paper/584c01df65dc14b6a7f9f3ecfd72e5d9417e89db",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "584c01df65dc14b6a7f9f3ecfd72e5d9417e89db",
-    "doi": "10.1111/cgf.70499"
-   },
-   "key": "doi:10.1111/cgf.70499",
-   "verified": true,
-   "firstSeen": "2026-09-29T20:50:20Z",
-   "lastSeen": "2026-12-03T12:23:52Z"
   },
   {
    "refs": [
@@ -2883,38 +3182,6 @@
     "s2": "bc60645310831398ad85e5042053af077cbf7a56"
    },
    "key": "s2:bc60645310831398ad85e5042053af077cbf7a56",
-   "verified": true,
-   "firstSeen": "2026-12-03T11:57:57Z",
-   "lastSeen": "2026-12-03T11:57:57Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-03T11:57:57Z",
-     "source": "chat",
-     "project": null,
-     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
-     "url": "https://www.semanticscholar.org/paper/ed28c9684e8ea32190cc5c7898cedbde87c68870"
-    }
-   ],
-   "title": "On Block Crossing Optimal Drawings of Storylines",
-   "authors": [
-    "Peter Markfelder",
-    "D. Wol",
-    "D. Dijk"
-   ],
-   "year": 2021,
-   "venue": null,
-   "abstract": null,
-   "tldr": "This work model the storyline visualizations problem as a satis(cid:28)ability problem, and shows that the new model is superior in runtime compared to the old approach, by evaluating the model on the same real-world instances and random instances as in previous work.",
-   "citationCount": 0,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/ed28c9684e8ea32190cc5c7898cedbde87c68870",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "ed28c9684e8ea32190cc5c7898cedbde87c68870"
-   },
-   "key": "s2:ed28c9684e8ea32190cc5c7898cedbde87c68870",
    "verified": true,
    "firstSeen": "2026-12-03T11:57:57Z",
    "lastSeen": "2026-12-03T11:57:57Z"
@@ -8001,83 +8268,6 @@
      "at": "2026-09-29T21:07:13Z",
      "source": "chat",
      "project": null,
-     "context": "Tang et al. 2020。強化学習によるレイアウト生成",
-     "url": "https://doi.org/10.1109/tvcg.2020.3030467"
-    },
-    {
-     "at": "2026-09-29T21:17:08Z",
-     "source": "chat",
-     "project": null,
-     "context": "要約:強化学習エージェントがレイアウト作成を補助。新規性:AIと人が協調して表現豊かなstorylineを作るツール",
-     "url": "https://www.semanticscholar.org/paper/392a2b92a0be230f8bb2a26c0e70cebc11ad6ff9"
-    },
-    {
-     "at": "2026-12-01T15:59:25Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（強化学習による作成支援）",
-     "url": "https://doi.org/10.1109/tvcg.2020.3030467"
-    },
-    {
-     "at": "2026-12-02T10:10:42Z",
-     "source": "chat",
-     "project": "Storyline可視化",
-     "context": "story script準備の負担をどう扱うかの比較",
-     "url": "https://arxiv.org/abs/2009.00249"
-    },
-    {
-     "at": "2026-12-03T11:13:51Z",
-     "source": "chat",
-     "project": null,
-     "context": "Attracting/Repelling で線のまとまりどうしの近さを指定できる先行例",
-     "url": "https://arxiv.org/abs/2009.00249"
-    },
-    {
-     "at": "2026-12-03T11:24:26Z",
-     "source": "chat",
-     "project": null,
-     "context": "余白で関係を表す操作を作り手に渡すが、伝わるかは測っていない",
-     "url": "https://arxiv.org/abs/2009.00249"
-    }
-   ],
-   "title": "PlotThread: Creating Expressive Storyline Visualizations using Reinforcement Learning",
-   "authors": [
-    "Tan Tang",
-    "Ren-Zhong Li",
-    "Xin-Ke Wu",
-    "Shu-Han Liu",
-    "Johannes Knittel",
-    "S. Koch",
-    "T. Ertl",
-    "Ling-Yun Yu",
-    "Pei-Ran Ren",
-    "Ying-Cai Wu"
-   ],
-   "year": 2020,
-   "venue": "IEEE Transactions on Visualization and Computer Graphics",
-   "abstract": "Storyline visualizations are an effective means to present the evolution of plots and reveal the scenic interactions among characters. However, the design of storyline visualizations is a difficult task as users need to balance between aesthetic goals and narrative constraints. Despite that the optimization-based methods have been improved significantly in terms of producing aesthetic and legible layouts, the existing (semi-) automatic methods are still limited regarding 1) efficient exploration of the storyline design space and 2) flexible customization of storyline layouts. In this work, we propose a reinforcement learning framework to train an AI agent that assists users in exploring the design space efficiently and generating well-optimized storylines. Based on the framework, we introduce PlotThread, an authoring tool that integrates a set of flexible interactions to support easy customization of storyline visualizations. To seamlessly integrate the AI agent into the authoring process, we employ a mixed-initiative approach where both the agent and designers work on the same canvas to boost the collaborative design of storylines. We evaluate the reinforcement learning model through qualitative and quantitative experiments and demonstrate the usage of PlotThread using a collection of use cases.",
-   "tldr": "This work proposes a reinforcement learning framework to train an AI agent that assists users in exploring the design space efficiently and generating well-optimized storylines and introduces PlotThread, an authoring tool that integrates a set of flexible interactions to support easy customization of storyline visualizations.",
-   "citationCount": 68,
-   "pdf": "https://arxiv.org/pdf/2009.00249",
-   "url": "https://www.semanticscholar.org/paper/392a2b92a0be230f8bb2a26c0e70cebc11ad6ff9",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "392a2b92a0be230f8bb2a26c0e70cebc11ad6ff9",
-    "arxiv": "2009.00249",
-    "doi": "10.1109/tvcg.2020.3030467"
-   },
-   "key": "arxiv:2009.00249",
-   "verified": true,
-   "firstSeen": "2026-09-29T21:07:13Z",
-   "lastSeen": "2026-12-03T11:24:26Z",
-   "matchedByTitle": true
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-09-29T21:07:13Z",
-     "source": "chat",
-     "project": null,
      "context": "2025。LLMで小説から人物・テーマの軌跡を抽出",
      "url": "https://arxiv.org/abs/2508.06772"
     },
@@ -8517,47 +8707,6 @@
    "key": "s2:7b6d3a55ec6b2098ba2f8811e3fa41994a14e80a",
    "verified": true,
    "firstSeen": "2026-12-01T15:59:25Z",
-   "lastSeen": "2026-12-03T08:20:28Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-01T15:59:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（力学モデルによる配置）",
-     "url": null
-    },
-    {
-     "at": "2026-12-03T08:20:28Z",
-     "source": "chat",
-     "project": null,
-     "context": "力学モデルのストーリーライン。力の式が未記載で基準には向かない",
-     "url": "https://www.cs.ou.edu/~weaver/academic/publications/silvia-2015a/materials/silvia-2015a.pdf"
-    }
-   ],
-   "title": "Storyline Visualization with Force Directed Layout",
-   "authors": [
-    "Shejuti Silvia",
-    "June M. Abbas",
-    "S. Huskey",
-    "Chris E. Weaver"
-   ],
-   "year": 2015,
-   "venue": null,
-   "abstract": null,
-   "tldr": "This work presents work in progress on a new approach that uses force directed layout to dynamically position storyline elements in an agile, legible fashion in real time and outlines how this approach can support appealing layout even in response to diverse user interactions.",
-   "citationCount": 5,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/ce71833ff1f5a08b7746f10f1a5cbb61e1d3b5b7",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "ce71833ff1f5a08b7746f10f1a5cbb61e1d3b5b7"
-   },
-   "key": "s2:ce71833ff1f5a08b7746f10f1a5cbb61e1d3b5b7",
-   "verified": true,
-   "firstSeen": "2026-12-01T15:59:13Z",
    "lastSeen": "2026-12-03T08:20:28Z"
   },
   {
@@ -13590,57 +13739,6 @@
    "verified": true,
    "firstSeen": "2026-12-01T15:59:25Z",
    "lastSeen": "2026-12-01T15:59:25Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-09-29T20:50:20Z",
-     "source": "chat",
-     "project": null,
-     "context": "縦線の長さを間の人数で数えるコスト定義の先行例",
-     "url": null
-    },
-    {
-     "at": "2026-09-29T21:07:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Kostitsyna et al. GD 2015。交差最小化の理論的研究",
-     "url": null
-    },
-    {
-     "at": "2026-12-01T15:59:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（交差最小化の理論）",
-     "url": null
-    }
-   ],
-   "title": "On Minimizing Crossings in Storyline Visualizations",
-   "authors": [
-    "I. Kostitsyna",
-    "M. Nöllenburg",
-    "Valentin Polishchuk",
-    "André Schulz",
-    "Darren Strash"
-   ],
-   "year": 2015,
-   "venue": "International Symposium Graph Drawing and Network Visualization",
-   "abstract": "In a storyline visualization, we visualize a collection of interacting characters e.g., in a movie, play, etc. by x-monotone curves that converge for each interaction, and diverge otherwise. Given a storyline with n characters, we show tight lower and upper bounds on the number of crossings required in any storyline visualization for a restricted case. In particular, we show that if 1 each meeting consists of exactly two characters and 2 the meetings can be modeled as a tree, then we can always find a storyline visualization with $$On\\log n$$ crossings. Furthermore, we show that there exist storylines in this restricted case that require $$\\varOmega n\\log n$$ crossings. Lastly, we show that, in the general case, minimizing the number of crossings in a storyline visualization is fixed-parameter tractable, when parameterized on the number of characters k. Our algorithm runs in time $$Ok!^2k\\log k + k!^2m$$, where m is the number of meetings.",
-   "tldr": "This work shows tight lower and upper bounds on the number of crossings required in any storyline visualization for a restricted case, and shows that, in the general case, minimizing theNumber of crossings in a storyline visualization is fixed-parameter tractable, when parameterized on thenumber of characters k.",
-   "citationCount": 29,
-   "pdf": "https://link.springer.com/content/pdf/10.1007/978-3-319-27261-0_16.pdf",
-   "url": "https://www.semanticscholar.org/paper/106e7ffc2ebe1decc52a01fca9e1d9b864e762b4",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "106e7ffc2ebe1decc52a01fca9e1d9b864e762b4",
-    "arxiv": "1509.00442",
-    "doi": "10.1007/978-3-319-27261-0_16"
-   },
-   "key": "arxiv:1509.00442",
-   "verified": true,
-   "firstSeen": "2026-09-29T20:50:20Z",
-   "lastSeen": "2026-12-01T15:59:13Z"
   },
   {
    "refs": [
