@@ -1,0 +1,47 @@
+[
+ {
+  "url": "2606.22565",
+  "title": "Look Light, Think Heavy: What Multimodal Chain-of-Thought Reasoning Can and Cannot Do",
+  "context": "読み手の思考の強さの根拠: 知覚課題ではCoTが少し下げる",
+  "project": "",
+  "tags": [
+   "VLM評価",
+   "推論と知覚"
+  ],
+  "source": "chat",
+  "at": "2026-12-04T09:03:36Z"
+ },
+ {
+  "url": "2608.12781",
+  "title": "Beyond Correctness: Benchmarking and Aligning Response Behaviors in Hybrid-Thinking MLLMs",
+  "context": "読み手の思考の強さの根拠: 考える設定で正答↑・形の崩れ↓",
+  "project": "",
+  "tags": [
+   "VLM評価",
+   "推論と知覚"
+  ],
+  "source": "chat",
+  "at": "2026-12-04T09:03:36Z"
+ },
+ {
+  "url": "2608.13766",
+  "title": "ChartProbe: A Diagnostic Study on Visual Reasoning through Perception, Grounding, and Simple Reasoning",
+  "context": "図の誤りは推論より読み取り・対応づけで起きる",
+  "project": "",
+  "tags": [
+   "VLM評価",
+   "推論と知覚"
+  ],
+  "source": "chat",
+  "at": "2026-12-04T09:03:36Z"
+ },
+ {
+  "url": "2507.18022",
+  "title": "Does visualization help AI understand data?",
+  "context": "対照に白い画像を使う根拠",
+  "project": "",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-04T09:03:36Z"
+ }
+]
