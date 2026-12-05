@@ -1,6 +1,302 @@
 {
- "updated": "2026-12-05T09:21:25+00:00",
+ "updated": "2026-12-05T12:02:11+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T12:12:18Z",
+     "source": "chat",
+     "project": "storyline-vlm-reading",
+     "context": "近くの線があると線の追跡が崩れる。束の中の間隔の効き目の予想",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-03T06:43:12Z",
+     "source": "chat",
+     "project": null,
+     "context": "交差なしでも近い線へ乗り移る誤り。線の間隔とAIの読み取りの根拠",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-03T11:22:42Z",
+     "source": "chat",
+     "project": null,
+     "context": "横の相対（前後の time frame）には線をたどる必要。VLM はそこが弱い根拠",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-03T11:26:32Z",
+     "source": "chat",
+     "project": null,
+     "context": "本文で確認: 線の追跡は符号化器から崩れ、指示でも安定しない",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-03T12:23:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "序論の下書きで、隣の線へ乗り移る誤りとして引用",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-03T13:38:28Z",
+     "source": "chat",
+     "project": null,
+     "context": "pilot2 の画像と数値の差を視覚の損失と言い切れない根拠（隣の線への乗り移り）",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-03T13:48:02Z",
+     "source": "chat",
+     "project": null,
+     "context": "急所1: 画像の誤りが線の追跡の失敗か意味の取り違えかの切り分け",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-05T09:20:35Z",
+     "source": "chat",
+     "project": null,
+     "context": "近くの線へ乗り移る。色の近い線が誤りを増やす仕組みの候補",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-05T12:00:15Z",
+     "source": "chat",
+     "project": null,
+     "context": "色・近い線で線の追跡が崩れるか（色の関連研究）",
+     "url": "https://arxiv.org/abs/2605.15672"
+    }
+   ],
+   "title": "VLMs Trace Without Tracking: Diagnosing Failures in Visual Path Following",
+   "authors": [
+    "Hyesoo Hong",
+    "Minsoo Kim",
+    "Wonje Jeung",
+    "Sangyeon Yoon",
+    "Dongjae Jeon",
+    "Albert No"
+   ],
+   "year": 2026,
+   "venue": "arXiv.org",
+   "abstract": "Vision-language models (VLMs) perform strongly on multimodal benchmarks, yet their ability to reliably follow continuous visual structure remains unclear. We focus on path following, a basic operation that requires following a selected path through successive visual continuations. Before considering complex factors such as crossings or overlaps, we first test whether current VLMs can robustly follow a simple continuous line under controlled settings that remove such confounds. Across frontier models, we find that tracing is already fragile, with this vulnerability manifesting as unstable path preservation in the presence of other nearby paths. Analysis of internal representations shows that information needed to determine the correct path continuation becomes weaker, with this degradation already emerging in the visual encoding stage. Common remedies do not resolve this weakness: model scaling provides limited improvement, additional reasoning provides uneven gains at substantial cost, and explicit tracing instructions fail to stabilize performance. The same path-preservation failures and sensitivity to nearby paths persist in visually richer and more realistic settings, suggesting that current VLMs lack a robust mechanism for following a selected path.",
+   "tldr": "This work tests whether current VLMs can robustly follow a simple continuous line under controlled settings that remove such confounds, and finds that tracing is already fragile, with this vulnerability manifesting as unstable path preservation in the presence of other nearby paths.",
+   "citationCount": 1,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/8da14db068281c65704a4d0c17d1cd7d2b8a3c6b",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "8da14db068281c65704a4d0c17d1cd7d2b8a3c6b",
+    "arxiv": "2605.15672",
+    "doi": "10.48550/arxiv.2605.15672"
+   },
+   "key": "arxiv:2605.15672",
+   "verified": true,
+   "firstSeen": "2026-12-02T12:12:18Z",
+   "lastSeen": "2026-12-05T12:00:15Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T12:40:03Z",
+     "source": "chat",
+     "project": "Storyline",
+     "context": "NTT下書きの「LLMは値を列挙して読む」の出典として本文で確認",
+     "url": "https://arxiv.org/abs/2604.08959"
+    },
+    {
+     "at": "2026-12-03T13:38:28Z",
+     "source": "chat",
+     "project": null,
+     "context": "画像の表現と座標の表現で読み方が変わる前提として参照",
+     "url": "https://arxiv.org/abs/2604.08959"
+    },
+    {
+     "at": "2026-12-05T12:00:15Z",
+     "source": "chat",
+     "project": null,
+     "context": "AIは全体の傾向より値の列挙に寄る（全体把握の関連研究）",
+     "url": "https://arxiv.org/abs/2604.08959"
+    }
+   ],
+   "title": "How Do LLMs See Charts? A Comparative Study on High-Level Visualization Comprehension in Humans and LLMs",
+   "authors": [
+    "Hyotaek Jeon",
+    "Hyunwook Lee",
+    "Minjeong Shin",
+    "Tapendra Pandey",
+    "Joohee Kim",
+    "Shinwook Seon",
+    "Daeun Jeong",
+    "Sungahn Ko",
+    "Ghulam Jilani Quadri"
+   ],
+   "year": 2026,
+   "venue": "arXiv",
+   "abstract": "Designers often create visualizations to achieve specific high-level analytical or communication goals. These goals require people to extract complex and interconnected data patterns. Prior perceptual studies of visualization effectiveness have focused on low-level tasks, such as estimating statistical quantities, and have recently explored high-level comprehension of visualization. Despite the growing use of Large Language Models (LLMs) as visualization interpreters, how their interpretations relate to human understanding or what reasoning processes underlie their responses remains insufficiently understood. In this work, we explore LLMs' visualization comprehension, examining the alignment between designers' communicative goals and what their audience sees in a visualization. We have conducted a qualitative study to investigate the gap between human interpretative strategies and the reasoning pathways of LLMs across three types of visualizations, line graphs, bar graphs, and scatterplots, to identify the high-level patterns generated by LLMs using three prompt conditions. Our analysis results indicate that LLMs exhibit a consistent interpretative strategy that remains unchanged across prompt constraints. Furthermore, we observe two distinct approaches: humans naturally synthesize data into trend-centric narratives, whereas LLMs persist with a structural enumeration of comparisons and numerical ranges. Lastly, we see LLMs achieve visualization comprehension through mechanisms distinct from human intuition, pointing to critical challenges and new opportunities for visualization design.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2604.08959",
+   "url": "https://arxiv.org/abs/2604.08959",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2604.08959"
+   },
+   "key": "arxiv:2604.08959",
+   "verified": true,
+   "firstSeen": "2026-12-03T12:40:03Z",
+   "lastSeen": "2026-12-05T12:00:15Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T12:43:39Z",
+     "source": "chat",
+     "project": "Storyline",
+     "context": "VLMはラベルを最も近い要素に結びつける。近さ優先",
+     "url": "https://arxiv.org/abs/2611.38849"
+    },
+    {
+     "at": "2026-12-05T12:00:15Z",
+     "source": "chat",
+     "project": null,
+     "context": "線の色でラベルを塗ると読み違いが減る（色の関連研究）",
+     "url": "https://arxiv.org/abs/2611.38849"
+    }
+   ],
+   "title": "TerraArt: Reading without Binding in Map and Chart Understanding",
+   "authors": [
+    "T. Kawakatsu",
+    "N. Ly",
+    "A. Takasu"
+   ],
+   "year": 2026,
+   "venue": "arXiv",
+   "abstract": "We ask whether vision-language models (VLMs) can understand maps and charts. We take understanding to mean binding each printed number to the geometric element it labels, a line, a point or a region, and reasoning from that binding; reading the number alone is not enough. Our label-placement probes test this binding with contour plots in which every printed value stays on its own line and only which value lies nearest a query point changes. GPT-6.1 Sol answered 0.986 of the control items correctly, where the nearest label belongs to the innermost line around the query point, but only 0.586 of the conflict items, where it belongs to the next line outward; in post hoc runs, Claude Opus 5.5 fell from 0.96 to 0.48 and Claude Fable 5.2 from 0.99 to 0.75. In a post hoc analysis, conflict accuracy was below chance (one-sided, uncorrected) in 9 of the 12 open and GPT models, so most models follow the nearest label rather than guess. In most models the drop is not a misreading, since it remained on items whose two values the model had transcribed correctly. The same placement also lowered accuracy on isobar charts, scatter plots with group labels and contour maps drawn from real terrain. Not one of 11 training-free interventions and tools removed the drop in any open model, and upscaling the whole image by two left it in place in all seven open models with a significant drop. LoRA fine-tuning on contour plots removed the drop there in three of four runs but not on figure types that were not in its training data. On terrain maps, the same placement changed the answer to whether a trail crosses a given contour line in seven of the ten open models that we tested. Current VLMs thus read the labels of maps and charts but tend to bind them to the nearest element.",
+   "tldr": "Current VLMs thus read the labels of maps and charts but tend to bind them to the nearest element, and the same placement changed the answer to whether a trail crosses a given contour line in seven of the ten open models that the authors tested.",
+   "citationCount": 0,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/8a339e2cc81686e04f5060903275616d3d96039d",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "8a339e2cc81686e04f5060903275616d3d96039d",
+    "arxiv": "2611.38849"
+   },
+   "key": "arxiv:2611.38849",
+   "verified": true,
+   "firstSeen": "2026-12-03T12:43:39Z",
+   "lastSeen": "2026-12-05T12:00:15Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-05T12:00:15Z",
+     "source": "chat",
+     "project": null,
+     "context": "色の多い図で誤りが増える（色の関連研究）",
+     "url": "https://arxiv.org/abs/2601.12585"
+    }
+   ],
+   "title": "Do MLLMs See What We See? Analyzing Visualization Literacy Barriers in AI Systems",
+   "authors": [
+    " Mengli",
+    " Duan",
+    " Yuhe",
+    " Jiang",
+    "Matthew Varona",
+    "Carolina Nobre"
+   ],
+   "year": 2026,
+   "venue": "arXiv",
+   "abstract": "Multimodal Large Language Models (MLLMs) are increasingly used to interpret visualizations, yet little is known about why they fail. We present the first systematic analysis of barriers to visualization literacy in MLLMs. Using the regenerated Visualization Literacy Assessment Test (reVLAT) benchmark with synthetic data, we open-coded 309 erroneous responses from four state-of-the-art models with a barrier-centric strategy adapted from human visualization literacy research. Our analysis yields a taxonomy of MLLM failures, revealing two machine-specific barriers that extend prior human-participation frameworks. Results show that models perform well on simple charts but struggle with color-intensive, segment-based visualizations, often failing to form consistent comparative reasoning. Our findings inform future evaluation and design of reliable AI-driven visualization assistants.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2601.12585",
+   "url": "https://arxiv.org/abs/2601.12585",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2601.12585"
+   },
+   "key": "arxiv:2601.12585",
+   "verified": true,
+   "firstSeen": "2026-12-05T12:00:15Z",
+   "lastSeen": "2026-12-05T12:00:15Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-05T12:00:15Z",
+     "source": "chat",
+     "project": null,
+     "context": "部分から全体をまとめる力の弱さ（全体把握の関連研究）",
+     "url": "https://arxiv.org/abs/2611.35723"
+    }
+   ],
+   "title": "GestaltBench: Can Vision-Language Models Integrate Local Cues into Global Percepts?",
+   "authors": [
+    "Yuanjun Pu",
+    "Moran Sun",
+    "Zhiheng Zhang",
+    "Xiaoyu Zhang",
+    "Tianlin Li",
+    "Yihao Huang",
+    "Guangyue Sun",
+    "Yuanshuai Wang",
+    "Jinkun Zhao",
+    "Kunwei Wang",
+    "Ruibo Chen"
+   ],
+   "year": 2026,
+   "venue": "arXiv",
+   "abstract": "Despite strong visual recognition abilities, modern vision-language models (VLMs) struggle with holistic perceptual organization (PO), the ability to integrate local visual elements into coherent global percepts. Drawing on Gestalt psychology, which provides the theoretical basis for such perceptual phenomena, we introduce GestaltBench, a benchmark comprising 3,613 instances across 12 PO task families and 1 reference set based on four key Gestalt principles: reification, emergence, invariance, and multistability. Extensive evaluations of 11 VLMs reveal substantial limitations in this capability: models average only 18.68% macro-averaged accuracy across the PO task families (best: 29.69%), compared with 78.39% on the reference family and 66.43% for human participants. Building on these findings, we develop a proof-of-concept Gestalt-based CAPTCHA for Web human verification. On 16 held-out challenges, humans achieve 66.07% exact-set accuracy, while three VLMs average just 20.83%; this substantial Human--VLM gap is a prerequisite for human verification, indicating the Web-security potential of GestaltBench. Code and data are available at https://github.com/ranydb/GestaltBench.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2611.35723",
+   "url": "https://arxiv.org/abs/2611.35723",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2611.35723"
+   },
+   "key": "arxiv:2611.35723",
+   "verified": true,
+   "firstSeen": "2026-12-05T12:00:15Z",
+   "lastSeen": "2026-12-05T12:00:15Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-05T12:00:15Z",
+     "source": "chat",
+     "project": null,
+     "context": "多数の点にまたがる集団の判断が苦手（全体把握の関連研究）",
+     "url": "https://arxiv.org/abs/2510.21740"
+    }
+   ],
+   "title": "Diagnosing Bottlenecks in Data Visualization Understanding by Vision-Language Models",
+   "authors": [
+    "Alexa R. Tartaglini",
+    "S. Grant",
+    "Daniel Wurgaft",
+    "Christopher Potts",
+    "Judith E. Fan"
+   ],
+   "year": 2025,
+   "venue": "arXiv.org",
+   "abstract": "Data visualizations are vital components of many scientific articles and news stories. Current vision-language models (VLMs) still struggle on basic data visualization understanding tasks, but the causes of failure remain unclear. Are VLM failures attributable to limitations in how visual information in the data visualization is encoded, how information is transferred between the vision and language modules, or how information is processed within the language module? We developed FUGU, a suite of data visualization understanding tasks, to precisely characterize potential sources of difficulty (e.g., extracting the position of data points, distances between them, and other summary statistics). We used FUGU to investigate three widely used VLMs. To diagnose the sources of errors produced by these models, we used activation patching and linear probes to trace information flow through models across a variety of prompting strategies. We found that some models fail to generate the coordinates of individual data points correctly, and these initial errors often lead to erroneous final responses. When these models are provided with the correct coordinates, performance improves substantially. Moreover, even when the model generates an incorrect response, the correct coordinates can be successfully read out from the latent representations in the vision encoder, suggesting that the source of these errors lies in the vision-language handoff. We further found that while providing correct coordinates helps with tasks involving one or a small number of data points, it generally worsens performance for tasks that require extracting statistical relationships across many data points. Fine-tuning models on FUGU also fails to yield ceiling performance. These findings point to architectural constraints in current VLMs that might pose significant challenges for reliable data visualization understanding.",
+   "tldr": "FUGU, a suite of data visualization understanding tasks, is developed to precisely characterize potential sources of difficulty and found that while providing correct coordinates helps with tasks involving one or a small number of data points, it generally worsens performance for tasks that require extracting statistical relationships across many data points.",
+   "citationCount": 7,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/44c747477c34e561618c9a5b05cf5cc13c54918b",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "44c747477c34e561618c9a5b05cf5cc13c54918b",
+    "arxiv": "2510.21740",
+    "doi": "10.48550/arxiv.2510.21740"
+   },
+   "key": "arxiv:2510.21740",
+   "verified": true,
+   "firstSeen": "2026-12-05T12:00:15Z",
+   "lastSeen": "2026-12-05T12:00:15Z"
+  },
   {
    "refs": [
     {
@@ -82,92 +378,6 @@
     "doi": "10.1038/s44488-026-00020-0"
    },
    "key": "arxiv:2407.06581",
-   "verified": true,
-   "firstSeen": "2026-12-02T12:12:18Z",
-   "lastSeen": "2026-12-05T09:20:35Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-02T12:12:18Z",
-     "source": "chat",
-     "project": "storyline-vlm-reading",
-     "context": "近くの線があると線の追跡が崩れる。束の中の間隔の効き目の予想",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-03T06:43:12Z",
-     "source": "chat",
-     "project": null,
-     "context": "交差なしでも近い線へ乗り移る誤り。線の間隔とAIの読み取りの根拠",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-03T11:22:42Z",
-     "source": "chat",
-     "project": null,
-     "context": "横の相対（前後の time frame）には線をたどる必要。VLM はそこが弱い根拠",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-03T11:26:32Z",
-     "source": "chat",
-     "project": null,
-     "context": "本文で確認: 線の追跡は符号化器から崩れ、指示でも安定しない",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-03T12:23:52Z",
-     "source": "chat",
-     "project": null,
-     "context": "序論の下書きで、隣の線へ乗り移る誤りとして引用",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-03T13:38:28Z",
-     "source": "chat",
-     "project": null,
-     "context": "pilot2 の画像と数値の差を視覚の損失と言い切れない根拠（隣の線への乗り移り）",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-03T13:48:02Z",
-     "source": "chat",
-     "project": null,
-     "context": "急所1: 画像の誤りが線の追跡の失敗か意味の取り違えかの切り分け",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-05T09:20:35Z",
-     "source": "chat",
-     "project": null,
-     "context": "近くの線へ乗り移る。色の近い線が誤りを増やす仕組みの候補",
-     "url": "https://arxiv.org/abs/2605.15672"
-    }
-   ],
-   "title": "VLMs Trace Without Tracking: Diagnosing Failures in Visual Path Following",
-   "authors": [
-    "Hyesoo Hong",
-    "Minsoo Kim",
-    "Wonje Jeung",
-    "Sangyeon Yoon",
-    "Dongjae Jeon",
-    "Albert No"
-   ],
-   "year": 2026,
-   "venue": "arXiv.org",
-   "abstract": "Vision-language models (VLMs) perform strongly on multimodal benchmarks, yet their ability to reliably follow continuous visual structure remains unclear. We focus on path following, a basic operation that requires following a selected path through successive visual continuations. Before considering complex factors such as crossings or overlaps, we first test whether current VLMs can robustly follow a simple continuous line under controlled settings that remove such confounds. Across frontier models, we find that tracing is already fragile, with this vulnerability manifesting as unstable path preservation in the presence of other nearby paths. Analysis of internal representations shows that information needed to determine the correct path continuation becomes weaker, with this degradation already emerging in the visual encoding stage. Common remedies do not resolve this weakness: model scaling provides limited improvement, additional reasoning provides uneven gains at substantial cost, and explicit tracing instructions fail to stabilize performance. The same path-preservation failures and sensitivity to nearby paths persist in visually richer and more realistic settings, suggesting that current VLMs lack a robust mechanism for following a selected path.",
-   "tldr": "This work tests whether current VLMs can robustly follow a simple continuous line under controlled settings that remove such confounds, and finds that tracing is already fragile, with this vulnerability manifesting as unstable path preservation in the presence of other nearby paths.",
-   "citationCount": 1,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/8da14db068281c65704a4d0c17d1cd7d2b8a3c6b",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "8da14db068281c65704a4d0c17d1cd7d2b8a3c6b",
-    "arxiv": "2605.15672",
-    "doi": "10.48550/arxiv.2605.15672"
-   },
-   "key": "arxiv:2605.15672",
    "verified": true,
    "firstSeen": "2026-12-02T12:12:18Z",
    "lastSeen": "2026-12-05T09:20:35Z"
@@ -1718,51 +1928,6 @@
   {
    "refs": [
     {
-     "at": "2026-12-03T12:40:03Z",
-     "source": "chat",
-     "project": "Storyline",
-     "context": "NTT下書きの「LLMは値を列挙して読む」の出典として本文で確認",
-     "url": "https://arxiv.org/abs/2604.08959"
-    },
-    {
-     "at": "2026-12-03T13:38:28Z",
-     "source": "chat",
-     "project": null,
-     "context": "画像の表現と座標の表現で読み方が変わる前提として参照",
-     "url": "https://arxiv.org/abs/2604.08959"
-    }
-   ],
-   "title": "How Do LLMs See Charts? A Comparative Study on High-Level Visualization Comprehension in Humans and LLMs",
-   "authors": [
-    "Hyotaek Jeon",
-    "Hyunwook Lee",
-    "Minjeong Shin",
-    "Tapendra Pandey",
-    "Joohee Kim",
-    "Shinwook Seon",
-    "Daeun Jeong",
-    "Sungahn Ko",
-    "Ghulam Jilani Quadri"
-   ],
-   "year": 2026,
-   "venue": "arXiv",
-   "abstract": "Designers often create visualizations to achieve specific high-level analytical or communication goals. These goals require people to extract complex and interconnected data patterns. Prior perceptual studies of visualization effectiveness have focused on low-level tasks, such as estimating statistical quantities, and have recently explored high-level comprehension of visualization. Despite the growing use of Large Language Models (LLMs) as visualization interpreters, how their interpretations relate to human understanding or what reasoning processes underlie their responses remains insufficiently understood. In this work, we explore LLMs' visualization comprehension, examining the alignment between designers' communicative goals and what their audience sees in a visualization. We have conducted a qualitative study to investigate the gap between human interpretative strategies and the reasoning pathways of LLMs across three types of visualizations, line graphs, bar graphs, and scatterplots, to identify the high-level patterns generated by LLMs using three prompt conditions. Our analysis results indicate that LLMs exhibit a consistent interpretative strategy that remains unchanged across prompt constraints. Furthermore, we observe two distinct approaches: humans naturally synthesize data into trend-centric narratives, whereas LLMs persist with a structural enumeration of comparisons and numerical ranges. Lastly, we see LLMs achieve visualization comprehension through mechanisms distinct from human intuition, pointing to critical challenges and new opportunities for visualization design.",
-   "tldr": null,
-   "citationCount": null,
-   "pdf": "https://arxiv.org/pdf/2604.08959",
-   "url": "https://arxiv.org/abs/2604.08959",
-   "metaSource": "arxiv",
-   "ids": {
-    "arxiv": "2604.08959"
-   },
-   "key": "arxiv:2604.08959",
-   "verified": true,
-   "firstSeen": "2026-12-03T12:40:03Z",
-   "lastSeen": "2026-12-03T13:38:28Z"
-  },
-  {
-   "refs": [
-    {
      "at": "2026-12-03T11:57:57Z",
      "source": "chat",
      "project": null,
@@ -1829,39 +1994,6 @@
     "doi": "10.48550/arxiv.2604.09942"
    },
    "key": "arxiv:2604.09942",
-   "verified": true,
-   "firstSeen": "2026-12-03T12:43:39Z",
-   "lastSeen": "2026-12-03T12:43:39Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-03T12:43:39Z",
-     "source": "chat",
-     "project": "Storyline",
-     "context": "VLMはラベルを最も近い要素に結びつける。近さ優先",
-     "url": "https://arxiv.org/abs/2611.38849"
-    }
-   ],
-   "title": "TerraArt: Reading without Binding in Map and Chart Understanding",
-   "authors": [
-    "T. Kawakatsu",
-    "N. Ly",
-    "A. Takasu"
-   ],
-   "year": 2026,
-   "venue": null,
-   "abstract": "We ask whether vision-language models (VLMs) can understand maps and charts. We take understanding to mean binding each printed number to the geometric element it labels, a line, a point or a region, and reasoning from that binding; reading the number alone is not enough. Our label-placement probes test this binding with contour plots in which every printed value stays on its own line and only which value lies nearest a query point changes. GPT-6.1 Sol answered 0.986 of the control items correctly, where the nearest label belongs to the innermost line around the query point, but only 0.586 of the conflict items, where it belongs to the next line outward; in post hoc runs, Claude Opus 5.5 fell from 0.96 to 0.48 and Claude Fable 5.2 from 0.99 to 0.75. In a post hoc analysis, conflict accuracy was below chance (one-sided, uncorrected) in 9 of the 12 open and GPT models, so most models follow the nearest label rather than guess. In most models the drop is not a misreading, since it remained on items whose two values the model had transcribed correctly. The same placement also lowered accuracy on isobar charts, scatter plots with group labels and contour maps drawn from real terrain. Not one of 11 training-free interventions and tools removed the drop in any open model, and upscaling the whole image by two left it in place in all seven open models with a significant drop. LoRA fine-tuning on contour plots removed the drop there in three of four runs but not on figure types that were not in its training data. On terrain maps, the same placement changed the answer to whether a trail crosses a given contour line in seven of the ten open models that we tested. Current VLMs thus read the labels of maps and charts but tend to bind them to the nearest element.",
-   "tldr": "Current VLMs thus read the labels of maps and charts but tend to bind them to the nearest element, and the same placement changed the answer to whether a trail crosses a given contour line in seven of the ten open models that the authors tested.",
-   "citationCount": 0,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/8a339e2cc81686e04f5060903275616d3d96039d",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "8a339e2cc81686e04f5060903275616d3d96039d",
-    "arxiv": "2611.38849"
-   },
-   "key": "arxiv:2611.38849",
    "verified": true,
    "firstSeen": "2026-12-03T12:43:39Z",
    "lastSeen": "2026-12-03T12:43:39Z"
