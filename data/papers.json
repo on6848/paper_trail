@@ -1,6 +1,108 @@
 {
- "updated": "2026-12-05T15:21:58+00:00",
+ "updated": "2026-12-05T15:23:40+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-01T15:59:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（時間区間モデル）",
+     "url": "https://arxiv.org/abs/2302.14213"
+    },
+    {
+     "at": "2026-12-03T08:15:55Z",
+     "source": "chat",
+     "project": null,
+     "context": "起案者から受け取ったPDF。時間区間のストーリーラインの交差最小化",
+     "url": "https://arxiv.org/abs/2302.14213"
+    },
+    {
+     "at": "2026-12-05T15:23:06Z",
+     "source": "chat",
+     "project": null,
+     "context": "初出場〜最後だけ線を引くと交差が減るが、短い線がたどりにくいと指摘",
+     "url": "https://arxiv.org/abs/2302.14213"
+    }
+   ],
+   "title": "Crossing Minimization in Time Interval Storylines",
+   "authors": [
+    "A. Dobler",
+    "M. Nöllenburg",
+    "Daniel Stojanovic",
+    "Anaïs Villedieu",
+    "Jules Wulms"
+   ],
+   "year": 2023,
+   "venue": "arXiv.org",
+   "abstract": "Storyline visualizations are a popular way of visualizing characters and their interactions over time: Characters are drawn as x-monotone curves and interactions are visualized through close proximity of the corresponding character curves in a vertical strip. Existing methods to generate storylines assume a total ordering of the interactions, although real-world data often do not contain such a total order. Instead, multiple interactions are often grouped into coarser time intervals such as years. We exploit this grouping property by introducing a new model called storylines with time intervals and present two methods to minimize the number of crossings and horizontal space usage. We then evaluate these algorithms on a small benchmark set to show their effectiveness.",
+   "tldr": "This work introduces a new model called storylines with time intervals and presents two methods to minimize the number of crossings and horizontal space usage and evaluates these algorithms on a small benchmark set to show their effectiveness.",
+   "citationCount": 6,
+   "pdf": "http://arxiv.org/pdf/2302.14213",
+   "url": "https://www.semanticscholar.org/paper/55379f930f00b6a7e9842cdd5d974af74afdf81a",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "55379f930f00b6a7e9842cdd5d974af74afdf81a",
+    "arxiv": "2302.14213",
+    "doi": "10.48550/arxiv.2302.14213"
+   },
+   "key": "arxiv:2302.14213",
+   "verified": true,
+   "firstSeen": "2026-12-01T15:59:13Z",
+   "lastSeen": "2026-12-05T15:23:06Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-01T15:59:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（ILPによる厳密解）",
+     "url": null
+    },
+    {
+     "at": "2026-12-03T08:01:56Z",
+     "source": "chat",
+     "project": null,
+     "context": "Dobler 2024 交差最小のILP。Gurobi必須なので後回し",
+     "url": "https://arxiv.org/abs/2409.02858"
+    },
+    {
+     "at": "2026-12-05T15:23:06Z",
+     "source": "chat",
+     "project": null,
+     "context": "人物は初出場から最後まで途切れず「活動中」とする定式化。出会いは灰色の縦棒",
+     "url": "https://arxiv.org/abs/2409.02858"
+    }
+   ],
+   "title": "Revisiting ILP Models for Exact Crossing Minimization in Storyline Drawings",
+   "authors": [
+    "A. Dobler",
+    "M. Jünger",
+    "Paul J. Jünger",
+    "Julian Meffert",
+    "P. Mutzel",
+    "M. Nöllenburg"
+   ],
+   "year": 2024,
+   "venue": "International Symposium Graph Drawing and Network Visualization",
+   "abstract": "Storyline drawings are a popular visualization of interactions of a set of characters over time, e.g., to show participants of scenes in a book or movie. Characters are represented as $x$-monotone curves that converge vertically for interactions and diverge otherwise. Combinatorially, the task of computing storyline drawings reduces to finding a sequence of permutations of the character curves for the different time points, with the primary objective being crossing minimization of the induced character trajectories. In this paper, we revisit exact integer linear programming (ILP) approaches for this NP-hard problem. By enriching previous formulations with additional problem-specific insights and new heuristics, we obtain exact solutions for an extended new benchmark set of larger and more complex instances than had been used before. Our experiments show that our enriched formulations lead to better performing algorithms when compared to state-of-the-art modelling techniques. In particular, our best algorithms are on average 2.6-3.2 times faster than the state-of-the-art and succeed in solving complex instances that could not be solved before within the given time limit. Further, we show in an ablation study that our enrichment components contribute considerably to the performance of the new ILP formulation.",
+   "tldr": "This paper revisits exact integer linear programming (ILP) approaches for this NP-hard problem and obtains exact solutions for an extended new benchmark set of larger and more complex instances than had been used before by enriching previous formulations with additional problem-specific insights and new heuristics.",
+   "citationCount": 7,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/6fe9fc050411cbcde86c000be600bbb0973d1de6",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "6fe9fc050411cbcde86c000be600bbb0973d1de6",
+    "arxiv": "2409.02858",
+    "doi": "10.48550/arxiv.2409.02858"
+   },
+   "key": "arxiv:2409.02858",
+   "verified": true,
+   "firstSeen": "2026-12-01T15:59:13Z",
+   "lastSeen": "2026-12-05T15:23:06Z"
+  },
   {
    "refs": [
     {
@@ -9617,49 +9719,6 @@
      "at": "2026-12-01T15:59:13Z",
      "source": "chat",
      "project": null,
-     "context": "Storyline可視化の網羅調査（時間区間モデル）",
-     "url": "https://arxiv.org/abs/2302.14213"
-    },
-    {
-     "at": "2026-12-03T08:15:55Z",
-     "source": "chat",
-     "project": null,
-     "context": "起案者から受け取ったPDF。時間区間のストーリーラインの交差最小化",
-     "url": "https://arxiv.org/abs/2302.14213"
-    }
-   ],
-   "title": "Crossing Minimization in Time Interval Storylines",
-   "authors": [
-    "A. Dobler",
-    "M. Nöllenburg",
-    "Daniel Stojanovic",
-    "Anaïs Villedieu",
-    "Jules Wulms"
-   ],
-   "year": 2023,
-   "venue": "arXiv.org",
-   "abstract": "Storyline visualizations are a popular way of visualizing characters and their interactions over time: Characters are drawn as x-monotone curves and interactions are visualized through close proximity of the corresponding character curves in a vertical strip. Existing methods to generate storylines assume a total ordering of the interactions, although real-world data often do not contain such a total order. Instead, multiple interactions are often grouped into coarser time intervals such as years. We exploit this grouping property by introducing a new model called storylines with time intervals and present two methods to minimize the number of crossings and horizontal space usage. We then evaluate these algorithms on a small benchmark set to show their effectiveness.",
-   "tldr": "This work introduces a new model called storylines with time intervals and presents two methods to minimize the number of crossings and horizontal space usage and evaluates these algorithms on a small benchmark set to show their effectiveness.",
-   "citationCount": 6,
-   "pdf": "http://arxiv.org/pdf/2302.14213",
-   "url": "https://www.semanticscholar.org/paper/55379f930f00b6a7e9842cdd5d974af74afdf81a",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "55379f930f00b6a7e9842cdd5d974af74afdf81a",
-    "arxiv": "2302.14213",
-    "doi": "10.48550/arxiv.2302.14213"
-   },
-   "key": "arxiv:2302.14213",
-   "verified": true,
-   "firstSeen": "2026-12-01T15:59:13Z",
-   "lastSeen": "2026-12-03T08:15:55Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-01T15:59:13Z",
-     "source": "chat",
-     "project": null,
      "context": "Storyline可視化の網羅調査（波打ちの3指標をLP/QPで比較）",
      "url": "https://arxiv.org/abs/2508.19802"
     },
@@ -9706,51 +9765,6 @@
     "doi": "10.48550/arxiv.2508.19802"
    },
    "key": "arxiv:2508.19802",
-   "verified": true,
-   "firstSeen": "2026-12-01T15:59:13Z",
-   "lastSeen": "2026-12-03T08:01:56Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-01T15:59:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（ILPによる厳密解）",
-     "url": null
-    },
-    {
-     "at": "2026-12-03T08:01:56Z",
-     "source": "chat",
-     "project": null,
-     "context": "Dobler 2024 交差最小のILP。Gurobi必須なので後回し",
-     "url": "https://arxiv.org/abs/2409.02858"
-    }
-   ],
-   "title": "Revisiting ILP Models for Exact Crossing Minimization in Storyline Drawings",
-   "authors": [
-    "A. Dobler",
-    "M. Jünger",
-    "Paul J. Jünger",
-    "Julian Meffert",
-    "P. Mutzel",
-    "M. Nöllenburg"
-   ],
-   "year": 2024,
-   "venue": "International Symposium Graph Drawing and Network Visualization",
-   "abstract": "Storyline drawings are a popular visualization of interactions of a set of characters over time, e.g., to show participants of scenes in a book or movie. Characters are represented as $x$-monotone curves that converge vertically for interactions and diverge otherwise. Combinatorially, the task of computing storyline drawings reduces to finding a sequence of permutations of the character curves for the different time points, with the primary objective being crossing minimization of the induced character trajectories. In this paper, we revisit exact integer linear programming (ILP) approaches for this NP-hard problem. By enriching previous formulations with additional problem-specific insights and new heuristics, we obtain exact solutions for an extended new benchmark set of larger and more complex instances than had been used before. Our experiments show that our enriched formulations lead to better performing algorithms when compared to state-of-the-art modelling techniques. In particular, our best algorithms are on average 2.6-3.2 times faster than the state-of-the-art and succeed in solving complex instances that could not be solved before within the given time limit. Further, we show in an ablation study that our enrichment components contribute considerably to the performance of the new ILP formulation.",
-   "tldr": "This paper revisits exact integer linear programming (ILP) approaches for this NP-hard problem and obtains exact solutions for an extended new benchmark set of larger and more complex instances than had been used before by enriching previous formulations with additional problem-specific insights and new heuristics.",
-   "citationCount": 7,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/6fe9fc050411cbcde86c000be600bbb0973d1de6",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "6fe9fc050411cbcde86c000be600bbb0973d1de6",
-    "arxiv": "2409.02858",
-    "doi": "10.48550/arxiv.2409.02858"
-   },
-   "key": "arxiv:2409.02858",
    "verified": true,
    "firstSeen": "2026-12-01T15:59:13Z",
    "lastSeen": "2026-12-03T08:01:56Z"
