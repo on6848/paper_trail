@@ -1,0 +1,25 @@
+[
+ {
+  "url": "2602.06792",
+  "title": "Redundant is Not Redundant: Automating Efficient Categorical Palette Design Unifying Color & Shape Encodings with CatPAW",
+  "context": "色数が増えると精度低下、色＋形は5〜8カテゴリで最も効く（線の数の上限の問い）",
+  "project": "",
+  "tags": [
+   "色",
+   "可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-05T17:59:29Z"
+ },
+ {
+  "url": "2508.06772",
+  "title": "Story Ribbons: Reimagining Storyline Visualizations with Large Language Models",
+  "context": "人物が多いと利用者6/16人が負荷過多。凡例で強調・非表示、グループ色",
+  "project": "",
+  "tags": [
+   "storyline"
+  ],
+  "source": "chat",
+  "at": "2026-12-05T17:59:29Z"
+ }
+]
