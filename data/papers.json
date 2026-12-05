@@ -1,6 +1,124 @@
 {
- "updated": "2026-12-05T12:58:02+00:00",
+ "updated": "2026-12-05T15:20:59+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T21:07:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "2025。LLMで小説から人物・テーマの軌跡を抽出",
+     "url": "https://arxiv.org/abs/2508.06772"
+    },
+    {
+     "at": "2026-09-29T21:17:08Z",
+     "source": "chat",
+     "project": null,
+     "context": "要約:LLMで小説や脚本から人物・テーマを抽出。新規性:抽出結果を複数の粒度で探れる対話型システム",
+     "url": "https://www.semanticscholar.org/paper/154026c491fe603984ff66200970b7a1b713247e"
+    },
+    {
+     "at": "2026-12-01T15:59:25Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（LLMで小説から抽出、VIS 2025）",
+     "url": "https://arxiv.org/abs/2508.06772"
+    },
+    {
+     "at": "2026-12-02T10:10:42Z",
+     "source": "chat",
+     "project": "Storyline可視化",
+     "context": "LLMで場面分割、縦軸と色に別基準を割当てる例",
+     "url": "https://arxiv.org/abs/2508.06772"
+    },
+    {
+     "at": "2026-12-02T11:56:16Z",
+     "source": "chat",
+     "project": null,
+     "context": "LLM抽出の評価方法の参考（文章から、図からではない）",
+     "url": "https://arxiv.org/abs/2508.06772"
+    },
+    {
+     "at": "2026-12-03T11:24:26Z",
+     "source": "chat",
+     "project": null,
+     "context": "LLMにscene定義を決めさせ、正解なしと認めた。近さで関係を表すのはやめた先行例",
+     "url": "https://arxiv.org/abs/2508.06772"
+    },
+    {
+     "at": "2026-12-05T15:20:33Z",
+     "source": "chat",
+     "project": null,
+     "context": "途切れが不在を表すとだけ書く。戻る線の描き方の先行例",
+     "url": "https://arxiv.org/abs/2508.06772"
+    }
+   ],
+   "title": "Story Ribbons: Reimagining Storyline Visualizations with Large Language Models",
+   "authors": [
+    "Catherine Yeh",
+    "Tara Menon",
+    "Robin Singh Arya",
+    "He He",
+    "M. Weigel",
+    "F. Viégas",
+    "M. Wattenberg"
+   ],
+   "year": 2025,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": "Analyzing literature involves tracking interactions between characters, locations, and themes. Visualization has the potential to facilitate the mapping and analysis of these complex relationships, but capturing structured information from unstructured story data remains a challenge. As large language models (LLMs) continue to advance, we see an opportunity to use their text processing and analysis capabilities to augment and reimagine existing storyline visualization techniques. Toward this goal, we introduce an LLM-driven data parsing pipeline that automatically extracts relevant narrative information from novels and scripts. We then apply this pipeline to create Story Ribbons, an interactive visualization system that helps novice and expert literary analysts explore detailed character and theme trajectories at multiple narrative levels. Through pipeline evaluations and user studies with Story Ribbons on 36 literary works, we demonstrate the potential of LLMs to streamline narrative visualization creation and reveal new insights about familiar stories. We also describe current limitations of AI-based systems, and interaction motifs designed to address these issues.",
+   "tldr": "An LLM-driven data parsing pipeline is introduced that automatically extracts relevant narrative information from novels and scripts and is applied to create Story Ribbons, an interactive visualization system that helps novice and expert literary analysts explore detailed character and theme trajectories at multiple narrative levels.",
+   "citationCount": 7,
+   "pdf": "https://arxiv.org/pdf/2508.06772",
+   "url": "https://www.semanticscholar.org/paper/154026c491fe603984ff66200970b7a1b713247e",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "arxiv": "2508.06772",
+    "s2": "154026c491fe603984ff66200970b7a1b713247e",
+    "doi": "10.1109/tvcg.2025.3634265"
+   },
+   "key": "arxiv:2508.06772",
+   "verified": true,
+   "firstSeen": "2026-09-29T21:07:13Z",
+   "lastSeen": "2026-12-05T15:20:33Z",
+   "matchedByTitle": true
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-05T15:20:33Z",
+     "source": "chat",
+     "project": null,
+     "context": "点線は「不確か」の印として選ばれやすい。戻る線を点線でつなぐ案の注意点",
+     "url": "https://arxiv.org/abs/2308.04150"
+    }
+   ],
+   "title": "Perception of Line Attributes for Visualization",
+   "authors": [
+    "A. Sterzik",
+    "Nils Lichtenberg",
+    "Jana Wilms",
+    "M. Krone",
+    "D. Cunningham",
+    "K. Lawonn"
+   ],
+   "year": 2023,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": "Line attributes such as width and dashing are commonly used to encode information. However, many questions on the perception of line attributes remain, such as how many levels of attribute variation can be distinguished or which line attributes are the preferred choices for which tasks. We conducted three studies to develop guidelines for using stylized lines to encode scalar data. In our first study, participants drew stylized lines to encode uncertainty information. Uncertainty is usually visualized alongside other data. Therefore, alternative visual channels are important for the visualization of uncertainty. Additionally, uncertainty—e.g., in weather forecasts—is a familiar topic to most people. Thus, we picked it for our visualization scenarios in study 1. We used the results of our study to determine the most common line attributes for drawing uncertainty: Dashing, luminance, wave amplitude, and width. While those line attributes were especially common for drawing uncertainty, they are also commonly used in other areas. In studies 2 and 3, we investigated the discriminability of the line attributes determined in study 1. Studies 2 and 3 did not require specific application areas; thus, their results apply to visualizing any scalar data in line attributes. We evaluated the just-noticeable differences (JND) and derived recommendations for perceptually distinct line levels. We found that participants could discriminate considerably more levels for the line attribute width than for wave amplitude, dashing, or luminance.",
+   "tldr": "It is found that participants could discriminate considerably more levels for the line attribute width than for wave amplitude, dashing, or luminance, while those line attributes were especially common for drawing uncertainty, they are also commonly used in other areas.",
+   "citationCount": 8,
+   "pdf": "https://arxiv.org/pdf/2308.04150",
+   "url": "https://www.semanticscholar.org/paper/9076267d452d21cdbcf57bce6ea22a17ef1954ab",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "9076267d452d21cdbcf57bce6ea22a17ef1954ab",
+    "arxiv": "2308.04150",
+    "doi": "10.1109/tvcg.2023.3326523"
+   },
+   "key": "arxiv:2308.04150",
+   "verified": true,
+   "firstSeen": "2026-12-05T15:20:33Z",
+   "lastSeen": "2026-12-05T15:20:33Z"
+  },
   {
    "refs": [
     {
@@ -8923,80 +9041,6 @@
    "verified": true,
    "firstSeen": "2026-12-03T11:35:04Z",
    "lastSeen": "2026-12-03T11:35:04Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-09-29T21:07:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "2025。LLMで小説から人物・テーマの軌跡を抽出",
-     "url": "https://arxiv.org/abs/2508.06772"
-    },
-    {
-     "at": "2026-09-29T21:17:08Z",
-     "source": "chat",
-     "project": null,
-     "context": "要約:LLMで小説や脚本から人物・テーマを抽出。新規性:抽出結果を複数の粒度で探れる対話型システム",
-     "url": "https://www.semanticscholar.org/paper/154026c491fe603984ff66200970b7a1b713247e"
-    },
-    {
-     "at": "2026-12-01T15:59:25Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（LLMで小説から抽出、VIS 2025）",
-     "url": "https://arxiv.org/abs/2508.06772"
-    },
-    {
-     "at": "2026-12-02T10:10:42Z",
-     "source": "chat",
-     "project": "Storyline可視化",
-     "context": "LLMで場面分割、縦軸と色に別基準を割当てる例",
-     "url": "https://arxiv.org/abs/2508.06772"
-    },
-    {
-     "at": "2026-12-02T11:56:16Z",
-     "source": "chat",
-     "project": null,
-     "context": "LLM抽出の評価方法の参考（文章から、図からではない）",
-     "url": "https://arxiv.org/abs/2508.06772"
-    },
-    {
-     "at": "2026-12-03T11:24:26Z",
-     "source": "chat",
-     "project": null,
-     "context": "LLMにscene定義を決めさせ、正解なしと認めた。近さで関係を表すのはやめた先行例",
-     "url": "https://arxiv.org/abs/2508.06772"
-    }
-   ],
-   "title": "Story Ribbons: Reimagining Storyline Visualizations with Large Language Models",
-   "authors": [
-    "Catherine Yeh",
-    "Tara Menon",
-    "Robin Singh Arya",
-    "He He",
-    "M. Weigel",
-    "F. Viégas",
-    "M. Wattenberg"
-   ],
-   "year": 2025,
-   "venue": "IEEE Transactions on Visualization and Computer Graphics",
-   "abstract": "Analyzing literature involves tracking interactions between characters, locations, and themes. Visualization has the potential to facilitate the mapping and analysis of these complex relationships, but capturing structured information from unstructured story data remains a challenge. As large language models (LLMs) continue to advance, we see an opportunity to use their text processing and analysis capabilities to augment and reimagine existing storyline visualization techniques. Toward this goal, we introduce an LLM-driven data parsing pipeline that automatically extracts relevant narrative information from novels and scripts. We then apply this pipeline to create Story Ribbons, an interactive visualization system that helps novice and expert literary analysts explore detailed character and theme trajectories at multiple narrative levels. Through pipeline evaluations and user studies with Story Ribbons on 36 literary works, we demonstrate the potential of LLMs to streamline narrative visualization creation and reveal new insights about familiar stories. We also describe current limitations of AI-based systems, and interaction motifs designed to address these issues.",
-   "tldr": "An LLM-driven data parsing pipeline is introduced that automatically extracts relevant narrative information from novels and scripts and is applied to create Story Ribbons, an interactive visualization system that helps novice and expert literary analysts explore detailed character and theme trajectories at multiple narrative levels.",
-   "citationCount": 7,
-   "pdf": "https://arxiv.org/pdf/2508.06772",
-   "url": "https://www.semanticscholar.org/paper/154026c491fe603984ff66200970b7a1b713247e",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "arxiv": "2508.06772",
-    "s2": "154026c491fe603984ff66200970b7a1b713247e",
-    "doi": "10.1109/tvcg.2025.3634265"
-   },
-   "key": "arxiv:2508.06772",
-   "verified": true,
-   "firstSeen": "2026-09-29T21:07:13Z",
-   "lastSeen": "2026-12-03T11:24:26Z",
-   "matchedByTitle": true
   },
   {
    "refs": [
