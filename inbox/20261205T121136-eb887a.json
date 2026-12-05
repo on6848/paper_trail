@@ -1,0 +1,56 @@
+[
+ {
+  "url": "2605.15672",
+  "title": "",
+  "context": "色ではなく近くの似た線が線の追跡を誤らせる根拠",
+  "project": "Storyline 近さの読み",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-05T12:11:28Z"
+ },
+ {
+  "url": "2611.38849",
+  "title": "",
+  "context": "色分けラベルで近いラベルへの誤結合が減る根拠",
+  "project": "Storyline 近さの読み",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-05T12:11:28Z"
+ },
+ {
+  "url": "2601.12585",
+  "title": "",
+  "context": "色の多い区分チャートは読みにくいという根拠",
+  "project": "Storyline 近さの読み",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-05T12:11:28Z"
+ },
+ {
+  "url": "2604.08959",
+  "title": "",
+  "context": "LLM は傾向より値・範囲を列挙しがち（全体傾向の把握）",
+  "project": "Storyline 近さの読み",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-05T12:11:28Z"
+ },
+ {
+  "url": "2510.21740",
+  "title": "",
+  "context": "座標列挙は点の課題に効き、全体の課題には逆効果",
+  "project": "Storyline 近さの読み",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-05T12:11:28Z"
+ },
+ {
+  "url": "2611.35723",
+  "title": "",
+  "context": "全体的な知覚のまとまりが弱い（約18.7% 対 人66%）",
+  "project": "Storyline 近さの読み",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-05T12:11:28Z"
+ }
+]
