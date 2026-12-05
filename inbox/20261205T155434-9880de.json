@@ -1,0 +1,110 @@
+[
+ {
+  "url": "2504.10514",
+  "title": "ColorBench: Can VLMs See and Understand the Colorful World?",
+  "context": "Codex調査：VLMの色の比較・計数が苦手（最良でも計数43%）",
+  "project": "",
+  "tags": [
+   "VLM",
+   "色"
+  ],
+  "source": "chat",
+  "at": "2026-12-05T15:54:21Z"
+ },
+ {
+  "url": "2509.22524",
+  "title": "Color Names in Vision-Language Models",
+  "context": "Codex調査：非典型色の色名で精度低下",
+  "project": "",
+  "tags": [
+   "VLM",
+   "色"
+  ],
+  "source": "chat",
+  "at": "2026-12-05T15:54:21Z"
+ },
+ {
+  "url": "10.18653/v1/2024.eacl-long.112",
+  "title": "Rainbow: A Benchmark for Systematic Testing of How Sensitive Visio-Linguistic Models are to Color Naming",
+  "context": "Codex調査：隣接する色名の境界で不安定",
+  "project": "",
+  "tags": [
+   "VLM",
+   "色"
+  ],
+  "source": "chat",
+  "at": "2026-12-05T15:54:21Z"
+ },
+ {
+  "url": "2410.14179",
+  "title": "MultiChartQA",
+  "context": "Codex調査：誤答の9%が凡例の色の誤認",
+  "project": "",
+  "tags": [
+   "VLM",
+   "チャート"
+  ],
+  "source": "chat",
+  "at": "2026-12-05T15:54:21Z"
+ },
+ {
+  "url": "10.1109/VIS55277.2024.00061",
+  "title": "Representing Charts as Text for Language Models",
+  "context": "Codex調査：GPT-4の誤りの79%が凡例の隣の行との混同",
+  "project": "",
+  "tags": [
+   "VLM",
+   "チャート"
+  ],
+  "source": "chat",
+  "at": "2026-12-05T15:54:21Z"
+ },
+ {
+  "url": "2503.18435",
+  "title": "On the Perception Bottleneck of VLMs for Chart Understanding",
+  "context": "Codex調査：チャート理解を知覚と取り出しの2つのボトルネックに分解",
+  "project": "",
+  "tags": [
+   "VLM",
+   "チャート"
+  ],
+  "source": "chat",
+  "at": "2026-12-05T15:54:21Z"
+ },
+ {
+  "url": "2508.04650",
+  "title": "EncQA: Benchmarking Vision-Language Models on Visual Encodings for Charts",
+  "context": "Codex調査：凡例を介する色の読み取りで大きく低下",
+  "project": "",
+  "tags": [
+   "VLM",
+   "チャート"
+  ],
+  "source": "chat",
+  "at": "2026-12-05T15:54:21Z"
+ },
+ {
+  "url": "2407.06581",
+  "title": "Vision language models are blind",
+  "context": "Codex調査：線の交差数・単色経路の追跡が苦手、解像度は効かない",
+  "project": "",
+  "tags": [
+   "VLM",
+   "チャート"
+  ],
+  "source": "chat",
+  "at": "2026-12-05T15:54:21Z"
+ },
+ {
+  "url": "2607.16540",
+  "title": "Do Vision Encoders Exhibit Human-like Color Thresholds?",
+  "context": "Codex確認：符号化器の色差感度は人と一致しない（mIoU<0.25）",
+  "project": "",
+  "tags": [
+   "VLM",
+   "色"
+  ],
+  "source": "chat",
+  "at": "2026-12-05T15:54:21Z"
+ }
+]
