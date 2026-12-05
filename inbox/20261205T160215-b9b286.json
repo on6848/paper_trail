@@ -1,0 +1,50 @@
+[
+ {
+  "url": "2509.22524",
+  "title": "Color Names in Vision-Language Models",
+  "context": "苦手な色：黄・橙は境界が狭く、緑は広い色相を1語にまとめる",
+  "project": "",
+  "tags": [
+   "VLM",
+   "色"
+  ],
+  "source": "chat",
+  "at": "2026-12-05T16:02:05Z"
+ },
+ {
+  "url": "2504.10514",
+  "title": "ColorBench: Can VLMs See and Understand the Colorful World?",
+  "context": "苦手な色：色相別の集計は無い。暗い茶の比較で32モデル中30が誤答",
+  "project": "",
+  "tags": [
+   "VLM",
+   "色"
+  ],
+  "source": "chat",
+  "at": "2026-12-05T16:02:05Z"
+ },
+ {
+  "url": "10.1109/VIS55277.2024.00061",
+  "title": "Representing Charts as Text for Language Models",
+  "context": "苦手な色：シアンを緑と答えた（16問すべて、Codex報告）",
+  "project": "",
+  "tags": [
+   "VLM",
+   "チャート"
+  ],
+  "source": "chat",
+  "at": "2026-12-05T16:02:05Z"
+ },
+ {
+  "url": "2608.14286",
+  "title": "Seeing Red, Thinking Bad: Color Bias in Vision Language Models",
+  "context": "苦手な色：赤への偏り（未読）",
+  "project": "",
+  "tags": [
+   "VLM",
+   "色"
+  ],
+  "source": "chat",
+  "at": "2026-12-05T16:02:05Z"
+ }
+]
