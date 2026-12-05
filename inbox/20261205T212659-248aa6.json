@@ -1,0 +1,65 @@
+[
+ {
+  "url": "10.1109/PacificVis68791.2026.00008",
+  "title": "Impact Factors for Crossing Perception in Stereoscopic 3D",
+  "context": "PacificVis 2026。立体表示での交差の知覚。交差の z 方向の描き分けの関連",
+  "project": "",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-05T21:26:52Z"
+ },
+ {
+  "url": "2508.00950",
+  "title": "Investigating Crossing Perception in 3D Graph Visualisation",
+  "context": "上の PacificVis 論文の前身（GD 2025）",
+  "project": "",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-05T21:26:52Z"
+ },
+ {
+  "url": "2602.22416",
+  "title": "Seeing Graphs Like Humans: Benchmarking Computational Measures and MLLMs for Similarity Assessment",
+  "context": "PacificVis 2026。MLLM と人のネットワーク図の類似の判断",
+  "project": "",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-05T21:26:52Z"
+ },
+ {
+  "url": "",
+  "title": "Evaluating the Impact of Prompt Engineering Techniques on the Visualization Literacy of Large Language Models",
+  "context": "PacificVis 2026。LLM の一般的なグラフの読み",
+  "project": "",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-05T21:26:52Z"
+ },
+ {
+  "url": "2606.29808",
+  "title": "Making Multimodal LLMs Reliable Chart Data Extractors: A Benchmark and Training Framework",
+  "context": "CHI 2026。図を AI に読ませる唯一の研究だが一般的なグラフの値の抽出",
+  "project": "",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-05T21:26:52Z"
+ },
+ {
+  "url": "2506.14611",
+  "title": "Exploring MLLMs Perception of Network Visualization Principles",
+  "context": "VIS 2026。本文で対象がネットワーク図の stress のみと確認",
+  "project": "",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-05T21:26:52Z"
+ },
+ {
+  "url": "2608.10195",
+  "title": "More Accurate, Less Human: Gestalt Grouping in Vision Models",
+  "context": "VIS 2026 workshop。近さによるまとまりは含まない",
+  "project": "",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-05T21:26:52Z"
+ }
+]
