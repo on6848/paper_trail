@@ -1,6 +1,394 @@
 {
- "updated": "2026-12-05T15:39:59+00:00",
+ "updated": "2026-12-05T15:56:25+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-05T12:35:01Z",
+     "source": "chat",
+     "project": "Storyline 近さの読み",
+     "context": "画像符号器の色の見分けは青の辺りで人とずれる",
+     "url": "https://arxiv.org/abs/2607.16540"
+    },
+    {
+     "at": "2026-12-05T15:54:21Z",
+     "source": "chat",
+     "project": null,
+     "context": "Codex確認：符号化器の色差感度は人と一致しない（mIoU<0.25）",
+     "url": "https://arxiv.org/abs/2607.16540"
+    }
+   ],
+   "title": "Do Vision Encoders Exhibit Human-like Color Thresholds?",
+   "authors": [
+    "Engy Ehab",
+    "Pablo Hernández-Cámara",
+    "Nahla Belal",
+    "Jesús Malo",
+    "Javier Vazquez-Corral",
+    "Alexandra Gomez-Villa"
+   ],
+   "year": 2026,
+   "venue": "arXiv",
+   "abstract": "Understanding and characterizing human color perception is a longstanding research goal. One of the most traditional approaches is looking for the human color discrimination thresholds, the minimum chromatic differences perceptible to human observers. In recent years, deep neural networks have become the standard networks for computer vision tasks. In particular, deep vision encoders, foundation models trained on large-scale visual data, map images into latent feature representations. Despite the widespread use of deep vision encoders, few studies have investigated whether their internal representations exhibit human-like discrimination thresholds. In this work, we present a large-scale exploratory study probing the chromatic sensitivity of more than 50 pretrained vision encoders, including convolutional networks and vision transformers, against human discrimination thresholds. Using controlled chromatic stimuli at multiple chroma levels, we compare model-derived chromatic discrimination thresholds with human discrimination ellipses through a region-overlap metric (mIoU). Our analysis reveals generally weak alignment between model representations and human perceptual thresholds across all model families, with the best mIoU < 0.25. Moreover, we find that self-supervised encoders consistently outperform supervised ones, while language-supervised models show the most polarized behavior, occupying both the top and bottom of the ranking. These findings suggest that human-like chromatic sensitivity does not emerge naturally from current large-scale visual training objectives for any of the analyzed architectures.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2607.16540",
+   "url": "https://arxiv.org/abs/2607.16540",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2607.16540"
+   },
+   "key": "arxiv:2607.16540",
+   "verified": true,
+   "firstSeen": "2026-12-05T12:35:01Z",
+   "lastSeen": "2026-12-05T15:54:21Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-05T12:35:01Z",
+     "source": "chat",
+     "project": "Storyline 近さの読み",
+     "context": "ColorBench: VLM の色の知覚・推論のベンチマーク",
+     "url": "https://arxiv.org/abs/2504.10514"
+    },
+    {
+     "at": "2026-12-05T15:54:21Z",
+     "source": "chat",
+     "project": null,
+     "context": "Codex調査：VLMの色の比較・計数が苦手（最良でも計数43%）",
+     "url": "https://arxiv.org/abs/2504.10514"
+    }
+   ],
+   "title": "ColorBench: Can VLMs See and Understand the Colorful World? A Comprehensive Benchmark for Color Perception, Reasoning, and Robustness",
+   "authors": [
+    "Yi-Jun Liang",
+    "Ming Li",
+    "Chenrui Fan",
+    "Zi-Yue Li",
+    "Dang Nguyen",
+    "K.A. Cobbina",
+    "S. Bhardwaj",
+    "Jiu-Hai Chen",
+    "Fuxiao Liu",
+    "Tianyi Zhou"
+   ],
+   "year": 2025,
+   "venue": "Neural Information Processing Systems",
+   "abstract": "Color plays an important role in human perception and usually provides critical clues in visual reasoning. However, it is unclear whether and how vision-language models (VLMs) can perceive, understand, and leverage color as humans. This paper introduces ColorBench, an innovative benchmark meticulously crafted to assess the capabilities of VLMs in color understanding, including color perception, reasoning, and robustness. By curating a suite of diverse test scenarios, with grounding in real applications, ColorBench evaluates how these models perceive colors, infer meanings from color-based cues, and maintain consistent performance under varying color transformations. Through an extensive evaluation of 32 VLMs with varying language models and vision encoders, our paper reveals some undiscovered findings: (i) The scaling law (larger models are better) still holds on ColorBench, while the language model plays a more important role than the vision encoder. (ii) However, the performance gaps across models are relatively small, indicating that color understanding has been largely neglected by existing VLMs. (iii) CoT reasoning improves color understanding accuracies and robustness, though they are vision-centric tasks. (iv) Color clues are indeed leveraged by VLMs on ColorBench but they can also mislead models in some tasks. These findings highlight the critical limitations of current VLMs and underscore the need to enhance color comprehension. Our ColorBenchcan serve as a foundational tool for advancing the study of human-level color understanding of multimodal AI.",
+   "tldr": "The introduction of ColorBench, an innovative benchmark meticulously crafted to assess the capabilities of VLMs in color understanding, including color perception, reasoning, and robustness, highlights the critical limitations of current VLMs and underscores the need to enhance color comprehension.",
+   "citationCount": 47,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/2477b5ad59f8c61688525d8cfd965f7399bf35e2",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "2477b5ad59f8c61688525d8cfd965f7399bf35e2",
+    "arxiv": "2504.10514",
+    "doi": "10.48550/arxiv.2504.10514"
+   },
+   "key": "arxiv:2504.10514",
+   "verified": true,
+   "firstSeen": "2026-12-05T12:35:01Z",
+   "lastSeen": "2026-12-05T15:54:21Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T12:12:18Z",
+     "source": "chat",
+     "project": "storyline-vlm-reading",
+     "context": "VLMは線の交差・経路追跡が苦手。Storyline読み取りの失敗の予想根拠",
+     "url": "https://arxiv.org/abs/2407.06581"
+    },
+    {
+     "at": "2026-12-03T06:43:12Z",
+     "source": "chat",
+     "project": null,
+     "context": "重なり・近接で失敗し、間隔を広げるとほぼ100%。被り0の動機付け",
+     "url": "https://arxiv.org/abs/2407.06581"
+    },
+    {
+     "at": "2026-12-03T11:22:42Z",
+     "source": "chat",
+     "project": null,
+     "context": "縦の相対（小さな間隔の差）を読むのが VLM は苦手という根拠",
+     "url": "https://arxiv.org/abs/2407.06581"
+    },
+    {
+     "at": "2026-12-03T11:26:32Z",
+     "source": "chat",
+     "project": null,
+     "context": "本文で確認: 符号化器には情報があり言葉にする段で失敗",
+     "url": "https://arxiv.org/abs/2407.06581"
+    },
+    {
+     "at": "2026-12-03T12:23:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "序論の下書きで、VLMの低次視覚課題の弱点として引用",
+     "url": "https://arxiv.org/abs/2407.06581"
+    },
+    {
+     "at": "2026-12-03T13:48:02Z",
+     "source": "chat",
+     "project": null,
+     "context": "急所1: 近い・重なる要素でVLMが崩れる（Rと辿りにくさの交絡）",
+     "url": "https://arxiv.org/abs/2407.06581"
+    },
+    {
+     "at": "2026-12-03T23:20:02Z",
+     "source": "chat",
+     "project": null,
+     "context": "線の交差の判定などでVLMが失敗する先行例（記憶から）",
+     "url": "https://arxiv.org/abs/2407.06581"
+    },
+    {
+     "at": "2026-12-05T09:20:35Z",
+     "source": "chat",
+     "project": null,
+     "context": "線が近いと失敗。色の認識の文献か確認する流れで参照",
+     "url": "https://arxiv.org/abs/2407.06581"
+    },
+    {
+     "at": "2026-12-05T15:54:21Z",
+     "source": "chat",
+     "project": null,
+     "context": "Codex調査：線の交差数・単色経路の追跡が苦手、解像度は効かない",
+     "url": "https://arxiv.org/abs/2407.06581"
+    }
+   ],
+   "title": "Vision language models are blind: failing to translate detailed visual features into words",
+   "authors": [
+    "Pooyan Rahmanzadehgervi",
+    "Logan Bolton",
+    "Mohammad Reza Taesiri",
+    "A. Nguyen"
+   ],
+   "year": 2024,
+   "venue": "Communications AI & Computing",
+   "abstract": "Large language models with vision capabilities (VLMs), such as GPT-4o and Gemini 1.5 Pro, achieve impressive results on many image-text benchmarks. However, it is unclear whether they heavily rely on their language model’s knowledge to score high or actually analyze the image. To answer this question, we propose BlindTest, a benchmark of 7 simple vision tasks–including deciding whether two circles are in contact, counting intersections between lines, identifying which letter is circled in a word, and counting circles in an Olympic-style logo. Surprisingly, 8 state-of-the-art VLMs reach only 0.46 accuracy on average, Claude 3.5 Sonnet being the best with 0.78 accuracy, well below our expectation of perfect performance (1.0). We observe these failures across varying image resolutions, line thicknesses, and prompts. Even thinking models do not perform reliably on BlindTest. We observe that VLMs fail most consistently when shapes or letters overlap or lie close together, i.e., when close examination of the input image is required. In contrast, when the visual elements are spaced farther apart or simplified, VLM accuracy can rise to near-perfect accuracy. Further linear-probe analyses show that the vision encoders of VLMs do extract the necessary features to solve BlindTest. Yet, the language models fail to convert this information into correct words. We introduce BlindTest, a suite of seven visual tasks designed to probe basic visual cognitive abilities in vision language models. BlindTest exposes a gap between VLMs’ perception and what their language models can express.",
+   "tldr": "It is observed that VLMs fail most consistently when shapes or letters overlap or lie close together, i.e., when close examination of the input image is required, and when the visual elements are spaced farther apart or simplified, VLM accuracy can rise to near-perfect accuracy.",
+   "citationCount": 252,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/ad12e9233dad5408da24b5581b05558f27b183f1",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "ad12e9233dad5408da24b5581b05558f27b183f1",
+    "arxiv": "2407.06581",
+    "doi": "10.1038/s44488-026-00020-0"
+   },
+   "key": "arxiv:2407.06581",
+   "verified": true,
+   "firstSeen": "2026-12-02T12:12:18Z",
+   "lastSeen": "2026-12-05T15:54:21Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-05T15:54:21Z",
+     "source": "chat",
+     "project": null,
+     "context": "Codex調査：非典型色の色名で精度低下",
+     "url": "https://arxiv.org/abs/2509.22524"
+    }
+   ],
+   "title": "Color Names in Vision-Language Models",
+   "authors": [
+    "Alexandra Gomez-Villa",
+    "Pablo Hernández-Cámara",
+    "Muhammad Atif Butt",
+    "Valero Laparra",
+    "Jesus Malo",
+    "Javier Vazquez-Corral"
+   ],
+   "year": 2025,
+   "venue": "arXiv",
+   "abstract": "Color serves as a fundamental dimension of human visual perception and a primary means of communicating about objects and scenes. As vision-language models (VLMs) become increasingly prevalent, understanding whether they name colors like humans is crucial for effective human-AI interaction. We present the first systematic evaluation of color naming capabilities across VLMs, replicating classic color naming methodologies using 957 color samples across five representative models. Our results show that while VLMs achieve high accuracy on prototypical colors from classical studies, performance drops significantly on expanded, non-prototypical color sets. We identify 21 common color terms that consistently emerge across all models, revealing two distinct approaches: constrained models using predominantly basic terms versus expansive models employing systematic lightness modifiers. Cross-linguistic analysis across nine languages demonstrates severe training imbalances favoring English and Chinese, with hue serving as the primary driver of color naming decisions. Finally, ablation studies reveal that language model architecture significantly influences color naming independent of visual processing capabilities.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2509.22524",
+   "url": "https://arxiv.org/abs/2509.22524",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2509.22524"
+   },
+   "key": "arxiv:2509.22524",
+   "verified": true,
+   "firstSeen": "2026-12-05T15:54:21Z",
+   "lastSeen": "2026-12-05T15:54:21Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-05T15:54:21Z",
+     "source": "chat",
+     "project": null,
+     "context": "Codex調査：隣接する色名の境界で不安定",
+     "url": "https://doi.org/10.18653/v1/2024.eacl-long.112"
+    }
+   ],
+   "title": "Rainbow - A Benchmark for Systematic Testing of How Sensitive Visio-Linguistic Models are to Color Naming",
+   "authors": [
+    "Marie Bexte",
+    "Andrea Horbach",
+    "Torsten Zesch"
+   ],
+   "year": 2024,
+   "venue": "Conference of the European Chapter of the Association for Computational Linguistics",
+   "abstract": "With the recent emergence of powerful visio-linguistic models comes the question of how fine-grained their multi-modal understanding is. This has lead to the release of several probing datasets. Results point towards models having trouble with prepositions and verbs, but being relatively robust when it comes to color.To gauge how deep this understanding goes, we compile a comprehensive probing dataset to systematically test multi-modal alignment around color. We demonstrate how human perception influences descriptions of color and pay special attention to the extent to which this is reflected within the predictions of a visio-linguistic model. Probing a set of models with diverse properties with our benchmark confirms the superiority of models that do not rely on pre-extracted image features, and demonstrates that augmentation with too much noisy pre-training data can produce an inferior model. While the benchmark remains challenging for all models we test, the overall result pattern suggests well-founded alignment of color terms with hues. Analyses do however reveal uncertainty regarding the boundaries between neighboring color terms.",
+   "tldr": "A comprehensive probing dataset to systematically test multi-modal alignment around color and demonstrates how human perception influences descriptions of color and pays special attention to the extent to which this is reflected within the predictions of a visio-linguistic model.",
+   "citationCount": 2,
+   "pdf": "https://doi.org/10.18653/v1/2024.eacl-long.112",
+   "url": "https://www.semanticscholar.org/paper/ce8a6d128be6dcbdeeec5f52c09dd133f682e1ce",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "ce8a6d128be6dcbdeeec5f52c09dd133f682e1ce",
+    "doi": "10.18653/v1/2024.eacl-long.112",
+    "acl": "2024.eacl-long.112"
+   },
+   "key": "doi:10.18653/v1/2024.eacl-long.112",
+   "verified": true,
+   "firstSeen": "2026-12-05T15:54:21Z",
+   "lastSeen": "2026-12-05T15:54:21Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-05T15:54:21Z",
+     "source": "chat",
+     "project": null,
+     "context": "Codex調査：誤答の9%が凡例の色の誤認",
+     "url": "https://arxiv.org/abs/2410.14179"
+    }
+   ],
+   "title": "MultiChartQA: Benchmarking Vision-Language Models on Multi-Chart Problems",
+   "authors": [
+    "Zifeng Zhu",
+    "Mengzhao Jia",
+    "Zhihan Zhang",
+    "Lang Li",
+    "Meng Jiang"
+   ],
+   "year": 2024,
+   "venue": "arXiv",
+   "abstract": "Multimodal Large Language Models (MLLMs) have demonstrated impressive abilities across various tasks, including visual question answering and chart comprehension, yet existing benchmarks for chart-related tasks fall short in capturing the complexity of real-world multi-chart scenarios. Current benchmarks primarily focus on single-chart tasks, neglecting the multi-hop reasoning required to extract and integrate information from multiple charts, which is essential in practical applications. To fill this gap, we introduce MultiChartQA, a benchmark that evaluates MLLMs' capabilities in four key areas: direct question answering, parallel question answering, comparative reasoning, and sequential reasoning. Our evaluation of a wide range of MLLMs reveals significant performance gaps compared to humans. These results highlight the challenges in multi-chart comprehension and the potential of MultiChartQA to drive advancements in this field. Our code and data are available at https://github.com/Zivenzhu/Multi-chart-QA",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2410.14179",
+   "url": "https://arxiv.org/abs/2410.14179",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2410.14179"
+   },
+   "key": "arxiv:2410.14179",
+   "verified": true,
+   "firstSeen": "2026-12-05T15:54:21Z",
+   "lastSeen": "2026-12-05T15:54:21Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-05T15:54:21Z",
+     "source": "chat",
+     "project": null,
+     "context": "Codex調査：GPT-4の誤りの79%が凡例の隣の行との混同",
+     "url": "https://doi.org/10.1109/vis55277.2024.00061"
+    }
+   ],
+   "title": "Representing Charts as Text for Language Models: An In-Depth Study of Question Answering for Bar Charts",
+   "authors": [
+    "V. S. Bursztyn",
+    "Jane Hoffswell",
+    "Eunyee Koh",
+    "Shu-Nan Guo"
+   ],
+   "year": 2024,
+   "venue": "Visual ..",
+   "abstract": "Machine Learning models for chart-grounded Q&A (CQA) often treat charts as images, but performing CQA on pixel values has proven challenging. We thus investigate a resource overlooked by current ML-based approaches: the declarative documents describing how charts should visually encode data (i.e., chart specifications). In this work, we use chart specifications to enhance language models (LMs) for chart-reading tasks, such that the resulting system can robustly understand language for CQA. Through a case study with 359 bar charts, we test novel fine tuning schemes on both GPT-3 and T5 using a new dataset curated for two CQA tasks: question-answering and visual explanation generation. Our text-only approaches strongly outperform vision-based GPT-4 on explanation generation (99% vs. 63% accuracy), and show promising results for question-answering (57–67% accuracy). Through in-depth experiments, we also show that our text-only approaches are mostly robust to natural language variation.",
+   "tldr": null,
+   "citationCount": 11,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/ca2a8b22285fc9c026b4c48e9db41d9d151335e7",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "ca2a8b22285fc9c026b4c48e9db41d9d151335e7",
+    "doi": "10.1109/vis55277.2024.00061"
+   },
+   "key": "doi:10.1109/vis55277.2024.00061",
+   "verified": true,
+   "firstSeen": "2026-12-05T15:54:21Z",
+   "lastSeen": "2026-12-05T15:54:21Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-05T15:54:21Z",
+     "source": "chat",
+     "project": null,
+     "context": "Codex調査：チャート理解を知覚と取り出しの2つのボトルネックに分解",
+     "url": "https://arxiv.org/abs/2503.18435"
+    }
+   ],
+   "title": "On the Perception Bottleneck of VLMs for Chart Understanding",
+   "authors": [
+    "Junteng Liu",
+    "Weihao Zeng",
+    "Xiwen Zhang",
+    "Yijun Wang",
+    "Zifei Shan",
+    "Junxian He"
+   ],
+   "year": 2025,
+   "venue": "arXiv",
+   "abstract": "Chart understanding requires models to effectively analyze and reason about numerical data, textual elements, and complex visual components. Our observations reveal that the perception capabilities of existing large vision-language models (LVLMs) constitute a critical bottleneck in this process. In this study, we delve into this perception bottleneck by decomposing it into two components: the vision encoder bottleneck, where the visual representation may fail to encapsulate the correct information, and the extraction bottleneck, where the language model struggles to extract the necessary information from the provided visual representations. Through comprehensive experiments, we find that (1) the information embedded within visual representations is substantially richer than what is typically captured by linear extractors, such as the widely used retrieval accuracy metric; (2) While instruction tuning effectively enhances the extraction capability of LVLMs, the vision encoder remains a critical bottleneck, demanding focused attention and improvement. Therefore, we further enhance the visual encoder to mitigate the vision encoder bottleneck under a contrastive learning framework. Empirical results demonstrate that our approach significantly mitigates the perception bottleneck and improves the ability of LVLMs to comprehend charts. Code is publicly available at https://github.com/hkust-nlp/Vision4Chart.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2503.18435",
+   "url": "https://arxiv.org/abs/2503.18435",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2503.18435"
+   },
+   "key": "arxiv:2503.18435",
+   "verified": true,
+   "firstSeen": "2026-12-05T15:54:21Z",
+   "lastSeen": "2026-12-05T15:54:21Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-05T15:54:21Z",
+     "source": "chat",
+     "project": null,
+     "context": "Codex調査：凡例を介する色の読み取りで大きく低下",
+     "url": "https://arxiv.org/abs/2508.04650"
+    }
+   ],
+   "title": "EncQA: Benchmarking Vision-Language Models on Visual Encodings for Charts",
+   "authors": [
+    "Kushin Mukherjee",
+    "Donghao Ren",
+    "Dominik Moritz",
+    "Yannick Assogba"
+   ],
+   "year": 2025,
+   "venue": "arXiv",
+   "abstract": "Multimodal vision-language models (VLMs) continue to achieve ever-improving scores on chart understanding benchmarks. Yet, we find that this progress does not fully capture the breadth of visual reasoning capabilities essential for interpreting charts. We introduce EncQA, a novel benchmark informed by the visualization literature, designed to provide systematic coverage of visual encodings and analytic tasks that are crucial for chart understanding. EncQA provides 2,076 synthetic question-answer pairs, enabling balanced coverage of six visual encoding channels (position, length, area, color quantitative, color nominal, and shape) and eight tasks (find extrema, retrieve value, find anomaly, filter values, compute derived value exact, compute derived value relative, correlate values, and correlate values relative). Our evaluation of 9 state-of-the-art VLMs reveals that performance varies significantly across encodings within the same task, as well as across tasks. Contrary to expectations, we observe that performance does not improve with model size for many task-encoding pairs. Our results suggest that advancing chart understanding requires targeted strategies addressing specific visual reasoning gaps, rather than solely scaling up model or dataset size.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2508.04650",
+   "url": "https://arxiv.org/abs/2508.04650",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2508.04650",
+    "doi": "10.1109/tvcg.2025.3634249"
+   },
+   "key": "arxiv:2508.04650",
+   "verified": true,
+   "firstSeen": "2026-12-05T15:54:21Z",
+   "lastSeen": "2026-12-05T15:54:21Z"
+  },
   {
    "refs": [
     {
@@ -700,41 +1088,6 @@
      "at": "2026-12-05T12:35:01Z",
      "source": "chat",
      "project": "Storyline 近さの読み",
-     "context": "画像符号器の色の見分けは青の辺りで人とずれる",
-     "url": "https://arxiv.org/abs/2607.16540"
-    }
-   ],
-   "title": "Do Vision Encoders Exhibit Human-like Color Thresholds?",
-   "authors": [
-    "Engy Ehab",
-    "Pablo Hernández-Cámara",
-    "Nahla Belal",
-    "Jesús Malo",
-    "Javier Vazquez-Corral",
-    "Alexandra Gomez-Villa"
-   ],
-   "year": 2026,
-   "venue": "arXiv",
-   "abstract": "Understanding and characterizing human color perception is a longstanding research goal. One of the most traditional approaches is looking for the human color discrimination thresholds, the minimum chromatic differences perceptible to human observers. In recent years, deep neural networks have become the standard networks for computer vision tasks. In particular, deep vision encoders, foundation models trained on large-scale visual data, map images into latent feature representations. Despite the widespread use of deep vision encoders, few studies have investigated whether their internal representations exhibit human-like discrimination thresholds. In this work, we present a large-scale exploratory study probing the chromatic sensitivity of more than 50 pretrained vision encoders, including convolutional networks and vision transformers, against human discrimination thresholds. Using controlled chromatic stimuli at multiple chroma levels, we compare model-derived chromatic discrimination thresholds with human discrimination ellipses through a region-overlap metric (mIoU). Our analysis reveals generally weak alignment between model representations and human perceptual thresholds across all model families, with the best mIoU < 0.25. Moreover, we find that self-supervised encoders consistently outperform supervised ones, while language-supervised models show the most polarized behavior, occupying both the top and bottom of the ranking. These findings suggest that human-like chromatic sensitivity does not emerge naturally from current large-scale visual training objectives for any of the analyzed architectures.",
-   "tldr": null,
-   "citationCount": null,
-   "pdf": "https://arxiv.org/pdf/2607.16540",
-   "url": "https://arxiv.org/abs/2607.16540",
-   "metaSource": "arxiv",
-   "ids": {
-    "arxiv": "2607.16540"
-   },
-   "key": "arxiv:2607.16540",
-   "verified": true,
-   "firstSeen": "2026-12-05T12:35:01Z",
-   "lastSeen": "2026-12-05T12:35:01Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-05T12:35:01Z",
-     "source": "chat",
-     "project": "Storyline 近さの読み",
      "context": "MLLM は細かい色差の順位付けが苦手",
      "url": "https://arxiv.org/abs/2610.40212"
     }
@@ -759,47 +1112,6 @@
     "arxiv": "2610.40212"
    },
    "key": "arxiv:2610.40212",
-   "verified": true,
-   "firstSeen": "2026-12-05T12:35:01Z",
-   "lastSeen": "2026-12-05T12:35:01Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-05T12:35:01Z",
-     "source": "chat",
-     "project": "Storyline 近さの読み",
-     "context": "ColorBench: VLM の色の知覚・推論のベンチマーク",
-     "url": "https://arxiv.org/abs/2504.10514"
-    }
-   ],
-   "title": "ColorBench: Can VLMs See and Understand the Colorful World? A Comprehensive Benchmark for Color Perception, Reasoning, and Robustness",
-   "authors": [
-    "Yi-Jun Liang",
-    "Ming Li",
-    "Chenrui Fan",
-    "Zi-Yue Li",
-    "Dang Nguyen",
-    "K.A. Cobbina",
-    "S. Bhardwaj",
-    "Jiu-Hai Chen",
-    "Fuxiao Liu",
-    "Tianyi Zhou"
-   ],
-   "year": 2025,
-   "venue": "Neural Information Processing Systems",
-   "abstract": "Color plays an important role in human perception and usually provides critical clues in visual reasoning. However, it is unclear whether and how vision-language models (VLMs) can perceive, understand, and leverage color as humans. This paper introduces ColorBench, an innovative benchmark meticulously crafted to assess the capabilities of VLMs in color understanding, including color perception, reasoning, and robustness. By curating a suite of diverse test scenarios, with grounding in real applications, ColorBench evaluates how these models perceive colors, infer meanings from color-based cues, and maintain consistent performance under varying color transformations. Through an extensive evaluation of 32 VLMs with varying language models and vision encoders, our paper reveals some undiscovered findings: (i) The scaling law (larger models are better) still holds on ColorBench, while the language model plays a more important role than the vision encoder. (ii) However, the performance gaps across models are relatively small, indicating that color understanding has been largely neglected by existing VLMs. (iii) CoT reasoning improves color understanding accuracies and robustness, though they are vision-centric tasks. (iv) Color clues are indeed leveraged by VLMs on ColorBench but they can also mislead models in some tasks. These findings highlight the critical limitations of current VLMs and underscore the need to enhance color comprehension. Our ColorBenchcan serve as a foundational tool for advancing the study of human-level color understanding of multimodal AI.",
-   "tldr": "The introduction of ColorBench, an innovative benchmark meticulously crafted to assess the capabilities of VLMs in color understanding, including color perception, reasoning, and robustness, highlights the critical limitations of current VLMs and underscores the need to enhance color comprehension.",
-   "citationCount": 47,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/2477b5ad59f8c61688525d8cfd965f7399bf35e2",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "2477b5ad59f8c61688525d8cfd965f7399bf35e2",
-    "arxiv": "2504.10514",
-    "doi": "10.48550/arxiv.2504.10514"
-   },
-   "key": "arxiv:2504.10514",
    "verified": true,
    "firstSeen": "2026-12-05T12:35:01Z",
    "lastSeen": "2026-12-05T12:35:01Z"
@@ -1176,91 +1488,6 @@
    "verified": true,
    "firstSeen": "2026-12-05T12:00:15Z",
    "lastSeen": "2026-12-05T12:11:28Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-02T12:12:18Z",
-     "source": "chat",
-     "project": "storyline-vlm-reading",
-     "context": "VLMは線の交差・経路追跡が苦手。Storyline読み取りの失敗の予想根拠",
-     "url": "https://arxiv.org/abs/2407.06581"
-    },
-    {
-     "at": "2026-12-03T06:43:12Z",
-     "source": "chat",
-     "project": null,
-     "context": "重なり・近接で失敗し、間隔を広げるとほぼ100%。被り0の動機付け",
-     "url": "https://arxiv.org/abs/2407.06581"
-    },
-    {
-     "at": "2026-12-03T11:22:42Z",
-     "source": "chat",
-     "project": null,
-     "context": "縦の相対（小さな間隔の差）を読むのが VLM は苦手という根拠",
-     "url": "https://arxiv.org/abs/2407.06581"
-    },
-    {
-     "at": "2026-12-03T11:26:32Z",
-     "source": "chat",
-     "project": null,
-     "context": "本文で確認: 符号化器には情報があり言葉にする段で失敗",
-     "url": "https://arxiv.org/abs/2407.06581"
-    },
-    {
-     "at": "2026-12-03T12:23:52Z",
-     "source": "chat",
-     "project": null,
-     "context": "序論の下書きで、VLMの低次視覚課題の弱点として引用",
-     "url": "https://arxiv.org/abs/2407.06581"
-    },
-    {
-     "at": "2026-12-03T13:48:02Z",
-     "source": "chat",
-     "project": null,
-     "context": "急所1: 近い・重なる要素でVLMが崩れる（Rと辿りにくさの交絡）",
-     "url": "https://arxiv.org/abs/2407.06581"
-    },
-    {
-     "at": "2026-12-03T23:20:02Z",
-     "source": "chat",
-     "project": null,
-     "context": "線の交差の判定などでVLMが失敗する先行例（記憶から）",
-     "url": "https://arxiv.org/abs/2407.06581"
-    },
-    {
-     "at": "2026-12-05T09:20:35Z",
-     "source": "chat",
-     "project": null,
-     "context": "線が近いと失敗。色の認識の文献か確認する流れで参照",
-     "url": "https://arxiv.org/abs/2407.06581"
-    }
-   ],
-   "title": "Vision language models are blind: failing to translate detailed visual features into words",
-   "authors": [
-    "Pooyan Rahmanzadehgervi",
-    "Logan Bolton",
-    "Mohammad Reza Taesiri",
-    "A. Nguyen"
-   ],
-   "year": 2024,
-   "venue": "Communications AI & Computing",
-   "abstract": "Large language models with vision capabilities (VLMs), such as GPT-4o and Gemini 1.5 Pro, achieve impressive results on many image-text benchmarks. However, it is unclear whether they heavily rely on their language model’s knowledge to score high or actually analyze the image. To answer this question, we propose BlindTest, a benchmark of 7 simple vision tasks–including deciding whether two circles are in contact, counting intersections between lines, identifying which letter is circled in a word, and counting circles in an Olympic-style logo. Surprisingly, 8 state-of-the-art VLMs reach only 0.46 accuracy on average, Claude 3.5 Sonnet being the best with 0.78 accuracy, well below our expectation of perfect performance (1.0). We observe these failures across varying image resolutions, line thicknesses, and prompts. Even thinking models do not perform reliably on BlindTest. We observe that VLMs fail most consistently when shapes or letters overlap or lie close together, i.e., when close examination of the input image is required. In contrast, when the visual elements are spaced farther apart or simplified, VLM accuracy can rise to near-perfect accuracy. Further linear-probe analyses show that the vision encoders of VLMs do extract the necessary features to solve BlindTest. Yet, the language models fail to convert this information into correct words. We introduce BlindTest, a suite of seven visual tasks designed to probe basic visual cognitive abilities in vision language models. BlindTest exposes a gap between VLMs’ perception and what their language models can express.",
-   "tldr": "It is observed that VLMs fail most consistently when shapes or letters overlap or lie close together, i.e., when close examination of the input image is required, and when the visual elements are spaced farther apart or simplified, VLM accuracy can rise to near-perfect accuracy.",
-   "citationCount": 252,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/ad12e9233dad5408da24b5581b05558f27b183f1",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "ad12e9233dad5408da24b5581b05558f27b183f1",
-    "arxiv": "2407.06581",
-    "doi": "10.1038/s44488-026-00020-0"
-   },
-   "key": "arxiv:2407.06581",
-   "verified": true,
-   "firstSeen": "2026-12-02T12:12:18Z",
-   "lastSeen": "2026-12-05T09:20:35Z"
   },
   {
    "refs": [
