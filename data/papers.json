@@ -1,6 +1,287 @@
 {
- "updated": "2026-12-05T21:18:27+00:00",
+ "updated": "2026-12-05T21:28:36+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T12:43:39Z",
+     "source": "chat",
+     "project": "Storyline",
+     "context": "VLMのまとまりの知覚を人と比較。近接は今後の課題",
+     "url": "https://arxiv.org/abs/2608.10195"
+    },
+    {
+     "at": "2026-12-03T13:48:02Z",
+     "source": "chat",
+     "project": null,
+     "context": "急所4: 人の基準の参考（VLMと人のまとまりの比較）",
+     "url": "https://arxiv.org/abs/2608.10195"
+    },
+    {
+     "at": "2026-12-05T21:17:38Z",
+     "source": "chat",
+     "project": null,
+     "context": "VIS 2026 workshop。視覚モデルのゲシュタルト。近さのまとまりは対象外",
+     "url": null
+    },
+    {
+     "at": "2026-12-05T21:26:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "VIS 2026 workshop。近さによるまとまりは含まない",
+     "url": "https://arxiv.org/abs/2608.10195"
+    }
+   ],
+   "title": "More Accurate, Less Human: Gestalt Grouping in Vision Models",
+   "authors": [
+    "S. Athreya",
+    "S. Malladi"
+   ],
+   "year": 2026,
+   "venue": "arXiv.org",
+   "abstract": "Human vision organizes what it sees into wholes: same-colored points group into series, similar marks cohere into categories, and shapes complete into recognizable objects. These are the Gestalt operations that visualization design builds on. Whether vision models organize visual content this way has not been systematically tested. We introduce a behavioral battery that scores models against human data from prior perception studies on four grouping tasks: mark-color odd-one-out, color-series counting, silhouette recognition, and object odd-one-out. We apply it to 45 models across five training families: supervised, self-supervised, and contrastive vision-language encoders, open-weight VLMs, and closed foundation models. The battery reveals that agreement with human responses captures aspects of perceptual organization that conventional performance metrics fail to distinguish, with several closed models exhibiting substantially lower alignment than their benchmark accuracy would suggest. Scoring against published perception data therefore gives visualization research a reusable yardstick, requiring no new user study, for auditing whether the models now entering visualization pipelines organize what they see the way their human audience does.",
+   "tldr": "A behavioral battery is introduced that scores models against human data from prior perception studies on four grouping tasks: mark-color odd-one-out, color-series counting, silhouette recognition, and object odd-one-out, revealing aspects of perceptual organization that conventional performance metrics fail to distinguish.",
+   "citationCount": 0,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/c32a126ae9ce5b002216e763f27afe0291f13171",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "arxiv": "2608.10195",
+    "s2": "c32a126ae9ce5b002216e763f27afe0291f13171",
+    "doi": "10.48550/arxiv.2608.10195"
+   },
+   "key": "arxiv:2608.10195",
+   "verified": true,
+   "firstSeen": "2026-12-03T12:43:39Z",
+   "lastSeen": "2026-12-05T21:26:52Z",
+   "matchedByTitle": true
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-05T21:17:38Z",
+     "source": "chat",
+     "project": null,
+     "context": "VIS 2026。人の知覚実験を MLLM で再現。本研究の人と AI の比較の手本",
+     "url": null
+    },
+    {
+     "at": "2026-12-05T21:26:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "VIS 2026。本文で対象がネットワーク図の stress のみと確認",
+     "url": "https://arxiv.org/abs/2506.14611"
+    }
+   ],
+   "title": "Exploring MLLMs Perception of Network Visualization Principles",
+   "authors": [
+    "Jacob Miller",
+    "Mark Wallinger",
+    "Ludwig Felder",
+    "T. Brand",
+    "Henry Förster",
+    "J. Zink",
+    "Chun-Yang Chen",
+    "S. Kobourov"
+   ],
+   "year": 2025,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": "In this paper, we test whether Multimodal Large Language Models (MLLMs) can match human-subject performance in tasks involving the perception of properties in network layouts. Specifically, we replicate a human-subject experiment about perceiving quality (namely stress) in network layouts using GPT-4o, Gemini-2.5 and Qwen2.5. Our experiments show that giving MLLMs the same study information as trained human participants yields performance comparable to that of human experts and exceeds that of untrained non-experts. Additionally, we show that prompt engineering that deviates from the human-subject experiment can lead to better-than-human performance in some settings. Interestingly, like human subjects, the MLLMs seem to rely on visual proxies rather than computing the actual value of stress, indicating some sense or facsimile of perception. Explanations from the models are similar to those used by the human participants (e.g., an even distribution of nodes and uniform edge lengths).",
+   "tldr": "These experiments show that giving MLLMs the same study information as trained human participants yields performance comparable to that of human experts and exceeds that of untrained non-experts.",
+   "citationCount": 1,
+   "pdf": "https://doi.org/10.1109/tvcg.2026.3681983",
+   "url": "https://www.semanticscholar.org/paper/3dd79aa9901b58283e72881074285652db7b3245",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "3dd79aa9901b58283e72881074285652db7b3245",
+    "arxiv": "2506.14611",
+    "doi": "10.1109/tvcg.2026.3681983"
+   },
+   "key": "arxiv:2506.14611",
+   "verified": true,
+   "firstSeen": "2026-12-05T21:17:38Z",
+   "lastSeen": "2026-12-05T21:26:52Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-05T21:26:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "PacificVis 2026。立体表示での交差の知覚。交差の z 方向の描き分けの関連",
+     "url": "https://doi.org/10.1109/pacificvis68791.2026.00008"
+    }
+   ],
+   "title": "Impact Factors for Crossing Perception in Stereoscopic 3D",
+   "authors": [
+    "Ying Zhang",
+    "Niklas Gröne",
+    "G. Liotta",
+    "Falk Schreiber",
+    "Karsten Klein"
+   ],
+   "year": 2026,
+   "venue": "IEEE Pacific Visualization Symposium",
+   "abstract": "Human perception of graph drawings is influenced by a variety of impact factors for which quality measures are used as a proxy indicator. The investigation of these impact factors and their effects is important for evaluating and improving quality measures and drawing algorithms, as well as improving our understanding of human graph reading. The number of edge crossings in a 2D graph drawing has long been a main quality measure for drawing evaluation. The use of stereoscopic 3D graph visualisations has gained traction over the last years, and results from several studies indicate that they can improve analysis efficiency for a range of analysis scenarios. While edge crossings can also occur in 3D, there are additional edge configurations in space that are not crossings but might be perceived as such from a specific viewpoint. Such configurations create crossings when projected on the corresponding 2D image plane and could impact readability similar to 2D crossings. In 3D drawings, the additional depth aspect and the subsequent impact factors of edge distance and relative edge direction in space might further influence the importance of those configurations for readability. As a main contribution, we for the first time discuss potential impact factors. We discuss hypotheses on their impact, and as an initial investigation explore the impact of three selected factors in an empirical study.",
+   "tldr": "The potential impact factors are discussed for the first time, hypotheses on their impact are discussed, and as an initial investigation explore the impact of three selected factors in an empirical study.",
+   "citationCount": 0,
+   "pdf": "https://kops.uni-konstanz.de/bitstreams/83805d0e-a763-4883-9e8a-91bc7d116835/download",
+   "url": "https://www.semanticscholar.org/paper/89ead8696972f654f46217e3ddf6b7e203f818e7",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "89ead8696972f654f46217e3ddf6b7e203f818e7",
+    "doi": "10.1109/pacificvis68791.2026.00008"
+   },
+   "key": "doi:10.1109/pacificvis68791.2026.00008",
+   "verified": true,
+   "firstSeen": "2026-12-05T21:26:52Z",
+   "lastSeen": "2026-12-05T21:26:52Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-05T21:26:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "上の PacificVis 論文の前身（GD 2025）",
+     "url": "https://arxiv.org/abs/2508.00950"
+    }
+   ],
+   "title": "Investigating Crossing Perception in 3D Graph Visualisation",
+   "authors": [
+    "Ying Zhang",
+    "Niklas Groene",
+    "Karsten Klein",
+    "Giuseppe Liotta",
+    "Falk Schreiber"
+   ],
+   "year": 2025,
+   "venue": "arXiv",
+   "abstract": "Human perception of graph drawings is influenced by a variety of impact factors for which quality measures are used as a proxy indicator. The investigation of those impact factors and their effects is important to evaluate and improve quality measures and drawing algorithms. The number of edge crossings in a 2D graph drawing has long been a main quality measure for drawing evaluation. The use of stereoscopic 3D graph visualisations has gained attraction over the last years, and results from several studies indicate that they can improve analysis efficiency for a range of analysis scenarios. While edge crossings can also occur in 3D, there are edge configurations in space that are not crossings but might be perceived as such from a specific viewpoint. Such configurations create crossings when projected on the corresponding 2D image plane and could impact readability similar to 2D crossings. In 3D drawings, the additional depth aspect and the subsequent impact factors of edge distance and relative edge direction in space might further influence the importance of those configurations for readability. We investigate the impact of such factors in an empirical study and report on findings of difference between major factor categories.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2508.00950",
+   "url": "https://arxiv.org/abs/2508.00950",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2508.00950"
+   },
+   "key": "arxiv:2508.00950",
+   "verified": true,
+   "firstSeen": "2026-12-05T21:26:52Z",
+   "lastSeen": "2026-12-05T21:26:52Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-05T21:26:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "PacificVis 2026。MLLM と人のネットワーク図の類似の判断",
+     "url": "https://arxiv.org/abs/2602.22416"
+    }
+   ],
+   "title": "Seeing Graphs Like Humans: Benchmarking Computational Measures and MLLMs for Similarity Assessment",
+   "authors": [
+    "Seokweon Jung",
+    "Jeongmin Rhee",
+    "Seoyoung Doh",
+    "Hyeon Jeon",
+    "Ghulam Jilani Quadri",
+    "Jinwook Seo"
+   ],
+   "year": 2026,
+   "venue": "arXiv",
+   "abstract": "Comparing graphs to identify similarities is a fundamental task in visual analytics of graph data. To support this, visual analytics systems frequently employ quantitative computational measures to provide automated guidance. However, it remains unclear how well these measures align with subjective human visual perception, thereby offering recommendations that conflict with analysts' intuitive judgments, potentially leading to confusion rather than reducing cognitive load. Multimodal Large Language Models (MLLMs), capable of visually interpreting graphs and explaining their reasoning in natural language, have emerged as a potential alternative to address this challenge. This paper bridges the gap between human and machine assessment of graph similarity through three interconnected experiments using a dataset of 1,881 node-link diagrams. Experiment 1 collects relative similarity judgments and rationales from 32 human participants, revealing consensus on graph similarity while prioritizing global shapes and edge densities over exact topological details. Experiment 2 benchmarks 16 computational measures against these human judgments, identifying Portrait divergence as the best-performing metric, though with only moderate alignment. Experiment 3 evaluates the potential of three state-of-the-art MLLMs (GPT-5, Gemini 2.5 Pro, Claude Sonnet 4.5) as perceptual proxies. The results demonstrate that MLLMs, particularly GPT-5, significantly outperform traditional measures in aligning with human graph similarity perception and provide interpretable rationales for their decisions, whereas Claude Sonnet 4.5 shows the best computational efficiency. Our findings suggest that MLLMs hold significant promise not only as effective, explainable proxies for human perception but also as intelligent guides that can uncover subtle nuances that might be overlooked by human analysts in visual analytics systems.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2602.22416",
+   "url": "https://arxiv.org/abs/2602.22416",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2602.22416"
+   },
+   "key": "arxiv:2602.22416",
+   "verified": true,
+   "firstSeen": "2026-12-05T21:26:52Z",
+   "lastSeen": "2026-12-05T21:26:52Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-05T21:26:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "PacificVis 2026。LLM の一般的なグラフの読み",
+     "url": null
+    }
+   ],
+   "title": "Evaluating the Impact of Prompt Engineering Techniques on the Visualization Literacy of Large Language Models",
+   "authors": [
+    "Adrian Jobst",
+    "Daniel Atzberger",
+    "Mariia Tytarenko",
+    "Willy Scheibel",
+    "J. Döllner",
+    "Tobias Schreck"
+   ],
+   "year": 2026,
+   "venue": "IEEE Pacific Visualization Symposium",
+   "abstract": "Large Language Models (LLMs) are increasingly integrated into Natural Language Interfaces (NLIs) for visualizations. When the data underlying a visualization is available along with a visualization specification, LLMs can answer user questions directly, without needing to extract visual features from the rendered chart. In this setting, the context, tasks, and reasoning guidelines are provided to the model via an instruction prompt. We evaluate the performance of GPT models on the Visualization Literacy Assessment Test (VLAT), examining how different instruction prompts affect their responses. Thereby, the prompts incorporate various prompt engineering techniques designed to guide reasoning. Our results demonstrate the potential of LLMs to answer questions about baseline visualizations with available input data. Furthermore, we provide insights into how prompt design influences the performance in this scenario. The implementation is publicly available under https://github.com/hpicgs/lumos-visualization-llm-nli.",
+   "tldr": null,
+   "citationCount": 0,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/a25524825b37a7de0a53d1075bf2a37fe4d7ff93",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "a25524825b37a7de0a53d1075bf2a37fe4d7ff93",
+    "doi": "10.1109/pacificvis68791.2026.00020"
+   },
+   "key": "doi:10.1109/pacificvis68791.2026.00020",
+   "verified": true,
+   "firstSeen": "2026-12-05T21:26:52Z",
+   "lastSeen": "2026-12-05T21:26:52Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-05T21:26:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "CHI 2026。図を AI に読ませる唯一の研究だが一般的なグラフの値の抽出",
+     "url": "https://arxiv.org/abs/2606.29808"
+    }
+   ],
+   "title": "Making Multimodal LLMs Reliable Chart Data Extractors: A Benchmark and Training Framework",
+   "authors": [
+    "Yu-Chen He",
+    "Pei-Zhi Ying",
+    "Liqi Cheng",
+    "Kui-Lin Peng",
+    "Yuan Tian",
+    "Da-Zhen Deng",
+    "Ying-Cai Wu"
+   ],
+   "year": 2026,
+   "venue": "International Conference on Human Factors in Computing Systems",
+   "abstract": "Chart data extraction, which reverse-engineers data tables from chart images, is essential for reproducibility, analysis, retrieval, and redesign. Existing interactive tools are reliable but tedious, and mixed-initiative systems, while more efficient, lack generalizability. Recent multimodal large language models (MLLMs) offer a unified interface for chart interpretation, yet their ability to extract accurate data tables, especially without visible labels, remains unclear. We build a benchmark featuring diverse real-world charts without data labels to evaluate this capability. Results show that, while current MLLMs reliably reconstruct table structures, they struggle with precise value recovery. To address this, we revisit chart data extraction from a human-centered perspective and argue that extraction should follow a progressive learning process similar to how people read charts. Our training framework substantially improves numerical accuracy, achieving state-of-the-art performance with a 7B-parameter model. A user study further shows that our model effectively supports mixed-initiative workflows for reliable chart data extraction.",
+   "tldr": "It is argued that chart data extraction should follow a progressive learning process similar to how people read charts, and the training framework substantially improves numerical accuracy, achieving state-of-the-art performance with a 7B-parameter model.",
+   "citationCount": 7,
+   "pdf": "https://doi.org/10.1145/3772318.3790721",
+   "url": "https://www.semanticscholar.org/paper/ccb5e5e5957828833fbcf7550c1499784988caa7",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "ccb5e5e5957828833fbcf7550c1499784988caa7",
+    "arxiv": "2606.29808",
+    "doi": "10.1145/3772318.3790721"
+   },
+   "key": "arxiv:2606.29808",
+   "verified": true,
+   "firstSeen": "2026-12-05T21:26:52Z",
+   "lastSeen": "2026-12-05T21:26:52Z"
+  },
   {
    "refs": [
     {
@@ -112,94 +393,6 @@
    "key": "doi:10.1111/cgf.70499",
    "verified": true,
    "firstSeen": "2026-09-29T20:50:20Z",
-   "lastSeen": "2026-12-05T21:17:38Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-03T12:43:39Z",
-     "source": "chat",
-     "project": "Storyline",
-     "context": "VLMのまとまりの知覚を人と比較。近接は今後の課題",
-     "url": "https://arxiv.org/abs/2608.10195"
-    },
-    {
-     "at": "2026-12-03T13:48:02Z",
-     "source": "chat",
-     "project": null,
-     "context": "急所4: 人の基準の参考（VLMと人のまとまりの比較）",
-     "url": "https://arxiv.org/abs/2608.10195"
-    },
-    {
-     "at": "2026-12-05T21:17:38Z",
-     "source": "chat",
-     "project": null,
-     "context": "VIS 2026 workshop。視覚モデルのゲシュタルト。近さのまとまりは対象外",
-     "url": null
-    }
-   ],
-   "title": "More Accurate, Less Human: Gestalt Grouping in Vision Models",
-   "authors": [
-    "S. Athreya",
-    "S. Malladi"
-   ],
-   "year": 2026,
-   "venue": "arXiv.org",
-   "abstract": "Human vision organizes what it sees into wholes: same-colored points group into series, similar marks cohere into categories, and shapes complete into recognizable objects. These are the Gestalt operations that visualization design builds on. Whether vision models organize visual content this way has not been systematically tested. We introduce a behavioral battery that scores models against human data from prior perception studies on four grouping tasks: mark-color odd-one-out, color-series counting, silhouette recognition, and object odd-one-out. We apply it to 45 models across five training families: supervised, self-supervised, and contrastive vision-language encoders, open-weight VLMs, and closed foundation models. The battery reveals that agreement with human responses captures aspects of perceptual organization that conventional performance metrics fail to distinguish, with several closed models exhibiting substantially lower alignment than their benchmark accuracy would suggest. Scoring against published perception data therefore gives visualization research a reusable yardstick, requiring no new user study, for auditing whether the models now entering visualization pipelines organize what they see the way their human audience does.",
-   "tldr": "A behavioral battery is introduced that scores models against human data from prior perception studies on four grouping tasks: mark-color odd-one-out, color-series counting, silhouette recognition, and object odd-one-out, revealing aspects of perceptual organization that conventional performance metrics fail to distinguish.",
-   "citationCount": 0,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/c32a126ae9ce5b002216e763f27afe0291f13171",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "arxiv": "2608.10195",
-    "s2": "c32a126ae9ce5b002216e763f27afe0291f13171",
-    "doi": "10.48550/arxiv.2608.10195"
-   },
-   "key": "arxiv:2608.10195",
-   "verified": true,
-   "firstSeen": "2026-12-03T12:43:39Z",
-   "lastSeen": "2026-12-05T21:17:38Z",
-   "matchedByTitle": true
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-05T21:17:38Z",
-     "source": "chat",
-     "project": null,
-     "context": "VIS 2026。人の知覚実験を MLLM で再現。本研究の人と AI の比較の手本",
-     "url": null
-    }
-   ],
-   "title": "Exploring MLLMs Perception of Network Visualization Principles",
-   "authors": [
-    "Jacob Miller",
-    "Mark Wallinger",
-    "Ludwig Felder",
-    "T. Brand",
-    "Henry Förster",
-    "J. Zink",
-    "Chun-Yang Chen",
-    "S. Kobourov"
-   ],
-   "year": 2025,
-   "venue": "IEEE Transactions on Visualization and Computer Graphics",
-   "abstract": "In this paper, we test whether Multimodal Large Language Models (MLLMs) can match human-subject performance in tasks involving the perception of properties in network layouts. Specifically, we replicate a human-subject experiment about perceiving quality (namely stress) in network layouts using GPT-4o, Gemini-2.5 and Qwen2.5. Our experiments show that giving MLLMs the same study information as trained human participants yields performance comparable to that of human experts and exceeds that of untrained non-experts. Additionally, we show that prompt engineering that deviates from the human-subject experiment can lead to better-than-human performance in some settings. Interestingly, like human subjects, the MLLMs seem to rely on visual proxies rather than computing the actual value of stress, indicating some sense or facsimile of perception. Explanations from the models are similar to those used by the human participants (e.g., an even distribution of nodes and uniform edge lengths).",
-   "tldr": "These experiments show that giving MLLMs the same study information as trained human participants yields performance comparable to that of human experts and exceeds that of untrained non-experts.",
-   "citationCount": 1,
-   "pdf": "https://doi.org/10.1109/tvcg.2026.3681983",
-   "url": "https://www.semanticscholar.org/paper/3dd79aa9901b58283e72881074285652db7b3245",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "3dd79aa9901b58283e72881074285652db7b3245",
-    "arxiv": "2506.14611",
-    "doi": "10.1109/tvcg.2026.3681983"
-   },
-   "key": "arxiv:2506.14611",
-   "verified": true,
-   "firstSeen": "2026-12-05T21:17:38Z",
    "lastSeen": "2026-12-05T21:17:38Z"
   },
   {
