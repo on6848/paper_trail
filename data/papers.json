@@ -1,6 +1,138 @@
 {
- "updated": "2026-12-05T21:28:36+00:00",
+ "updated": "2026-12-05T23:41:01+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-05T23:40:37Z",
+     "source": "chat",
+     "project": "Storyline 近さ",
+     "context": "白黒対照実験の会話数（刺激×読み手の検出力）でCodexが参照",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/25111580/"
+    }
+   ],
+   "title": "Statistical power and optimal design in experiments in which samples of participants respond to samples of stimuli.",
+   "authors": [
+    "J. Westfall",
+    "D. Kenny",
+    "C. Judd"
+   ],
+   "year": 2014,
+   "venue": "Journal of experimental psychology. General",
+   "abstract": null,
+   "tldr": "It is shown that in crossed designs, statistical power typically does not approach unity as the number of participants goes to infinity but instead approaches a maximum attainable power value that is possibly small, depending on the stimulus sample.",
+   "citationCount": 788,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/8c4284f32d87e48235b8abe13d9cb91e34bbe1fc",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "8c4284f32d87e48235b8abe13d9cb91e34bbe1fc",
+    "doi": "10.1037/xge0000014"
+   },
+   "key": "doi:10.1037/xge0000014",
+   "verified": true,
+   "firstSeen": "2026-12-05T23:40:37Z",
+   "lastSeen": "2026-12-05T23:40:37Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-05T23:40:37Z",
+     "source": "chat",
+     "project": "Storyline 近さ",
+     "context": "白黒対照実験のGLMMのランダム効果構造でCodexが参照",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3881361/"
+    }
+   ],
+   "title": "Random effects structure for confirmatory hypothesis testing: Keep it maximal",
+   "authors": [
+    "Dale J. Barr",
+    "R. Levy",
+    "C. Scheepers",
+    "H. Tily"
+   ],
+   "year": 2013,
+   "venue": "Journal of Memory and Language",
+   "abstract": "Linear mixed-effects models (LMEMs) have become increasingly prominent in psycholinguistics and related areas. However, many researchers do not seem to appreciate how random effects structures affect the generalizability of an analysis. Here, we argue that researchers using LMEMs for confirmatory hypothesis testing should minimally adhere to the standards that have been in place for many decades. Through theoretical arguments and Monte Carlo simulation, we show that LMEMs generalize best when they include the maximal random effects structure justified by the design. The generalization performance of LMEMs including data-driven random effects structures strongly depends upon modeling criteria and sample size, yielding reasonable results on moderately-sized samples when conservative criteria are used, but with little or no power advantage over maximal models. Finally, random-intercepts-only LMEMs used on within-subjects and/or within-items data from populations where subjects and/or items vary in their sensitivity to experimental manipulations always generalize worse than separate F1 and F2 tests, and in many cases, even worse than F1 alone. Maximal LMEMs should be the ‘gold standard’ for confirmatory hypothesis testing in psycholinguistics and beyond.",
+   "tldr": "It is argued that researchers using LMEMs for confirmatory hypothesis testing should minimally adhere to the standards that have been in place for many decades, and it is shown thatLMEMs generalize best when they include the maximal random effects structure justified by the design.",
+   "citationCount": 10463,
+   "pdf": "https://doi.org/10.31234/osf.io/39mhs",
+   "url": "https://www.semanticscholar.org/paper/7c1e5c788c4fd8c5a17118ac300a05bc93a96f94",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "7c1e5c788c4fd8c5a17118ac300a05bc93a96f94",
+    "doi": "10.1016/j.jml.2012.11.001"
+   },
+   "key": "doi:10.1016/j.jml.2012.11.001",
+   "verified": true,
+   "firstSeen": "2026-12-05T23:40:37Z",
+   "lastSeen": "2026-12-05T23:40:37Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-05T23:40:37Z",
+     "source": "chat",
+     "project": "Storyline 近さ",
+     "context": "S・T小問の正誤をlogit混合モデルで分析する根拠",
+     "url": null
+    }
+   ],
+   "title": "Categorical Data Analysis: Away from ANOVAs (transformation or not) and towards Logit Mixed Models",
+   "authors": [
+    "T. Jaeger"
+   ],
+   "year": 2008,
+   "venue": "Journal of Memory and Language",
+   "abstract": "This paper identifies several serious problems with the widespread use of ANOVAs for the analysis of categorical outcome variables such as forced-choice variables, question-answer accuracy, choice in production (e.g. in syntactic priming research), et cetera. I show that even after applying the arcsine-square-root transformation to proportional data, ANOVA can yield spurious results. I discuss conceptual issues underlying these problems and alternatives provided by modern statistics. Specifically, I introduce ordinary logit models (i.e. logistic regression), which are well-suited to analyze categorical data and offer many advantages over ANOVA. Unfortunately, ordinary logit models do not include random effect modeling. To address this issue, I describe mixed logit models (Generalized Linear Mixed Models for binomially distributed outcomes, Breslow & Clayton, 1993), which combine the advantages of ordinary logit models with the ability to account for random subject and item effects in one step of analysis. Throughout the paper, I use a psycholinguistic data set to compare the different statistical methods.",
+   "tldr": "This paper identifies several serious problems with the widespread use of ANOVAs for the analysis of categorical outcome variables, and introduces ordinary logit models (i.e. logistic regression), which are well-suited to analyze categorical data and offer many advantages over ANOVA.",
+   "citationCount": 3577,
+   "pdf": "http://europepmc.org/articles/PMC2613284",
+   "url": "https://www.semanticscholar.org/paper/00faba344d392617b93e67430f874ba57e04e994",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "00faba344d392617b93e67430f874ba57e04e994",
+    "doi": "10.1016/j.jml.2007.11.007"
+   },
+   "key": "doi:10.1016/j.jml.2007.11.007",
+   "verified": true,
+   "firstSeen": "2026-12-05T23:40:37Z",
+   "lastSeen": "2026-12-05T23:40:37Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-05T23:40:37Z",
+     "source": "chat",
+     "project": "Storyline 近さ",
+     "context": "奥行きがSに効かないことを等価性検定で示す根拠",
+     "url": "https://doi.org/10.1177/2515245918770963"
+    }
+   ],
+   "title": "Equivalence Testing for Psychological Research: A Tutorial",
+   "authors": [
+    "D. Lakens",
+    "A. Scheel",
+    "P. Isager"
+   ],
+   "year": 2018,
+   "venue": "Advances in Methods and Practices in Psychological Science",
+   "abstract": "Psychologists must be able to test both for the presence of an effect and for the absence of an effect. In addition to testing against zero, researchers can use the two one-sided tests (TOST) procedure to test for equivalence and reject the presence of a smallest effect size of interest (SESOI). The TOST procedure can be used to determine if an observed effect is surprisingly small, given that a true effect at least as extreme as the SESOI exists. We explain a range of approaches to determine the SESOI in psychological science and provide detailed examples of how equivalence tests should be performed and reported. Equivalence tests are an important extension of the statistical tools psychologists currently use and enable researchers to falsify predictions about the presence, and declare the absence, of meaningful effects.",
+   "tldr": null,
+   "citationCount": 1499,
+   "pdf": "https://doi.org/10.1177/2515245918770963",
+   "url": "https://www.semanticscholar.org/paper/80d5c7d24619f21bde292496735c802429910fd3",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "80d5c7d24619f21bde292496735c802429910fd3",
+    "doi": "10.1177/2515245918770963"
+   },
+   "key": "doi:10.1177/2515245918770963",
+   "verified": true,
+   "firstSeen": "2026-12-05T23:40:37Z",
+   "lastSeen": "2026-12-05T23:40:37Z"
+  },
   {
    "refs": [
     {
