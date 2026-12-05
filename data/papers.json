@@ -1,6 +1,138 @@
 {
- "updated": "2026-12-05T15:20:59+00:00",
+ "updated": "2026-12-05T15:21:48+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T21:18:28Z",
+     "source": "chat",
+     "project": null,
+     "context": "侵入課題の人の判断は、言葉や分野を知っているかで変わる",
+     "url": "https://arxiv.org/abs/2107.02173"
+    },
+    {
+     "at": "2026-12-05T15:21:04Z",
+     "source": "chat",
+     "project": null,
+     "context": "新しい問で「赤狩り」が選ばれた（知らない言葉）理由の裏付け",
+     "url": "https://arxiv.org/abs/2107.02173"
+    }
+   ],
+   "title": "Is Automated Topic Model Evaluation Broken?: The Incoherence of Coherence",
+   "authors": [
+    "Alexander Miserlis Hoyle",
+    "Pranav Goel",
+    "D. Peskov",
+    "Andrew Hian-Cheong",
+    "J. Boyd-Graber",
+    "P. Resnik"
+   ],
+   "year": 2021,
+   "venue": "Neural Information Processing Systems",
+   "abstract": "Topic model evaluation, like evaluation of other unsupervised methods, can be contentious. However, the field has coalesced around automated estimates of topic coherence, which rely on the frequency of word co-occurrences in a reference corpus. Contemporary neural topic models surpass classical ones according to these metrics. At the same time, topic model evaluation suffers from a validation gap: automated coherence, developed for classical models, has not been validated using human experimentation for neural models. In addition, a meta-analysis of topic modeling literature reveals a substantial standardization gap in automated topic modeling benchmarks. To address the validation gap, we compare automated coherence with the two most widely accepted human judgment tasks: topic rating and word intrusion. To address the standardization gap, we systematically evaluate a dominant classical model and two state-of-the-art neural models on two commonly used datasets. Automated evaluations declare a winning model when corresponding human evaluations do not, calling into question the validity of fully automatic evaluations independent of human judgments.",
+   "tldr": "A meta-analysis of topic modeling literature reveals a substantial standardization gap in automated topic modeling benchmarks and systematically evaluates a dominant classical model and two state-of-the-art neural models on two commonly used datasets.",
+   "citationCount": 235,
+   "pdf": "http://arxiv.org/pdf/2107.02173",
+   "url": "https://www.semanticscholar.org/paper/c5258ed58bd9062d9df467a09392aad8b54f4d20",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "c5258ed58bd9062d9df467a09392aad8b54f4d20",
+    "arxiv": "2107.02173",
+    "doi": "10.48550/arxiv.2107.02173"
+   },
+   "key": "arxiv:2107.02173",
+   "verified": true,
+   "firstSeen": "2026-12-02T21:18:28Z",
+   "lastSeen": "2026-12-05T15:21:04Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T19:15:21Z",
+     "source": "chat",
+     "project": "たぐり",
+     "context": "仲間はずれ探しの元の方法（言葉のまとまりを人に測らせる）（再登録）",
+     "url": "https://home.cs.colorado.edu/~jbg/docs/nips2009-rtl.pdf"
+    },
+    {
+     "at": "2026-12-02T21:04:14Z",
+     "source": "chat",
+     "project": null,
+     "context": "仲間はずれ探しの元の課題（単語の侵入検出、Chang ほか 2009）",
+     "url": null
+    },
+    {
+     "at": "2026-12-02T21:18:28Z",
+     "source": "chat",
+     "project": null,
+     "context": "仲間はずれ探し（単語の侵入課題）の元になった方法",
+     "url": null
+    },
+    {
+     "at": "2026-12-05T15:21:03Z",
+     "source": "chat",
+     "project": null,
+     "context": "仲間はずれ探し（単語侵入課題）の難しさを、仲間はずれの遠さで調べる根拠",
+     "url": null
+    }
+   ],
+   "title": "Reading Tea Leaves: How Humans Interpret Topic Models",
+   "authors": [
+    "Jonathan D. Chang",
+    "J. Boyd-Graber",
+    "S. Gerrish",
+    "Chong Wang",
+    "D. Blei"
+   ],
+   "year": 2009,
+   "venue": "Neural Information Processing Systems",
+   "abstract": null,
+   "tldr": "New quantitative methods for measuring semantic meaning in inferred topics are presented, showing that they capture aspects of the model that are undetected by previous measures of model quality based on held-out likelihood.",
+   "citationCount": 2682,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/00facc08b06e5a8ce32278e8d0072b59fcf9f252",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "00facc08b06e5a8ce32278e8d0072b59fcf9f252"
+   },
+   "key": "s2:00facc08b06e5a8ce32278e8d0072b59fcf9f252",
+   "verified": true,
+   "firstSeen": "2026-12-02T19:15:21Z",
+   "lastSeen": "2026-12-05T15:21:03Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-05T15:21:03Z",
+     "source": "chat",
+     "project": null,
+     "context": "選択式の問の、ちょうどよい正答率の目安（当て推量を見込む）",
+     "url": null
+    }
+   ],
+   "title": "The relation of the reliability of multiple-choice tests to the distribution of item difficulties",
+   "authors": [
+    "F. Lord"
+   ],
+   "year": 1952,
+   "venue": null,
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 180,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/36912fc259ac92ed03ad750d73fdcd3936c646aa",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "36912fc259ac92ed03ad750d73fdcd3936c646aa",
+    "doi": "10.1007/bf02288781"
+   },
+   "key": "doi:10.1007/bf02288781",
+   "verified": true,
+   "firstSeen": "2026-12-05T15:21:03Z",
+   "lastSeen": "2026-12-05T15:21:03Z"
+  },
   {
    "refs": [
     {
@@ -10164,92 +10296,6 @@
    "verified": true,
    "firstSeen": "2026-12-02T23:56:25Z",
    "lastSeen": "2026-12-02T23:56:25Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-02T19:15:21Z",
-     "source": "chat",
-     "project": "たぐり",
-     "context": "仲間はずれ探しの元の方法（言葉のまとまりを人に測らせる）（再登録）",
-     "url": "https://home.cs.colorado.edu/~jbg/docs/nips2009-rtl.pdf"
-    },
-    {
-     "at": "2026-12-02T21:04:14Z",
-     "source": "chat",
-     "project": null,
-     "context": "仲間はずれ探しの元の課題（単語の侵入検出、Chang ほか 2009）",
-     "url": null
-    },
-    {
-     "at": "2026-12-02T21:18:28Z",
-     "source": "chat",
-     "project": null,
-     "context": "仲間はずれ探し（単語の侵入課題）の元になった方法",
-     "url": null
-    }
-   ],
-   "title": "Reading Tea Leaves: How Humans Interpret Topic Models",
-   "authors": [
-    "Jonathan D. Chang",
-    "J. Boyd-Graber",
-    "S. Gerrish",
-    "Chong Wang",
-    "D. Blei"
-   ],
-   "year": 2009,
-   "venue": "Neural Information Processing Systems",
-   "abstract": null,
-   "tldr": "New quantitative methods for measuring semantic meaning in inferred topics are presented, showing that they capture aspects of the model that are undetected by previous measures of model quality based on held-out likelihood.",
-   "citationCount": 2679,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/00facc08b06e5a8ce32278e8d0072b59fcf9f252",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "00facc08b06e5a8ce32278e8d0072b59fcf9f252"
-   },
-   "key": "s2:00facc08b06e5a8ce32278e8d0072b59fcf9f252",
-   "verified": true,
-   "firstSeen": "2026-12-02T19:15:21Z",
-   "lastSeen": "2026-12-02T21:18:28Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-02T21:18:28Z",
-     "source": "chat",
-     "project": null,
-     "context": "侵入課題の人の判断は、言葉や分野を知っているかで変わる",
-     "url": "https://arxiv.org/abs/2107.02173"
-    }
-   ],
-   "title": "Is Automated Topic Model Evaluation Broken?: The Incoherence of Coherence",
-   "authors": [
-    "Alexander Miserlis Hoyle",
-    "Pranav Goel",
-    "D. Peskov",
-    "Andrew Hian-Cheong",
-    "J. Boyd-Graber",
-    "P. Resnik"
-   ],
-   "year": 2021,
-   "venue": "Neural Information Processing Systems",
-   "abstract": "Topic model evaluation, like evaluation of other unsupervised methods, can be contentious. However, the field has coalesced around automated estimates of topic coherence, which rely on the frequency of word co-occurrences in a reference corpus. Contemporary neural topic models surpass classical ones according to these metrics. At the same time, topic model evaluation suffers from a validation gap: automated coherence, developed for classical models, has not been validated using human experimentation for neural models. In addition, a meta-analysis of topic modeling literature reveals a substantial standardization gap in automated topic modeling benchmarks. To address the validation gap, we compare automated coherence with the two most widely accepted human judgment tasks: topic rating and word intrusion. To address the standardization gap, we systematically evaluate a dominant classical model and two state-of-the-art neural models on two commonly used datasets. Automated evaluations declare a winning model when corresponding human evaluations do not, calling into question the validity of fully automatic evaluations independent of human judgments.",
-   "tldr": "A meta-analysis of topic modeling literature reveals a substantial standardization gap in automated topic modeling benchmarks and systematically evaluates a dominant classical model and two state-of-the-art neural models on two commonly used datasets.",
-   "citationCount": 235,
-   "pdf": "http://arxiv.org/pdf/2107.02173",
-   "url": "https://www.semanticscholar.org/paper/c5258ed58bd9062d9df467a09392aad8b54f4d20",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "c5258ed58bd9062d9df467a09392aad8b54f4d20",
-    "arxiv": "2107.02173",
-    "doi": "10.48550/arxiv.2107.02173"
-   },
-   "key": "arxiv:2107.02173",
-   "verified": true,
-   "firstSeen": "2026-12-02T21:18:28Z",
-   "lastSeen": "2026-12-02T21:18:28Z"
   },
   {
    "refs": [
