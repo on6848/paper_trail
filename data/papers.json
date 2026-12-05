@@ -1,6 +1,140 @@
 {
- "updated": "2026-12-05T12:36:11+00:00",
+ "updated": "2026-12-05T12:58:02+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-05T12:57:03Z",
+     "source": "chat",
+     "project": null,
+     "context": "AIが色を間違える原因: 見えているのに言語の先入観が勝つ",
+     "url": "https://arxiv.org/abs/2604.09364"
+    }
+   ],
+   "title": "Arbitration Failure, Not Perceptual Blindness: How Vision-Language Models Resolve Visual-Linguistic Conflicts",
+   "authors": [
+    "Farhad Nooralahzadeh",
+    "Omid Rohanian",
+    "Yi Zhang",
+    "Jonathan Fürst",
+    "Kurt Stockinger"
+   ],
+   "year": 2026,
+   "venue": "arXiv",
+   "abstract": "When a Vision-Language Model (VLM) sees a blue banana and answers \"yellow\", is the problem of perception or arbitration? We explore the question in ten VLMs with various sizes and reveal an Encoding-Grounding Dissociation: models that fail to report what they see (and thus provide a wrong answer) still encode the visual evidence as strongly as models that provide the correct answer. Using Multimodal Arbitration Crossover (MAC) analysis with layer-by-layer Logit Lens probing, we track the competition between visual and prior signals across every layer of each model. We show that visual attributes can be linearly decodable from early layers (AUC > 0.86). The accuracy remains nearly identical for both successful and failed samples. However, the gap in the final-layer logit - not the strength of encoding - better predicts grounding outcomes with a correlation of $ρ=$ 0.847. After having studied when VLMs base their answers on image clues rather than prior knowledge, we want to understand the causal relationships. We establish causality through full-sequence activation patching. The standard last-token interventions in LLM interpretability do not affect VLMs. In contrast, replacing the full token sequence at layers identified by MAC alters 60 to 84% of outputs. Partial-token decomposition shows that image tokens carry almost all of the causal impact, while text tokens have none. Scaling addresses the remaining architectural differences to achieve perfect retention. Moving from diagnosis to intervention, we show that training-free activation steering - both linear and sparse autoencoder-guided - in early layers can improve visual grounding by up to +3.8% with degrading performance in some setups. Overall, these findings lead to a clear conclusion: VLMs already see well, but the challenge is acting on what they see. Targeted interventions can help to bridge this gap.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2604.09364",
+   "url": "https://arxiv.org/abs/2604.09364",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2604.09364"
+   },
+   "key": "arxiv:2604.09364",
+   "verified": true,
+   "firstSeen": "2026-12-05T12:57:03Z",
+   "lastSeen": "2026-12-05T12:57:03Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-05T12:57:03Z",
+     "source": "chat",
+     "project": null,
+     "context": "色の誤りの6〜8割は、情報が内部にあるのに使われない失敗",
+     "url": "https://arxiv.org/abs/2610.29241"
+    }
+   ],
+   "title": "Encoded but Unused: Bounding the Sources of VLM Errors",
+   "authors": [
+    "Anat Veikherman",
+    "Mor Ventura",
+    "Nitay Calderon",
+    "Lihi Zelnik-Manor",
+    "R. Reichart"
+   ],
+   "year": 2026,
+   "venue": null,
+   "abstract": "In this paper, we investigate why vision-language models (VLMs) produce errors by decomposing them into two sources: visual-representation failures, in which the visual evidence required for the correct answer is not encoded, and visual-utilization failures, in which this evidence is encoded but not successfully used. We propose to estimate the visual-utilization failure rate using lightweight probes and derive theoretical bounds on the true rate that account for probe imperfections. We introduce VELens (Visual Evidence Lens), a rank-based probe that traces visual evidence for both a target object and its ground-truth attribute, such as color, material, or shape, across VLM layers. We evaluate VELens on over 6,000 images using LLaVA-1.6-7B and Qwen2.5-VL-7B. Our method achieves ROC-AUC scores of 0.95 and 0.91, respectively, and outperforms alternative probes in both low-resource and unseen-attribute settings. Using it to diagnose errors, we estimate that visual-utilization failures account for 84.4% of LLaVA errors and 70.0% of Qwen errors, with conservative lower bounds of 77.5% and 61.0%, respectively. Overall, our study identifies visual utilization as the dominant bottleneck in VLMs and suggests that a central opportunity for improvement lies in developing better mechanisms to locate, route, and use the visual information they already encode.",
+   "tldr": "This study introduces VELens (Visual Evidence Lens), a rank-based probe that traces visual evidence for both a target object and its ground-truth attribute, such as color, material, or shape, across VLM layers, and identifies visual utilization as the dominant bottleneck in VLMs.",
+   "citationCount": 5,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/3e2788ec16b385ad8152f65173978f9f188aab77",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "3e2788ec16b385ad8152f65173978f9f188aab77",
+    "arxiv": "2610.29241"
+   },
+   "key": "arxiv:2610.29241",
+   "verified": true,
+   "firstSeen": "2026-12-05T12:57:03Z",
+   "lastSeen": "2026-12-05T12:57:03Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-05T12:57:03Z",
+     "source": "chat",
+     "project": null,
+     "context": "視覚エンコーダ単体より、VLMとして答えさせると性能が落ちる",
+     "url": "https://arxiv.org/abs/2506.08008"
+    }
+   ],
+   "title": "Hidden in plain sight: VLMs overlook their visual representations",
+   "authors": [
+    "Stephanie Fu",
+    "Tyler Bonnen",
+    "Devin Guillory",
+    "Trevor Darrell"
+   ],
+   "year": 2025,
+   "venue": "arXiv",
+   "abstract": "Language provides a natural interface to specify and evaluate performance on visual tasks. To realize this possibility, vision language models (VLMs) must successfully integrate visual and linguistic information. Our work compares VLMs to a direct readout of their visual encoders to understand their ability to integrate across these modalities. Across a series of vision-centric benchmarks (e.g., depth estimation, correspondence), we find that VLMs perform substantially worse than their visual encoders, dropping to near-chance performance. We investigate these results through a series of analyses across the entire VLM: namely 1) the degradation of vision representations, 2) brittleness to task prompt, and 3) the language model's role in solving the task. We find that the bottleneck in performing these vision-centric tasks lies in this third category; VLMs are not effectively using visual information easily accessible throughout the entire model, and they inherit the language priors present in the LLM. Our work helps diagnose the failure modes of open-source VLMs, and presents a series of evaluations useful for future investigations into visual understanding within VLMs.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2506.08008",
+   "url": "https://arxiv.org/abs/2506.08008",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2506.08008"
+   },
+   "key": "arxiv:2506.08008",
+   "verified": true,
+   "firstSeen": "2026-12-05T12:57:03Z",
+   "lastSeen": "2026-12-05T12:57:03Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-05T12:57:03Z",
+     "source": "chat",
+     "project": null,
+     "context": "物の典型色（バナナ＝黄）の知識が、見た色の報告に混ざる",
+     "url": "https://arxiv.org/abs/2609.09124"
+    }
+   ],
+   "title": "Canonical Color as a Lens into Concept Decodability in Vision Encoders and VLMs",
+   "authors": [
+    "Xiaofu Chen",
+    "Stella Frank",
+    "Yova Kementchedjhieva"
+   ],
+   "year": 2026,
+   "venue": "arXiv",
+   "abstract": "Visual encoders construct a representation of the image input for Vision-Language models. How much conceptual, as opposed to immediately visible, information does this representation contain? We use canonical color as a controlled test case to ask whether vision encoders make canonical-color information linearly accessible, even when color is removed from the input image. We construct a dataset of objects with canonical colors, and probe vision encoders for both color and object identity using color and grayscale images. We find that canonical color remains decodable from grayscale images, and is tied to predicted object identity, indicating a conceptual link. Extending this analysis to full VLMs, we find that VLM post-training can have a surprisingly large effect on color decodability in the vision encoder. Overall, canonical color provides a usefully controllable lens for tracing object-level conceptual semantic information in vision encoders and VLMs.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2609.09124",
+   "url": "https://arxiv.org/abs/2609.09124",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2609.09124"
+   },
+   "key": "arxiv:2609.09124",
+   "verified": true,
+   "firstSeen": "2026-12-05T12:57:03Z",
+   "lastSeen": "2026-12-05T12:57:03Z"
+  },
   {
    "refs": [
     {
