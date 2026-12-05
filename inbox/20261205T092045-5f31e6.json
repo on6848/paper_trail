@@ -1,0 +1,38 @@
+[
+ {
+  "url": "2407.06581",
+  "title": "Vision language models are blind",
+  "context": "線が近いと失敗。色の認識の文献か確認する流れで参照",
+  "project": "",
+  "tags": [
+   "VLM評価",
+   "知覚"
+  ],
+  "source": "chat",
+  "at": "2026-12-05T09:20:35Z"
+ },
+ {
+  "url": "2605.15672",
+  "title": "VLMs Trace Without Tracking",
+  "context": "近くの線へ乗り移る。色の近い線が誤りを増やす仕組みの候補",
+  "project": "",
+  "tags": [
+   "VLM評価",
+   "知覚"
+  ],
+  "source": "chat",
+  "at": "2026-12-05T09:20:35Z"
+ },
+ {
+  "url": "10.2352/cic.2014.22.1.art00045",
+  "title": "An Engineering Model for Color Difference as a Function of Size",
+  "context": "細い線では色の差が見えにくくなる（色の交絡の議論）",
+  "project": "",
+  "tags": [
+   "知覚",
+   "可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-05T09:20:35Z"
+ }
+]
