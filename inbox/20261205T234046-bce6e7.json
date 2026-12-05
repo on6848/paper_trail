@@ -1,0 +1,49 @@
+[
+ {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/25111580/",
+  "title": "Statistical power and optimal design in experiments in which samples of participants respond to samples of stimuli",
+  "context": "白黒対照実験の会話数（刺激×読み手の検出力）でCodexが参照",
+  "project": "Storyline 近さ",
+  "tags": [
+   "統計",
+   "実験設計"
+  ],
+  "source": "chat",
+  "at": "2026-12-05T23:40:37Z"
+ },
+ {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3881361/",
+  "title": "Random effects structure for confirmatory hypothesis testing: Keep it maximal",
+  "context": "白黒対照実験のGLMMのランダム効果構造でCodexが参照",
+  "project": "Storyline 近さ",
+  "tags": [
+   "統計",
+   "実験設計"
+  ],
+  "source": "chat",
+  "at": "2026-12-05T23:40:37Z"
+ },
+ {
+  "url": "",
+  "title": "Categorical data analysis: Away from ANOVAs (transformation or not) and towards logit mixed models",
+  "context": "S・T小問の正誤をlogit混合モデルで分析する根拠",
+  "project": "Storyline 近さ",
+  "tags": [
+   "統計"
+  ],
+  "source": "chat",
+  "at": "2026-12-05T23:40:37Z"
+ },
+ {
+  "url": "10.1177/2515245918770963",
+  "title": "Equivalence Testing for Psychological Research: A Tutorial",
+  "context": "奥行きがSに効かないことを等価性検定で示す根拠",
+  "project": "Storyline 近さ",
+  "tags": [
+   "統計",
+   "実験設計"
+  ],
+  "source": "chat",
+  "at": "2026-12-05T23:40:37Z"
+ }
+]
