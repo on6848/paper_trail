@@ -1,0 +1,26 @@
+[
+ {
+  "url": "2409.02858",
+  "title": "Revisiting ILP Models for Exact Crossing Minimization in Storyline Drawings",
+  "context": "人物は初出場から最後まで途切れず「活動中」とする定式化。出会いは灰色の縦棒",
+  "project": "",
+  "tags": [
+   "storyline",
+   "交差"
+  ],
+  "source": "chat",
+  "at": "2026-12-05T15:23:06Z"
+ },
+ {
+  "url": "2302.14213",
+  "title": "Crossing Minimization in Time Interval Storylines",
+  "context": "初出場〜最後だけ線を引くと交差が減るが、短い線がたどりにくいと指摘",
+  "project": "",
+  "tags": [
+   "storyline",
+   "交差"
+  ],
+  "source": "chat",
+  "at": "2026-12-05T15:23:06Z"
+ }
+]
