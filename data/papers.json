@@ -1,6 +1,323 @@
 {
- "updated": "2026-12-05T21:14:17+00:00",
+ "updated": "2026-12-05T21:18:27+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T20:50:20Z",
+     "source": "chat",
+     "project": null,
+     "context": "ストーリーライン可視化の最新サーベイ（CGF 2026）として紹介",
+     "url": null
+    },
+    {
+     "at": "2026-09-29T21:07:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の最新サーベイ（2026）。文献全体の地図として",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-01T15:59:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査の土台（EuroVis 2026 STAR、53本を分類）",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-02T10:10:42Z",
+     "source": "chat",
+     "project": "Storyline可視化",
+     "context": "セッション用語・階層・粒度の整理に使ったサーベイ",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-02T14:27:42Z",
+     "source": "chat",
+     "project": "Storyline研究",
+     "context": "Storylineサーベイ。Stratilineを安定性の例として紹介",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-03T08:15:55Z",
+     "source": "chat",
+     "project": null,
+     "context": "起案者から受け取った総説PDF。手法の分類の元",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-03T11:13:51Z",
+     "source": "chat",
+     "project": null,
+     "context": "近さが social な関係も表すと書く。Spacing と Proximity の目的の区別",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-03T12:23:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "序論の下書きで、交差最小化の前提が未検証である根拠に引用",
+     "url": null
+    },
+    {
+     "at": "2026-12-04T03:44:16Z",
+     "source": "chat",
+     "project": null,
+     "context": "storylineの最適化手法の整理（サーベイ）",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-05T15:39:08Z",
+     "source": "chat",
+     "project": null,
+     "context": "Codex紹介：近接とコンテナ・イベント表現を別符号化として整理したサーベイ",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-05T19:34:47Z",
+     "source": "chat",
+     "project": null,
+     "context": "既存研究ボード：storyline描画の3段の手順",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-05T21:17:38Z",
+     "source": "chat",
+     "project": null,
+     "context": "EuroVis 2026 の Storyline の論文はこの総説のみ",
+     "url": null
+    }
+   ],
+   "title": "The\n Story(line)\n So Far: A Survey on Storyline Visualization",
+   "authors": [
+    "S. Di Bartolomeo",
+    "A. Dobler",
+    "V. Filipov",
+    "M. Nöllenburg",
+    "H. Ehlers"
+   ],
+   "year": 2026,
+   "venue": "Computer graphics forum (Print)",
+   "abstract": "\n Storyline visualizations model narratives as temporal networks, using x‐monotone lines to represent entities and their interactions over time. This technique offers an intuitive way to reveal structural patterns over time, such as character co‐occurrence and narrative flow. Storylines represent a visualization approach with growing interest from the visualization community and applications in diverse contexts. Researchers have developed various layout algorithms and formalized a set of optimization objectives with the goal of automating their generation and balancing their readability, graph aesthetics, and efficiency. These methods vary in their algorithmic formulations and implementations as well as the visual elements they support, such as labels, grouping, or continuity preservation across time. This state‐of‐the‐art report maps the current landscape of storyline visualization approaches, with a specific focus on the visual structures, optimization objectives, and the characteristic of the layout algorithms that generate these.",
+   "tldr": "This state‐of‐the‐art report maps the current landscape of storyline visualization approaches, with a specific focus on the visual structures, optimization objectives, and the characteristic of the layout algorithms that generate these.",
+   "citationCount": 1,
+   "pdf": "https://doi.org/10.1111/cgf.70499",
+   "url": "https://www.semanticscholar.org/paper/584c01df65dc14b6a7f9f3ecfd72e5d9417e89db",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "584c01df65dc14b6a7f9f3ecfd72e5d9417e89db",
+    "doi": "10.1111/cgf.70499"
+   },
+   "key": "doi:10.1111/cgf.70499",
+   "verified": true,
+   "firstSeen": "2026-09-29T20:50:20Z",
+   "lastSeen": "2026-12-05T21:17:38Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T12:43:39Z",
+     "source": "chat",
+     "project": "Storyline",
+     "context": "VLMのまとまりの知覚を人と比較。近接は今後の課題",
+     "url": "https://arxiv.org/abs/2608.10195"
+    },
+    {
+     "at": "2026-12-03T13:48:02Z",
+     "source": "chat",
+     "project": null,
+     "context": "急所4: 人の基準の参考（VLMと人のまとまりの比較）",
+     "url": "https://arxiv.org/abs/2608.10195"
+    },
+    {
+     "at": "2026-12-05T21:17:38Z",
+     "source": "chat",
+     "project": null,
+     "context": "VIS 2026 workshop。視覚モデルのゲシュタルト。近さのまとまりは対象外",
+     "url": null
+    }
+   ],
+   "title": "More Accurate, Less Human: Gestalt Grouping in Vision Models",
+   "authors": [
+    "S. Athreya",
+    "S. Malladi"
+   ],
+   "year": 2026,
+   "venue": "arXiv.org",
+   "abstract": "Human vision organizes what it sees into wholes: same-colored points group into series, similar marks cohere into categories, and shapes complete into recognizable objects. These are the Gestalt operations that visualization design builds on. Whether vision models organize visual content this way has not been systematically tested. We introduce a behavioral battery that scores models against human data from prior perception studies on four grouping tasks: mark-color odd-one-out, color-series counting, silhouette recognition, and object odd-one-out. We apply it to 45 models across five training families: supervised, self-supervised, and contrastive vision-language encoders, open-weight VLMs, and closed foundation models. The battery reveals that agreement with human responses captures aspects of perceptual organization that conventional performance metrics fail to distinguish, with several closed models exhibiting substantially lower alignment than their benchmark accuracy would suggest. Scoring against published perception data therefore gives visualization research a reusable yardstick, requiring no new user study, for auditing whether the models now entering visualization pipelines organize what they see the way their human audience does.",
+   "tldr": "A behavioral battery is introduced that scores models against human data from prior perception studies on four grouping tasks: mark-color odd-one-out, color-series counting, silhouette recognition, and object odd-one-out, revealing aspects of perceptual organization that conventional performance metrics fail to distinguish.",
+   "citationCount": 0,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/c32a126ae9ce5b002216e763f27afe0291f13171",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "arxiv": "2608.10195",
+    "s2": "c32a126ae9ce5b002216e763f27afe0291f13171",
+    "doi": "10.48550/arxiv.2608.10195"
+   },
+   "key": "arxiv:2608.10195",
+   "verified": true,
+   "firstSeen": "2026-12-03T12:43:39Z",
+   "lastSeen": "2026-12-05T21:17:38Z",
+   "matchedByTitle": true
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-05T21:17:38Z",
+     "source": "chat",
+     "project": null,
+     "context": "VIS 2026。人の知覚実験を MLLM で再現。本研究の人と AI の比較の手本",
+     "url": null
+    }
+   ],
+   "title": "Exploring MLLMs Perception of Network Visualization Principles",
+   "authors": [
+    "Jacob Miller",
+    "Mark Wallinger",
+    "Ludwig Felder",
+    "T. Brand",
+    "Henry Förster",
+    "J. Zink",
+    "Chun-Yang Chen",
+    "S. Kobourov"
+   ],
+   "year": 2025,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": "In this paper, we test whether Multimodal Large Language Models (MLLMs) can match human-subject performance in tasks involving the perception of properties in network layouts. Specifically, we replicate a human-subject experiment about perceiving quality (namely stress) in network layouts using GPT-4o, Gemini-2.5 and Qwen2.5. Our experiments show that giving MLLMs the same study information as trained human participants yields performance comparable to that of human experts and exceeds that of untrained non-experts. Additionally, we show that prompt engineering that deviates from the human-subject experiment can lead to better-than-human performance in some settings. Interestingly, like human subjects, the MLLMs seem to rely on visual proxies rather than computing the actual value of stress, indicating some sense or facsimile of perception. Explanations from the models are similar to those used by the human participants (e.g., an even distribution of nodes and uniform edge lengths).",
+   "tldr": "These experiments show that giving MLLMs the same study information as trained human participants yields performance comparable to that of human experts and exceeds that of untrained non-experts.",
+   "citationCount": 1,
+   "pdf": "https://doi.org/10.1109/tvcg.2026.3681983",
+   "url": "https://www.semanticscholar.org/paper/3dd79aa9901b58283e72881074285652db7b3245",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "3dd79aa9901b58283e72881074285652db7b3245",
+    "arxiv": "2506.14611",
+    "doi": "10.1109/tvcg.2026.3681983"
+   },
+   "key": "arxiv:2506.14611",
+   "verified": true,
+   "firstSeen": "2026-12-05T21:17:38Z",
+   "lastSeen": "2026-12-05T21:17:38Z"
+  },
+  {
+   "key": "title:on interpretability methods for vision language models in visualization",
+   "title": "On Interpretability Methods for Vision Language Models in Visualization",
+   "authors": [],
+   "year": null,
+   "venue": null,
+   "abstract": null,
+   "tldr": null,
+   "citationCount": null,
+   "pdf": null,
+   "url": null,
+   "ids": {
+    "title": "on interpretability methods for vision language models in visualization"
+   },
+   "verified": false,
+   "refs": [
+    {
+     "at": "2026-12-05T21:17:38Z",
+     "source": "chat",
+     "project": null,
+     "context": "VIS 2026 workshop。作り手の意図した読みと実際の読みを区別",
+     "url": null
+    }
+   ],
+   "firstSeen": "2026-12-05T21:17:38Z",
+   "lastSeen": "2026-12-05T21:17:38Z"
+  },
+  {
+   "key": "title:a stevens' power law measurement for multimodal large language models",
+   "title": "A Stevens' Power Law Measurement for Multimodal Large Language Models",
+   "authors": [],
+   "year": null,
+   "venue": null,
+   "abstract": null,
+   "tldr": null,
+   "citationCount": null,
+   "pdf": null,
+   "url": null,
+   "ids": {
+    "title": "a stevens' power law measurement for multimodal large language models"
+   },
+   "verified": false,
+   "refs": [
+    {
+     "at": "2026-12-05T21:17:38Z",
+     "source": "chat",
+     "project": null,
+     "context": "VIS 2026 workshop。MLLM の視覚変数の知覚の測定",
+     "url": null
+    }
+   ],
+   "firstSeen": "2026-12-05T21:17:38Z",
+   "lastSeen": "2026-12-05T21:17:38Z"
+  },
+  {
+   "key": "title:mllm perception of color-encoded scalar fields reveals model-dependent inversion of chain-of-thought",
+   "title": "MLLM Perception of Color-Encoded Scalar Fields Reveals Model-Dependent Inversion of Chain-of-Thought",
+   "authors": [],
+   "year": null,
+   "venue": null,
+   "abstract": null,
+   "tldr": null,
+   "citationCount": null,
+   "pdf": null,
+   "url": null,
+   "ids": {
+    "title": "mllm perception of color-encoded scalar fields reveals model-dependent inversion of chain-of-thought"
+   },
+   "verified": false,
+   "refs": [
+    {
+     "at": "2026-12-05T21:17:38Z",
+     "source": "chat",
+     "project": null,
+     "context": "VIS 2026 short。MLLM の色の読みの測定",
+     "url": null
+    }
+   ],
+   "firstSeen": "2026-12-05T21:17:38Z",
+   "lastSeen": "2026-12-05T21:17:38Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-05T21:17:38Z",
+     "source": "chat",
+     "project": null,
+     "context": "EuroVis 2026。近さの意味だが操作の研究で、図の読みではない",
+     "url": "https://doi.org/10.2312/evs.20261008"
+    }
+   ],
+   "title": "From 'Here' to 'There': Exploring Proximity Semantics in Multimodal Data Exploration",
+   "authors": [
+    "Dennis Bromley",
+    "Diana Wang",
+    "Vidya Setlur"
+   ],
+   "year": 2026,
+   "venue": "Eurographics Conference on Visualization",
+   "abstract": "Modern data exploration tools often struggle to capture the subtleties of analytical intent, especially when users seek patterns that are difficult to specify using traditional query methods or natural language alone. We introduce a multimodal research probe for querying time-series and geospatial data that integrates free-form sketching, natural language, and visual annotations within a unified interaction space. Users articulate queries by sketching trends or spatial paths and augmenting them with annotations and analytical directives grounded in shared spatial and temporal context. The system employs a hybrid architecture combining geometric sketch matching and visual language models (VLMs) to support queries that interleave pattern matching and semantic constraints. Through a preliminary study with 20 participants, we observed recurring interaction patterns in which participants used spatial, temporal, and visual proximity to relate sketches, annotations, and language. Rather than treating these as isolated inputs, participants relied on their relative placement to disambiguate meaning. We analyze these behaviors as evidence for proximity semantics (PS), a form of deictic disambiguation in which meaning is shaped by the closeness of multimodal elements within a shared interaction space. We present PS as a conceptual lens grounded in observed user behavior, and discuss its implications for the design of future multimodal data exploration systems.",
+   "tldr": "A multimodal research probe for querying time-series and geospatial data that integrates free-form sketching, natural language, and visual annotations within a unified interaction space is introduced and PS is presented as a conceptual lens grounded in observed user behavior.",
+   "citationCount": 0,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/a94afe5f5520fb66616abd4fd2a6309069f61cc8",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "a94afe5f5520fb66616abd4fd2a6309069f61cc8",
+    "arxiv": "2605.02261",
+    "doi": "10.48550/arxiv.2605.02261"
+   },
+   "key": "arxiv:2605.02261",
+   "verified": true,
+   "firstSeen": "2026-12-05T21:17:38Z",
+   "lastSeen": "2026-12-05T21:17:38Z"
+  },
   {
    "refs": [
     {
@@ -667,112 +984,6 @@
    "key": "arxiv:2602.06792",
    "verified": true,
    "firstSeen": "2026-12-05T17:59:29Z",
-   "lastSeen": "2026-12-05T19:34:47Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-09-29T20:50:20Z",
-     "source": "chat",
-     "project": null,
-     "context": "ストーリーライン可視化の最新サーベイ（CGF 2026）として紹介",
-     "url": null
-    },
-    {
-     "at": "2026-09-29T21:07:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の最新サーベイ（2026）。文献全体の地図として",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-01T15:59:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査の土台（EuroVis 2026 STAR、53本を分類）",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-02T10:10:42Z",
-     "source": "chat",
-     "project": "Storyline可視化",
-     "context": "セッション用語・階層・粒度の整理に使ったサーベイ",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-02T14:27:42Z",
-     "source": "chat",
-     "project": "Storyline研究",
-     "context": "Storylineサーベイ。Stratilineを安定性の例として紹介",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-03T08:15:55Z",
-     "source": "chat",
-     "project": null,
-     "context": "起案者から受け取った総説PDF。手法の分類の元",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-03T11:13:51Z",
-     "source": "chat",
-     "project": null,
-     "context": "近さが social な関係も表すと書く。Spacing と Proximity の目的の区別",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-03T12:23:52Z",
-     "source": "chat",
-     "project": null,
-     "context": "序論の下書きで、交差最小化の前提が未検証である根拠に引用",
-     "url": null
-    },
-    {
-     "at": "2026-12-04T03:44:16Z",
-     "source": "chat",
-     "project": null,
-     "context": "storylineの最適化手法の整理（サーベイ）",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-05T15:39:08Z",
-     "source": "chat",
-     "project": null,
-     "context": "Codex紹介：近接とコンテナ・イベント表現を別符号化として整理したサーベイ",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-05T19:34:47Z",
-     "source": "chat",
-     "project": null,
-     "context": "既存研究ボード：storyline描画の3段の手順",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    }
-   ],
-   "title": "The\n Story(line)\n So Far: A Survey on Storyline Visualization",
-   "authors": [
-    "S. Di Bartolomeo",
-    "A. Dobler",
-    "V. Filipov",
-    "M. Nöllenburg",
-    "H. Ehlers"
-   ],
-   "year": 2026,
-   "venue": "Computer graphics forum (Print)",
-   "abstract": "\n Storyline visualizations model narratives as temporal networks, using x‐monotone lines to represent entities and their interactions over time. This technique offers an intuitive way to reveal structural patterns over time, such as character co‐occurrence and narrative flow. Storylines represent a visualization approach with growing interest from the visualization community and applications in diverse contexts. Researchers have developed various layout algorithms and formalized a set of optimization objectives with the goal of automating their generation and balancing their readability, graph aesthetics, and efficiency. These methods vary in their algorithmic formulations and implementations as well as the visual elements they support, such as labels, grouping, or continuity preservation across time. This state‐of‐the‐art report maps the current landscape of storyline visualization approaches, with a specific focus on the visual structures, optimization objectives, and the characteristic of the layout algorithms that generate these.",
-   "tldr": "This state‐of‐the‐art report maps the current landscape of storyline visualization approaches, with a specific focus on the visual structures, optimization objectives, and the characteristic of the layout algorithms that generate these.",
-   "citationCount": 1,
-   "pdf": "https://doi.org/10.1111/cgf.70499",
-   "url": "https://www.semanticscholar.org/paper/584c01df65dc14b6a7f9f3ecfd72e5d9417e89db",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "584c01df65dc14b6a7f9f3ecfd72e5d9417e89db",
-    "doi": "10.1111/cgf.70499"
-   },
-   "key": "doi:10.1111/cgf.70499",
-   "verified": true,
-   "firstSeen": "2026-09-29T20:50:20Z",
    "lastSeen": "2026-12-05T19:34:47Z"
   },
   {
@@ -3372,44 +3583,6 @@
    "verified": true,
    "firstSeen": "2026-12-03T23:20:02Z",
    "lastSeen": "2026-12-03T23:20:02Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-03T12:43:39Z",
-     "source": "chat",
-     "project": "Storyline",
-     "context": "VLMのまとまりの知覚を人と比較。近接は今後の課題",
-     "url": "https://arxiv.org/abs/2608.10195"
-    },
-    {
-     "at": "2026-12-03T13:48:02Z",
-     "source": "chat",
-     "project": null,
-     "context": "急所4: 人の基準の参考（VLMと人のまとまりの比較）",
-     "url": "https://arxiv.org/abs/2608.10195"
-    }
-   ],
-   "title": "More Accurate, Less Human: Gestalt Grouping in Vision Models",
-   "authors": [
-    "Sudhanva Manjunath Athreya",
-    "Sai Phani Kumar Malladi"
-   ],
-   "year": 2026,
-   "venue": "arXiv",
-   "abstract": "Human vision organizes what it sees into wholes: same-colored points group into series, similar marks cohere into categories, and shapes complete into recognizable objects. These are the Gestalt operations that visualization design builds on. Whether vision models organize visual content this way has not been systematically tested. We introduce a behavioral battery that scores models against human data from prior perception studies on four grouping tasks: mark-color odd-one-out, color-series counting, silhouette recognition, and object odd-one-out. We apply it to 45 models across five training families: supervised, self-supervised, and contrastive vision-language encoders, open-weight VLMs, and closed foundation models. The battery reveals that agreement with human responses captures aspects of perceptual organization that conventional performance metrics fail to distinguish, with several closed models exhibiting substantially lower alignment than their benchmark accuracy would suggest. Scoring against published perception data therefore gives visualization research a reusable yardstick, requiring no new user study, for auditing whether the models now entering visualization pipelines organize what they see the way their human audience does.",
-   "tldr": null,
-   "citationCount": null,
-   "pdf": "https://arxiv.org/pdf/2608.10195",
-   "url": "https://arxiv.org/abs/2608.10195",
-   "metaSource": "arxiv",
-   "ids": {
-    "arxiv": "2608.10195"
-   },
-   "key": "arxiv:2608.10195",
-   "verified": true,
-   "firstSeen": "2026-12-03T12:43:39Z",
-   "lastSeen": "2026-12-03T13:48:02Z"
   },
   {
    "refs": [
