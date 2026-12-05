@@ -1,0 +1,35 @@
+[
+ {
+  "url": "2508.19802",
+  "title": "Optimizing Wiggle in Storylines",
+  "context": "Codex指摘：NarratiVizの主論文。復帰位置を揺れ最小化に組み込む参考",
+  "project": "",
+  "tags": [
+   "storyline"
+  ],
+  "source": "chat",
+  "at": "2026-12-05T15:39:08Z"
+ },
+ {
+  "url": "2409.02858",
+  "title": "Revisiting ILP Models for Exact Crossing Minimization in Storyline Drawings",
+  "context": "Codex指摘：NarratiVizではなく交差最小化ILPとして引用を修正",
+  "project": "",
+  "tags": [
+   "storyline"
+  ],
+  "source": "chat",
+  "at": "2026-12-05T15:39:08Z"
+ },
+ {
+  "url": "10.1111/cgf.70499",
+  "title": "The Story(line) So Far",
+  "context": "Codex紹介：近接とコンテナ・イベント表現を別符号化として整理したサーベイ",
+  "project": "",
+  "tags": [
+   "storyline"
+  ],
+  "source": "chat",
+  "at": "2026-12-05T15:39:08Z"
+ }
+]
