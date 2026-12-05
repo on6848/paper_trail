@@ -1,6 +1,241 @@
 {
- "updated": "2026-12-05T21:07:21+00:00",
+ "updated": "2026-12-05T21:14:17+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T21:07:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Tang et al. 2020。強化学習によるレイアウト生成",
+     "url": "https://doi.org/10.1109/tvcg.2020.3030467"
+    },
+    {
+     "at": "2026-09-29T21:17:08Z",
+     "source": "chat",
+     "project": null,
+     "context": "要約:強化学習エージェントがレイアウト作成を補助。新規性:AIと人が協調して表現豊かなstorylineを作るツール",
+     "url": "https://www.semanticscholar.org/paper/392a2b92a0be230f8bb2a26c0e70cebc11ad6ff9"
+    },
+    {
+     "at": "2026-12-01T15:59:25Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（強化学習による作成支援）",
+     "url": "https://doi.org/10.1109/tvcg.2020.3030467"
+    },
+    {
+     "at": "2026-12-02T10:10:42Z",
+     "source": "chat",
+     "project": "Storyline可視化",
+     "context": "story script準備の負担をどう扱うかの比較",
+     "url": "https://arxiv.org/abs/2009.00249"
+    },
+    {
+     "at": "2026-12-03T11:13:51Z",
+     "source": "chat",
+     "project": null,
+     "context": "Attracting/Repelling で線のまとまりどうしの近さを指定できる先行例",
+     "url": "https://arxiv.org/abs/2009.00249"
+    },
+    {
+     "at": "2026-12-03T11:24:26Z",
+     "source": "chat",
+     "project": null,
+     "context": "余白で関係を表す操作を作り手に渡すが、伝わるかは測っていない",
+     "url": "https://arxiv.org/abs/2009.00249"
+    },
+    {
+     "at": "2026-12-04T03:44:16Z",
+     "source": "chat",
+     "project": null,
+     "context": "storylineの最適化手法の整理（強化学習）",
+     "url": "https://arxiv.org/abs/2009.00249"
+    },
+    {
+     "at": "2026-12-05T19:34:47Z",
+     "source": "chat",
+     "project": null,
+     "context": "既存研究ボード：iStorylineを描画器に使う3段最適化",
+     "url": "https://arxiv.org/abs/2009.00249"
+    },
+    {
+     "at": "2026-12-05T21:12:33Z",
+     "source": "chat",
+     "project": null,
+     "context": "研究の重なりと新規性の確認（作る側の研究、読みは測っていない）",
+     "url": "https://arxiv.org/abs/2009.00249"
+    }
+   ],
+   "title": "PlotThread: Creating Expressive Storyline Visualizations using Reinforcement Learning",
+   "authors": [
+    "Tan Tang",
+    "Ren-Zhong Li",
+    "Xin-Ke Wu",
+    "Shu-Han Liu",
+    "Johannes Knittel",
+    "S. Koch",
+    "T. Ertl",
+    "Ling-Yun Yu",
+    "Pei-Ran Ren",
+    "Ying-Cai Wu"
+   ],
+   "year": 2020,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": "Storyline visualizations are an effective means to present the evolution of plots and reveal the scenic interactions among characters. However, the design of storyline visualizations is a difficult task as users need to balance between aesthetic goals and narrative constraints. Despite that the optimization-based methods have been improved significantly in terms of producing aesthetic and legible layouts, the existing (semi-) automatic methods are still limited regarding 1) efficient exploration of the storyline design space and 2) flexible customization of storyline layouts. In this work, we propose a reinforcement learning framework to train an AI agent that assists users in exploring the design space efficiently and generating well-optimized storylines. Based on the framework, we introduce PlotThread, an authoring tool that integrates a set of flexible interactions to support easy customization of storyline visualizations. To seamlessly integrate the AI agent into the authoring process, we employ a mixed-initiative approach where both the agent and designers work on the same canvas to boost the collaborative design of storylines. We evaluate the reinforcement learning model through qualitative and quantitative experiments and demonstrate the usage of PlotThread using a collection of use cases.",
+   "tldr": "This work proposes a reinforcement learning framework to train an AI agent that assists users in exploring the design space efficiently and generating well-optimized storylines and introduces PlotThread, an authoring tool that integrates a set of flexible interactions to support easy customization of storyline visualizations.",
+   "citationCount": 68,
+   "pdf": "https://arxiv.org/pdf/2009.00249",
+   "url": "https://www.semanticscholar.org/paper/392a2b92a0be230f8bb2a26c0e70cebc11ad6ff9",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "392a2b92a0be230f8bb2a26c0e70cebc11ad6ff9",
+    "arxiv": "2009.00249",
+    "doi": "10.1109/tvcg.2020.3030467"
+   },
+   "key": "arxiv:2009.00249",
+   "verified": true,
+   "firstSeen": "2026-09-29T21:07:13Z",
+   "lastSeen": "2026-12-05T21:12:33Z",
+   "matchedByTitle": true
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:35:04Z",
+     "source": "chat",
+     "project": null,
+     "context": "VLMに図を読ませ作り手の意図とずれる読みを探す先行例(storylineは対象外)",
+     "url": "https://arxiv.org/abs/2610.33997"
+    },
+    {
+     "at": "2026-12-05T19:34:47Z",
+     "source": "chat",
+     "project": null,
+     "context": "既存研究ボード：AIによる図の批評（storyline外）",
+     "url": "https://arxiv.org/abs/2610.33997"
+    },
+    {
+     "at": "2026-12-05T21:12:33Z",
+     "source": "chat",
+     "project": null,
+     "context": "VLM で図の読みの曖昧さを検出。一般のグラフのみ（新規性の確認）",
+     "url": "https://arxiv.org/abs/2610.33997"
+    }
+   ],
+   "title": "Detecting and Understanding Ambiguity in Visualizations with Role-Playing Vision Language Model Interpretations",
+   "authors": [
+    "Garrick Chan",
+    "Yun-Hsin Kuo",
+    "Sam Yu-Te Lee",
+    "Yinuo Tang",
+    "Kwan-Liu Ma"
+   ],
+   "year": 2026,
+   "venue": "arXiv",
+   "abstract": "Communicative visualizations can support multiple chart-grounded takeaways, including divergent or conflicting ones; we refer to this variation as interpretive ambiguity. Such ambiguity can undermine a visualization's communicative goal when the supported takeaways diverge from its intended message. Evaluating visualizations with target audiences can surface this variation, but such evaluations can be costly and difficult to scale. In this work, we explore persona-conditioned Vision Language Models (VLMs) as a complementary evaluation tool for interpretive ambiguity. For a given visualization, our pipeline uses topic-relevant personas to elicit candidate contextual takeaways supported by interpretations of perceived visual patterns, such as trends and clusters. We derive a Target--Pattern--Scope framework for comparing these interpretations, use LLM judges to assign Compatible, Disjoint, or Opposing ambiguity labels to statement pairs, and summarize their distribution in an ambiguity profile. To improve chart grounding, we benchmark candidate VLMs on chart comprehension and select the highest-performing model for each chart type. We evaluate statement-pair labeling against human-authored annotations and apply the approach to real-world, public-facing visualizations curated from established datasets. Through case studies, we examine how perceived visual patterns relate to contextual takeaways and how a visualization redesign changes the sampled interpretations. Our findings show how persona-conditioned VLMs can complement human feedback by generating candidate contextual takeaways and surfacing potential ambiguity for further inspection.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2610.33997",
+   "url": "https://arxiv.org/abs/2610.33997",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2610.33997"
+   },
+   "key": "arxiv:2610.33997",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:35:04Z",
+   "lastSeen": "2026-12-05T21:12:33Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-05T12:00:15Z",
+     "source": "chat",
+     "project": null,
+     "context": "多数の点にまたがる集団の判断が苦手（全体把握の関連研究）",
+     "url": "https://arxiv.org/abs/2510.21740"
+    },
+    {
+     "at": "2026-12-05T12:11:28Z",
+     "source": "chat",
+     "project": "Storyline 近さの読み",
+     "context": "座標列挙は点の課題に効き、全体の課題には逆効果",
+     "url": "https://arxiv.org/abs/2510.21740"
+    },
+    {
+     "at": "2026-12-05T21:12:33Z",
+     "source": "chat",
+     "project": null,
+     "context": "VLM の図の読みの研究。Storyline は対象外（新規性の確認）",
+     "url": "https://arxiv.org/abs/2510.21740"
+    }
+   ],
+   "title": "Diagnosing Bottlenecks in Data Visualization Understanding by Vision-Language Models",
+   "authors": [
+    "Alexa R. Tartaglini",
+    "S. Grant",
+    "Daniel Wurgaft",
+    "Christopher Potts",
+    "Judith E. Fan"
+   ],
+   "year": 2025,
+   "venue": "arXiv.org",
+   "abstract": "Data visualizations are vital components of many scientific articles and news stories. Current vision-language models (VLMs) still struggle on basic data visualization understanding tasks, but the causes of failure remain unclear. Are VLM failures attributable to limitations in how visual information in the data visualization is encoded, how information is transferred between the vision and language modules, or how information is processed within the language module? We developed FUGU, a suite of data visualization understanding tasks, to precisely characterize potential sources of difficulty (e.g., extracting the position of data points, distances between them, and other summary statistics). We used FUGU to investigate three widely used VLMs. To diagnose the sources of errors produced by these models, we used activation patching and linear probes to trace information flow through models across a variety of prompting strategies. We found that some models fail to generate the coordinates of individual data points correctly, and these initial errors often lead to erroneous final responses. When these models are provided with the correct coordinates, performance improves substantially. Moreover, even when the model generates an incorrect response, the correct coordinates can be successfully read out from the latent representations in the vision encoder, suggesting that the source of these errors lies in the vision-language handoff. We further found that while providing correct coordinates helps with tasks involving one or a small number of data points, it generally worsens performance for tasks that require extracting statistical relationships across many data points. Fine-tuning models on FUGU also fails to yield ceiling performance. These findings point to architectural constraints in current VLMs that might pose significant challenges for reliable data visualization understanding.",
+   "tldr": "FUGU, a suite of data visualization understanding tasks, is developed to precisely characterize potential sources of difficulty and found that while providing correct coordinates helps with tasks involving one or a small number of data points, it generally worsens performance for tasks that require extracting statistical relationships across many data points.",
+   "citationCount": 7,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/44c747477c34e561618c9a5b05cf5cc13c54918b",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "44c747477c34e561618c9a5b05cf5cc13c54918b",
+    "arxiv": "2510.21740",
+    "doi": "10.48550/arxiv.2510.21740"
+   },
+   "key": "arxiv:2510.21740",
+   "verified": true,
+   "firstSeen": "2026-12-05T12:00:15Z",
+   "lastSeen": "2026-12-05T21:12:33Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T12:43:39Z",
+     "source": "chat",
+     "project": "Storyline",
+     "context": "VLMの注意は図のごく一部に集中",
+     "url": "https://arxiv.org/abs/2607.16105"
+    },
+    {
+     "at": "2026-12-05T21:12:33Z",
+     "source": "chat",
+     "project": null,
+     "context": "VLM の図の読みの研究。Storyline は対象外（新規性の確認）",
+     "url": "https://arxiv.org/abs/2607.16105"
+    }
+   ],
+   "title": "Attention-Guided Saliency Maps for Interpreting Visualization Literacy in VLMs",
+   "authors": [
+    "Maeve Hutchinson",
+    "Abderrahmane Wassim Mehdaoui",
+    "Pranava Madhyastha"
+   ],
+   "year": 2026,
+   "venue": "arXiv",
+   "abstract": "Understanding how vision-language models (VLMs) interpret data visualizations remains an open problem, and is increasingly important as these models are used for analytical tasks where reliable reasoning is essential. We introduce a lightweight, diagnostic saliency map method tailored for text generation over images using transformer models, the current state-of-the-art models in visualization interpretation. Our approach aggregates the language model's attention over the visual tokens across all heads and layers, then maps this attention back onto the vision encoder's patch grid to localise it over the image, producing a direct correspondence between each generated answer token and the image regions it attended to. This yields fast, gradient-free saliency maps that expose how VLMs allocate focus across visual elements during answer generation, enabling inspection of whether model attention aligns with semantically relevant components. We evaluate our approach using a deletion metric which validates the causal faithfulness of our saliency maps to the model's behavior.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2607.16105",
+   "url": "https://arxiv.org/abs/2607.16105",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2607.16105"
+   },
+   "key": "arxiv:2607.16105",
+   "verified": true,
+   "firstSeen": "2026-12-03T12:43:39Z",
+   "lastSeen": "2026-12-05T21:12:33Z"
+  },
   {
    "refs": [
     {
@@ -830,97 +1065,6 @@
   {
    "refs": [
     {
-     "at": "2026-09-29T21:07:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Tang et al. 2020。強化学習によるレイアウト生成",
-     "url": "https://doi.org/10.1109/tvcg.2020.3030467"
-    },
-    {
-     "at": "2026-09-29T21:17:08Z",
-     "source": "chat",
-     "project": null,
-     "context": "要約:強化学習エージェントがレイアウト作成を補助。新規性:AIと人が協調して表現豊かなstorylineを作るツール",
-     "url": "https://www.semanticscholar.org/paper/392a2b92a0be230f8bb2a26c0e70cebc11ad6ff9"
-    },
-    {
-     "at": "2026-12-01T15:59:25Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（強化学習による作成支援）",
-     "url": "https://doi.org/10.1109/tvcg.2020.3030467"
-    },
-    {
-     "at": "2026-12-02T10:10:42Z",
-     "source": "chat",
-     "project": "Storyline可視化",
-     "context": "story script準備の負担をどう扱うかの比較",
-     "url": "https://arxiv.org/abs/2009.00249"
-    },
-    {
-     "at": "2026-12-03T11:13:51Z",
-     "source": "chat",
-     "project": null,
-     "context": "Attracting/Repelling で線のまとまりどうしの近さを指定できる先行例",
-     "url": "https://arxiv.org/abs/2009.00249"
-    },
-    {
-     "at": "2026-12-03T11:24:26Z",
-     "source": "chat",
-     "project": null,
-     "context": "余白で関係を表す操作を作り手に渡すが、伝わるかは測っていない",
-     "url": "https://arxiv.org/abs/2009.00249"
-    },
-    {
-     "at": "2026-12-04T03:44:16Z",
-     "source": "chat",
-     "project": null,
-     "context": "storylineの最適化手法の整理（強化学習）",
-     "url": "https://arxiv.org/abs/2009.00249"
-    },
-    {
-     "at": "2026-12-05T19:34:47Z",
-     "source": "chat",
-     "project": null,
-     "context": "既存研究ボード：iStorylineを描画器に使う3段最適化",
-     "url": "https://arxiv.org/abs/2009.00249"
-    }
-   ],
-   "title": "PlotThread: Creating Expressive Storyline Visualizations using Reinforcement Learning",
-   "authors": [
-    "Tan Tang",
-    "Ren-Zhong Li",
-    "Xin-Ke Wu",
-    "Shu-Han Liu",
-    "Johannes Knittel",
-    "S. Koch",
-    "T. Ertl",
-    "Ling-Yun Yu",
-    "Pei-Ran Ren",
-    "Ying-Cai Wu"
-   ],
-   "year": 2020,
-   "venue": "IEEE Transactions on Visualization and Computer Graphics",
-   "abstract": "Storyline visualizations are an effective means to present the evolution of plots and reveal the scenic interactions among characters. However, the design of storyline visualizations is a difficult task as users need to balance between aesthetic goals and narrative constraints. Despite that the optimization-based methods have been improved significantly in terms of producing aesthetic and legible layouts, the existing (semi-) automatic methods are still limited regarding 1) efficient exploration of the storyline design space and 2) flexible customization of storyline layouts. In this work, we propose a reinforcement learning framework to train an AI agent that assists users in exploring the design space efficiently and generating well-optimized storylines. Based on the framework, we introduce PlotThread, an authoring tool that integrates a set of flexible interactions to support easy customization of storyline visualizations. To seamlessly integrate the AI agent into the authoring process, we employ a mixed-initiative approach where both the agent and designers work on the same canvas to boost the collaborative design of storylines. We evaluate the reinforcement learning model through qualitative and quantitative experiments and demonstrate the usage of PlotThread using a collection of use cases.",
-   "tldr": "This work proposes a reinforcement learning framework to train an AI agent that assists users in exploring the design space efficiently and generating well-optimized storylines and introduces PlotThread, an authoring tool that integrates a set of flexible interactions to support easy customization of storyline visualizations.",
-   "citationCount": 68,
-   "pdf": "https://arxiv.org/pdf/2009.00249",
-   "url": "https://www.semanticscholar.org/paper/392a2b92a0be230f8bb2a26c0e70cebc11ad6ff9",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "392a2b92a0be230f8bb2a26c0e70cebc11ad6ff9",
-    "arxiv": "2009.00249",
-    "doi": "10.1109/tvcg.2020.3030467"
-   },
-   "key": "arxiv:2009.00249",
-   "verified": true,
-   "firstSeen": "2026-09-29T21:07:13Z",
-   "lastSeen": "2026-12-05T19:34:47Z",
-   "matchedByTitle": true
-  },
-  {
-   "refs": [
-    {
      "at": "2026-12-02T12:12:18Z",
      "source": "chat",
      "project": "storyline-vlm-reading",
@@ -1117,47 +1261,6 @@
    "firstSeen": "2026-12-03T11:42:18Z",
    "lastSeen": "2026-12-05T19:34:47Z",
    "matchedByTitle": true
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-03T11:35:04Z",
-     "source": "chat",
-     "project": null,
-     "context": "VLMに図を読ませ作り手の意図とずれる読みを探す先行例(storylineは対象外)",
-     "url": "https://arxiv.org/abs/2610.33997"
-    },
-    {
-     "at": "2026-12-05T19:34:47Z",
-     "source": "chat",
-     "project": null,
-     "context": "既存研究ボード：AIによる図の批評（storyline外）",
-     "url": "https://arxiv.org/abs/2610.33997"
-    }
-   ],
-   "title": "Detecting and Understanding Ambiguity in Visualizations with Role-Playing Vision Language Model Interpretations",
-   "authors": [
-    "Garrick Chan",
-    "Yun-Hsin Kuo",
-    "Sam Yu-Te Lee",
-    "Yinuo Tang",
-    "Kwan-Liu Ma"
-   ],
-   "year": 2026,
-   "venue": "arXiv",
-   "abstract": "Communicative visualizations can support multiple chart-grounded takeaways, including divergent or conflicting ones; we refer to this variation as interpretive ambiguity. Such ambiguity can undermine a visualization's communicative goal when the supported takeaways diverge from its intended message. Evaluating visualizations with target audiences can surface this variation, but such evaluations can be costly and difficult to scale. In this work, we explore persona-conditioned Vision Language Models (VLMs) as a complementary evaluation tool for interpretive ambiguity. For a given visualization, our pipeline uses topic-relevant personas to elicit candidate contextual takeaways supported by interpretations of perceived visual patterns, such as trends and clusters. We derive a Target--Pattern--Scope framework for comparing these interpretations, use LLM judges to assign Compatible, Disjoint, or Opposing ambiguity labels to statement pairs, and summarize their distribution in an ambiguity profile. To improve chart grounding, we benchmark candidate VLMs on chart comprehension and select the highest-performing model for each chart type. We evaluate statement-pair labeling against human-authored annotations and apply the approach to real-world, public-facing visualizations curated from established datasets. Through case studies, we examine how perceived visual patterns relate to contextual takeaways and how a visualization redesign changes the sampled interpretations. Our findings show how persona-conditioned VLMs can complement human feedback by generating candidate contextual takeaways and surfacing potential ambiguity for further inspection.",
-   "tldr": null,
-   "citationCount": null,
-   "pdf": "https://arxiv.org/pdf/2610.33997",
-   "url": "https://arxiv.org/abs/2610.33997",
-   "metaSource": "arxiv",
-   "ids": {
-    "arxiv": "2610.33997"
-   },
-   "key": "arxiv:2610.33997",
-   "verified": true,
-   "firstSeen": "2026-12-03T11:35:04Z",
-   "lastSeen": "2026-12-05T19:34:47Z"
   },
   {
    "refs": [
@@ -2100,49 +2203,6 @@
     "arxiv": "2611.35723"
    },
    "key": "arxiv:2611.35723",
-   "verified": true,
-   "firstSeen": "2026-12-05T12:00:15Z",
-   "lastSeen": "2026-12-05T12:11:28Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-05T12:00:15Z",
-     "source": "chat",
-     "project": null,
-     "context": "多数の点にまたがる集団の判断が苦手（全体把握の関連研究）",
-     "url": "https://arxiv.org/abs/2510.21740"
-    },
-    {
-     "at": "2026-12-05T12:11:28Z",
-     "source": "chat",
-     "project": "Storyline 近さの読み",
-     "context": "座標列挙は点の課題に効き、全体の課題には逆効果",
-     "url": "https://arxiv.org/abs/2510.21740"
-    }
-   ],
-   "title": "Diagnosing Bottlenecks in Data Visualization Understanding by Vision-Language Models",
-   "authors": [
-    "Alexa R. Tartaglini",
-    "S. Grant",
-    "Daniel Wurgaft",
-    "Christopher Potts",
-    "Judith E. Fan"
-   ],
-   "year": 2025,
-   "venue": "arXiv.org",
-   "abstract": "Data visualizations are vital components of many scientific articles and news stories. Current vision-language models (VLMs) still struggle on basic data visualization understanding tasks, but the causes of failure remain unclear. Are VLM failures attributable to limitations in how visual information in the data visualization is encoded, how information is transferred between the vision and language modules, or how information is processed within the language module? We developed FUGU, a suite of data visualization understanding tasks, to precisely characterize potential sources of difficulty (e.g., extracting the position of data points, distances between them, and other summary statistics). We used FUGU to investigate three widely used VLMs. To diagnose the sources of errors produced by these models, we used activation patching and linear probes to trace information flow through models across a variety of prompting strategies. We found that some models fail to generate the coordinates of individual data points correctly, and these initial errors often lead to erroneous final responses. When these models are provided with the correct coordinates, performance improves substantially. Moreover, even when the model generates an incorrect response, the correct coordinates can be successfully read out from the latent representations in the vision encoder, suggesting that the source of these errors lies in the vision-language handoff. We further found that while providing correct coordinates helps with tasks involving one or a small number of data points, it generally worsens performance for tasks that require extracting statistical relationships across many data points. Fine-tuning models on FUGU also fails to yield ceiling performance. These findings point to architectural constraints in current VLMs that might pose significant challenges for reliable data visualization understanding.",
-   "tldr": "FUGU, a suite of data visualization understanding tasks, is developed to precisely characterize potential sources of difficulty and found that while providing correct coordinates helps with tasks involving one or a small number of data points, it generally worsens performance for tasks that require extracting statistical relationships across many data points.",
-   "citationCount": 7,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/44c747477c34e561618c9a5b05cf5cc13c54918b",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "44c747477c34e561618c9a5b05cf5cc13c54918b",
-    "arxiv": "2510.21740",
-    "doi": "10.48550/arxiv.2510.21740"
-   },
-   "key": "arxiv:2510.21740",
    "verified": true,
    "firstSeen": "2026-12-05T12:00:15Z",
    "lastSeen": "2026-12-05T12:11:28Z"
@@ -3420,38 +3480,6 @@
     "doi": "10.48550/arxiv.2604.09942"
    },
    "key": "arxiv:2604.09942",
-   "verified": true,
-   "firstSeen": "2026-12-03T12:43:39Z",
-   "lastSeen": "2026-12-03T12:43:39Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-03T12:43:39Z",
-     "source": "chat",
-     "project": "Storyline",
-     "context": "VLMの注意は図のごく一部に集中",
-     "url": "https://arxiv.org/abs/2607.16105"
-    }
-   ],
-   "title": "Attention-Guided Saliency Maps for Interpreting Visualization Literacy in VLMs",
-   "authors": [
-    "Maeve Hutchinson",
-    "Abderrahmane Wassim Mehdaoui",
-    "Pranava Madhyastha"
-   ],
-   "year": 2026,
-   "venue": "arXiv",
-   "abstract": "Understanding how vision-language models (VLMs) interpret data visualizations remains an open problem, and is increasingly important as these models are used for analytical tasks where reliable reasoning is essential. We introduce a lightweight, diagnostic saliency map method tailored for text generation over images using transformer models, the current state-of-the-art models in visualization interpretation. Our approach aggregates the language model's attention over the visual tokens across all heads and layers, then maps this attention back onto the vision encoder's patch grid to localise it over the image, producing a direct correspondence between each generated answer token and the image regions it attended to. This yields fast, gradient-free saliency maps that expose how VLMs allocate focus across visual elements during answer generation, enabling inspection of whether model attention aligns with semantically relevant components. We evaluate our approach using a deletion metric which validates the causal faithfulness of our saliency maps to the model's behavior.",
-   "tldr": null,
-   "citationCount": null,
-   "pdf": "https://arxiv.org/pdf/2607.16105",
-   "url": "https://arxiv.org/abs/2607.16105",
-   "metaSource": "arxiv",
-   "ids": {
-    "arxiv": "2607.16105"
-   },
-   "key": "arxiv:2607.16105",
    "verified": true,
    "firstSeen": "2026-12-03T12:43:39Z",
    "lastSeen": "2026-12-03T12:43:39Z"
