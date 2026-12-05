@@ -1,6 +1,189 @@
 {
- "updated": "2026-12-05T12:13:07+00:00",
+ "updated": "2026-12-05T12:36:11+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-05T12:35:01Z",
+     "source": "chat",
+     "project": "Storyline 近さの読み",
+     "context": "色相を変えても AI の地図読みはほぼ変わらず、明るさの差が効く",
+     "url": "https://arxiv.org/abs/2608.15736"
+    }
+   ],
+   "title": "Toward AI-Friendly Cartography: Understanding How Color Design Influences Foundation Model Spatial Reasoning on Sequential Choropleth Maps",
+   "authors": [
+    "Yong-He Sun",
+    "Zhen-Jia Liu",
+    "Hua Liao",
+    "Wen-Jia Xu",
+    "Nai Yang",
+    "Wei-Hua Dong",
+    "Zhi-Wei Wei"
+   ],
+   "year": 2026,
+   "venue": "arXiv.org",
+   "abstract": "Foundation models (FMs) increasingly support multimodal and geospatial reasoning, yet it remains unclear whether cartographic principles designed for human perception are equally effective for machines. Focusing on sequential choropleth maps, we examine how hue palette, color ordering, and lightness contrast influence FM spatial reasoning. We construct a controlled benchmark of 5,760 maps and 28,800 questions spanning Attribute Identify, Spatial Recognition, Compare, Rank, and Pattern Delineate, and evaluate 21 open-source and proprietary multimodal FMs. Results show that hue choice has limited and inconsistent effects, whereas disrupting sequential color ordering substantially reduces performance, especially for comparison and ranking. Reduced lightness contrast also consistently impairs reasoning, while increasing contrast beyond sufficient separability provides only marginal gains. LoRA fine-tuning improves overall accuracy but preserves these relative sensitivities. Additional factorial experiments further indicate that errors arise from color-and-legend decoding, spatial reasoning, and the integration of thematic attributes with spatial structure. These findings show that conventional sequential ordering and sufficient contrast remain important for machine map understanding and provide empirical guidance for AI-friendly cartographic design.",
+   "tldr": "It is shown that conventional sequential ordering and sufficient contrast remain important for machine map understanding and provide empirical guidance for AI-friendly cartographic design.",
+   "citationCount": 0,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/0b3d57beaa0d8128a8e1366c5219072cafaa60ae",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "0b3d57beaa0d8128a8e1366c5219072cafaa60ae",
+    "arxiv": "2608.15736",
+    "doi": "10.48550/arxiv.2608.15736"
+   },
+   "key": "arxiv:2608.15736",
+   "verified": true,
+   "firstSeen": "2026-12-05T12:35:01Z",
+   "lastSeen": "2026-12-05T12:35:01Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-05T12:35:01Z",
+     "source": "chat",
+     "project": "Storyline 近さの読み",
+     "context": "画像符号器の色の見分けは青の辺りで人とずれる",
+     "url": "https://arxiv.org/abs/2607.16540"
+    }
+   ],
+   "title": "Do Vision Encoders Exhibit Human-like Color Thresholds?",
+   "authors": [
+    "Engy Ehab",
+    "Pablo Hernández-Cámara",
+    "Nahla Belal",
+    "Jesús Malo",
+    "Javier Vazquez-Corral",
+    "Alexandra Gomez-Villa"
+   ],
+   "year": 2026,
+   "venue": "arXiv",
+   "abstract": "Understanding and characterizing human color perception is a longstanding research goal. One of the most traditional approaches is looking for the human color discrimination thresholds, the minimum chromatic differences perceptible to human observers. In recent years, deep neural networks have become the standard networks for computer vision tasks. In particular, deep vision encoders, foundation models trained on large-scale visual data, map images into latent feature representations. Despite the widespread use of deep vision encoders, few studies have investigated whether their internal representations exhibit human-like discrimination thresholds. In this work, we present a large-scale exploratory study probing the chromatic sensitivity of more than 50 pretrained vision encoders, including convolutional networks and vision transformers, against human discrimination thresholds. Using controlled chromatic stimuli at multiple chroma levels, we compare model-derived chromatic discrimination thresholds with human discrimination ellipses through a region-overlap metric (mIoU). Our analysis reveals generally weak alignment between model representations and human perceptual thresholds across all model families, with the best mIoU < 0.25. Moreover, we find that self-supervised encoders consistently outperform supervised ones, while language-supervised models show the most polarized behavior, occupying both the top and bottom of the ranking. These findings suggest that human-like chromatic sensitivity does not emerge naturally from current large-scale visual training objectives for any of the analyzed architectures.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2607.16540",
+   "url": "https://arxiv.org/abs/2607.16540",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2607.16540"
+   },
+   "key": "arxiv:2607.16540",
+   "verified": true,
+   "firstSeen": "2026-12-05T12:35:01Z",
+   "lastSeen": "2026-12-05T12:35:01Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-05T12:35:01Z",
+     "source": "chat",
+     "project": "Storyline 近さの読み",
+     "context": "MLLM は細かい色差の順位付けが苦手",
+     "url": "https://arxiv.org/abs/2610.40212"
+    }
+   ],
+   "title": "Benchmarking color judgment in multimodal LLMs with CIE-computable ground truth",
+   "authors": [
+    "Shu-Wei Yue",
+    "K. Xiao",
+    "Zhi-Hua Wang",
+    "Qiao Chen"
+   ],
+   "year": 2026,
+   "venue": null,
+   "abstract": "Multimodal large language models (MLLMs) are now used as zero-shot judges of image quality, but their color judgments are rarely tested with colorimetric ground truth. We present a five-task benchmark based on the CIE colorimetric framework: AWB pair judgment, skin-tone bias direction, CCT estimation, CIE Delta E 2000 pair ordering, and color naming under changing illuminants. We test eight MLLM endpoints, including four Qwen3-VL variants, GLM-4.5V, GPT-5.4, Claude-Opus-4.7, and Gemini-3.1-Pro. The models often solve coarse binary AWB judgments, but they remain weak on numeric CCT estimation and on some fine color-difference judgments. On ColorChecker-24 stimuli, the three closed-weight frontier models reach CCT MAE of 715-1056 K, compared with 1358-2133 K for the five open-weight models. A non-ColorChecker control shows that this advantage is partly template-dependent. The results suggest that current MLLMs have useful color words and coarse visual priors, but their color judgments are not reliably calibrated to CIE-computable color differences.",
+   "tldr": "A five-task benchmark based on the CIE colorimetric framework is presented: AWB pair judgment, skin-tone bias direction, CCT estimation, CIE Delta E 2000 pair ordering, and color naming under changing illuminants.",
+   "citationCount": 0,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/ce93fa767c2b3ac8edbc38b97825c29ddd170dfe",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "ce93fa767c2b3ac8edbc38b97825c29ddd170dfe",
+    "arxiv": "2610.40212"
+   },
+   "key": "arxiv:2610.40212",
+   "verified": true,
+   "firstSeen": "2026-12-05T12:35:01Z",
+   "lastSeen": "2026-12-05T12:35:01Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-05T12:35:01Z",
+     "source": "chat",
+     "project": "Storyline 近さの読み",
+     "context": "ColorBench: VLM の色の知覚・推論のベンチマーク",
+     "url": "https://arxiv.org/abs/2504.10514"
+    }
+   ],
+   "title": "ColorBench: Can VLMs See and Understand the Colorful World? A Comprehensive Benchmark for Color Perception, Reasoning, and Robustness",
+   "authors": [
+    "Yi-Jun Liang",
+    "Ming Li",
+    "Chenrui Fan",
+    "Zi-Yue Li",
+    "Dang Nguyen",
+    "K.A. Cobbina",
+    "S. Bhardwaj",
+    "Jiu-Hai Chen",
+    "Fuxiao Liu",
+    "Tianyi Zhou"
+   ],
+   "year": 2025,
+   "venue": "Neural Information Processing Systems",
+   "abstract": "Color plays an important role in human perception and usually provides critical clues in visual reasoning. However, it is unclear whether and how vision-language models (VLMs) can perceive, understand, and leverage color as humans. This paper introduces ColorBench, an innovative benchmark meticulously crafted to assess the capabilities of VLMs in color understanding, including color perception, reasoning, and robustness. By curating a suite of diverse test scenarios, with grounding in real applications, ColorBench evaluates how these models perceive colors, infer meanings from color-based cues, and maintain consistent performance under varying color transformations. Through an extensive evaluation of 32 VLMs with varying language models and vision encoders, our paper reveals some undiscovered findings: (i) The scaling law (larger models are better) still holds on ColorBench, while the language model plays a more important role than the vision encoder. (ii) However, the performance gaps across models are relatively small, indicating that color understanding has been largely neglected by existing VLMs. (iii) CoT reasoning improves color understanding accuracies and robustness, though they are vision-centric tasks. (iv) Color clues are indeed leveraged by VLMs on ColorBench but they can also mislead models in some tasks. These findings highlight the critical limitations of current VLMs and underscore the need to enhance color comprehension. Our ColorBenchcan serve as a foundational tool for advancing the study of human-level color understanding of multimodal AI.",
+   "tldr": "The introduction of ColorBench, an innovative benchmark meticulously crafted to assess the capabilities of VLMs in color understanding, including color perception, reasoning, and robustness, highlights the critical limitations of current VLMs and underscores the need to enhance color comprehension.",
+   "citationCount": 47,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/2477b5ad59f8c61688525d8cfd965f7399bf35e2",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "2477b5ad59f8c61688525d8cfd965f7399bf35e2",
+    "arxiv": "2504.10514",
+    "doi": "10.48550/arxiv.2504.10514"
+   },
+   "key": "arxiv:2504.10514",
+   "verified": true,
+   "firstSeen": "2026-12-05T12:35:01Z",
+   "lastSeen": "2026-12-05T12:35:01Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-05T12:35:01Z",
+     "source": "chat",
+     "project": "Storyline 近さの読み",
+     "context": "色相探索で見つけた VLM の赤への偏り（未読）",
+     "url": "https://arxiv.org/abs/2608.14286"
+    }
+   ],
+   "title": "Seeing Red, Thinking Bad: Color Bias in Vision Language Models",
+   "authors": [
+    "Kohsuke Ide",
+    "Ryousuke Yamada",
+    "Yoshihiro Fukuhara",
+    "Hirokatsu Kataoka",
+    "Yutaka Satoh"
+   ],
+   "year": 2026,
+   "venue": "arXiv",
+   "abstract": "Vision language models (VLMs) are increasingly used in industrial decision-making systems, such as recruitment support and recommendation. This motivates careful analysis of how VLMs process visual and textual information. In this work, we study how VLMs interpret text rendered as an image, and investigate the influence of visual styling biases. To this end, we introduce Stealth Visual Prompts, which subtly change visual styling of text, such as color and contrast, while preserving semantic content. Using these prompts, we systematically control the visual styling of words in text and measure their impact on the analysis performed by VLMs. We further analyze how such visual perturbations affect the latent representations of the vision encoder. From our experiments, we observed that coloring positive words in green consistently shifts sentiment predictions toward a positive direction. As a result, VLMs often fail to properly account for negative words present in the text. Our analysis suggests that this behavior is correlated with changes in the latent representations of the vision encoder induced by color variations. In addition, we show that reducing text--background contrast increases reliance on visually salient cues and leads to more incorrect Visual Question Answering (VQA) outputs. These results suggest that the visual styling of rendered text can guide VLMs' interpretation in ways that diverge from human semantic understanding. Project page: https://github.com/KohsukeIde/color-bias-vlm",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2608.14286",
+   "url": "https://arxiv.org/abs/2608.14286",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2608.14286",
+    "doi": "10.1007/978-3-032-31583-0_18"
+   },
+   "key": "arxiv:2608.14286",
+   "verified": true,
+   "firstSeen": "2026-12-05T12:35:01Z",
+   "lastSeen": "2026-12-05T12:35:01Z"
+  },
   {
    "refs": [
     {
