@@ -1,6 +1,217 @@
 {
- "updated": "2026-12-05T09:08:48+00:00",
+ "updated": "2026-12-05T09:21:25+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T12:12:18Z",
+     "source": "chat",
+     "project": "storyline-vlm-reading",
+     "context": "VLMは線の交差・経路追跡が苦手。Storyline読み取りの失敗の予想根拠",
+     "url": "https://arxiv.org/abs/2407.06581"
+    },
+    {
+     "at": "2026-12-03T06:43:12Z",
+     "source": "chat",
+     "project": null,
+     "context": "重なり・近接で失敗し、間隔を広げるとほぼ100%。被り0の動機付け",
+     "url": "https://arxiv.org/abs/2407.06581"
+    },
+    {
+     "at": "2026-12-03T11:22:42Z",
+     "source": "chat",
+     "project": null,
+     "context": "縦の相対（小さな間隔の差）を読むのが VLM は苦手という根拠",
+     "url": "https://arxiv.org/abs/2407.06581"
+    },
+    {
+     "at": "2026-12-03T11:26:32Z",
+     "source": "chat",
+     "project": null,
+     "context": "本文で確認: 符号化器には情報があり言葉にする段で失敗",
+     "url": "https://arxiv.org/abs/2407.06581"
+    },
+    {
+     "at": "2026-12-03T12:23:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "序論の下書きで、VLMの低次視覚課題の弱点として引用",
+     "url": "https://arxiv.org/abs/2407.06581"
+    },
+    {
+     "at": "2026-12-03T13:48:02Z",
+     "source": "chat",
+     "project": null,
+     "context": "急所1: 近い・重なる要素でVLMが崩れる（Rと辿りにくさの交絡）",
+     "url": "https://arxiv.org/abs/2407.06581"
+    },
+    {
+     "at": "2026-12-03T23:20:02Z",
+     "source": "chat",
+     "project": null,
+     "context": "線の交差の判定などでVLMが失敗する先行例（記憶から）",
+     "url": "https://arxiv.org/abs/2407.06581"
+    },
+    {
+     "at": "2026-12-05T09:20:35Z",
+     "source": "chat",
+     "project": null,
+     "context": "線が近いと失敗。色の認識の文献か確認する流れで参照",
+     "url": "https://arxiv.org/abs/2407.06581"
+    }
+   ],
+   "title": "Vision language models are blind: failing to translate detailed visual features into words",
+   "authors": [
+    "Pooyan Rahmanzadehgervi",
+    "Logan Bolton",
+    "Mohammad Reza Taesiri",
+    "A. Nguyen"
+   ],
+   "year": 2024,
+   "venue": "Communications AI & Computing",
+   "abstract": "Large language models with vision capabilities (VLMs), such as GPT-4o and Gemini 1.5 Pro, achieve impressive results on many image-text benchmarks. However, it is unclear whether they heavily rely on their language model’s knowledge to score high or actually analyze the image. To answer this question, we propose BlindTest, a benchmark of 7 simple vision tasks–including deciding whether two circles are in contact, counting intersections between lines, identifying which letter is circled in a word, and counting circles in an Olympic-style logo. Surprisingly, 8 state-of-the-art VLMs reach only 0.46 accuracy on average, Claude 3.5 Sonnet being the best with 0.78 accuracy, well below our expectation of perfect performance (1.0). We observe these failures across varying image resolutions, line thicknesses, and prompts. Even thinking models do not perform reliably on BlindTest. We observe that VLMs fail most consistently when shapes or letters overlap or lie close together, i.e., when close examination of the input image is required. In contrast, when the visual elements are spaced farther apart or simplified, VLM accuracy can rise to near-perfect accuracy. Further linear-probe analyses show that the vision encoders of VLMs do extract the necessary features to solve BlindTest. Yet, the language models fail to convert this information into correct words. We introduce BlindTest, a suite of seven visual tasks designed to probe basic visual cognitive abilities in vision language models. BlindTest exposes a gap between VLMs’ perception and what their language models can express.",
+   "tldr": "It is observed that VLMs fail most consistently when shapes or letters overlap or lie close together, i.e., when close examination of the input image is required, and when the visual elements are spaced farther apart or simplified, VLM accuracy can rise to near-perfect accuracy.",
+   "citationCount": 252,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/ad12e9233dad5408da24b5581b05558f27b183f1",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "ad12e9233dad5408da24b5581b05558f27b183f1",
+    "arxiv": "2407.06581",
+    "doi": "10.1038/s44488-026-00020-0"
+   },
+   "key": "arxiv:2407.06581",
+   "verified": true,
+   "firstSeen": "2026-12-02T12:12:18Z",
+   "lastSeen": "2026-12-05T09:20:35Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T12:12:18Z",
+     "source": "chat",
+     "project": "storyline-vlm-reading",
+     "context": "近くの線があると線の追跡が崩れる。束の中の間隔の効き目の予想",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-03T06:43:12Z",
+     "source": "chat",
+     "project": null,
+     "context": "交差なしでも近い線へ乗り移る誤り。線の間隔とAIの読み取りの根拠",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-03T11:22:42Z",
+     "source": "chat",
+     "project": null,
+     "context": "横の相対（前後の time frame）には線をたどる必要。VLM はそこが弱い根拠",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-03T11:26:32Z",
+     "source": "chat",
+     "project": null,
+     "context": "本文で確認: 線の追跡は符号化器から崩れ、指示でも安定しない",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-03T12:23:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "序論の下書きで、隣の線へ乗り移る誤りとして引用",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-03T13:38:28Z",
+     "source": "chat",
+     "project": null,
+     "context": "pilot2 の画像と数値の差を視覚の損失と言い切れない根拠（隣の線への乗り移り）",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-03T13:48:02Z",
+     "source": "chat",
+     "project": null,
+     "context": "急所1: 画像の誤りが線の追跡の失敗か意味の取り違えかの切り分け",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-05T09:20:35Z",
+     "source": "chat",
+     "project": null,
+     "context": "近くの線へ乗り移る。色の近い線が誤りを増やす仕組みの候補",
+     "url": "https://arxiv.org/abs/2605.15672"
+    }
+   ],
+   "title": "VLMs Trace Without Tracking: Diagnosing Failures in Visual Path Following",
+   "authors": [
+    "Hyesoo Hong",
+    "Minsoo Kim",
+    "Wonje Jeung",
+    "Sangyeon Yoon",
+    "Dongjae Jeon",
+    "Albert No"
+   ],
+   "year": 2026,
+   "venue": "arXiv.org",
+   "abstract": "Vision-language models (VLMs) perform strongly on multimodal benchmarks, yet their ability to reliably follow continuous visual structure remains unclear. We focus on path following, a basic operation that requires following a selected path through successive visual continuations. Before considering complex factors such as crossings or overlaps, we first test whether current VLMs can robustly follow a simple continuous line under controlled settings that remove such confounds. Across frontier models, we find that tracing is already fragile, with this vulnerability manifesting as unstable path preservation in the presence of other nearby paths. Analysis of internal representations shows that information needed to determine the correct path continuation becomes weaker, with this degradation already emerging in the visual encoding stage. Common remedies do not resolve this weakness: model scaling provides limited improvement, additional reasoning provides uneven gains at substantial cost, and explicit tracing instructions fail to stabilize performance. The same path-preservation failures and sensitivity to nearby paths persist in visually richer and more realistic settings, suggesting that current VLMs lack a robust mechanism for following a selected path.",
+   "tldr": "This work tests whether current VLMs can robustly follow a simple continuous line under controlled settings that remove such confounds, and finds that tracing is already fragile, with this vulnerability manifesting as unstable path preservation in the presence of other nearby paths.",
+   "citationCount": 1,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/8da14db068281c65704a4d0c17d1cd7d2b8a3c6b",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "8da14db068281c65704a4d0c17d1cd7d2b8a3c6b",
+    "arxiv": "2605.15672",
+    "doi": "10.48550/arxiv.2605.15672"
+   },
+   "key": "arxiv:2605.15672",
+   "verified": true,
+   "firstSeen": "2026-12-02T12:12:18Z",
+   "lastSeen": "2026-12-05T09:20:35Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:47Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（色）: color difference vs size",
+     "url": "https://doi.org/10.2352/cic.2014.22.1.art00045"
+    },
+    {
+     "at": "2026-12-05T09:20:35Z",
+     "source": "chat",
+     "project": null,
+     "context": "細い線では色の差が見えにくくなる（色の交絡の議論）",
+     "url": "https://doi.org/10.2352/cic.2014.22.1.art00045"
+    }
+   ],
+   "title": "An Engineering Model for Color Difference as a Function of Size",
+   "authors": [
+    "M. Stone",
+    "D. Szafir",
+    "Vidya Setlur"
+   ],
+   "year": 2014,
+   "venue": "International Conference on Communications in Computing",
+   "abstract": "This work describes a ﬁrst step towards the creation of an engineering model for the perception of color difference as a function of size. Our approach is to non-uniformly rescale CIELAB using data from crowdsourced experiments, such as those run on Amazon Mechanical Turk. In such experiments, the inevitable variations in viewing conditions reﬂect the environment many applications must run in. Our goal is to create a useful model for design applications where it is important to make colors distinct, but for which a small set of highly distinct colors is inadequate.",
+   "tldr": "The approach is to non-uniformly rescale CIELAB using data from crowdsourced experiments, such as those run on Amazon Mechanical Turk, to create a useful model for design applications where it is important to make colors distinct, but for which a small set of highly distinct colors is inadequate.",
+   "citationCount": 65,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/fbf7e8e8ecc47eceee4e3f86e3eecf5b489a350b",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "fbf7e8e8ecc47eceee4e3f86e3eecf5b489a350b",
+    "doi": "10.2352/cic.2014.22.1.art00045"
+   },
+   "key": "doi:10.2352/cic.2014.22.1.art00045",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:47Z",
+   "lastSeen": "2026-12-05T09:20:35Z"
+  },
   {
    "refs": [
     {
@@ -1271,84 +1482,6 @@
      "at": "2026-12-02T12:12:18Z",
      "source": "chat",
      "project": "storyline-vlm-reading",
-     "context": "VLMは線の交差・経路追跡が苦手。Storyline読み取りの失敗の予想根拠",
-     "url": "https://arxiv.org/abs/2407.06581"
-    },
-    {
-     "at": "2026-12-03T06:43:12Z",
-     "source": "chat",
-     "project": null,
-     "context": "重なり・近接で失敗し、間隔を広げるとほぼ100%。被り0の動機付け",
-     "url": "https://arxiv.org/abs/2407.06581"
-    },
-    {
-     "at": "2026-12-03T11:22:42Z",
-     "source": "chat",
-     "project": null,
-     "context": "縦の相対（小さな間隔の差）を読むのが VLM は苦手という根拠",
-     "url": "https://arxiv.org/abs/2407.06581"
-    },
-    {
-     "at": "2026-12-03T11:26:32Z",
-     "source": "chat",
-     "project": null,
-     "context": "本文で確認: 符号化器には情報があり言葉にする段で失敗",
-     "url": "https://arxiv.org/abs/2407.06581"
-    },
-    {
-     "at": "2026-12-03T12:23:52Z",
-     "source": "chat",
-     "project": null,
-     "context": "序論の下書きで、VLMの低次視覚課題の弱点として引用",
-     "url": "https://arxiv.org/abs/2407.06581"
-    },
-    {
-     "at": "2026-12-03T13:48:02Z",
-     "source": "chat",
-     "project": null,
-     "context": "急所1: 近い・重なる要素でVLMが崩れる（Rと辿りにくさの交絡）",
-     "url": "https://arxiv.org/abs/2407.06581"
-    },
-    {
-     "at": "2026-12-03T23:20:02Z",
-     "source": "chat",
-     "project": null,
-     "context": "線の交差の判定などでVLMが失敗する先行例（記憶から）",
-     "url": "https://arxiv.org/abs/2407.06581"
-    }
-   ],
-   "title": "Vision language models are blind: failing to translate detailed visual features into words",
-   "authors": [
-    "Pooyan Rahmanzadehgervi",
-    "Logan Bolton",
-    "Mohammad Reza Taesiri",
-    "A. Nguyen"
-   ],
-   "year": 2024,
-   "venue": "Communications AI & Computing",
-   "abstract": "Large language models with vision capabilities (VLMs), such as GPT-4o and Gemini 1.5 Pro, achieve impressive results on many image-text benchmarks. However, it is unclear whether they heavily rely on their language model’s knowledge to score high or actually analyze the image. To answer this question, we propose BlindTest, a benchmark of 7 simple vision tasks–including deciding whether two circles are in contact, counting intersections between lines, identifying which letter is circled in a word, and counting circles in an Olympic-style logo. Surprisingly, 8 state-of-the-art VLMs reach only 0.46 accuracy on average, Claude 3.5 Sonnet being the best with 0.78 accuracy, well below our expectation of perfect performance (1.0). We observe these failures across varying image resolutions, line thicknesses, and prompts. Even thinking models do not perform reliably on BlindTest. We observe that VLMs fail most consistently when shapes or letters overlap or lie close together, i.e., when close examination of the input image is required. In contrast, when the visual elements are spaced farther apart or simplified, VLM accuracy can rise to near-perfect accuracy. Further linear-probe analyses show that the vision encoders of VLMs do extract the necessary features to solve BlindTest. Yet, the language models fail to convert this information into correct words. We introduce BlindTest, a suite of seven visual tasks designed to probe basic visual cognitive abilities in vision language models. BlindTest exposes a gap between VLMs’ perception and what their language models can express.",
-   "tldr": "It is observed that VLMs fail most consistently when shapes or letters overlap or lie close together, i.e., when close examination of the input image is required, and when the visual elements are spaced farther apart or simplified, VLM accuracy can rise to near-perfect accuracy.",
-   "citationCount": 252,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/ad12e9233dad5408da24b5581b05558f27b183f1",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "ad12e9233dad5408da24b5581b05558f27b183f1",
-    "arxiv": "2407.06581",
-    "doi": "10.1038/s44488-026-00020-0"
-   },
-   "key": "arxiv:2407.06581",
-   "verified": true,
-   "firstSeen": "2026-12-02T12:12:18Z",
-   "lastSeen": "2026-12-03T23:20:02Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-02T12:12:18Z",
-     "source": "chat",
-     "project": "storyline-vlm-reading",
      "context": "交差が経路追跡の主な失敗要因→入れ替わり誤りの仮説の根拠",
      "url": "https://arxiv.org/abs/2604.10999"
     },
@@ -1543,85 +1676,6 @@
    "verified": true,
    "firstSeen": "2026-12-03T23:20:02Z",
    "lastSeen": "2026-12-03T23:20:02Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-02T12:12:18Z",
-     "source": "chat",
-     "project": "storyline-vlm-reading",
-     "context": "近くの線があると線の追跡が崩れる。束の中の間隔の効き目の予想",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-03T06:43:12Z",
-     "source": "chat",
-     "project": null,
-     "context": "交差なしでも近い線へ乗り移る誤り。線の間隔とAIの読み取りの根拠",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-03T11:22:42Z",
-     "source": "chat",
-     "project": null,
-     "context": "横の相対（前後の time frame）には線をたどる必要。VLM はそこが弱い根拠",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-03T11:26:32Z",
-     "source": "chat",
-     "project": null,
-     "context": "本文で確認: 線の追跡は符号化器から崩れ、指示でも安定しない",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-03T12:23:52Z",
-     "source": "chat",
-     "project": null,
-     "context": "序論の下書きで、隣の線へ乗り移る誤りとして引用",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-03T13:38:28Z",
-     "source": "chat",
-     "project": null,
-     "context": "pilot2 の画像と数値の差を視覚の損失と言い切れない根拠（隣の線への乗り移り）",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-03T13:48:02Z",
-     "source": "chat",
-     "project": null,
-     "context": "急所1: 画像の誤りが線の追跡の失敗か意味の取り違えかの切り分け",
-     "url": "https://arxiv.org/abs/2605.15672"
-    }
-   ],
-   "title": "VLMs Trace Without Tracking: Diagnosing Failures in Visual Path Following",
-   "authors": [
-    "Hyesoo Hong",
-    "Minsoo Kim",
-    "Wonje Jeung",
-    "Sangyeon Yoon",
-    "Dongjae Jeon",
-    "Albert No"
-   ],
-   "year": 2026,
-   "venue": "arXiv.org",
-   "abstract": "Vision-language models (VLMs) perform strongly on multimodal benchmarks, yet their ability to reliably follow continuous visual structure remains unclear. We focus on path following, a basic operation that requires following a selected path through successive visual continuations. Before considering complex factors such as crossings or overlaps, we first test whether current VLMs can robustly follow a simple continuous line under controlled settings that remove such confounds. Across frontier models, we find that tracing is already fragile, with this vulnerability manifesting as unstable path preservation in the presence of other nearby paths. Analysis of internal representations shows that information needed to determine the correct path continuation becomes weaker, with this degradation already emerging in the visual encoding stage. Common remedies do not resolve this weakness: model scaling provides limited improvement, additional reasoning provides uneven gains at substantial cost, and explicit tracing instructions fail to stabilize performance. The same path-preservation failures and sensitivity to nearby paths persist in visually richer and more realistic settings, suggesting that current VLMs lack a robust mechanism for following a selected path.",
-   "tldr": "This work tests whether current VLMs can robustly follow a simple continuous line under controlled settings that remove such confounds, and finds that tracing is already fragile, with this vulnerability manifesting as unstable path preservation in the presence of other nearby paths.",
-   "citationCount": 1,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/8da14db068281c65704a4d0c17d1cd7d2b8a3c6b",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "8da14db068281c65704a4d0c17d1cd7d2b8a3c6b",
-    "arxiv": "2605.15672",
-    "doi": "10.48550/arxiv.2605.15672"
-   },
-   "key": "arxiv:2605.15672",
-   "verified": true,
-   "firstSeen": "2026-12-02T12:12:18Z",
-   "lastSeen": "2026-12-03T13:48:02Z"
   },
   {
    "refs": [
@@ -3540,39 +3594,6 @@
    "verified": true,
    "firstSeen": "2026-12-03T11:57:57Z",
    "lastSeen": "2026-12-03T11:57:57Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-03T11:54:47Z",
-     "source": "chat",
-     "project": null,
-     "context": "知覚の文献集め（色）: color difference vs size",
-     "url": "https://doi.org/10.2352/cic.2014.22.1.art00045"
-    }
-   ],
-   "title": "An Engineering Model for Color Difference as a Function of Size",
-   "authors": [
-    "M. Stone",
-    "D. Szafir",
-    "Vidya Setlur"
-   ],
-   "year": 2014,
-   "venue": "International Conference on Communications in Computing",
-   "abstract": "This work describes a ﬁrst step towards the creation of an engineering model for the perception of color difference as a function of size. Our approach is to non-uniformly rescale CIELAB using data from crowdsourced experiments, such as those run on Amazon Mechanical Turk. In such experiments, the inevitable variations in viewing conditions reﬂect the environment many applications must run in. Our goal is to create a useful model for design applications where it is important to make colors distinct, but for which a small set of highly distinct colors is inadequate.",
-   "tldr": "The approach is to non-uniformly rescale CIELAB using data from crowdsourced experiments, such as those run on Amazon Mechanical Turk, to create a useful model for design applications where it is important to make colors distinct, but for which a small set of highly distinct colors is inadequate.",
-   "citationCount": 65,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/fbf7e8e8ecc47eceee4e3f86e3eecf5b489a350b",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "fbf7e8e8ecc47eceee4e3f86e3eecf5b489a350b",
-    "doi": "10.2352/cic.2014.22.1.art00045"
-   },
-   "key": "doi:10.2352/cic.2014.22.1.art00045",
-   "verified": true,
-   "firstSeen": "2026-12-03T11:54:47Z",
-   "lastSeen": "2026-12-03T11:54:47Z"
   },
   {
    "refs": [
