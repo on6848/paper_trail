@@ -1,6 +1,237 @@
 {
- "updated": "2026-12-06T04:55:02+00:00",
+ "updated": "2026-12-06T04:58:48+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-06T00:04:25Z",
+     "source": "chat",
+     "project": "Storyline 近さ",
+     "context": "許容差は検出可能性でなく実質的重要性で決める根拠",
+     "url": "https://doi.org/10.1177/1948550617697177"
+    },
+    {
+     "at": "2026-12-06T04:57:32Z",
+     "source": "chat",
+     "project": "Storyline AI",
+     "context": "Codex：フェード比較の非劣性マージンの決め方",
+     "url": "https://doi.org/10.1177/1948550617697177"
+    }
+   ],
+   "title": "Equivalence Tests",
+   "authors": [
+    "D. Lakens"
+   ],
+   "year": 2017,
+   "venue": "Social Psychology and Personality Science",
+   "abstract": "Scientists should be able to provide support for the absence of a meaningful effect. Currently, researchers often incorrectly conclude an effect is absent based a nonsignificant result. A widely recommended approach within a frequentist framework is to test for equivalence. In equivalence tests, such as the two one-sided tests (TOST) procedure discussed in this article, an upper and lower equivalence bound is specified based on the smallest effect size of interest. The TOST procedure can be used to statistically reject the presence of effects large enough to be considered worthwhile. This practical primer with accompanying spreadsheet and R package enables psychologists to easily perform equivalence tests (and power analyses) by setting equivalence bounds based on standardized effect sizes and provides recommendations to prespecify equivalence bounds. Extending your statistical tool kit with equivalence tests is an easy way to improve your statistical and theoretical inferences.",
+   "tldr": "This practical primer with accompanying spreadsheet and R package enables psychologists to easily perform equivalence tests (and power analyses) by setting equivalence bounds based on standardized effect sizes and provides recommendations to prespecify equivalence limits.",
+   "citationCount": 1835,
+   "pdf": "https://doi.org/10.1177/1948550617697177",
+   "url": "https://www.semanticscholar.org/paper/3590ee5cd78891e1cdc95429ba3bedd0ae433704",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "3590ee5cd78891e1cdc95429ba3bedd0ae433704",
+    "doi": "10.1177/1948550617697177"
+   },
+   "key": "doi:10.1177/1948550617697177",
+   "verified": true,
+   "firstSeen": "2026-12-06T00:04:25Z",
+   "lastSeen": "2026-12-06T04:57:32Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-05T15:20:33Z",
+     "source": "chat",
+     "project": null,
+     "context": "点線は「不確か」の印として選ばれやすい。戻る線を点線でつなぐ案の注意点",
+     "url": "https://arxiv.org/abs/2308.04150"
+    },
+    {
+     "at": "2026-12-06T04:57:32Z",
+     "source": "chat",
+     "project": "Storyline AI",
+     "context": "Codex：線幅は点線や明度より多段階を区別しやすい（フェード比較）",
+     "url": "https://doi.org/10.1109/tvcg.2023.3326523"
+    }
+   ],
+   "title": "Perception of Line Attributes for Visualization",
+   "authors": [
+    "A. Sterzik",
+    "Nils Lichtenberg",
+    "Jana Wilms",
+    "M. Krone",
+    "D. Cunningham",
+    "K. Lawonn"
+   ],
+   "year": 2023,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": "Line attributes such as width and dashing are commonly used to encode information. However, many questions on the perception of line attributes remain, such as how many levels of attribute variation can be distinguished or which line attributes are the preferred choices for which tasks. We conducted three studies to develop guidelines for using stylized lines to encode scalar data. In our first study, participants drew stylized lines to encode uncertainty information. Uncertainty is usually visualized alongside other data. Therefore, alternative visual channels are important for the visualization of uncertainty. Additionally, uncertainty—e.g., in weather forecasts—is a familiar topic to most people. Thus, we picked it for our visualization scenarios in study 1. We used the results of our study to determine the most common line attributes for drawing uncertainty: Dashing, luminance, wave amplitude, and width. While those line attributes were especially common for drawing uncertainty, they are also commonly used in other areas. In studies 2 and 3, we investigated the discriminability of the line attributes determined in study 1. Studies 2 and 3 did not require specific application areas; thus, their results apply to visualizing any scalar data in line attributes. We evaluated the just-noticeable differences (JND) and derived recommendations for perceptually distinct line levels. We found that participants could discriminate considerably more levels for the line attribute width than for wave amplitude, dashing, or luminance.",
+   "tldr": "It is found that participants could discriminate considerably more levels for the line attribute width than for wave amplitude, dashing, or luminance, while those line attributes were especially common for drawing uncertainty, they are also commonly used in other areas.",
+   "citationCount": 8,
+   "pdf": "https://arxiv.org/pdf/2308.04150",
+   "url": "https://www.semanticscholar.org/paper/9076267d452d21cdbcf57bce6ea22a17ef1954ab",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "9076267d452d21cdbcf57bce6ea22a17ef1954ab",
+    "arxiv": "2308.04150",
+    "doi": "10.1109/tvcg.2023.3326523"
+   },
+   "key": "arxiv:2308.04150",
+   "verified": true,
+   "firstSeen": "2026-12-05T15:20:33Z",
+   "lastSeen": "2026-12-06T04:57:32Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:40:33Z",
+     "source": "chat",
+     "project": null,
+     "context": "Pure Distance Law を原典の代わりに本文で確認。間隔の比約1.5でまとまりが消える",
+     "url": "https://doi.org/10.1037/a0029333"
+    },
+    {
+     "at": "2026-12-03T11:54:06Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（記憶・ゲシュタルト）: perceptual grouping review",
+     "url": "https://doi.org/10.1037/a0029333"
+    },
+    {
+     "at": "2026-12-06T04:57:32Z",
+     "source": "chat",
+     "project": "Storyline AI",
+     "context": "Codex：近接と連続による群化の総説（点線の根拠）",
+     "url": "https://doi.org/10.1037/a0029333"
+    }
+   ],
+   "title": "A Century of Gestalt Psychology in Visual Perception I. Perceptual Grouping and Figure-Ground Organization",
+   "authors": [
+    "J. Wagemans",
+    "J. Elder",
+    "M. Kubovy",
+    "S. Palmer",
+    "Mary A. Peterson",
+    "Manish Singh",
+    "R. von der Heydt"
+   ],
+   "year": 2012,
+   "venue": "Psychological bulletin",
+   "abstract": "In 1912, Max Wertheimer published his paper on phi motion, widely recognized as the start of Gestalt psychology. Because of its continued relevance in modern psychology, this centennial anniversary is an excellent opportunity to take stock of what Gestalt psychology has offered and how it has changed since its inception. We first introduce the key findings and ideas in the Berlin school of Gestalt psychology, and then briefly sketch its development, rise, and fall. Next, we discuss its empirical and conceptual problems, and indicate how they are addressed in contemporary research on perceptual grouping and figure-ground organization. In particular, we review the principles of grouping, both classical (e.g., proximity, similarity, common fate, good continuation, closure, symmetry, parallelism) and new (e.g., synchrony, common region, element and uniform connectedness), and their role in contour integration and completion. We then review classic and new image-based principles of figure-ground organization, how it is influenced by past experience and attention, and how it relates to shape and depth perception. After an integrated review of the neural mechanisms involved in contour grouping, border-ownership, and figure-ground perception, we conclude by evaluating what modern vision science has offered compared to traditional Gestalt psychology, whether we can speak of a Gestalt revival, and where the remaining limitations and challenges lie. A better integration of this research tradition with the rest of vision science requires further progress regarding the conceptual and theoretical foundations of the Gestalt approach, which will be the focus of a second review paper.",
+   "tldr": "An integrated review of the neural mechanisms involved in contour grouping, border ownership, and figure-ground perception is concluded by evaluating what modern vision science has offered compared to traditional Gestalt psychology, whether the authors can speak of a Gestalt revival, and where the remaining limitations and challenges lie.",
+   "citationCount": 1553,
+   "pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3482144/",
+   "url": "https://www.semanticscholar.org/paper/43c9ad9d3f0e17cc486ebd5f5bceb6611ad7b068",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "43c9ad9d3f0e17cc486ebd5f5bceb6611ad7b068",
+    "doi": "10.1037/a0029333"
+   },
+   "key": "doi:10.1037/a0029333",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:40:33Z",
+   "lastSeen": "2026-12-06T04:57:32Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-06T04:57:32Z",
+     "source": "chat",
+     "project": "Storyline AI",
+     "context": "Codex：近接と共通色は競合する（カラーのフェード）",
+     "url": "https://doi.org/10.1068/p270417"
+    }
+   ],
+   "title": "Grouping by Proximity or Similarity? Competition between the Gestalt Principles in Vision",
+   "authors": [
+    "P. Quinlan",
+    "R. Wilton"
+   ],
+   "year": 1998,
+   "venue": "Perception",
+   "abstract": null,
+   "tldr": "To understand how the Gestalt principles operate it appears necessary to consider processes that operate within and between groups of elements that are initially identified on the basis of proximity.",
+   "citationCount": 123,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/b96f662ab4044d0407422399a31552990a8220bd",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "b96f662ab4044d0407422399a31552990a8220bd",
+    "doi": "10.1068/p270417"
+   },
+   "key": "doi:10.1068/p270417",
+   "verified": true,
+   "firstSeen": "2026-12-06T04:57:32Z",
+   "lastSeen": "2026-12-06T04:57:32Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-06T04:57:32Z",
+     "source": "chat",
+     "project": "Storyline AI",
+     "context": "Codex：点線の断片が1本に統合される条件（間隔の上限）",
+     "url": "https://doi.org/10.1016/0042-6989(93)90156-q"
+    }
+   ],
+   "title": "Contour integration by the human visual system: evidence for a local \"association field\".",
+   "authors": [
+    "D. Field",
+    "A. Hayes",
+    "R. Hess"
+   ],
+   "year": 1993,
+   "venue": "Vision Research",
+   "abstract": "The Gestalt law of \"good continuation\" has been used to describe a variety of phenomena demonstrating the importance of continuity in human perception. In this study, we consider how continuity may be represented by a visual system that filters spatial data using arrays of cells selective for orientation and spatial frequency. Many structures (e.g. fractal contours) show a form of redundancy which is well represented by the continuity of features as they vary across space and frequency. We suggest that it is possible to take advantage of the redundancy in continuous, but non-aligned features by associating the outputs of filters with similar tuning. Five experiments were performed, to determine the rules that govern the perception of continuity. Observers were presented with arrays of oriented, band-pass elements (Gabor patches) in which a subset of the elements was aligned along a \"jagged\" path. Using a forced-choice procedure, observers were found to be capable of identifying the path within a field of randomly-oriented elements even when the spacing between the elements was considerably larger than the size of any of the individual elements. Furthermore, when the elements were oriented at angles up to +/- 60 deg relative to one another, the path was reliably identified. Alignment of the elements along the path was found to play a large role in the ability to detect the path. Small variations in the alignment or aligning the elements orthogonally (i.e. \"side-to-side\" as opposed to \"end-to-end\") significantly reduced the observer's ability to detect the presence of a path. The results are discussed in terms of an \"association field\" which integrates information across neighboring filters tuned to similar orientations. We suggest that some of the processes involved in texture segregation may have a similar explanation.",
+   "tldr": "It is suggested that it is possible to take advantage of the redundancy in continuous, but non-aligned features by associating the outputs of filters with similar tuning, and suggest that some of the processes involved in texture segregation may have a similar explanation.",
+   "citationCount": 1755,
+   "pdf": "https://doi.org/10.1016/0042-6989(93)90156-q",
+   "url": "https://www.semanticscholar.org/paper/4bc789a006fa0b8a1e4f2cf51c021328fc8886cc",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "4bc789a006fa0b8a1e4f2cf51c021328fc8886cc",
+    "doi": "10.1016/0042-6989(93)90156-q"
+   },
+   "key": "doi:10.1016/0042-6989(93)90156-q",
+   "verified": true,
+   "firstSeen": "2026-12-06T04:57:32Z",
+   "lastSeen": "2026-12-06T04:57:32Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-06T04:57:32Z",
+     "source": "chat",
+     "project": "Storyline AI",
+     "context": "Codex：不透明度は明度・彩度と分離できない（Schoenlein ほか）",
+     "url": "https://doi.org/10.3758/s13414-025-03172-w"
+    }
+   ],
+   "title": "Understanding the opaque-is-more bias and saturated-is-more bias for colormap data visualizations",
+   "authors": [
+    "Melissa A. Schoenlein",
+    "Mouloukou D. Sidibe",
+    "Karen B. Schloss"
+   ],
+   "year": 2026,
+   "venue": "Attention, Perception, & Psychophysics",
+   "abstract": "When interpreting data visualizations, people have expectations of how colors should map onto quantities. These expectations are constructed from multiple biases, including the dark-is-more bias (darker colors represent larger quantities) and the opaque-is-more bias (regions appearing more opaque represent larger quantities), among others. The extent to which any one bias influences interpretations of data visualizations depends on the degree to which that bias is applicable for a given visualization (applicability principle) and its relative weight in combination with other biases (combination principle). However, basic questions remain concerning the perceptual conditions necessary to activate such biases so they become applicable. For example, in previous studies of the opaque-is-more bias, the test stimuli appeared to vary in opacity because they were created by interpolating between a “base” color and a background color, which was lighter or darker than the base color. As such, opacity variation was confounded with large lightness variation. From prior work, it is unknown whether the opaque-is-more bias can be activated without substantial lightness variation. Here, we varied opacity by varying colormap saturation relative to the background while reducing lightness contrast (holding L* in CIELAB constant). We found that the opaque-is-more bias can indeed be activated without substantial lightness variation. In the process, we also found evidence for a new, “saturated-is-more bias,” leading to expectations that regions greater in saturation map to larger magnitudes. These findings extend knowledge of how people infer meaning from visual features and can translate to inform design of effective information visualizations.",
+   "tldr": "It is found that the opaque-is-more bias can indeed be activated without substantial lightness variation, and there is evidence for a new, “saturated-is-more bias,” leading to expectations that regions greater in saturation map to larger magnitudes.",
+   "citationCount": 1,
+   "pdf": "https://link.springer.com/content/pdf/10.3758/s13414-025-03172-w.pdf",
+   "url": "https://www.semanticscholar.org/paper/8c8c0007d113001eb5cd794704382a4845d695d0",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "8c8c0007d113001eb5cd794704382a4845d695d0",
+    "doi": "10.3758/s13414-025-03172-w"
+   },
+   "key": "doi:10.3758/s13414-025-03172-w",
+   "verified": true,
+   "firstSeen": "2026-12-06T04:57:32Z",
+   "lastSeen": "2026-12-06T04:57:32Z"
+  },
   {
    "refs": [
     {
@@ -731,29 +962,31 @@
    ],
    "title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
    "authors": [
-    "Alexey Dosovitskiy",
-    "Lucas Beyer",
+    "A. Dosovitskiy",
+    "L. Beyer",
     "Alexander Kolesnikov",
     "Dirk Weissenborn",
-    "Xiaohua Zhai",
-    "Thomas Unterthiner",
+    "Xiao-Hua Zhai",
+    "T. Unterthiner",
     "Mostafa Dehghani",
-    "Matthias Minderer",
-    "Georg Heigold",
-    "Sylvain Gelly",
-    "Jakob Uszkoreit",
-    "Neil Houlsby"
+    "M. Minderer",
+    "G. Heigold",
+    "S. Gelly",
+    "J. Uszkoreit",
+    "N. Houlsby"
    ],
    "year": 2020,
-   "venue": "arXiv",
+   "venue": "International Conference on Learning Representations",
    "abstract": "While the Transformer architecture has become the de-facto standard for natural language processing tasks, its applications to computer vision remain limited. In vision, attention is either applied in conjunction with convolutional networks, or used to replace certain components of convolutional networks while keeping their overall structure in place. We show that this reliance on CNNs is not necessary and a pure transformer applied directly to sequences of image patches can perform very well on image classification tasks. When pre-trained on large amounts of data and transferred to multiple mid-sized or small image recognition benchmarks (ImageNet, CIFAR-100, VTAB, etc.), Vision Transformer (ViT) attains excellent results compared to state-of-the-art convolutional networks while requiring substantially fewer computational resources to train.",
-   "tldr": null,
-   "citationCount": null,
-   "pdf": "https://arxiv.org/pdf/2010.11929",
-   "url": "https://arxiv.org/abs/2010.11929",
-   "metaSource": "arxiv",
+   "tldr": "Vision Transformer (ViT) attains excellent results compared to state-of-the-art convolutional networks while requiring substantially fewer computational resources to train.",
+   "citationCount": 76566,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/268d347e8a55b5eb82fb5e7d2f800e33c75ab18a",
+   "metaSource": "semanticscholar",
    "ids": {
-    "arxiv": "2010.11929"
+    "arxiv": "2010.11929",
+    "s2": "268d347e8a55b5eb82fb5e7d2f800e33c75ab18a",
+    "doi": "10.48550/arxiv.2010.11929"
    },
    "key": "arxiv:2010.11929",
    "verified": true,
@@ -952,6 +1185,39 @@
     "doi": "10.1109/tvcg.2015.2467691"
    },
    "key": "doi:10.1109/tvcg.2015.2467691",
+   "verified": true,
+   "firstSeen": "2026-12-06T04:53:40Z",
+   "lastSeen": "2026-12-06T04:53:40Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-06T04:53:40Z",
+     "source": "chat",
+     "project": "Storyline AI",
+     "context": "近接の群化の元の実験（本文未確認）",
+     "url": null
+    }
+   ],
+   "title": "Grouping by Proximity and Multistability in Dot Lattices: A Quantitative Gestalt Theory",
+   "authors": [
+    "M. Kubovy",
+    "J. Wagemans"
+   ],
+   "year": 1995,
+   "venue": null,
+   "abstract": null,
+   "tldr": "A theory that predicts the probability of grouping by proximity in the six kinds of dot lattices by calculating the entropy of each lattice for each subject fit the data exceedingly well.",
+   "citationCount": 185,
+   "pdf": "https://lirias.kuleuven.be/handle/123456789/126726",
+   "url": "https://www.semanticscholar.org/paper/7db260ebba26a9a7adc9b087777a707e11c5302e",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "7db260ebba26a9a7adc9b087777a707e11c5302e",
+    "doi": "10.1111/j.1467-9280.1995.tb00597.x"
+   },
+   "key": "doi:10.1111/j.1467-9280.1995.tb00597.x",
    "verified": true,
    "firstSeen": "2026-12-06T04:53:40Z",
    "lastSeen": "2026-12-06T04:53:40Z"
@@ -1214,37 +1480,6 @@
    "verified": true,
    "firstSeen": "2026-12-06T04:41:49Z",
    "lastSeen": "2026-12-06T04:41:49Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-06T00:04:25Z",
-     "source": "chat",
-     "project": "Storyline 近さ",
-     "context": "許容差は検出可能性でなく実質的重要性で決める根拠",
-     "url": "https://doi.org/10.1177/1948550617697177"
-    }
-   ],
-   "title": "Equivalence Tests",
-   "authors": [
-    "D. Lakens"
-   ],
-   "year": 2017,
-   "venue": "Social Psychology and Personality Science",
-   "abstract": "Scientists should be able to provide support for the absence of a meaningful effect. Currently, researchers often incorrectly conclude an effect is absent based a nonsignificant result. A widely recommended approach within a frequentist framework is to test for equivalence. In equivalence tests, such as the two one-sided tests (TOST) procedure discussed in this article, an upper and lower equivalence bound is specified based on the smallest effect size of interest. The TOST procedure can be used to statistically reject the presence of effects large enough to be considered worthwhile. This practical primer with accompanying spreadsheet and R package enables psychologists to easily perform equivalence tests (and power analyses) by setting equivalence bounds based on standardized effect sizes and provides recommendations to prespecify equivalence bounds. Extending your statistical tool kit with equivalence tests is an easy way to improve your statistical and theoretical inferences.",
-   "tldr": "This practical primer with accompanying spreadsheet and R package enables psychologists to easily perform equivalence tests (and power analyses) by setting equivalence bounds based on standardized effect sizes and provides recommendations to prespecify equivalence limits.",
-   "citationCount": 1835,
-   "pdf": "https://doi.org/10.1177/1948550617697177",
-   "url": "https://www.semanticscholar.org/paper/3590ee5cd78891e1cdc95429ba3bedd0ae433704",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "3590ee5cd78891e1cdc95429ba3bedd0ae433704",
-    "doi": "10.1177/1948550617697177"
-   },
-   "key": "doi:10.1177/1948550617697177",
-   "verified": true,
-   "firstSeen": "2026-12-06T00:04:25Z",
-   "lastSeen": "2026-12-06T00:04:25Z"
   },
   {
    "refs": [
@@ -3436,43 +3671,6 @@
    "verified": true,
    "firstSeen": "2026-12-05T15:21:03Z",
    "lastSeen": "2026-12-05T15:21:03Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-05T15:20:33Z",
-     "source": "chat",
-     "project": null,
-     "context": "点線は「不確か」の印として選ばれやすい。戻る線を点線でつなぐ案の注意点",
-     "url": "https://arxiv.org/abs/2308.04150"
-    }
-   ],
-   "title": "Perception of Line Attributes for Visualization",
-   "authors": [
-    "A. Sterzik",
-    "Nils Lichtenberg",
-    "Jana Wilms",
-    "M. Krone",
-    "D. Cunningham",
-    "K. Lawonn"
-   ],
-   "year": 2023,
-   "venue": "IEEE Transactions on Visualization and Computer Graphics",
-   "abstract": "Line attributes such as width and dashing are commonly used to encode information. However, many questions on the perception of line attributes remain, such as how many levels of attribute variation can be distinguished or which line attributes are the preferred choices for which tasks. We conducted three studies to develop guidelines for using stylized lines to encode scalar data. In our first study, participants drew stylized lines to encode uncertainty information. Uncertainty is usually visualized alongside other data. Therefore, alternative visual channels are important for the visualization of uncertainty. Additionally, uncertainty—e.g., in weather forecasts—is a familiar topic to most people. Thus, we picked it for our visualization scenarios in study 1. We used the results of our study to determine the most common line attributes for drawing uncertainty: Dashing, luminance, wave amplitude, and width. While those line attributes were especially common for drawing uncertainty, they are also commonly used in other areas. In studies 2 and 3, we investigated the discriminability of the line attributes determined in study 1. Studies 2 and 3 did not require specific application areas; thus, their results apply to visualizing any scalar data in line attributes. We evaluated the just-noticeable differences (JND) and derived recommendations for perceptually distinct line levels. We found that participants could discriminate considerably more levels for the line attribute width than for wave amplitude, dashing, or luminance.",
-   "tldr": "It is found that participants could discriminate considerably more levels for the line attribute width than for wave amplitude, dashing, or luminance, while those line attributes were especially common for drawing uncertainty, they are also commonly used in other areas.",
-   "citationCount": 8,
-   "pdf": "https://arxiv.org/pdf/2308.04150",
-   "url": "https://www.semanticscholar.org/paper/9076267d452d21cdbcf57bce6ea22a17ef1954ab",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "9076267d452d21cdbcf57bce6ea22a17ef1954ab",
-    "arxiv": "2308.04150",
-    "doi": "10.1109/tvcg.2023.3326523"
-   },
-   "key": "arxiv:2308.04150",
-   "verified": true,
-   "firstSeen": "2026-12-05T15:20:33Z",
-   "lastSeen": "2026-12-05T15:20:33Z"
   },
   {
    "refs": [
@@ -8189,50 +8387,6 @@
    "verified": true,
    "firstSeen": "2026-12-03T11:54:26Z",
    "lastSeen": "2026-12-03T11:54:26Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-03T11:40:33Z",
-     "source": "chat",
-     "project": null,
-     "context": "Pure Distance Law を原典の代わりに本文で確認。間隔の比約1.5でまとまりが消える",
-     "url": "https://doi.org/10.1037/a0029333"
-    },
-    {
-     "at": "2026-12-03T11:54:06Z",
-     "source": "chat",
-     "project": null,
-     "context": "知覚の文献集め（記憶・ゲシュタルト）: perceptual grouping review",
-     "url": "https://doi.org/10.1037/a0029333"
-    }
-   ],
-   "title": "A Century of Gestalt Psychology in Visual Perception I. Perceptual Grouping and Figure-Ground Organization",
-   "authors": [
-    "J. Wagemans",
-    "J. Elder",
-    "M. Kubovy",
-    "S. Palmer",
-    "Mary A. Peterson",
-    "Manish Singh",
-    "R. von der Heydt"
-   ],
-   "year": 2012,
-   "venue": "Psychological bulletin",
-   "abstract": "In 1912, Max Wertheimer published his paper on phi motion, widely recognized as the start of Gestalt psychology. Because of its continued relevance in modern psychology, this centennial anniversary is an excellent opportunity to take stock of what Gestalt psychology has offered and how it has changed since its inception. We first introduce the key findings and ideas in the Berlin school of Gestalt psychology, and then briefly sketch its development, rise, and fall. Next, we discuss its empirical and conceptual problems, and indicate how they are addressed in contemporary research on perceptual grouping and figure-ground organization. In particular, we review the principles of grouping, both classical (e.g., proximity, similarity, common fate, good continuation, closure, symmetry, parallelism) and new (e.g., synchrony, common region, element and uniform connectedness), and their role in contour integration and completion. We then review classic and new image-based principles of figure-ground organization, how it is influenced by past experience and attention, and how it relates to shape and depth perception. After an integrated review of the neural mechanisms involved in contour grouping, border-ownership, and figure-ground perception, we conclude by evaluating what modern vision science has offered compared to traditional Gestalt psychology, whether we can speak of a Gestalt revival, and where the remaining limitations and challenges lie. A better integration of this research tradition with the rest of vision science requires further progress regarding the conceptual and theoretical foundations of the Gestalt approach, which will be the focus of a second review paper.",
-   "tldr": "An integrated review of the neural mechanisms involved in contour grouping, border ownership, and figure-ground perception is concluded by evaluating what modern vision science has offered compared to traditional Gestalt psychology, whether the authors can speak of a Gestalt revival, and where the remaining limitations and challenges lie.",
-   "citationCount": 1551,
-   "pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3482144/",
-   "url": "https://www.semanticscholar.org/paper/43c9ad9d3f0e17cc486ebd5f5bceb6611ad7b068",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "43c9ad9d3f0e17cc486ebd5f5bceb6611ad7b068",
-    "doi": "10.1037/a0029333"
-   },
-   "key": "doi:10.1037/a0029333",
-   "verified": true,
-   "firstSeen": "2026-12-03T11:40:33Z",
-   "lastSeen": "2026-12-03T11:54:06Z"
   },
   {
    "refs": [
