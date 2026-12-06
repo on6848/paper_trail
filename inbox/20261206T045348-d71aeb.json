@@ -1,0 +1,194 @@
+[
+ {
+  "url": "10.1109/TVCG.2013.196",
+  "title": "StoryFlow: Tracking the evolution of stories",
+  "context": "d_in=3×線幅・d_out=9×線幅の既定値（間隔の基準値の裏付け）",
+  "project": "Storyline AI",
+  "tags": [
+   "storyline",
+   "基準値"
+  ],
+  "source": "chat",
+  "at": "2026-12-06T04:53:40Z"
+ },
+ {
+  "url": "10.1109/TVCG.2012.212",
+  "title": "Design considerations for optimizing storyline visualizations",
+  "context": "線幅・間隔の値の確認先（本文未確認）",
+  "project": "Storyline AI",
+  "tags": [
+   "storyline",
+   "基準値"
+  ],
+  "source": "chat",
+  "at": "2026-12-06T04:53:40Z"
+ },
+ {
+  "url": "2508.19802",
+  "title": "Optimizing wiggle in storylines",
+  "context": "時刻の幅を移動量と曲率半径から決める方法",
+  "project": "Storyline AI",
+  "tags": [
+   "storyline"
+  ],
+  "source": "chat",
+  "at": "2026-12-06T04:53:40Z"
+ },
+ {
+  "url": "10.1111/cgf.70499",
+  "title": "The Story(line) so far: A survey on storyline visualization",
+  "context": "間隔を目的にした研究は2件のみ、近接の原理",
+  "project": "Storyline AI",
+  "tags": [
+   "storyline",
+   "サーベイ"
+  ],
+  "source": "chat",
+  "at": "2026-12-06T04:53:40Z"
+ },
+ {
+  "url": "10.1006/cogp.1997.0673",
+  "title": "On the lawfulness of grouping by proximity",
+  "context": "近接による群化の強さは間隔の比で決まる（比1.5の根拠）",
+  "project": "Storyline AI",
+  "tags": [
+   "知覚",
+   "基準値"
+  ],
+  "source": "chat",
+  "at": "2026-12-06T04:53:40Z"
+ },
+ {
+  "url": "",
+  "title": "Grouping by proximity and multistability in dot lattices: A quantitative Gestalt theory",
+  "context": "近接の群化の元の実験（本文未確認）",
+  "project": "Storyline AI",
+  "tags": [
+   "知覚"
+  ],
+  "source": "chat",
+  "at": "2026-12-06T04:53:40Z"
+ },
+ {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2772078/",
+  "title": "The uncrowded window of object recognition",
+  "context": "Bouma の法則（臨界間隔）の確認",
+  "project": "Storyline AI",
+  "tags": [
+   "知覚"
+  ],
+  "source": "chat",
+  "at": "2026-12-06T04:53:40Z"
+ },
+ {
+  "url": "10.1038/226177a0",
+  "title": "Interaction effects in parafoveal letter recognition",
+  "context": "Bouma の法則の原典",
+  "project": "Storyline AI",
+  "tags": [
+   "知覚"
+  ],
+  "source": "chat",
+  "at": "2026-12-06T04:53:40Z"
+ },
+ {
+  "url": "2407.06581",
+  "title": "Vision language models are blind: Failing to translate detailed visual features into words",
+  "context": "VLMは細い線の交差・接触で誤る。w=4pxはその細い条件と同じ",
+  "project": "Storyline AI",
+  "tags": [
+   "VLM",
+   "基準値"
+  ],
+  "source": "chat",
+  "at": "2026-12-06T04:53:40Z"
+ },
+ {
+  "url": "2010.11929",
+  "title": "An image is worth 16x16 words: Transformers for image recognition at scale",
+  "context": "視覚エンコーダのパッチの大きさ",
+  "project": "Storyline AI",
+  "tags": [
+   "VLM"
+  ],
+  "source": "chat",
+  "at": "2026-12-06T04:53:40Z"
+ },
+ {
+  "url": "",
+  "title": "Common region: A new principle of perceptual grouping",
+  "context": "帯で囲む群化（数値の基準は未確認）",
+  "project": "Storyline AI",
+  "tags": [
+   "知覚"
+  ],
+  "source": "chat",
+  "at": "2026-12-06T04:53:40Z"
+ },
+ {
+  "url": "10.1080/00401706.1979.10489755",
+  "title": "Comparison of three methods for selecting values of input variables in the analysis of output from a computer code",
+  "context": "Codex r4：全域探索のLatin hypercube計画",
+  "project": "Storyline AI",
+  "tags": [
+   "実験計画"
+  ],
+  "source": "chat",
+  "at": "2026-12-06T04:53:40Z"
+ },
+ {
+  "url": "10.1111/j.2517-6161.1951.tb00067.x",
+  "title": "On the experimental attainment of optimum conditions",
+  "context": "Codex r4：応答曲面法・中心複合計画",
+  "project": "Storyline AI",
+  "tags": [
+   "実験計画"
+  ],
+  "source": "chat",
+  "at": "2026-12-06T04:53:40Z"
+ },
+ {
+  "url": "10.1109/INFVIS.2005.1532139",
+  "title": "Parallel Sets: Interactive exploration and visual analysis of categorical data",
+  "context": "Codex r4：空白0の帯表現の前例",
+  "project": "Storyline AI",
+  "tags": [
+   "可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-06T04:53:40Z"
+ },
+ {
+  "url": "10.1109/TVCG.2006.147",
+  "title": "Hierarchical edge bundles: Visualization of adjacency relations in hierarchical data",
+  "context": "Codex r4：束ねると個々の線が曖昧になる",
+  "project": "Storyline AI",
+  "tags": [
+   "可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-06T04:53:40Z"
+ },
+ {
+  "url": "10.1145/2254556.2254670",
+  "title": "An empirical study on the impact of edge bundling on user comprehension of graphs",
+  "context": "Codex r4：束ねは個線の追跡を悪くする",
+  "project": "Storyline AI",
+  "tags": [
+   "可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-06T04:53:40Z"
+ },
+ {
+  "url": "10.1109/TVCG.2015.2467691",
+  "title": "AmbiguityVis: Visualization of ambiguity in graph layouts",
+  "context": "Codex r4：束ねの曖昧さ",
+  "project": "Storyline AI",
+  "tags": [
+   "可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-06T04:53:40Z"
+ }
+]
