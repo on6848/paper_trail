@@ -1,6 +1,265 @@
 {
- "updated": "2026-12-06T00:04:50+00:00",
+ "updated": "2026-12-06T04:42:19+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-06T04:41:49Z",
+     "source": "chat",
+     "project": "Storyline 研究",
+     "context": "描画の値の粗→細探索＝適応的心理物理手続きの根拠",
+     "url": "https://doi.org/10.3758/BF03194543"
+    }
+   ],
+   "title": "Adaptive procedures in psychophysical research",
+   "authors": [
+    "M. Leek"
+   ],
+   "year": 2001,
+   "venue": "Perception & Psychophysics",
+   "abstract": null,
+   "tldr": "The general development of adaptive procedures is described, and typically, a threshold value is measured using these methods, and, in some cases, other characteristics of the psychometric function underlying perceptual performance, such as slope, may be developed.",
+   "citationCount": 867,
+   "pdf": "https://link.springer.com/content/pdf/10.3758/BF03194543.pdf",
+   "url": "https://www.semanticscholar.org/paper/e41fa48cfb1ec6821c8e09d7179522bf2b6e1f0b",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "e41fa48cfb1ec6821c8e09d7179522bf2b6e1f0b",
+    "doi": "10.3758/bf03194543"
+   },
+   "key": "doi:10.3758/bf03194543",
+   "verified": true,
+   "firstSeen": "2026-12-06T04:41:49Z",
+   "lastSeen": "2026-12-06T04:41:49Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-06T04:41:49Z",
+     "source": "chat",
+     "project": "Storyline 研究",
+     "context": "読みすぎ・見落としを心理測定関数で当てはめる",
+     "url": "https://doi.org/10.3758/BF03194544"
+    }
+   ],
+   "title": "The psychometric function: I. Fitting, sampling, and goodness of fit",
+   "authors": [
+    "Felix Wichmann",
+    "N. Hill"
+   ],
+   "year": 2001,
+   "venue": "Perception & Psychophysics",
+   "abstract": null,
+   "tldr": "An integrated approach to fitting psychometric functions, assessing the goodness of fit, and providing confidence intervals for the function’s parameters and other estimates derived from them, for the purposes of hypothesis testing is described.",
+   "citationCount": 1876,
+   "pdf": "https://link.springer.com/content/pdf/10.3758/BF03194544.pdf",
+   "url": "https://www.semanticscholar.org/paper/d28736ca6099b3782105dcb4f89b6b31395ac709",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "d28736ca6099b3782105dcb4f89b6b31395ac709",
+    "doi": "10.3758/bf03194544"
+   },
+   "key": "doi:10.3758/bf03194544",
+   "verified": true,
+   "firstSeen": "2026-12-06T04:41:49Z",
+   "lastSeen": "2026-12-06T04:41:49Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-06T04:41:49Z",
+     "source": "chat",
+     "project": "Storyline 研究",
+     "context": "閾値・選択点の信頼区間をブートストラップで出す",
+     "url": "https://doi.org/10.3758/BF03194545"
+    }
+   ],
+   "title": "The psychometric function: II. Bootstrap-based confidence intervals and sampling",
+   "authors": [
+    "Felix Wichmann",
+    "N. Hill"
+   ],
+   "year": 2001,
+   "venue": "Perception & Psychophysics",
+   "abstract": null,
+   "tldr": "The present paper’s principal topic is the estimation of the variability of fitted parameters and derived quantities, such as thresholds and slopes, and introduces improved confidence intervals that improve on the parametric and percentile-based bootstrap confidence intervals previously used.",
+   "citationCount": 915,
+   "pdf": "https://link.springer.com/content/pdf/10.3758/BF03194545.pdf",
+   "url": "https://www.semanticscholar.org/paper/5c1ed0ac1e5f3fe3f7959740cbdda285c00b42e7",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "5c1ed0ac1e5f3fe3f7959740cbdda285c00b42e7",
+    "doi": "10.3758/bf03194545"
+   },
+   "key": "doi:10.3758/bf03194545",
+   "verified": true,
+   "firstSeen": "2026-12-06T04:41:49Z",
+   "lastSeen": "2026-12-06T04:41:49Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-06T04:41:49Z",
+     "source": "chat",
+     "project": "Storyline 研究",
+     "context": "頭打ちの点を区分回帰（segmented regression）で推定",
+     "url": "https://doi.org/10.1002/sim.1545"
+    }
+   ],
+   "title": "Estimating regression models with unknown break‐points",
+   "authors": [
+    "V. Muggeo"
+   ],
+   "year": 2003,
+   "venue": "Statistics in Medicine",
+   "abstract": null,
+   "tldr": "This paper deals with fitting piecewise terms in regression models where one or more break-points are true parameters of the model and a simple linearization technique is called for, taking advantage of the linear formulation of the problem.",
+   "citationCount": 2439,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/ea98fdd35ca740e73e148e48df1248f210d7d879",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "ea98fdd35ca740e73e148e48df1248f210d7d879",
+    "doi": "10.1002/sim.1545"
+   },
+   "key": "doi:10.1002/sim.1545",
+   "verified": true,
+   "firstSeen": "2026-12-06T04:41:49Z",
+   "lastSeen": "2026-12-06T04:41:49Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-06T04:41:49Z",
+     "source": "chat",
+     "project": "Storyline 研究",
+     "context": "飽和曲線（Emax）と最小有効量 MED の考え方",
+     "url": "https://doi.org/10.1111/j.1541-0420.2005.00344.x"
+    }
+   ],
+   "title": "Combining Multiple Comparisons and Modeling Techniques in Dose‐Response Studies",
+   "authors": [
+    "F. Bretz",
+    "J. Pinheiro",
+    "Michael J. Branson"
+   ],
+   "year": 2005,
+   "venue": "Biometrics",
+   "abstract": null,
+   "tldr": "A unified strategy to the analysis of data from dose‐ response studies is described which combines multiple comparison and modeling techniques and assumes the existence of several candidate parametric models and uses multiple comparison techniques to choose the one most likely to represent the true underlying dose‐response curve, while preserving the family‐wise error rate.",
+   "citationCount": 419,
+   "pdf": "http://www.meduniwien.ac.at/wbs/2006_13_Maerz_Bretz.pdf",
+   "url": "https://www.semanticscholar.org/paper/6501f5f487576a1d9bb54a29e942bd485abddc62",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "6501f5f487576a1d9bb54a29e942bd485abddc62",
+    "doi": "10.1111/j.1541-0420.2005.00344.x"
+   },
+   "key": "doi:10.1111/j.1541-0420.2005.00344.x",
+   "verified": true,
+   "firstSeen": "2026-12-06T04:41:49Z",
+   "lastSeen": "2026-12-06T04:41:49Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-06T04:41:49Z",
+     "source": "chat",
+     "project": "Storyline 研究",
+     "context": "曲線の折れ点検出。主基準には弱い探索的指標",
+     "url": "https://doi.org/10.1109/ICDCSW.2011.20"
+    }
+   ],
+   "title": "Finding a \"Kneedle\" in a Haystack: Detecting Knee Points in System Behavior",
+   "authors": [
+    "Ville A. Satopaa",
+    "Jeannie R. Albrecht",
+    "David E. Irwin",
+    "Barath Raghavan"
+   ],
+   "year": 2011,
+   "venue": "International Conference on Distributed Computing Systems Workshops",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 1510,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/16a57d85228b77ed15db85700e3508210837feba",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "16a57d85228b77ed15db85700e3508210837feba",
+    "doi": "10.1109/icdcsw.2011.20"
+   },
+   "key": "doi:10.1109/icdcsw.2011.20",
+   "verified": true,
+   "firstSeen": "2026-12-06T04:41:49Z",
+   "lastSeen": "2026-12-06T04:41:49Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-06T04:41:49Z",
+     "source": "chat",
+     "project": "Storyline 研究",
+     "context": "同じ物語で区間選択と精査を行う二重使用の危険",
+     "url": "https://doi.org/10.1038/nn.2303"
+    }
+   ],
+   "title": "Circular analysis in systems neuroscience – the dangers of double dipping",
+   "authors": [
+    "N. Kriegeskorte",
+    "W. K. Simmons",
+    "P. Bellgowan",
+    "C. Baker"
+   ],
+   "year": 2009,
+   "venue": "Nature Neuroscience",
+   "abstract": "A neuroscientific experiment typically generates a large amount of data, of which only a small fraction is analyzed in detail and presented in a publication. However, selection among noisy measurements can render circular an otherwise appropriate analysis and invalidate results. Here we argue that systems neuroscience needs to adjust some widespread practices to avoid the circularity that can arise from selection. In particular, 'double dipping', the use of the same dataset for selection and selective analysis, will give distorted descriptive statistics and invalid statistical inference whenever the results statistics are not inherently independent of the selection criteria under the null hypothesis. To demonstrate the problem, we apply widely used analyses to noise data known to not contain the experimental effects in question. Spurious effects can appear in the context of both univariate activation analysis and multivariate pattern-information analysis. We suggest a policy for avoiding circularity.",
+   "tldr": "It is argued that systems neuroscience needs to adjust some widespread practices to avoid the circularity that can arise from selection, and 'double dipping' the use of the same dataset for selection and selective analysis is suggested.",
+   "citationCount": 2965,
+   "pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2841687/",
+   "url": "https://www.semanticscholar.org/paper/13eb77434b41b977164d59fc5f4c2907aba1f4f3",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "13eb77434b41b977164d59fc5f4c2907aba1f4f3",
+    "doi": "10.1038/nn.2303"
+   },
+   "key": "doi:10.1038/nn.2303",
+   "verified": true,
+   "firstSeen": "2026-12-06T04:41:49Z",
+   "lastSeen": "2026-12-06T04:41:49Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-06T04:41:49Z",
+     "source": "chat",
+     "project": "Storyline 研究",
+     "context": "物語でまとめたクラスタ・ブートストラップの根拠",
+     "url": "https://doi.org/10.1111/j.1467-9868.2007.00593.x"
+    }
+   ],
+   "title": "Bootstrapping clustered data",
+   "authors": [
+    "C. Field",
+    "A. Welsh"
+   ],
+   "year": 2007,
+   "venue": null,
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 707,
+   "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1467-9868.2007.00593.x",
+   "url": "https://www.semanticscholar.org/paper/20268778b9cfef7211121ea01675c7c14ee45415",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "20268778b9cfef7211121ea01675c7c14ee45415",
+    "doi": "10.1111/j.1467-9868.2007.00593.x"
+   },
+   "key": "doi:10.1111/j.1467-9868.2007.00593.x",
+   "verified": true,
+   "firstSeen": "2026-12-06T04:41:49Z",
+   "lastSeen": "2026-12-06T04:41:49Z"
+  },
   {
    "refs": [
     {
