@@ -1,6 +1,218 @@
 {
- "updated": "2026-12-06T05:08:31+00:00",
+ "updated": "2026-12-06T05:11:33+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-06T05:07:57Z",
+     "source": "chat",
+     "project": "Storyline AI",
+     "context": "Codex：交差で片方を切る描き方の予備的ユーザ研究（Rusu ほか）",
+     "url": "https://doi.org/10.1109/iv.2011.63"
+    },
+    {
+     "at": "2026-12-06T05:11:02Z",
+     "source": "chat",
+     "project": "Storyline AI",
+     "context": "Z順：交差で片方を切る描き方",
+     "url": "https://doi.org/10.1109/iv.2011.63"
+    }
+   ],
+   "title": "Using the Gestalt Principle of Closure to Alleviate the Edge Crossing Problem in Graph Drawings",
+   "authors": [
+    "Amalia I. Rusu",
+    "Andrew J. Fabian",
+    "R. Jianu",
+    "A. Rusu"
+   ],
+   "year": 2011,
+   "venue": "International Conference on Information Visualisation",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 41,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/4c1249f7b9d2ad21b06d10e9390460220cbb7534",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "4c1249f7b9d2ad21b06d10e9390460220cbb7534",
+    "doi": "10.1109/iv.2011.63"
+   },
+   "key": "doi:10.1109/iv.2011.63",
+   "verified": true,
+   "firstSeen": "2026-12-06T05:07:57Z",
+   "lastSeen": "2026-12-06T05:11:02Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-06T05:07:57Z",
+     "source": "chat",
+     "project": "Storyline AI",
+     "context": "Codex：図として見る領域は形が顕著で分解能が高い（Hecht ほか）",
+     "url": "https://doi.org/10.3758/s13414-016-1099-2"
+    },
+    {
+     "at": "2026-12-06T05:11:02Z",
+     "source": "chat",
+     "project": "Storyline AI",
+     "context": "Z順：図として見る領域は空間分解能が高い",
+     "url": "https://doi.org/10.3758/s13414-016-1099-2"
+    }
+   ],
+   "title": "Enhanced spatial resolution on figures versus grounds",
+   "authors": [
+    "Lauren N. Hecht",
+    "J. Cosman",
+    "Shaun P. Vecera"
+   ],
+   "year": 2016,
+   "venue": "Attention, Perception, & Psychophysics",
+   "abstract": "Much is known about the cues that determine figure–ground assignment, but less is known about the consequences of figure–ground assignment on later visual processing. Previous work has demonstrated that regions assigned figural status are subjectively more shape-like and salient than background regions. The increase in subjective salience of figural regions could be caused by a number of processes, one of which may be enhanced perceptual processing (e.g., an enhanced neural representation) of figures relative to grounds. We explored this hypothesis by having observers perform a perceptually demanding spatial resolution task in which targets appeared on either figure or ground regions. To rule out a purely attentional account of figural salience, observers discriminated targets on the basis of a region’s color (red or green), which was equally likely to define the figure or the ground. The results of our experiments showed that targets appearing on figures were discriminated more accurately than those appearing in ground regions. In addition, targets appearing on figures were discriminated better than those presented in regions considered figurally neutral, but targets appearing within ground regions were discriminated more poorly than those appearing in figurally neutral regions. Taken together, our findings suggest that when two regions share a contour, regions assigned as figure are perceptually enhanced, whereas regions assigned as ground are perceptually suppressed.",
+   "tldr": "The results of these experiments suggest that when two regions share a contour, regions assigned as figure are perceptually enhanced, whereas regions assign as ground are perceptally suppressed.",
+   "citationCount": 4,
+   "pdf": "https://link.springer.com/content/pdf/10.3758/s13414-016-1099-2.pdf",
+   "url": "https://www.semanticscholar.org/paper/1c95e13c27d2ca887190466165fb45215dbcda9c",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "1c95e13c27d2ca887190466165fb45215dbcda9c",
+    "doi": "10.3758/s13414-016-1099-2"
+   },
+   "key": "doi:10.3758/s13414-016-1099-2",
+   "verified": true,
+   "firstSeen": "2026-12-06T05:07:57Z",
+   "lastSeen": "2026-12-06T05:11:02Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-06T05:07:57Z",
+     "source": "chat",
+     "project": "Storyline AI",
+     "context": "Codex：図地の組織化と注意の相互作用（Qiu ほか）",
+     "url": "https://doi.org/10.1038/nn1989"
+    },
+    {
+     "at": "2026-12-06T05:11:02Z",
+     "source": "chat",
+     "project": "Storyline AI",
+     "context": "Z順：図地の組織化と注意",
+     "url": "https://doi.org/10.1038/nn1989"
+    }
+   ],
+   "title": "Figure-ground mechanisms provide structure for selective attention",
+   "authors": [
+    "Fang-Tu T. Qiu",
+    "T. Sugihara",
+    "R. von der Heydt"
+   ],
+   "year": 2007,
+   "venue": "Nature Neuroscience",
+   "abstract": null,
+   "tldr": "It is shown that the influences of figure-ground organization and volitional (top-down) attention converge in single neurons of area V2 in Macaca mulatta, suggesting that the neural network that creates figure-Ground organization also provides the interface for the top-down selection process.",
+   "citationCount": 232,
+   "pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2666969/",
+   "url": "https://www.semanticscholar.org/paper/95867d4c49dbce5e5f1ff0829a767f25ea28fa98",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "95867d4c49dbce5e5f1ff0829a767f25ea28fa98",
+    "doi": "10.1038/nn1989"
+   },
+   "key": "doi:10.1038/nn1989",
+   "verified": true,
+   "firstSeen": "2026-12-06T05:07:57Z",
+   "lastSeen": "2026-12-06T05:11:02Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-05T15:20:33Z",
+     "source": "chat",
+     "project": null,
+     "context": "点線は「不確か」の印として選ばれやすい。戻る線を点線でつなぐ案の注意点",
+     "url": "https://arxiv.org/abs/2308.04150"
+    },
+    {
+     "at": "2026-12-06T04:57:32Z",
+     "source": "chat",
+     "project": "Storyline AI",
+     "context": "Codex：線幅は点線や明度より多段階を区別しやすい（フェード比較）",
+     "url": "https://doi.org/10.1109/tvcg.2023.3326523"
+    },
+    {
+     "at": "2026-12-06T05:11:02Z",
+     "source": "chat",
+     "project": "Storyline AI",
+     "context": "Codex：線幅は点線や明度より多段階を区別しやすい（Crossref で題名を確認し訂正）",
+     "url": "https://doi.org/10.1109/tvcg.2023.3326523"
+    }
+   ],
+   "title": "Perception of Line Attributes for Visualization",
+   "authors": [
+    "A. Sterzik",
+    "Nils Lichtenberg",
+    "Jana Wilms",
+    "M. Krone",
+    "D. Cunningham",
+    "K. Lawonn"
+   ],
+   "year": 2023,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": "Line attributes such as width and dashing are commonly used to encode information. However, many questions on the perception of line attributes remain, such as how many levels of attribute variation can be distinguished or which line attributes are the preferred choices for which tasks. We conducted three studies to develop guidelines for using stylized lines to encode scalar data. In our first study, participants drew stylized lines to encode uncertainty information. Uncertainty is usually visualized alongside other data. Therefore, alternative visual channels are important for the visualization of uncertainty. Additionally, uncertainty—e.g., in weather forecasts—is a familiar topic to most people. Thus, we picked it for our visualization scenarios in study 1. We used the results of our study to determine the most common line attributes for drawing uncertainty: Dashing, luminance, wave amplitude, and width. While those line attributes were especially common for drawing uncertainty, they are also commonly used in other areas. In studies 2 and 3, we investigated the discriminability of the line attributes determined in study 1. Studies 2 and 3 did not require specific application areas; thus, their results apply to visualizing any scalar data in line attributes. We evaluated the just-noticeable differences (JND) and derived recommendations for perceptually distinct line levels. We found that participants could discriminate considerably more levels for the line attribute width than for wave amplitude, dashing, or luminance.",
+   "tldr": "It is found that participants could discriminate considerably more levels for the line attribute width than for wave amplitude, dashing, or luminance, while those line attributes were especially common for drawing uncertainty, they are also commonly used in other areas.",
+   "citationCount": 8,
+   "pdf": "https://arxiv.org/pdf/2308.04150",
+   "url": "https://www.semanticscholar.org/paper/9076267d452d21cdbcf57bce6ea22a17ef1954ab",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "9076267d452d21cdbcf57bce6ea22a17ef1954ab",
+    "arxiv": "2308.04150",
+    "doi": "10.1109/tvcg.2023.3326523"
+   },
+   "key": "arxiv:2308.04150",
+   "verified": true,
+   "firstSeen": "2026-12-05T15:20:33Z",
+   "lastSeen": "2026-12-06T05:11:02Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-06T04:57:32Z",
+     "source": "chat",
+     "project": "Storyline AI",
+     "context": "Codex：不透明度は明度・彩度と分離できない（Schoenlein ほか）",
+     "url": "https://doi.org/10.3758/s13414-025-03172-w"
+    },
+    {
+     "at": "2026-12-06T05:11:02Z",
+     "source": "chat",
+     "project": "Storyline AI",
+     "context": "Codex：不透明度は明度・彩度と分離できない（題名を Crossref で確認）",
+     "url": "https://doi.org/10.3758/s13414-025-03172-w"
+    }
+   ],
+   "title": "Understanding the opaque-is-more bias and saturated-is-more bias for colormap data visualizations",
+   "authors": [
+    "Melissa A. Schoenlein",
+    "Mouloukou D. Sidibe",
+    "Karen B. Schloss"
+   ],
+   "year": 2026,
+   "venue": "Attention, Perception, & Psychophysics",
+   "abstract": "When interpreting data visualizations, people have expectations of how colors should map onto quantities. These expectations are constructed from multiple biases, including the dark-is-more bias (darker colors represent larger quantities) and the opaque-is-more bias (regions appearing more opaque represent larger quantities), among others. The extent to which any one bias influences interpretations of data visualizations depends on the degree to which that bias is applicable for a given visualization (applicability principle) and its relative weight in combination with other biases (combination principle). However, basic questions remain concerning the perceptual conditions necessary to activate such biases so they become applicable. For example, in previous studies of the opaque-is-more bias, the test stimuli appeared to vary in opacity because they were created by interpolating between a “base” color and a background color, which was lighter or darker than the base color. As such, opacity variation was confounded with large lightness variation. From prior work, it is unknown whether the opaque-is-more bias can be activated without substantial lightness variation. Here, we varied opacity by varying colormap saturation relative to the background while reducing lightness contrast (holding L* in CIELAB constant). We found that the opaque-is-more bias can indeed be activated without substantial lightness variation. In the process, we also found evidence for a new, “saturated-is-more bias,” leading to expectations that regions greater in saturation map to larger magnitudes. These findings extend knowledge of how people infer meaning from visual features and can translate to inform design of effective information visualizations.",
+   "tldr": "It is found that the opaque-is-more bias can indeed be activated without substantial lightness variation, and there is evidence for a new, “saturated-is-more bias,” leading to expectations that regions greater in saturation map to larger magnitudes.",
+   "citationCount": 1,
+   "pdf": "https://link.springer.com/content/pdf/10.3758/s13414-025-03172-w.pdf",
+   "url": "https://www.semanticscholar.org/paper/8c8c0007d113001eb5cd794704382a4845d695d0",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "8c8c0007d113001eb5cd794704382a4845d695d0",
+    "doi": "10.3758/s13414-025-03172-w"
+   },
+   "key": "doi:10.3758/s13414-025-03172-w",
+   "verified": true,
+   "firstSeen": "2026-12-06T04:57:32Z",
+   "lastSeen": "2026-12-06T05:11:02Z"
+  },
   {
    "refs": [
     {
@@ -76,106 +288,6 @@
     "doi": "10.1016/j.comgeo.2008.05.005"
    },
    "key": "arxiv:0705.0413",
-   "verified": true,
-   "firstSeen": "2026-12-06T05:07:57Z",
-   "lastSeen": "2026-12-06T05:07:57Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-06T05:07:57Z",
-     "source": "chat",
-     "project": "Storyline AI",
-     "context": "Codex：交差で片方を切る描き方の予備的ユーザ研究（Rusu ほか）",
-     "url": "https://doi.org/10.1109/iv.2011.63"
-    }
-   ],
-   "title": "Using the Gestalt Principle of Closure to Alleviate the Edge Crossing Problem in Graph Drawings",
-   "authors": [
-    "Amalia I. Rusu",
-    "Andrew J. Fabian",
-    "R. Jianu",
-    "A. Rusu"
-   ],
-   "year": 2011,
-   "venue": "International Conference on Information Visualisation",
-   "abstract": null,
-   "tldr": null,
-   "citationCount": 41,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/4c1249f7b9d2ad21b06d10e9390460220cbb7534",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "4c1249f7b9d2ad21b06d10e9390460220cbb7534",
-    "doi": "10.1109/iv.2011.63"
-   },
-   "key": "doi:10.1109/iv.2011.63",
-   "verified": true,
-   "firstSeen": "2026-12-06T05:07:57Z",
-   "lastSeen": "2026-12-06T05:07:57Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-06T05:07:57Z",
-     "source": "chat",
-     "project": "Storyline AI",
-     "context": "Codex：図として見る領域は形が顕著で分解能が高い（Hecht ほか）",
-     "url": "https://doi.org/10.3758/s13414-016-1099-2"
-    }
-   ],
-   "title": "Enhanced spatial resolution on figures versus grounds",
-   "authors": [
-    "Lauren N. Hecht",
-    "J. Cosman",
-    "Shaun P. Vecera"
-   ],
-   "year": 2016,
-   "venue": "Attention, Perception, & Psychophysics",
-   "abstract": "Much is known about the cues that determine figure–ground assignment, but less is known about the consequences of figure–ground assignment on later visual processing. Previous work has demonstrated that regions assigned figural status are subjectively more shape-like and salient than background regions. The increase in subjective salience of figural regions could be caused by a number of processes, one of which may be enhanced perceptual processing (e.g., an enhanced neural representation) of figures relative to grounds. We explored this hypothesis by having observers perform a perceptually demanding spatial resolution task in which targets appeared on either figure or ground regions. To rule out a purely attentional account of figural salience, observers discriminated targets on the basis of a region’s color (red or green), which was equally likely to define the figure or the ground. The results of our experiments showed that targets appearing on figures were discriminated more accurately than those appearing in ground regions. In addition, targets appearing on figures were discriminated better than those presented in regions considered figurally neutral, but targets appearing within ground regions were discriminated more poorly than those appearing in figurally neutral regions. Taken together, our findings suggest that when two regions share a contour, regions assigned as figure are perceptually enhanced, whereas regions assigned as ground are perceptually suppressed.",
-   "tldr": "The results of these experiments suggest that when two regions share a contour, regions assigned as figure are perceptually enhanced, whereas regions assign as ground are perceptally suppressed.",
-   "citationCount": 4,
-   "pdf": "https://link.springer.com/content/pdf/10.3758/s13414-016-1099-2.pdf",
-   "url": "https://www.semanticscholar.org/paper/1c95e13c27d2ca887190466165fb45215dbcda9c",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "1c95e13c27d2ca887190466165fb45215dbcda9c",
-    "doi": "10.3758/s13414-016-1099-2"
-   },
-   "key": "doi:10.3758/s13414-016-1099-2",
-   "verified": true,
-   "firstSeen": "2026-12-06T05:07:57Z",
-   "lastSeen": "2026-12-06T05:07:57Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-06T05:07:57Z",
-     "source": "chat",
-     "project": "Storyline AI",
-     "context": "Codex：図地の組織化と注意の相互作用（Qiu ほか）",
-     "url": "https://doi.org/10.1038/nn1989"
-    }
-   ],
-   "title": "Figure-ground mechanisms provide structure for selective attention",
-   "authors": [
-    "Fang-Tu T. Qiu",
-    "T. Sugihara",
-    "R. von der Heydt"
-   ],
-   "year": 2007,
-   "venue": "Nature Neuroscience",
-   "abstract": null,
-   "tldr": "It is shown that the influences of figure-ground organization and volitional (top-down) attention converge in single neurons of area V2 in Macaca mulatta, suggesting that the neural network that creates figure-Ground organization also provides the interface for the top-down selection process.",
-   "citationCount": 232,
-   "pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2666969/",
-   "url": "https://www.semanticscholar.org/paper/95867d4c49dbce5e5f1ff0829a767f25ea28fa98",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "95867d4c49dbce5e5f1ff0829a767f25ea28fa98",
-    "doi": "10.1038/nn1989"
-   },
-   "key": "doi:10.1038/nn1989",
    "verified": true,
    "firstSeen": "2026-12-06T05:07:57Z",
    "lastSeen": "2026-12-06T05:07:57Z"
@@ -462,50 +574,6 @@
   {
    "refs": [
     {
-     "at": "2026-12-05T15:20:33Z",
-     "source": "chat",
-     "project": null,
-     "context": "点線は「不確か」の印として選ばれやすい。戻る線を点線でつなぐ案の注意点",
-     "url": "https://arxiv.org/abs/2308.04150"
-    },
-    {
-     "at": "2026-12-06T04:57:32Z",
-     "source": "chat",
-     "project": "Storyline AI",
-     "context": "Codex：線幅は点線や明度より多段階を区別しやすい（フェード比較）",
-     "url": "https://doi.org/10.1109/tvcg.2023.3326523"
-    }
-   ],
-   "title": "Perception of Line Attributes for Visualization",
-   "authors": [
-    "A. Sterzik",
-    "Nils Lichtenberg",
-    "Jana Wilms",
-    "M. Krone",
-    "D. Cunningham",
-    "K. Lawonn"
-   ],
-   "year": 2023,
-   "venue": "IEEE Transactions on Visualization and Computer Graphics",
-   "abstract": "Line attributes such as width and dashing are commonly used to encode information. However, many questions on the perception of line attributes remain, such as how many levels of attribute variation can be distinguished or which line attributes are the preferred choices for which tasks. We conducted three studies to develop guidelines for using stylized lines to encode scalar data. In our first study, participants drew stylized lines to encode uncertainty information. Uncertainty is usually visualized alongside other data. Therefore, alternative visual channels are important for the visualization of uncertainty. Additionally, uncertainty—e.g., in weather forecasts—is a familiar topic to most people. Thus, we picked it for our visualization scenarios in study 1. We used the results of our study to determine the most common line attributes for drawing uncertainty: Dashing, luminance, wave amplitude, and width. While those line attributes were especially common for drawing uncertainty, they are also commonly used in other areas. In studies 2 and 3, we investigated the discriminability of the line attributes determined in study 1. Studies 2 and 3 did not require specific application areas; thus, their results apply to visualizing any scalar data in line attributes. We evaluated the just-noticeable differences (JND) and derived recommendations for perceptually distinct line levels. We found that participants could discriminate considerably more levels for the line attribute width than for wave amplitude, dashing, or luminance.",
-   "tldr": "It is found that participants could discriminate considerably more levels for the line attribute width than for wave amplitude, dashing, or luminance, while those line attributes were especially common for drawing uncertainty, they are also commonly used in other areas.",
-   "citationCount": 8,
-   "pdf": "https://arxiv.org/pdf/2308.04150",
-   "url": "https://www.semanticscholar.org/paper/9076267d452d21cdbcf57bce6ea22a17ef1954ab",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "9076267d452d21cdbcf57bce6ea22a17ef1954ab",
-    "arxiv": "2308.04150",
-    "doi": "10.1109/tvcg.2023.3326523"
-   },
-   "key": "arxiv:2308.04150",
-   "verified": true,
-   "firstSeen": "2026-12-05T15:20:33Z",
-   "lastSeen": "2026-12-06T04:57:32Z"
-  },
-  {
-   "refs": [
-    {
      "at": "2026-12-03T11:40:33Z",
      "source": "chat",
      "project": null,
@@ -615,39 +683,6 @@
     "doi": "10.1016/0042-6989(93)90156-q"
    },
    "key": "doi:10.1016/0042-6989(93)90156-q",
-   "verified": true,
-   "firstSeen": "2026-12-06T04:57:32Z",
-   "lastSeen": "2026-12-06T04:57:32Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-06T04:57:32Z",
-     "source": "chat",
-     "project": "Storyline AI",
-     "context": "Codex：不透明度は明度・彩度と分離できない（Schoenlein ほか）",
-     "url": "https://doi.org/10.3758/s13414-025-03172-w"
-    }
-   ],
-   "title": "Understanding the opaque-is-more bias and saturated-is-more bias for colormap data visualizations",
-   "authors": [
-    "Melissa A. Schoenlein",
-    "Mouloukou D. Sidibe",
-    "Karen B. Schloss"
-   ],
-   "year": 2026,
-   "venue": "Attention, Perception, & Psychophysics",
-   "abstract": "When interpreting data visualizations, people have expectations of how colors should map onto quantities. These expectations are constructed from multiple biases, including the dark-is-more bias (darker colors represent larger quantities) and the opaque-is-more bias (regions appearing more opaque represent larger quantities), among others. The extent to which any one bias influences interpretations of data visualizations depends on the degree to which that bias is applicable for a given visualization (applicability principle) and its relative weight in combination with other biases (combination principle). However, basic questions remain concerning the perceptual conditions necessary to activate such biases so they become applicable. For example, in previous studies of the opaque-is-more bias, the test stimuli appeared to vary in opacity because they were created by interpolating between a “base” color and a background color, which was lighter or darker than the base color. As such, opacity variation was confounded with large lightness variation. From prior work, it is unknown whether the opaque-is-more bias can be activated without substantial lightness variation. Here, we varied opacity by varying colormap saturation relative to the background while reducing lightness contrast (holding L* in CIELAB constant). We found that the opaque-is-more bias can indeed be activated without substantial lightness variation. In the process, we also found evidence for a new, “saturated-is-more bias,” leading to expectations that regions greater in saturation map to larger magnitudes. These findings extend knowledge of how people infer meaning from visual features and can translate to inform design of effective information visualizations.",
-   "tldr": "It is found that the opaque-is-more bias can indeed be activated without substantial lightness variation, and there is evidence for a new, “saturated-is-more bias,” leading to expectations that regions greater in saturation map to larger magnitudes.",
-   "citationCount": 1,
-   "pdf": "https://link.springer.com/content/pdf/10.3758/s13414-025-03172-w.pdf",
-   "url": "https://www.semanticscholar.org/paper/8c8c0007d113001eb5cd794704382a4845d695d0",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "8c8c0007d113001eb5cd794704382a4845d695d0",
-    "doi": "10.3758/s13414-025-03172-w"
-   },
-   "key": "doi:10.3758/s13414-025-03172-w",
    "verified": true,
    "firstSeen": "2026-12-06T04:57:32Z",
    "lastSeen": "2026-12-06T04:57:32Z"
