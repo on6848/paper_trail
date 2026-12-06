@@ -1,6 +1,426 @@
 {
- "updated": "2026-12-06T04:58:48+00:00",
+ "updated": "2026-12-06T05:08:31+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T08:29:03Z",
+     "source": "chat",
+     "project": null,
+     "context": "起案者からPDF。束の交差という別の物差し",
+     "url": "https://doi.org/10.7155/jgaa.00443"
+    },
+    {
+     "at": "2026-12-06T05:07:57Z",
+     "source": "chat",
+     "project": "Storyline AI",
+     "context": "Codex：線群ごとの交差（同じ場面は上下をそろえる根拠）",
+     "url": "https://doi.org/10.7155/jgaa.00443"
+    }
+   ],
+   "title": "Block Crossings in Storyline Visualizations",
+   "authors": [
+    "Thomas Van Dijk",
+    "Martin Fink",
+    "Norbert Fischer",
+    "Fabian Lipp",
+    "Peter Markfelder",
+    "Alexander Ravsky",
+    "Subhash Suri",
+    "Alexander Wolff"
+   ],
+   "year": 2017,
+   "venue": "Journal of Graph Algorithms and Applications",
+   "abstract": "Storyline visualizations help visualize encounters of the characters in a story over time. Each character is represented by an x-monotone curve that goes from left to right visualizing progression of time. A meeting is represented by having the characters that participate in the meeting run close together for some time. In order to keep the visual complexity low, rather than just minimizing pairwise crossings of curves, we propose to count block crossings, that is, pairs of intersecting bundles of lines. In a block crossing, two blocks of parallel lines intersect each other, which is less distracting than the same number of individual crossings being spread over the drawing. In this paper, we show that minimizing the number of block crossings is NP-hard, even if all meetings are of size 2. For this special case, we present a greedy heuristic, which we evaluate experimentally. We show that the general case is fixed-parameter tractable. Our main results is a constant-factor approximation algorithm for meetings of bounded size. The algorithm is based on (approximately) solving a hyperedge deletion problem on hypergraphs that may be of independent interest.",
+   "tldr": null,
+   "citationCount": 11,
+   "pdf": null,
+   "url": "https://doi.org/10.7155/jgaa.00443",
+   "metaSource": "crossref",
+   "ids": {
+    "doi": "10.7155/jgaa.00443"
+   },
+   "key": "doi:10.7155/jgaa.00443",
+   "verified": true,
+   "firstSeen": "2026-12-03T08:29:03Z",
+   "lastSeen": "2026-12-06T05:07:57Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-06T05:07:57Z",
+     "source": "chat",
+     "project": "Storyline AI",
+     "context": "Codex：交差の上下（edge casing）の定式化。重要度は扱わない",
+     "url": "https://doi.org/10.1016/j.comgeo.2008.05.005"
+    }
+   ],
+   "title": "Edges and Switches, Tunnels and Bridges",
+   "authors": [
+    "D. Eppstein",
+    "M. V. van Kreveld",
+    "Elena Mumford",
+    "B. Speckmann"
+   ],
+   "year": 2007,
+   "venue": "Workshop on Algorithms and Data Structures",
+   "abstract": "Edge casing is a well-known method to improve the readability of drawings of non-planar graphs. A cased drawing orders the edges of each edge crossing and interrupts the lower edge in an appropriate neighborhood of the crossing. Certain orders will lead to a more readable drawing than others. We formulate several optimization criteria that try to capture the concept of a \"good\" cased drawing. Further, we address the algorithmic question of how to turn a given drawing into an optimal cased drawing. For many of the resulting optimization problems, we either find polynomial time algorithms or NP-hardness results.",
+   "tldr": "This work forms several optimization criteria that try to capture the concept of a \"good\" cased drawing, and addresses the algorithmic question of how to turn a given drawing into an optimal cased Drawing.",
+   "citationCount": 18,
+   "pdf": "https://doi.org/10.1016/j.comgeo.2008.05.005",
+   "url": "https://www.semanticscholar.org/paper/74432ee9f8dfbe6ba2587f56a47151458e1724b8",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "74432ee9f8dfbe6ba2587f56a47151458e1724b8",
+    "arxiv": "0705.0413",
+    "doi": "10.1016/j.comgeo.2008.05.005"
+   },
+   "key": "arxiv:0705.0413",
+   "verified": true,
+   "firstSeen": "2026-12-06T05:07:57Z",
+   "lastSeen": "2026-12-06T05:07:57Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-06T05:07:57Z",
+     "source": "chat",
+     "project": "Storyline AI",
+     "context": "Codex：交差で片方を切る描き方の予備的ユーザ研究（Rusu ほか）",
+     "url": "https://doi.org/10.1109/iv.2011.63"
+    }
+   ],
+   "title": "Using the Gestalt Principle of Closure to Alleviate the Edge Crossing Problem in Graph Drawings",
+   "authors": [
+    "Amalia I. Rusu",
+    "Andrew J. Fabian",
+    "R. Jianu",
+    "A. Rusu"
+   ],
+   "year": 2011,
+   "venue": "International Conference on Information Visualisation",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 41,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/4c1249f7b9d2ad21b06d10e9390460220cbb7534",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "4c1249f7b9d2ad21b06d10e9390460220cbb7534",
+    "doi": "10.1109/iv.2011.63"
+   },
+   "key": "doi:10.1109/iv.2011.63",
+   "verified": true,
+   "firstSeen": "2026-12-06T05:07:57Z",
+   "lastSeen": "2026-12-06T05:07:57Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-06T05:07:57Z",
+     "source": "chat",
+     "project": "Storyline AI",
+     "context": "Codex：図として見る領域は形が顕著で分解能が高い（Hecht ほか）",
+     "url": "https://doi.org/10.3758/s13414-016-1099-2"
+    }
+   ],
+   "title": "Enhanced spatial resolution on figures versus grounds",
+   "authors": [
+    "Lauren N. Hecht",
+    "J. Cosman",
+    "Shaun P. Vecera"
+   ],
+   "year": 2016,
+   "venue": "Attention, Perception, & Psychophysics",
+   "abstract": "Much is known about the cues that determine figure–ground assignment, but less is known about the consequences of figure–ground assignment on later visual processing. Previous work has demonstrated that regions assigned figural status are subjectively more shape-like and salient than background regions. The increase in subjective salience of figural regions could be caused by a number of processes, one of which may be enhanced perceptual processing (e.g., an enhanced neural representation) of figures relative to grounds. We explored this hypothesis by having observers perform a perceptually demanding spatial resolution task in which targets appeared on either figure or ground regions. To rule out a purely attentional account of figural salience, observers discriminated targets on the basis of a region’s color (red or green), which was equally likely to define the figure or the ground. The results of our experiments showed that targets appearing on figures were discriminated more accurately than those appearing in ground regions. In addition, targets appearing on figures were discriminated better than those presented in regions considered figurally neutral, but targets appearing within ground regions were discriminated more poorly than those appearing in figurally neutral regions. Taken together, our findings suggest that when two regions share a contour, regions assigned as figure are perceptually enhanced, whereas regions assigned as ground are perceptually suppressed.",
+   "tldr": "The results of these experiments suggest that when two regions share a contour, regions assigned as figure are perceptually enhanced, whereas regions assign as ground are perceptally suppressed.",
+   "citationCount": 4,
+   "pdf": "https://link.springer.com/content/pdf/10.3758/s13414-016-1099-2.pdf",
+   "url": "https://www.semanticscholar.org/paper/1c95e13c27d2ca887190466165fb45215dbcda9c",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "1c95e13c27d2ca887190466165fb45215dbcda9c",
+    "doi": "10.3758/s13414-016-1099-2"
+   },
+   "key": "doi:10.3758/s13414-016-1099-2",
+   "verified": true,
+   "firstSeen": "2026-12-06T05:07:57Z",
+   "lastSeen": "2026-12-06T05:07:57Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-06T05:07:57Z",
+     "source": "chat",
+     "project": "Storyline AI",
+     "context": "Codex：図地の組織化と注意の相互作用（Qiu ほか）",
+     "url": "https://doi.org/10.1038/nn1989"
+    }
+   ],
+   "title": "Figure-ground mechanisms provide structure for selective attention",
+   "authors": [
+    "Fang-Tu T. Qiu",
+    "T. Sugihara",
+    "R. von der Heydt"
+   ],
+   "year": 2007,
+   "venue": "Nature Neuroscience",
+   "abstract": null,
+   "tldr": "It is shown that the influences of figure-ground organization and volitional (top-down) attention converge in single neurons of area V2 in Macaca mulatta, suggesting that the neural network that creates figure-Ground organization also provides the interface for the top-down selection process.",
+   "citationCount": 232,
+   "pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2666969/",
+   "url": "https://www.semanticscholar.org/paper/95867d4c49dbce5e5f1ff0829a767f25ea28fa98",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "95867d4c49dbce5e5f1ff0829a767f25ea28fa98",
+    "doi": "10.1038/nn1989"
+   },
+   "key": "doi:10.1038/nn1989",
+   "verified": true,
+   "firstSeen": "2026-12-06T05:07:57Z",
+   "lastSeen": "2026-12-06T05:07:57Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-06T05:07:57Z",
+     "source": "chat",
+     "project": "Storyline AI",
+     "context": "Codex：下側の領域が図になりやすい（Vecera ほか）",
+     "url": "https://doi.org/10.1037/0096-3445.131.2.194"
+    }
+   ],
+   "title": "Lower region: a new cue for figure-ground assignment.",
+   "authors": [
+    "Shaun P. Vecera",
+    "E. Vogel",
+    "G. Woodman"
+   ],
+   "year": 2002,
+   "venue": "Journal of experimental psychology. General",
+   "abstract": null,
+   "tldr": "It was found that the lower region is defined relative to the stimulus display, linking the lower-region preference to pictorial depth perception cues.",
+   "citationCount": 116,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/4d1e23204d531fbd818dccaecff8a1b180c86a9d",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "4d1e23204d531fbd818dccaecff8a1b180c86a9d",
+    "doi": "10.1037/0096-3445.131.2.194"
+   },
+   "key": "doi:10.1037/0096-3445.131.2.194",
+   "verified": true,
+   "firstSeen": "2026-12-06T05:07:57Z",
+   "lastSeen": "2026-12-06T05:07:57Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-06T05:07:57Z",
+     "source": "chat",
+     "project": "Storyline AI",
+     "context": "Codex：可視化での強調（emphasis）の研究（Mairena ほか）",
+     "url": "https://doi.org/10.20380/gi2020.33"
+    }
+   ],
+   "title": "A Baseline Study of Emphasis Effects in Information Visualization",
+   "authors": [
+    "Aristides Mairena",
+    "M. Dechant",
+    "C. Gutwin",
+    "A. Cockburn"
+   ],
+   "year": 2020,
+   "venue": "Graphics Interface",
+   "abstract": null,
+   "tldr": "Two studies that provide empirical evidence about how users perceive different emphasis effects, using three visual variables (colour, size, and blur/focus) and eight strength levels and developed a simple predictive model that was accurate, with high correlations between predictions and real values.",
+   "citationCount": 8,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/b3e37b4260db5e2c392b3df9162be45516f3f3a0",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "b3e37b4260db5e2c392b3df9162be45516f3f3a0",
+    "doi": "10.20380/gi2020.33"
+   },
+   "key": "doi:10.20380/gi2020.33",
+   "verified": true,
+   "firstSeen": "2026-12-06T05:07:57Z",
+   "lastSeen": "2026-12-06T05:07:57Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-06T05:07:57Z",
+     "source": "chat",
+     "project": "Storyline AI",
+     "context": "Codex：地図の道路の描く順は等級・標高を兼ねる（Zhou ほか）",
+     "url": "https://doi.org/10.3390/ijgi6110372"
+    }
+   ],
+   "title": "A Representation Method for Complex Road Networks in Virtual Geographic Environments",
+   "authors": [
+    "Pei-Bei Zheng",
+    "Hong Tao",
+    "Song-Shan Yue",
+    "Ming-Guang Wu",
+    "Guo-Nian Lv",
+    "Chuan-Long Zhou"
+   ],
+   "year": 2017,
+   "venue": "ISPRS Int. J. Geo Inf.",
+   "abstract": "Road networks are important for modelling the urban geographic environment. It is necessary to determine the spatial relationships of road intersections when using maps to help researchers conduct virtual urban geographic experiments (because a road intersection might occur as a connected cross or as an unconnected bridge overpass). Based on the concept of using different map layers to organize the render order of each road segment, three methods (manual, semi-automatic and mask-based automatic) are available to help map designers arrange the rendering order. However, significant efforts are still needed, and rendering efficiency remains problematic with these methods. This paper considers the Discrete, Crossing, Overpass, Underpass, Conjunction, Up-overlap and Down-overlap spatial relationships of road intersections. An automatic method is proposed to represent these spatial relationships when drawing road networks on a map. The data-layer organization method (reflecting road grade and elevation-level information) and the symbol-layer decomposition method (reflecting road covering order in the vertical direction) are designed to determine the rendering order of each road element when rendering a map. In addition, an “auxiliary-drawing-action” (for drawing road segments belonging to different grades and elevations) is proposed to adjust the rendering sequences automatically. Two experiments are conducted to demonstrate the feasibility and efficiency of the method, and the results demonstrate that it can effectively handle spatial relationships of road networks in map representations. Using the proposed method, the difficulty of rendering complex road networks can be reduced.",
+   "tldr": "Using the proposed method, the difficulty of rendering complex road networks can be reduced, and the results demonstrate that it can effectively handle spatial relationships of road networks in map representations.",
+   "citationCount": 3,
+   "pdf": "https://www.mdpi.com/2220-9964/6/11/372/pdf?version=1511170527",
+   "url": "https://www.semanticscholar.org/paper/6c8368ce0a12dabbb33a5c3d83c7a2b58a071995",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "6c8368ce0a12dabbb33a5c3d83c7a2b58a071995",
+    "doi": "10.3390/ijgi6110372"
+   },
+   "key": "doi:10.3390/ijgi6110372",
+   "verified": true,
+   "firstSeen": "2026-12-06T05:07:57Z",
+   "lastSeen": "2026-12-06T05:07:57Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-06T05:07:57Z",
+     "source": "chat",
+     "project": "Storyline AI",
+     "context": "Codex：遮蔽下の空間推論でVLMと人間に差（Pothiraj ほか）",
+     "url": "https://doi.org/10.1109/iccv51701.2025.00750"
+    }
+   ],
+   "title": "CAPTURe: Evaluating Spatial Reasoning in Vision Language Models via Occluded Object Counting",
+   "authors": [
+    "Atin Pothiraj",
+    "Elias Stengel-Eskin",
+    "Jaemin Cho",
+    "Mohit Bansal"
+   ],
+   "year": 2025,
+   "venue": "IEEE International Conference on Computer Vision",
+   "abstract": "Recognizing and reasoning about occluded (partially or fully hidden) objects is vital to understanding visual scenes, as occlusions frequently occur in real-world environments and act as obstacles for spatial comprehension. To test models' ability to reason about multiple occluded objects, we introduce a novel task, Counting Amodally for Patterns Through Unseen REgions (CAPTURE), which requires a model to count objects arranged in a pattern by inferring how the pattern continues behind an occluder (an object which blocks parts of the scene). CAPTURE requires both recognizing visual patterns and reasoning, making it a useful testbed for evaluating vision-language models (VLMs) on whether they understand occluded patterns and possess spatial understanding skills. By requiring models to reason about occluded objects, CAPTURE also tests VLMs' ability to form world models that would allow them to fill in missing information. CAPTURE consists of two parts: (1) CAPTUREreal, with manually filtered images of real objects in patterns and (2) CAPTUREsynthetic, a controlled diagnostic with generated patterned images. We evaluate four strong VLMs (GPT-4o, Intern-VL2, Molmo, and Qwen2VL) on CAPTURE, finding that models struggle to count on both occluded and unoccluded patterns. Crucially, we find that models perform worse with occlusion, suggesting that VLMs are also deficient in inferring unseen spatial relationships: even the strongest VLMs like GPT-4o fail to count with occlusion. In contrast, we find that humans achieve very little error on CAPTURE. We also find that providing auxiliary information of occluded object locations increases performance, underscoring that the model error comes both from an inability to handle occlusion as well as difficulty in counting in images. 11Code and data: https://github.com/atinpothiraj/CAPTURe",
+   "tldr": "This work evaluates four strong VLMs on CAPTURE, finding that models struggle to count on both occluded and unoccluded patterns and that providing auxiliary information of occluded object locations increases performance, underscoring that the model error comes both from an inability to handle occlusion as well as difficulty in counting in images.",
+   "citationCount": 53,
+   "pdf": "https://arxiv.org/pdf/2504.15485",
+   "url": "https://www.semanticscholar.org/paper/7451a65b0478c12d073a9799102d42f4e2c768a5",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "7451a65b0478c12d073a9799102d42f4e2c768a5",
+    "arxiv": "2504.15485",
+    "doi": "10.1109/iccv51701.2025.00750"
+   },
+   "key": "arxiv:2504.15485",
+   "verified": true,
+   "firstSeen": "2026-12-06T05:07:57Z",
+   "lastSeen": "2026-12-06T05:07:57Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-06T05:07:57Z",
+     "source": "chat",
+     "project": "Storyline AI",
+     "context": "Codex：Claude の可視化リテラシー",
+     "url": "https://doi.org/10.1111/cgf.70137"
+    }
+   ],
+   "title": "Benchmarking Visual Language Models on Standardized Visualization Literacy Tests",
+   "authors": [
+    "Saugat Pandey",
+    "Alvitta Ottley"
+   ],
+   "year": 2025,
+   "venue": "Computer graphics forum (Print)",
+   "abstract": "The increasing integration of Visual Language Models (VLMs) into visualization systems demands a comprehensive understanding of their visual interpretation capabilities and constraints. While existing research has examined individual models, systematic comparisons of VLMs' visualization literacy remain unexplored. We bridge this gap through a rigorous, first‐of‐its‐kind evaluation of four leading VLMs (GPT‐4, Claude, Gemini, and Llama) using standardized assessments: the Visualization Literacy Assessment Test (VLAT) and Critical Thinking Assessment for Literacy in Visualizations (CALVI). Our methodology uniquely combines randomized trials with structured prompting techniques to control for order effects and response variability ‐ a critical consideration overlooked in many VLM evaluations. Our analysis reveals that while specific models demonstrate competence in basic chart interpretation (Claude achieving 67.9% accuracy on VLAT), all models exhibit substantial difficulties in identifying misleading visualization elements (maximum 30.0% accuracy on CALVI). We uncover distinct performance patterns: strong capabilities in interpreting conventional charts like line charts (76‐96% accuracy) and detecting hierarchical structures (80‐100% accuracy), but consistent difficulties with data‐dense visualizations involving multiple encodings (bubble charts: 18.6‐61.4%) and anomaly detection (25‐30% accuracy). Significantly, we observe distinct uncertainty management behavior across models, with Gemini displaying heightened caution (22.5% question omission) compared to others (7‐8%). These findings provide crucial insights for the visualization community by establishing reliable VLM evaluation benchmarks, identifying areas where current models fall short, and highlighting the need for targeted improvements in VLM architectures for visualization tasks. To promote reproducibility, encourage further research, and facilitate benchmarking of future VLMs, our complete evaluation framework, including code, prompts, and analysis scripts, is available at https://github.com/washuvis/VisLit‐VLM‐Eval.",
+   "tldr": "A rigorous, first‐of‐its‐kind evaluation of four leading VLMs using standardized assessments: the Visualization Literacy Assessment Test (VLAT) and Critical Thinking Assessment for Literacy in Visualizations (CALVI), which reveals distinct performance patterns.",
+   "citationCount": 38,
+   "pdf": "https://arxiv.org/pdf/2503.16632",
+   "url": "https://www.semanticscholar.org/paper/3f6cbb4f1de81bdae3f2a390181d9c5f942c0e44",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "3f6cbb4f1de81bdae3f2a390181d9c5f942c0e44",
+    "arxiv": "2503.16632",
+    "doi": "10.1111/cgf.70137"
+   },
+   "key": "arxiv:2503.16632",
+   "verified": true,
+   "firstSeen": "2026-12-06T05:07:57Z",
+   "lastSeen": "2026-12-06T05:07:57Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-06T05:07:57Z",
+     "source": "chat",
+     "project": "Storyline AI",
+     "context": "Codex：metro map の block crossing（Fink ほか）",
+     "url": "https://doi.org/10.7155/jgaa.00351"
+    }
+   ],
+   "title": "Ordering Metro Lines by Block Crossings",
+   "authors": [
+    "Martin Fink",
+    "Sergey Pupyrev",
+    "Alexander Wolff"
+   ],
+   "year": 2015,
+   "venue": "Journal of Graph Algorithms and Applications",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 9,
+   "pdf": null,
+   "url": "https://doi.org/10.7155/jgaa.00351",
+   "metaSource": "crossref",
+   "ids": {
+    "doi": "10.7155/jgaa.00351"
+   },
+   "key": "doi:10.7155/jgaa.00351",
+   "verified": true,
+   "firstSeen": "2026-12-06T05:07:57Z",
+   "lastSeen": "2026-12-06T05:07:57Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-06T05:07:57Z",
+     "source": "chat",
+     "project": "Storyline AI",
+     "context": "Codex：アニメーションでの共通運命（Romat ほか）",
+     "url": "https://doi.org/10.1109/tvcg.2019.2934288"
+    }
+   ],
+   "title": "Common Fate for Animated Transitions in Visualization",
+   "authors": [
+    "Amira Chalbi",
+    "Jacob Ritchie",
+    "Deokgun Park",
+    "Jungu Choi",
+    "N. Roussel",
+    "N. Elmqvist",
+    "Fanny Chevalier"
+   ],
+   "year": 2019,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": "The Law of Common Fate from Gestalt psychology states that visual objects moving with the same velocity along parallel trajectories will be perceived by a human observer as grouped. However, the concept of common fate is much broader than mere velocity; in this paper we explore how common fate results from coordinated changes in luminance and size. We present results from a crowdsourced graphical perception study where we asked workers to make perceptual judgments on a series of trials involving four graphical objects under the influence of conflicting static and dynamic visual factors (position, size and luminance) used in conjunction. Our results yield the following rankings for visual grouping: motion > (dynamic luminance, size, luminance); dynamic size > (dynamic luminance, position); and dynamic luminance > size. We also conducted a follow-up experiment to evaluate the three dynamic visual factors in a more ecologically valid setting, using both a Gapminder-like animated scatterplot and a thematic map of election data. The results indicate that in practice the relative grouping strengths of these factors may depend on various parameters including the visualization characteristics and the underlying data. We discuss design implications for animated transitions in data visualization.",
+   "tldr": "This paper presents results from a crowdsourced graphical perception study where workers were asked to make perceptual judgments on a series of trials involving four graphical objects under the influence of conflicting static and dynamic visual factors (position, size and luminance) used in conjunction.",
+   "citationCount": 32,
+   "pdf": "https://arxiv.org/pdf/1908.00661",
+   "url": "https://www.semanticscholar.org/paper/648a5a7856ca59a9a8a82b2cb3cace25aa4ebd94",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "648a5a7856ca59a9a8a82b2cb3cace25aa4ebd94",
+    "arxiv": "1908.00661",
+    "doi": "10.1109/tvcg.2019.2934288"
+   },
+   "key": "arxiv:1908.00661",
+   "verified": true,
+   "firstSeen": "2026-12-06T05:07:57Z",
+   "lastSeen": "2026-12-06T05:07:57Z"
+  },
   {
    "refs": [
     {
@@ -11561,43 +11981,6 @@
    "key": "doi:10.1007/3-540-63938-1_67",
    "verified": true,
    "firstSeen": "2026-12-03T08:00:50Z",
-   "lastSeen": "2026-12-03T08:29:03Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-03T08:29:03Z",
-     "source": "chat",
-     "project": null,
-     "context": "起案者からPDF。束の交差という別の物差し",
-     "url": "https://doi.org/10.7155/jgaa.00443"
-    }
-   ],
-   "title": "Block Crossings in Storyline Visualizations",
-   "authors": [
-    "Thomas Van Dijk",
-    "Martin Fink",
-    "Norbert Fischer",
-    "Fabian Lipp",
-    "Peter Markfelder",
-    "Alexander Ravsky",
-    "Subhash Suri",
-    "Alexander Wolff"
-   ],
-   "year": 2017,
-   "venue": "Journal of Graph Algorithms and Applications",
-   "abstract": "Storyline visualizations help visualize encounters of the characters in a story over time. Each character is represented by an x-monotone curve that goes from left to right visualizing progression of time. A meeting is represented by having the characters that participate in the meeting run close together for some time. In order to keep the visual complexity low, rather than just minimizing pairwise crossings of curves, we propose to count block crossings, that is, pairs of intersecting bundles of lines. In a block crossing, two blocks of parallel lines intersect each other, which is less distracting than the same number of individual crossings being spread over the drawing. In this paper, we show that minimizing the number of block crossings is NP-hard, even if all meetings are of size 2. For this special case, we present a greedy heuristic, which we evaluate experimentally. We show that the general case is fixed-parameter tractable. Our main results is a constant-factor approximation algorithm for meetings of bounded size. The algorithm is based on (approximately) solving a hyperedge deletion problem on hypergraphs that may be of independent interest.",
-   "tldr": null,
-   "citationCount": 11,
-   "pdf": null,
-   "url": "https://doi.org/10.7155/jgaa.00443",
-   "metaSource": "crossref",
-   "ids": {
-    "doi": "10.7155/jgaa.00443"
-   },
-   "key": "doi:10.7155/jgaa.00443",
-   "verified": true,
-   "firstSeen": "2026-12-03T08:29:03Z",
    "lastSeen": "2026-12-03T08:29:03Z"
   },
   {
