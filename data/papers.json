@@ -1,6 +1,202 @@
 {
- "updated": "2026-12-05T23:55:42+00:00",
+ "updated": "2026-12-06T00:04:50+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-06T00:04:25Z",
+     "source": "chat",
+     "project": "Storyline 近さ",
+     "context": "許容差は検出可能性でなく実質的重要性で決める根拠",
+     "url": "https://doi.org/10.1177/1948550617697177"
+    }
+   ],
+   "title": "Equivalence Tests",
+   "authors": [
+    "D. Lakens"
+   ],
+   "year": 2017,
+   "venue": "Social Psychology and Personality Science",
+   "abstract": "Scientists should be able to provide support for the absence of a meaningful effect. Currently, researchers often incorrectly conclude an effect is absent based a nonsignificant result. A widely recommended approach within a frequentist framework is to test for equivalence. In equivalence tests, such as the two one-sided tests (TOST) procedure discussed in this article, an upper and lower equivalence bound is specified based on the smallest effect size of interest. The TOST procedure can be used to statistically reject the presence of effects large enough to be considered worthwhile. This practical primer with accompanying spreadsheet and R package enables psychologists to easily perform equivalence tests (and power analyses) by setting equivalence bounds based on standardized effect sizes and provides recommendations to prespecify equivalence bounds. Extending your statistical tool kit with equivalence tests is an easy way to improve your statistical and theoretical inferences.",
+   "tldr": "This practical primer with accompanying spreadsheet and R package enables psychologists to easily perform equivalence tests (and power analyses) by setting equivalence bounds based on standardized effect sizes and provides recommendations to prespecify equivalence limits.",
+   "citationCount": 1835,
+   "pdf": "https://doi.org/10.1177/1948550617697177",
+   "url": "https://www.semanticscholar.org/paper/3590ee5cd78891e1cdc95429ba3bedd0ae433704",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "3590ee5cd78891e1cdc95429ba3bedd0ae433704",
+    "doi": "10.1177/1948550617697177"
+   },
+   "key": "doi:10.1177/1948550617697177",
+   "verified": true,
+   "firstSeen": "2026-12-06T00:04:25Z",
+   "lastSeen": "2026-12-06T00:04:25Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-06T00:04:25Z",
+     "source": "chat",
+     "project": "Storyline 近さ",
+     "context": "非劣性の尺度（差・比）で必要数が変わる点の根拠（Quartagno ら）",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34693789/"
+    }
+   ],
+   "title": "Choosing and changing the analysis scale in non-inferiority trials with a binary outcome",
+   "authors": [
+    "Zhong Li",
+    "M. Quartagno",
+    "S. Bohringer",
+    "N. van Geloven"
+   ],
+   "year": 2021,
+   "venue": "Clinical Trials",
+   "abstract": "Background The size of the margin strongly influences the required sample size in non-inferiority and equivalence trials. What is sometimes ignored, however, is that for trials with binary outcomes, the scale of the margin – risk difference, risk ratio or odds ratio – also has a large impact on power and thus on sample size requirement. When considering several scales at the design stage of a trial, these sample size consequences should be taken into account. Sometimes, changing the scale may be needed at a later stage of a trial, for example, when the event proportion in the control arm turns out different from expected. Also after completion of a trial, a switch to another scale is sometimes made, for example, when using a regression model in a secondary analysis or when combining study results in a meta-analysis that requires unifying scales. The exact consequences of such switches are currently unknown. Methods and Results This article first outlines sample size consequences for different choices of analysis scale at the design stage of a trial. We add a new result on sample size requirement comparing the risk difference scale with the risk ratio scale. Then, we study two different approaches to changing the analysis scale after the trial has commenced: (1) mapping the original non-inferiority margin using the event proportion in the control arm that was anticipated at the design stage or (2) mapping the original non-inferiority margin using the observed event proportion in the control arm. We use simulations to illustrate consequences on type I and type II error rates. Methods are illustrated on the INES trial, a non-inferiority trial that compared single birth rates in subfertile couples after different fertility treatments. Our results demonstrate large differences in required sample size when choosing between risk difference, risk ratio and odds ratio scales at the design stage of non-inferiority trials. In some cases, the sample size requirement is twice as large on one scale compared with another. Changing the scale after commencing the trial using anticipated proportions mainly impacts type II error rate, whereas switching using observed proportions is not advised due to not maintaining type I error rate. Differences were more pronounced with larger margins. Conclusions Trialists should be aware that the analysis scale can have large impact on type I and type II error rates in non-inferiority trials.",
+   "tldr": "Large differences in required sample size when choosing between risk difference, risk ratio and odds ratio scales at the design stage of non-inferiority trials are demonstrated.",
+   "citationCount": 9,
+   "pdf": "https://doi.org/10.1177/17407745211053790",
+   "url": "https://www.semanticscholar.org/paper/6306e3e9feea9389218d08dbcc5723369f392bc2",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "6306e3e9feea9389218d08dbcc5723369f392bc2",
+    "doi": "10.1177/17407745211053790"
+   },
+   "key": "doi:10.1177/17407745211053790",
+   "verified": true,
+   "firstSeen": "2026-12-06T00:04:25Z",
+   "lastSeen": "2026-12-06T00:04:25Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-06T00:04:25Z",
+     "source": "chat",
+     "project": "Storyline 近さ",
+     "context": "クラスタ（物語）の設計効果と標本数の見積もり",
+     "url": "https://doi.org/10.1093/ije/dyv113"
+    }
+   ],
+   "title": "Methods for sample size determination in cluster randomized trials",
+   "authors": [
+    "C. Rutterford",
+    "A. Copas",
+    "S. Eldridge"
+   ],
+   "year": 2015,
+   "venue": "International Journal of Epidemiology",
+   "abstract": "Background: The use of cluster randomized trials (CRTs) is increasing, along with the variety in their design and analysis. The simplest approach for their sample size calculation is to calculate the sample size assuming individual randomization and inflate this by a design effect to account for randomization by cluster. The assumptions of a simple design effect may not always be met; alternative or more complicated approaches are required. Methods: We summarise a wide range of sample size methods available for cluster randomized trials. For those familiar with sample size calculations for individually randomized trials but with less experience in the clustered case, this manuscript provides formulae for a wide range of scenarios with associated explanation and recommendations. For those with more experience, comprehensive summaries are provided that allow quick identification of methods for a given design, outcome and analysis method. Results: We present first those methods applicable to the simplest two-arm, parallel group, completely randomized design followed by methods that incorporate deviations from this design such as: variability in cluster sizes; attrition; non-compliance; or the inclusion of baseline covariates or repeated measures. The paper concludes with methods for alternative designs. Conclusions: There is a large amount of methodology available for sample size calculations in CRTs. This paper gives the most comprehensive description of published methodology for sample size calculation and provides an important resource for those designing these trials.",
+   "tldr": "This paper gives the most comprehensive description of published methodology for sample size calculation for cluster randomized trials and provides an important resource for those designing these trials.",
+   "citationCount": 378,
+   "pdf": "https://doi.org/10.1093/ije/dyv113",
+   "url": "https://www.semanticscholar.org/paper/f34d58ab76ceaef311b192cefc795f1e837bc57f",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "f34d58ab76ceaef311b192cefc795f1e837bc57f",
+    "doi": "10.1093/ije/dyv113"
+   },
+   "key": "doi:10.1093/ije/dyv113",
+   "verified": true,
+   "firstSeen": "2026-12-06T00:04:25Z",
+   "lastSeen": "2026-12-06T00:04:25Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-06T00:04:25Z",
+     "source": "chat",
+     "project": "Storyline 近さ",
+     "context": "対応のある二値データのリスク差を GEE で推定（Hengelbrock ら）",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40016649/"
+    }
+   ],
+   "title": "Assessing non-inferiority for binary matched-pairs data with missing values: a powerful and flexible GEE approach based on the risk difference",
+   "authors": [
+    "J. Hengelbrock",
+    "F. Konietschke",
+    "J. Herm",
+    "H. Audebert",
+    "A. Aigner"
+   ],
+   "year": 2025,
+   "venue": "BMC Medical Research Methodology",
+   "abstract": "Clinical studies often aim to test the non-inferiority of a treatment compared to an alternative intervention with binary matched-pairs data. These studies are often planned with methods for completely observed pairs only. However, if missingness is more frequent than expected or is anticipated in the planning phase, methods are needed that allow the inclusion of partially observed pairs to improve statistical power. We propose a flexible generalized estimating equations (GEE) approach to estimate confidence intervals for the risk difference, which accommodates partially observed pairs. Using simulated data, we compare this approach to alternative methods for completely observed pairs only and to those that also include pairs with missing observations. Additionally, we reconsider the study sample size calculation by applying these methods to a study with binary matched-pairs setting. In moderate to large sample sizes, the proposed GEE approach performs similarly to alternative methods for completely observed pairs only. It even results in a higher power and narrower interval widths in scenarios with missing data and where missingness follows a missing (completely) at random (MCAR / MAR) mechanism. The GEE approach is also non-inferior to alternative methods, such as multiple imputation or confidence intervals explicitly developed for missing data settings. Reconsidering the sample size calculation for an observational study, our proposed approach leads to a considerably smaller sample size than the alternative methods. Our results indicate that the proposed GEE approach is a powerful alternative to existing methods and can be used for testing non-inferiority, even if the initial sample size calculation was based on a different statistical method. Furthermore, it increases the analytical flexibility by allowing the inclusion of additional covariates, in contrast to other methods.",
+   "tldr": "The proposed flexible generalized estimating equations (GEE) approach to estimate confidence intervals for the risk difference is a powerful alternative to existing methods and can be used for testing non-inferiority, even if the initial sample size calculation was based on a different statistical method.",
+   "citationCount": 2,
+   "pdf": "https://doi.org/10.1186/s12874-025-02497-2",
+   "url": "https://www.semanticscholar.org/paper/c80cf520d1d5986a92dd6af48b94c858f10ab3d1",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "c80cf520d1d5986a92dd6af48b94c858f10ab3d1",
+    "doi": "10.1186/s12874-025-02497-2"
+   },
+   "key": "doi:10.1186/s12874-025-02497-2",
+   "verified": true,
+   "firstSeen": "2026-12-06T00:04:25Z",
+   "lastSeen": "2026-12-06T00:04:25Z"
+  },
+  {
+   "key": "url:https://www.bmj.com/content/328/7441/702",
+   "title": "https://www.bmj.com/content/328/7441/702",
+   "authors": [],
+   "year": null,
+   "venue": null,
+   "abstract": null,
+   "tldr": null,
+   "citationCount": null,
+   "pdf": null,
+   "url": "https://www.bmj.com/content/328/7441/702",
+   "ids": {
+    "url": "https://www.bmj.com/content/328/7441/702"
+   },
+   "verified": false,
+   "refs": [
+    {
+     "at": "2026-12-06T00:04:25Z",
+     "source": "chat",
+     "project": "Storyline 近さ",
+     "context": "CONSORT クラスタ拡張：設計効果の式",
+     "url": "https://www.bmj.com/content/328/7441/702"
+    }
+   ],
+   "firstSeen": "2026-12-06T00:04:25Z",
+   "lastSeen": "2026-12-06T00:04:25Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-06T00:04:25Z",
+     "source": "chat",
+     "project": "Storyline 近さ",
+     "context": "二値データの ICC（潜在尺度と観測尺度）の注意点",
+     "url": "https://doi.org/10.1186/s13063-016-1532-9"
+    }
+   ],
+   "title": "Intra-cluster and inter-period correlation coefficients for cross-sectional cluster randomised controlled trials for type-2 diabetes in UK primary care",
+   "authors": [
+    "James T. Martin",
+    "A. Girling",
+    "K. Nirantharakumar",
+    "R. Ryan",
+    "T. Marshall",
+    "K. Hemming"
+   ],
+   "year": 2016,
+   "venue": "Trials",
+   "abstract": "BackgroundClustered randomised controlled trials (CRCTs) are increasingly common in primary care. Outcomes within the same cluster tend to be correlated with one another. In sample size calculations, estimates of the intra-cluster correlation coefficient (ICC) are needed to allow for this nonindependence. In studies with observations over more than one time period, estimates of the inter-period correlation (IPC) and the within-period correlation (WPC) are also needed.MethodsThis is a retrospective cross-sectional study of all patients aged 18 or over with a diagnosis of type-2 diabetes, from The Health Improvement Network (THIN) database, between 1 October 2007 and 31 March 2010. We report estimates of the ICC, IPC, and WPC for typical outcomes using unadjusted and adjusted generalised linear mixed models with cluster and cluster by period random effects. For binary outcomes we report on the proportions scale, which is the appropriate scale for trial design. Estimated ICCs were compared to those reported from a systematic search of CRCTs undertaken in primary care in the UK in type-2 diabetes.ResultsData from 430 general practices, with a median [IQR] number of diabetics per practice of 241 [150–351], were analysed. The ICC for HbA1c was 0.032 (95 % CI 0.026–0.038). For a two-period (each of 12 months) design, the WPC for HbA1c was 0.035 (95 % CI 0.030–0.040) and the IPC was 0.019 (95 % CI 0.014–0.026). The difference between the WPC and the IPC indicates a decay of correlation over time. Following dichotomisation at 7.5 %, the ICC for HbA1c was 0.026 (95 % CI 0.022–0.030). ICCs for other clinical measurements and clinical outcomes are presented. A systematic search of ICCs used in the design of CRCTs involving type-2 diabetes with HbA1c (undichotomised) as the outcome found that published trials tended to use more conservative ICC values (median 0.047, IQR 0.047–0.050) than those reported here.ConclusionsThese estimates of ICCs, IPCs, and WPCs for a variety of outcomes commonly used in diabetes trials can be useful for the design of CRCTs. In studies with observations taken at different time-points, the correlation of observations may decay over time, as reflected in lower values for the IPC than for the ICC. The IPC and WPC estimates are the first reported for UK primary care data.",
+   "tldr": "Estimates of the ICC, IPC, and WPC for typical outcomes using unadjusted and adjusted generalised linear mixed models with cluster and cluster by period random effects can be useful for the design of CRCTs.",
+   "citationCount": 52,
+   "pdf": "https://trialsjournal.biomedcentral.com/track/pdf/10.1186/s13063-016-1532-9",
+   "url": "https://www.semanticscholar.org/paper/317c314b6d40929855293c12b9aef8e7f193ba5f",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "317c314b6d40929855293c12b9aef8e7f193ba5f",
+    "doi": "10.1186/s13063-016-1532-9"
+   },
+   "key": "doi:10.1186/s13063-016-1532-9",
+   "verified": true,
+   "firstSeen": "2026-12-06T00:04:25Z",
+   "lastSeen": "2026-12-06T00:04:25Z"
+  },
   {
    "refs": [
     {
