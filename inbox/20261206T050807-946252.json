@@ -1,0 +1,138 @@
+[
+ {
+  "url": "10.1016/j.comgeo.2008.05.005",
+  "title": "Edges and switches, tunnels and bridges",
+  "context": "Codex：交差の上下（edge casing）の定式化。重要度は扱わない",
+  "project": "Storyline AI",
+  "tags": [
+   "可視化",
+   "Z順"
+  ],
+  "source": "chat",
+  "at": "2026-12-06T05:07:57Z"
+ },
+ {
+  "url": "10.1109/IV.2011.63",
+  "title": "",
+  "context": "Codex：交差で片方を切る描き方の予備的ユーザ研究（Rusu ほか）",
+  "project": "Storyline AI",
+  "tags": [
+   "可視化",
+   "Z順"
+  ],
+  "source": "chat",
+  "at": "2026-12-06T05:07:57Z"
+ },
+ {
+  "url": "10.3758/s13414-016-1099-2",
+  "title": "",
+  "context": "Codex：図として見る領域は形が顕著で分解能が高い（Hecht ほか）",
+  "project": "Storyline AI",
+  "tags": [
+   "知覚"
+  ],
+  "source": "chat",
+  "at": "2026-12-06T05:07:57Z"
+ },
+ {
+  "url": "10.1038/nn1989",
+  "title": "",
+  "context": "Codex：図地の組織化と注意の相互作用（Qiu ほか）",
+  "project": "Storyline AI",
+  "tags": [
+   "知覚"
+  ],
+  "source": "chat",
+  "at": "2026-12-06T05:07:57Z"
+ },
+ {
+  "url": "10.1037/0096-3445.131.2.194",
+  "title": "",
+  "context": "Codex：下側の領域が図になりやすい（Vecera ほか）",
+  "project": "Storyline AI",
+  "tags": [
+   "知覚"
+  ],
+  "source": "chat",
+  "at": "2026-12-06T05:07:57Z"
+ },
+ {
+  "url": "10.20380/GI2020.33",
+  "title": "",
+  "context": "Codex：可視化での強調（emphasis）の研究（Mairena ほか）",
+  "project": "Storyline AI",
+  "tags": [
+   "可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-06T05:07:57Z"
+ },
+ {
+  "url": "10.3390/ijgi6110372",
+  "title": "",
+  "context": "Codex：地図の道路の描く順は等級・標高を兼ねる（Zhou ほか）",
+  "project": "Storyline AI",
+  "tags": [
+   "地図学",
+   "Z順"
+  ],
+  "source": "chat",
+  "at": "2026-12-06T05:07:57Z"
+ },
+ {
+  "url": "10.1109/ICCV51701.2025.00750",
+  "title": "",
+  "context": "Codex：遮蔽下の空間推論でVLMと人間に差（Pothiraj ほか）",
+  "project": "Storyline AI",
+  "tags": [
+   "VLM"
+  ],
+  "source": "chat",
+  "at": "2026-12-06T05:07:57Z"
+ },
+ {
+  "url": "10.1111/cgf.70137",
+  "title": "",
+  "context": "Codex：Claude の可視化リテラシー",
+  "project": "Storyline AI",
+  "tags": [
+   "VLM"
+  ],
+  "source": "chat",
+  "at": "2026-12-06T05:07:57Z"
+ },
+ {
+  "url": "10.7155/jgaa.00443",
+  "title": "Block crossings in storyline visualizations",
+  "context": "Codex：線群ごとの交差（同じ場面は上下をそろえる根拠）",
+  "project": "Storyline AI",
+  "tags": [
+   "storyline",
+   "Z順"
+  ],
+  "source": "chat",
+  "at": "2026-12-06T05:07:57Z"
+ },
+ {
+  "url": "10.7155/jgaa.00351",
+  "title": "",
+  "context": "Codex：metro map の block crossing（Fink ほか）",
+  "project": "Storyline AI",
+  "tags": [
+   "可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-06T05:07:57Z"
+ },
+ {
+  "url": "10.1109/TVCG.2019.2934288",
+  "title": "",
+  "context": "Codex：アニメーションでの共通運命（Romat ほか）",
+  "project": "Storyline AI",
+  "tags": [
+   "知覚"
+  ],
+  "source": "chat",
+  "at": "2026-12-06T05:07:57Z"
+ }
+]
