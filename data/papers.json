@@ -1,6 +1,961 @@
 {
- "updated": "2026-12-06T04:42:19+00:00",
+ "updated": "2026-12-06T04:55:02+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T20:50:20Z",
+     "source": "chat",
+     "project": null,
+     "context": "ストーリーライン可視化の最新サーベイ（CGF 2026）として紹介",
+     "url": null
+    },
+    {
+     "at": "2026-09-29T21:07:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の最新サーベイ（2026）。文献全体の地図として",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-01T15:59:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査の土台（EuroVis 2026 STAR、53本を分類）",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-02T10:10:42Z",
+     "source": "chat",
+     "project": "Storyline可視化",
+     "context": "セッション用語・階層・粒度の整理に使ったサーベイ",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-02T14:27:42Z",
+     "source": "chat",
+     "project": "Storyline研究",
+     "context": "Storylineサーベイ。Stratilineを安定性の例として紹介",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-03T08:15:55Z",
+     "source": "chat",
+     "project": null,
+     "context": "起案者から受け取った総説PDF。手法の分類の元",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-03T11:13:51Z",
+     "source": "chat",
+     "project": null,
+     "context": "近さが social な関係も表すと書く。Spacing と Proximity の目的の区別",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-03T12:23:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "序論の下書きで、交差最小化の前提が未検証である根拠に引用",
+     "url": null
+    },
+    {
+     "at": "2026-12-04T03:44:16Z",
+     "source": "chat",
+     "project": null,
+     "context": "storylineの最適化手法の整理（サーベイ）",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-05T15:39:08Z",
+     "source": "chat",
+     "project": null,
+     "context": "Codex紹介：近接とコンテナ・イベント表現を別符号化として整理したサーベイ",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-05T19:34:47Z",
+     "source": "chat",
+     "project": null,
+     "context": "既存研究ボード：storyline描画の3段の手順",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-05T21:17:38Z",
+     "source": "chat",
+     "project": null,
+     "context": "EuroVis 2026 の Storyline の論文はこの総説のみ",
+     "url": null
+    },
+    {
+     "at": "2026-12-06T04:53:40Z",
+     "source": "chat",
+     "project": "Storyline AI",
+     "context": "間隔を目的にした研究は2件のみ、近接の原理",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    }
+   ],
+   "title": "The\n Story(line)\n So Far: A Survey on Storyline Visualization",
+   "authors": [
+    "S. Di Bartolomeo",
+    "A. Dobler",
+    "V. Filipov",
+    "M. Nöllenburg",
+    "H. Ehlers"
+   ],
+   "year": 2026,
+   "venue": "Computer graphics forum (Print)",
+   "abstract": "\n Storyline visualizations model narratives as temporal networks, using x‐monotone lines to represent entities and their interactions over time. This technique offers an intuitive way to reveal structural patterns over time, such as character co‐occurrence and narrative flow. Storylines represent a visualization approach with growing interest from the visualization community and applications in diverse contexts. Researchers have developed various layout algorithms and formalized a set of optimization objectives with the goal of automating their generation and balancing their readability, graph aesthetics, and efficiency. These methods vary in their algorithmic formulations and implementations as well as the visual elements they support, such as labels, grouping, or continuity preservation across time. This state‐of‐the‐art report maps the current landscape of storyline visualization approaches, with a specific focus on the visual structures, optimization objectives, and the characteristic of the layout algorithms that generate these.",
+   "tldr": "This state‐of‐the‐art report maps the current landscape of storyline visualization approaches, with a specific focus on the visual structures, optimization objectives, and the characteristic of the layout algorithms that generate these.",
+   "citationCount": 1,
+   "pdf": "https://doi.org/10.1111/cgf.70499",
+   "url": "https://www.semanticscholar.org/paper/584c01df65dc14b6a7f9f3ecfd72e5d9417e89db",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "584c01df65dc14b6a7f9f3ecfd72e5d9417e89db",
+    "doi": "10.1111/cgf.70499"
+   },
+   "key": "doi:10.1111/cgf.70499",
+   "verified": true,
+   "firstSeen": "2026-09-29T20:50:20Z",
+   "lastSeen": "2026-12-06T04:53:40Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T12:12:18Z",
+     "source": "chat",
+     "project": "storyline-vlm-reading",
+     "context": "VLMは線の交差・経路追跡が苦手。Storyline読み取りの失敗の予想根拠",
+     "url": "https://arxiv.org/abs/2407.06581"
+    },
+    {
+     "at": "2026-12-03T06:43:12Z",
+     "source": "chat",
+     "project": null,
+     "context": "重なり・近接で失敗し、間隔を広げるとほぼ100%。被り0の動機付け",
+     "url": "https://arxiv.org/abs/2407.06581"
+    },
+    {
+     "at": "2026-12-03T11:22:42Z",
+     "source": "chat",
+     "project": null,
+     "context": "縦の相対（小さな間隔の差）を読むのが VLM は苦手という根拠",
+     "url": "https://arxiv.org/abs/2407.06581"
+    },
+    {
+     "at": "2026-12-03T11:26:32Z",
+     "source": "chat",
+     "project": null,
+     "context": "本文で確認: 符号化器には情報があり言葉にする段で失敗",
+     "url": "https://arxiv.org/abs/2407.06581"
+    },
+    {
+     "at": "2026-12-03T12:23:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "序論の下書きで、VLMの低次視覚課題の弱点として引用",
+     "url": "https://arxiv.org/abs/2407.06581"
+    },
+    {
+     "at": "2026-12-03T13:48:02Z",
+     "source": "chat",
+     "project": null,
+     "context": "急所1: 近い・重なる要素でVLMが崩れる（Rと辿りにくさの交絡）",
+     "url": "https://arxiv.org/abs/2407.06581"
+    },
+    {
+     "at": "2026-12-03T23:20:02Z",
+     "source": "chat",
+     "project": null,
+     "context": "線の交差の判定などでVLMが失敗する先行例（記憶から）",
+     "url": "https://arxiv.org/abs/2407.06581"
+    },
+    {
+     "at": "2026-12-05T09:20:35Z",
+     "source": "chat",
+     "project": null,
+     "context": "線が近いと失敗。色の認識の文献か確認する流れで参照",
+     "url": "https://arxiv.org/abs/2407.06581"
+    },
+    {
+     "at": "2026-12-05T15:54:21Z",
+     "source": "chat",
+     "project": null,
+     "context": "Codex調査：線の交差数・単色経路の追跡が苦手、解像度は効かない",
+     "url": "https://arxiv.org/abs/2407.06581"
+    },
+    {
+     "at": "2026-12-05T18:33:06Z",
+     "source": "chat",
+     "project": null,
+     "context": "黒線の条件では単色の線の追跡の誤りが混ざる根拠",
+     "url": "https://arxiv.org/abs/2407.06581"
+    },
+    {
+     "at": "2026-12-05T19:34:47Z",
+     "source": "chat",
+     "project": null,
+     "context": "既存研究ボード：matplotlibで描いた単純図形",
+     "url": "https://arxiv.org/abs/2407.06581"
+    },
+    {
+     "at": "2026-12-06T04:53:40Z",
+     "source": "chat",
+     "project": "Storyline AI",
+     "context": "VLMは細い線の交差・接触で誤る。w=4pxはその細い条件と同じ",
+     "url": "https://arxiv.org/abs/2407.06581"
+    }
+   ],
+   "title": "Vision language models are blind: failing to translate detailed visual features into words",
+   "authors": [
+    "Pooyan Rahmanzadehgervi",
+    "Logan Bolton",
+    "Mohammad Reza Taesiri",
+    "A. Nguyen"
+   ],
+   "year": 2024,
+   "venue": "Communications AI & Computing",
+   "abstract": "Large language models with vision capabilities (VLMs), such as GPT-4o and Gemini 1.5 Pro, achieve impressive results on many image-text benchmarks. However, it is unclear whether they heavily rely on their language model’s knowledge to score high or actually analyze the image. To answer this question, we propose BlindTest, a benchmark of 7 simple vision tasks–including deciding whether two circles are in contact, counting intersections between lines, identifying which letter is circled in a word, and counting circles in an Olympic-style logo. Surprisingly, 8 state-of-the-art VLMs reach only 0.46 accuracy on average, Claude 3.5 Sonnet being the best with 0.78 accuracy, well below our expectation of perfect performance (1.0). We observe these failures across varying image resolutions, line thicknesses, and prompts. Even thinking models do not perform reliably on BlindTest. We observe that VLMs fail most consistently when shapes or letters overlap or lie close together, i.e., when close examination of the input image is required. In contrast, when the visual elements are spaced farther apart or simplified, VLM accuracy can rise to near-perfect accuracy. Further linear-probe analyses show that the vision encoders of VLMs do extract the necessary features to solve BlindTest. Yet, the language models fail to convert this information into correct words. We introduce BlindTest, a suite of seven visual tasks designed to probe basic visual cognitive abilities in vision language models. BlindTest exposes a gap between VLMs’ perception and what their language models can express.",
+   "tldr": "It is observed that VLMs fail most consistently when shapes or letters overlap or lie close together, i.e., when close examination of the input image is required, and when the visual elements are spaced farther apart or simplified, VLM accuracy can rise to near-perfect accuracy.",
+   "citationCount": 252,
+   "pdf": "https://www.nature.com/articles/s44488-026-00020-0.pdf",
+   "url": "https://www.semanticscholar.org/paper/ad12e9233dad5408da24b5581b05558f27b183f1",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "ad12e9233dad5408da24b5581b05558f27b183f1",
+    "arxiv": "2407.06581",
+    "doi": "10.1038/s44488-026-00020-0"
+   },
+   "key": "arxiv:2407.06581",
+   "verified": true,
+   "firstSeen": "2026-12-02T12:12:18Z",
+   "lastSeen": "2026-12-06T04:53:40Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T07:19:14Z",
+     "source": "chat",
+     "project": null,
+     "context": "人は余白の相対でまとまりを判断するか（組の間隔の比）",
+     "url": "https://doi.org/10.1006/cogp.1997.0673"
+    },
+    {
+     "at": "2026-12-03T11:26:32Z",
+     "source": "chat",
+     "project": null,
+     "context": "Pure Distance Law の原典。起案者に PDF を依頼",
+     "url": null
+    },
+    {
+     "at": "2026-12-03T12:23:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "序論の下書きで、近接によるまとまりの知覚として引用",
+     "url": null
+    },
+    {
+     "at": "2026-12-05T19:34:47Z",
+     "source": "chat",
+     "project": null,
+     "context": "既存研究ボード：Pure Distance Law（原典未読）",
+     "url": null
+    },
+    {
+     "at": "2026-12-06T04:53:40Z",
+     "source": "chat",
+     "project": "Storyline AI",
+     "context": "近接による群化の強さは間隔の比で決まる（比1.5の根拠）",
+     "url": "https://doi.org/10.1006/cogp.1997.0673"
+    }
+   ],
+   "title": "On the lawfulness of grouping by proximity.",
+   "authors": [
+    "M. Kubovy",
+    "A. Holcombe",
+    "J. Wagemans"
+   ],
+   "year": 1998,
+   "venue": "Cognitive Psychology",
+   "abstract": null,
+   "tldr": "This analysis shows that relative strength of grouping into strips of dots of a particular orientation approximates a decreasing exponential function of the relative distance between dots in that orientation.",
+   "citationCount": 205,
+   "pdf": "https://www.sciencedirect.com/science/article/pii/S0010028597906733",
+   "url": "https://www.semanticscholar.org/paper/1c85dbf8f83d14d09d271bac5d25f9ecd05b030c",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "1c85dbf8f83d14d09d271bac5d25f9ecd05b030c",
+    "doi": "10.1006/cogp.1997.0673"
+   },
+   "key": "doi:10.1006/cogp.1997.0673",
+   "verified": true,
+   "firstSeen": "2026-12-03T07:19:14Z",
+   "lastSeen": "2026-12-06T04:53:40Z",
+   "matchedByTitle": true
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-01T15:59:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（波打ちの3指標をLP/QPで比較）",
+     "url": "https://arxiv.org/abs/2508.19802"
+    },
+    {
+     "at": "2026-12-02T18:21:25Z",
+     "source": "chat",
+     "project": "Storyline研究",
+     "context": "時間軸可変の案：最も近い先行研究。縦の動きの量をLP/QPで最小化、線の引き方も提案（本文未読）",
+     "url": "https://arxiv.org/abs/2508.19802"
+    },
+    {
+     "at": "2026-12-02T21:15:00Z",
+     "source": "chat",
+     "project": null,
+     "context": "揺れ最小化で線が直線＋角になる傾向の比較先",
+     "url": "https://arxiv.org/abs/2508.19802"
+    },
+    {
+     "at": "2026-12-03T08:01:56Z",
+     "source": "chat",
+     "project": null,
+     "context": "NarratiViz。並び固定でwiggle最適、HiGHSで無料",
+     "url": "https://arxiv.org/abs/2508.19802"
+    },
+    {
+     "at": "2026-12-05T15:39:08Z",
+     "source": "chat",
+     "project": null,
+     "context": "Codex指摘：NarratiVizの主論文。復帰位置を揺れ最小化に組み込む参考",
+     "url": "https://arxiv.org/abs/2508.19802"
+    },
+    {
+     "at": "2026-12-06T04:53:40Z",
+     "source": "chat",
+     "project": "Storyline AI",
+     "context": "時刻の幅を移動量と曲率半径から決める方法",
+     "url": "https://arxiv.org/abs/2508.19802"
+    }
+   ],
+   "title": "Optimizing Wiggle in Storylines",
+   "authors": [
+    "A. Dobler",
+    "Tim Hegemann",
+    "M. Nöllenburg",
+    "A. Wolff"
+   ],
+   "year": 2025,
+   "venue": "International Symposium Graph Drawing and Network Visualization",
+   "abstract": "A storyline visualization shows interactions between characters over time. Each character is represented by an x-monotone curve. Time is mapped to the x-axis, and groups of characters that interact at a particular point $t$ in time must be ordered consecutively in the y-dimension at $x=t$. The predominant objective in storyline optimization so far has been the minimization of crossings between (blocks of) characters. Building on this work, we investigate another important, but less studied quality criterion, namely the minimization of wiggle, i.e., the amount of vertical movement of the characters over time. Given a storyline instance together with an ordering of the characters at any point in time, we show that wiggle count minimization is NP-complete. In contrast, we provide algorithms based on mathematical programming to solve linear wiggle height minimization and quadratic wiggle height minimization efficiently. Finally, we introduce a new method for routing character curves that focuses on keeping distances between neighboring curves constant as long as they run in parallel. We have implemented our algorithms, and we conduct a case study that explores the differences between the three optimization objectives. We use existing benchmark data, but we also present a new use case for storylines, namely the visualization of rolling stock schedules in railway operation.",
+   "tldr": "This work investigates another important, but less studied quality criterion, namely the minimization of wiggle, i.e., the amount of vertical movement of the characters over time, and shows that wiggle count minimization is NP-complete.",
+   "citationCount": 3,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/56f0f9257d2e5cb699cdedd10e2dbd461f19e902",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "arxiv": "2508.19802",
+    "s2": "56f0f9257d2e5cb699cdedd10e2dbd461f19e902",
+    "doi": "10.48550/arxiv.2508.19802"
+   },
+   "key": "arxiv:2508.19802",
+   "verified": true,
+   "firstSeen": "2026-12-01T15:59:13Z",
+   "lastSeen": "2026-12-06T04:53:40Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T20:21:38+00:00",
+     "source": "manual",
+     "project": null,
+     "context": "動作確認",
+     "url": "https://doi.org/10.1109/TVCG.2013.196"
+    },
+    {
+     "at": "2026-09-29T20:48:46Z",
+     "source": "chat",
+     "project": null,
+     "context": "卒論（Storyline可視化）の先行研究として記録",
+     "url": "https://www.semanticscholar.org/paper/1fdf9a918b8f549a30db2d191cb4796e6a67c99e"
+    },
+    {
+     "at": "2026-09-29T20:50:20Z",
+     "source": "chat",
+     "project": null,
+     "context": "場所を背景の色帯にするストーリーラインの例として紹介",
+     "url": null
+    },
+    {
+     "at": "2026-09-30T03:52:35Z",
+     "source": "chat",
+     "project": null,
+     "context": "たぐり×storyline。場所の階層をレイアウトに反映する先行例として参照",
+     "url": "https://doi.org/10.1109/tvcg.2013.196"
+    },
+    {
+     "at": "2026-10-13T03:09:11Z",
+     "source": "chat",
+     "project": null,
+     "context": "エクスパンダ講義の感想。線の並び順と隣接行列・固有値を結びつける根拠",
+     "url": "https://doi.org/10.1109/tvcg.2013.196"
+    },
+    {
+     "at": "2026-12-01T15:59:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（レイアウト手法の基本）",
+     "url": "https://doi.org/10.1109/tvcg.2013.196"
+    },
+    {
+     "at": "2026-12-02T10:10:42Z",
+     "source": "chat",
+     "project": "Storyline可視化",
+     "context": "卒研のベース手法。セッション定義・場所の木の扱いの比較",
+     "url": "https://doi.org/10.1109/tvcg.2013.196"
+    },
+    {
+     "at": "2026-12-02T11:56:16Z",
+     "source": "chat",
+     "project": null,
+     "context": "図から読む課題の正解データ形式（時刻ごとのセッション）の根拠",
+     "url": "https://doi.org/10.1109/tvcg.2013.196"
+    },
+    {
+     "at": "2026-12-02T14:27:42Z",
+     "source": "chat",
+     "project": "Storyline研究",
+     "context": "卒研コードの土台。S(t)対応表で実装と比べた",
+     "url": null
+    },
+    {
+     "at": "2026-12-02T21:15:00Z",
+     "source": "chat",
+     "project": null,
+     "context": "2乗の罰が動きを小さく散らし、曲線的に見える理由の説明",
+     "url": "https://doi.org/10.1109/tvcg.2013.196"
+    },
+    {
+     "at": "2026-12-03T09:02:56Z",
+     "source": "chat",
+     "project": null,
+     "context": "元のコードをnet8+Mosek11で動かし、論文との違いを確認",
+     "url": "https://doi.org/10.1109/tvcg.2013.196"
+    },
+    {
+     "at": "2026-12-03T11:03:43Z",
+     "source": "chat",
+     "project": null,
+     "context": "背景帯に近い概念として location tree（session を含む場所の階層）を確認",
+     "url": "https://doi.org/10.1109/tvcg.2013.196"
+    },
+    {
+     "at": "2026-12-03T12:23:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "序論の下書きで、セッションの定義と基準手法として引用",
+     "url": null
+    },
+    {
+     "at": "2026-12-03T23:56:35Z",
+     "source": "chat",
+     "project": null,
+     "context": "卒論コード index_region_alpha_demo.html の5.2〜5.4節の下敷き",
+     "url": "https://doi.org/10.1109/tvcg.2013.196"
+    },
+    {
+     "at": "2026-12-04T03:44:16Z",
+     "source": "chat",
+     "project": null,
+     "context": "storylineの最適化手法の整理（順序・整列・圧縮の段階的最適化）",
+     "url": "https://doi.org/10.1109/tvcg.2013.196"
+    },
+    {
+     "at": "2026-12-06T04:53:40Z",
+     "source": "chat",
+     "project": "Storyline AI",
+     "context": "d_in=3×線幅・d_out=9×線幅の既定値（間隔の基準値の裏付け）",
+     "url": "https://doi.org/10.1109/tvcg.2013.196"
+    }
+   ],
+   "title": "StoryFlow: Tracking the Evolution of Stories",
+   "authors": [
+    "Shi-Xia Liu",
+    "Ying-Cai Wu",
+    "Enxun Wei",
+    "Mengchen Liu",
+    "Yang Liu"
+   ],
+   "year": 2013,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 244,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/1fdf9a918b8f549a30db2d191cb4796e6a67c99e",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "1fdf9a918b8f549a30db2d191cb4796e6a67c99e",
+    "doi": "10.1109/tvcg.2013.196"
+   },
+   "key": "doi:10.1109/tvcg.2013.196",
+   "verified": true,
+   "firstSeen": "2026-09-29T20:21:38+00:00",
+   "lastSeen": "2026-12-06T04:53:40Z",
+   "matchedByTitle": true
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T20:50:20Z",
+     "source": "chat",
+     "project": null,
+     "context": "源氏物語の可視化案でストーリーライン図の代表例として紹介",
+     "url": null
+    },
+    {
+     "at": "2026-09-29T21:07:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Tanahashi & Ma 2012。レイアウト最適化の基準を整理した古典",
+     "url": "https://doi.org/10.1109/tvcg.2012.212"
+    },
+    {
+     "at": "2026-12-01T15:59:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（交差・波打ち・余白の3基準を定式化）",
+     "url": "https://doi.org/10.1109/tvcg.2012.212"
+    },
+    {
+     "at": "2026-12-02T11:56:16Z",
+     "source": "chat",
+     "project": null,
+     "context": "XKCD風の図からセッション所属を読む課題の、セッション定義の根拠",
+     "url": null
+    },
+    {
+     "at": "2026-12-02T18:21:25Z",
+     "source": "chat",
+     "project": "Storyline研究",
+     "context": "交差・揺れ・余白の3基準の出典（Tanahashi & Ma, VIS 2012）",
+     "url": null
+    },
+    {
+     "at": "2026-12-03T08:00:50Z",
+     "source": "chat",
+     "project": null,
+     "context": "StoryFlowの比較相手・データの出典。線の間隔などの決め方を確認",
+     "url": "https://doi.org/10.1109/tvcg.2012.212"
+    },
+    {
+     "at": "2026-12-03T11:03:43Z",
+     "source": "chat",
+     "project": null,
+     "context": "背景の contour で場所・出来事を囲む描き方の元（StoryFlow が引用）",
+     "url": null
+    },
+    {
+     "at": "2026-12-03T12:23:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "序論の下書きで、Storyline可視化の定義として引用",
+     "url": null
+    },
+    {
+     "at": "2026-12-03T13:48:02Z",
+     "source": "chat",
+     "project": null,
+     "context": "急所2: 実データ（Star Wars・Matrix・Inception）の出どころ",
+     "url": "https://doi.org/10.1109/tvcg.2012.212"
+    },
+    {
+     "at": "2026-12-04T03:44:16Z",
+     "source": "chat",
+     "project": null,
+     "context": "storylineの最適化手法の整理（遺伝的アルゴリズム）",
+     "url": "https://doi.org/10.1109/tvcg.2012.212"
+    },
+    {
+     "at": "2026-12-06T04:53:40Z",
+     "source": "chat",
+     "project": "Storyline AI",
+     "context": "線幅・間隔の値の確認先（本文未確認）",
+     "url": "https://doi.org/10.1109/tvcg.2012.212"
+    }
+   ],
+   "title": "Design Considerations for Optimizing Storyline Visualizations",
+   "authors": [
+    "Yuzuru Tanahashi",
+    "K. Ma"
+   ],
+   "year": 2012,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 215,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/a88d7d5bed8f7b30b5ac50a1b250000ec4913f66",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "a88d7d5bed8f7b30b5ac50a1b250000ec4913f66",
+    "doi": "10.1109/tvcg.2012.212"
+   },
+   "key": "doi:10.1109/tvcg.2012.212",
+   "verified": true,
+   "firstSeen": "2026-09-29T20:50:20Z",
+   "lastSeen": "2026-12-06T04:53:40Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:06Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（記憶・ゲシュタルト）: common region",
+     "url": "https://doi.org/10.1016/0010-0285(92)90014-S"
+    },
+    {
+     "at": "2026-12-06T04:53:40Z",
+     "source": "chat",
+     "project": "Storyline AI",
+     "context": "帯で囲む群化（数値の基準は未確認）",
+     "url": null
+    }
+   ],
+   "title": "Common region: a new principle of perceptual grouping.",
+   "authors": [
+    "S. Palmer"
+   ],
+   "year": 1992,
+   "venue": "Cognitive Psychology",
+   "abstract": null,
+   "tldr": "Demonstrations analogous to Wertheimer's original displays show that this factor strongly influences perceived grouping and is capable of overcoming the effects of other powerful grouping factors such as proximity and similarity.",
+   "citationCount": 338,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/be61827f45f151a967eba27c58b7826d8e230d49",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "be61827f45f151a967eba27c58b7826d8e230d49",
+    "doi": "10.1016/0010-0285(92)90014-s"
+   },
+   "key": "doi:10.1016/0010-0285(92)90014-s",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:06Z",
+   "lastSeen": "2026-12-06T04:53:40Z",
+   "matchedByTitle": true
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:53:27Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（注意）: crowding",
+     "url": "https://doi.org/10.1038/nn.2187"
+    },
+    {
+     "at": "2026-12-06T04:53:40Z",
+     "source": "chat",
+     "project": "Storyline AI",
+     "context": "Bouma の法則（臨界間隔）の確認",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2772078/"
+    }
+   ],
+   "title": "The uncrowded window of object recognition",
+   "authors": [
+    "D. Pelli",
+    "Katharine A. Tillman"
+   ],
+   "year": 2008,
+   "venue": "Nature Neuroscience",
+   "abstract": "It is now emerging that vision is usually limited by object spacing rather than size. The visual system recognizes an object by detecting and then combining its features. 'Crowding' occurs when objects are too close together and features from several objects are combined into a jumbled percept. Here, we review the explosion of studies on crowding—in grating discrimination, letter and face recognition, visual search, selective attention, and reading—and find a universal principle, the Bouma law. The critical spacing required to prevent crowding is equal for all objects, although the effect is weaker between dissimilar objects. Furthermore, critical spacing at the cortex is independent of object position, and critical spacing at the visual field is proportional to object distance from fixation. The region where object spacing exceeds critical spacing is the 'uncrowded window'. Observers cannot recognize objects outside of this window and its size limits the speed of reading and search.",
+   "tldr": "The explosion of studies on crowding is reviewed—in grating discrimination, letter and face recognition, visual search, selective attention, and reading—and a universal principle, the Bouma law is found, which is equal for all objects, although the effect is weaker between dissimilar objects.",
+   "citationCount": 691,
+   "pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2772078/",
+   "url": "https://www.semanticscholar.org/paper/06adae42f8c6bf2cd733db8515b1711cfed67ad1",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "06adae42f8c6bf2cd733db8515b1711cfed67ad1",
+    "doi": "10.1038/nn.2187"
+   },
+   "key": "doi:10.1038/nn.2187",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:53:27Z",
+   "lastSeen": "2026-12-06T04:53:40Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-06T04:53:40Z",
+     "source": "chat",
+     "project": "Storyline AI",
+     "context": "Bouma の法則の原典",
+     "url": "https://doi.org/10.1038/226177a0"
+    }
+   ],
+   "title": "Interaction Effects in Parafoveal Letter Recognition",
+   "authors": [
+    "H. Bouma"
+   ],
+   "year": 1970,
+   "venue": "Nature",
+   "abstract": null,
+   "tldr": "Property of the visual system, as well as the reader's knowledge of the language, must be relevant in order for the information in the text to be relevant.",
+   "citationCount": 1397,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/5c66951d7c574ca45abea1eb0cb3cd8812764457",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "5c66951d7c574ca45abea1eb0cb3cd8812764457",
+    "doi": "10.1038/226177a0"
+   },
+   "key": "doi:10.1038/226177a0",
+   "verified": true,
+   "firstSeen": "2026-12-06T04:53:40Z",
+   "lastSeen": "2026-12-06T04:53:40Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-06T04:53:40Z",
+     "source": "chat",
+     "project": "Storyline AI",
+     "context": "視覚エンコーダのパッチの大きさ",
+     "url": "https://arxiv.org/abs/2010.11929"
+    }
+   ],
+   "title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
+   "authors": [
+    "Alexey Dosovitskiy",
+    "Lucas Beyer",
+    "Alexander Kolesnikov",
+    "Dirk Weissenborn",
+    "Xiaohua Zhai",
+    "Thomas Unterthiner",
+    "Mostafa Dehghani",
+    "Matthias Minderer",
+    "Georg Heigold",
+    "Sylvain Gelly",
+    "Jakob Uszkoreit",
+    "Neil Houlsby"
+   ],
+   "year": 2020,
+   "venue": "arXiv",
+   "abstract": "While the Transformer architecture has become the de-facto standard for natural language processing tasks, its applications to computer vision remain limited. In vision, attention is either applied in conjunction with convolutional networks, or used to replace certain components of convolutional networks while keeping their overall structure in place. We show that this reliance on CNNs is not necessary and a pure transformer applied directly to sequences of image patches can perform very well on image classification tasks. When pre-trained on large amounts of data and transferred to multiple mid-sized or small image recognition benchmarks (ImageNet, CIFAR-100, VTAB, etc.), Vision Transformer (ViT) attains excellent results compared to state-of-the-art convolutional networks while requiring substantially fewer computational resources to train.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2010.11929",
+   "url": "https://arxiv.org/abs/2010.11929",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2010.11929"
+   },
+   "key": "arxiv:2010.11929",
+   "verified": true,
+   "firstSeen": "2026-12-06T04:53:40Z",
+   "lastSeen": "2026-12-06T04:53:40Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-06T04:53:40Z",
+     "source": "chat",
+     "project": "Storyline AI",
+     "context": "Codex r4：全域探索のLatin hypercube計画",
+     "url": "https://doi.org/10.1080/00401706.1979.10489755"
+    }
+   ],
+   "title": "Comparison of Three Methods for Selecting Values of Input Variables in the Analysis of Output from a Computer Code",
+   "authors": [
+    "M. D. McKay",
+    "R. J. Beckman",
+    "W. J. Conover"
+   ],
+   "year": 1979,
+   "venue": "Technometrics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 1431,
+   "pdf": null,
+   "url": "https://doi.org/10.1080/00401706.1979.10489755",
+   "metaSource": "crossref",
+   "ids": {
+    "doi": "10.1080/00401706.1979.10489755"
+   },
+   "key": "doi:10.1080/00401706.1979.10489755",
+   "verified": true,
+   "firstSeen": "2026-12-06T04:53:40Z",
+   "lastSeen": "2026-12-06T04:53:40Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-06T04:53:40Z",
+     "source": "chat",
+     "project": "Storyline AI",
+     "context": "Codex r4：応答曲面法・中心複合計画",
+     "url": "https://doi.org/10.1111/j.2517-6161.1951.tb00067.x"
+    }
+   ],
+   "title": "On the Experimental Attainment of Optimum Conditions",
+   "authors": [
+    "G. E. P. Box",
+    "K. B. Wilson"
+   ],
+   "year": 1951,
+   "venue": "Journal of the Royal Statistical Society Series B: Statistical Methodology",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 4155,
+   "pdf": null,
+   "url": "https://doi.org/10.1111/j.2517-6161.1951.tb00067.x",
+   "metaSource": "crossref",
+   "ids": {
+    "doi": "10.1111/j.2517-6161.1951.tb00067.x"
+   },
+   "key": "doi:10.1111/j.2517-6161.1951.tb00067.x",
+   "verified": true,
+   "firstSeen": "2026-12-06T04:53:40Z",
+   "lastSeen": "2026-12-06T04:53:40Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-06T04:53:40Z",
+     "source": "chat",
+     "project": "Storyline AI",
+     "context": "Codex r4：空白0の帯表現の前例",
+     "url": "https://doi.org/10.1109/infvis.2005.1532139"
+    }
+   ],
+   "title": "Parallel sets: visual analysis of categorical data",
+   "authors": [
+    "F. Bendix",
+    "R. Kosara",
+    "H. Hauser"
+   ],
+   "year": 2005,
+   "venue": "IEEE Symposium on Information Visualization, 2005. INFOVIS 2005.",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 143,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/38ce79c6dfc26b1f6c9b7f18a1c012428b3c70b0",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "38ce79c6dfc26b1f6c9b7f18a1c012428b3c70b0",
+    "doi": "10.1109/infvis.2005.1532139"
+   },
+   "key": "doi:10.1109/infvis.2005.1532139",
+   "verified": true,
+   "firstSeen": "2026-12-06T04:53:40Z",
+   "lastSeen": "2026-12-06T04:53:40Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-06T04:53:40Z",
+     "source": "chat",
+     "project": "Storyline AI",
+     "context": "Codex r4：束ねると個々の線が曖昧になる",
+     "url": "https://doi.org/10.1109/tvcg.2006.147"
+    }
+   ],
+   "title": "Hierarchical Edge Bundles: Visualization of Adjacency Relations in Hierarchical Data",
+   "authors": [
+    "D. Holten"
+   ],
+   "year": 2006,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 1171,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/e6987da6dc412f22ca5dd62da2affdcdd8e51d8e",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "e6987da6dc412f22ca5dd62da2affdcdd8e51d8e",
+    "doi": "10.1109/tvcg.2006.147"
+   },
+   "key": "doi:10.1109/tvcg.2006.147",
+   "verified": true,
+   "firstSeen": "2026-12-06T04:53:40Z",
+   "lastSeen": "2026-12-06T04:53:40Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-06T04:53:40Z",
+     "source": "chat",
+     "project": "Storyline AI",
+     "context": "Codex r4：束ねは個線の追跡を悪くする",
+     "url": "https://doi.org/10.1145/2254556.2254670"
+    }
+   ],
+   "title": "An empirical study on the impact of edge bundling on user comprehension of graphs",
+   "authors": [
+    "F. McGee",
+    "J. Dingliana"
+   ],
+   "year": 2012,
+   "venue": "International Working Conference on Advanced Visual Interfaces",
+   "abstract": null,
+   "tldr": "The results indicate that edge bundling negatively impacts user performance at tracing paths between nodes, both in terms of accuracy and time, and indicate that while edge Bundling may provide no clear significant benefit in Terms of accuracy for recognising higher-level cluster connectivity, it does provide a significant improvement in user response time.",
+   "citationCount": 34,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/7b890e9baac2e587695639ffa55e28b658a7577d",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "7b890e9baac2e587695639ffa55e28b658a7577d",
+    "doi": "10.1145/2254556.2254670"
+   },
+   "key": "doi:10.1145/2254556.2254670",
+   "verified": true,
+   "firstSeen": "2026-12-06T04:53:40Z",
+   "lastSeen": "2026-12-06T04:53:40Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-06T04:53:40Z",
+     "source": "chat",
+     "project": "Storyline AI",
+     "context": "Codex r4：束ねの曖昧さ",
+     "url": "https://doi.org/10.1109/tvcg.2015.2467691"
+    }
+   ],
+   "title": "AmbiguityVis: Visualization of Ambiguity in Graph Layouts",
+   "authors": [
+    "Y. Wang",
+    "Qiao-Mu Shen",
+    "D. Archambault",
+    "Zhiguang Zhou",
+    "Min Zhu",
+    "Si-Xiao Yang",
+    "Hua-Min Qu"
+   ],
+   "year": 2016,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 60,
+   "pdf": "https://ink.library.smu.edu.sg/sis_research/5344",
+   "url": "https://www.semanticscholar.org/paper/a1dca999a2f9eb904cf333affcb43106942a1eef",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "a1dca999a2f9eb904cf333affcb43106942a1eef",
+    "doi": "10.1109/tvcg.2015.2467691"
+   },
+   "key": "doi:10.1109/tvcg.2015.2467691",
+   "verified": true,
+   "firstSeen": "2026-12-06T04:53:40Z",
+   "lastSeen": "2026-12-06T04:53:40Z"
+  },
   {
    "refs": [
     {
@@ -870,119 +1825,6 @@
    "lastSeen": "2026-12-05T21:26:52Z"
   },
   {
-   "refs": [
-    {
-     "at": "2026-09-29T20:50:20Z",
-     "source": "chat",
-     "project": null,
-     "context": "ストーリーライン可視化の最新サーベイ（CGF 2026）として紹介",
-     "url": null
-    },
-    {
-     "at": "2026-09-29T21:07:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の最新サーベイ（2026）。文献全体の地図として",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-01T15:59:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査の土台（EuroVis 2026 STAR、53本を分類）",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-02T10:10:42Z",
-     "source": "chat",
-     "project": "Storyline可視化",
-     "context": "セッション用語・階層・粒度の整理に使ったサーベイ",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-02T14:27:42Z",
-     "source": "chat",
-     "project": "Storyline研究",
-     "context": "Storylineサーベイ。Stratilineを安定性の例として紹介",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-03T08:15:55Z",
-     "source": "chat",
-     "project": null,
-     "context": "起案者から受け取った総説PDF。手法の分類の元",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-03T11:13:51Z",
-     "source": "chat",
-     "project": null,
-     "context": "近さが social な関係も表すと書く。Spacing と Proximity の目的の区別",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-03T12:23:52Z",
-     "source": "chat",
-     "project": null,
-     "context": "序論の下書きで、交差最小化の前提が未検証である根拠に引用",
-     "url": null
-    },
-    {
-     "at": "2026-12-04T03:44:16Z",
-     "source": "chat",
-     "project": null,
-     "context": "storylineの最適化手法の整理（サーベイ）",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-05T15:39:08Z",
-     "source": "chat",
-     "project": null,
-     "context": "Codex紹介：近接とコンテナ・イベント表現を別符号化として整理したサーベイ",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-05T19:34:47Z",
-     "source": "chat",
-     "project": null,
-     "context": "既存研究ボード：storyline描画の3段の手順",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-05T21:17:38Z",
-     "source": "chat",
-     "project": null,
-     "context": "EuroVis 2026 の Storyline の論文はこの総説のみ",
-     "url": null
-    }
-   ],
-   "title": "The\n Story(line)\n So Far: A Survey on Storyline Visualization",
-   "authors": [
-    "S. Di Bartolomeo",
-    "A. Dobler",
-    "V. Filipov",
-    "M. Nöllenburg",
-    "H. Ehlers"
-   ],
-   "year": 2026,
-   "venue": "Computer graphics forum (Print)",
-   "abstract": "\n Storyline visualizations model narratives as temporal networks, using x‐monotone lines to represent entities and their interactions over time. This technique offers an intuitive way to reveal structural patterns over time, such as character co‐occurrence and narrative flow. Storylines represent a visualization approach with growing interest from the visualization community and applications in diverse contexts. Researchers have developed various layout algorithms and formalized a set of optimization objectives with the goal of automating their generation and balancing their readability, graph aesthetics, and efficiency. These methods vary in their algorithmic formulations and implementations as well as the visual elements they support, such as labels, grouping, or continuity preservation across time. This state‐of‐the‐art report maps the current landscape of storyline visualization approaches, with a specific focus on the visual structures, optimization objectives, and the characteristic of the layout algorithms that generate these.",
-   "tldr": "This state‐of‐the‐art report maps the current landscape of storyline visualization approaches, with a specific focus on the visual structures, optimization objectives, and the characteristic of the layout algorithms that generate these.",
-   "citationCount": 1,
-   "pdf": "https://doi.org/10.1111/cgf.70499",
-   "url": "https://www.semanticscholar.org/paper/584c01df65dc14b6a7f9f3ecfd72e5d9417e89db",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "584c01df65dc14b6a7f9f3ecfd72e5d9417e89db",
-    "doi": "10.1111/cgf.70499"
-   },
-   "key": "doi:10.1111/cgf.70499",
-   "verified": true,
-   "firstSeen": "2026-09-29T20:50:20Z",
-   "lastSeen": "2026-12-05T21:17:38Z"
-  },
-  {
    "key": "title:on interpretability methods for vision language models in visualization",
    "title": "On Interpretability Methods for Vision Language Models in Visualization",
    "authors": [],
@@ -1621,112 +2463,6 @@
   {
    "refs": [
     {
-     "at": "2026-12-02T12:12:18Z",
-     "source": "chat",
-     "project": "storyline-vlm-reading",
-     "context": "VLMは線の交差・経路追跡が苦手。Storyline読み取りの失敗の予想根拠",
-     "url": "https://arxiv.org/abs/2407.06581"
-    },
-    {
-     "at": "2026-12-03T06:43:12Z",
-     "source": "chat",
-     "project": null,
-     "context": "重なり・近接で失敗し、間隔を広げるとほぼ100%。被り0の動機付け",
-     "url": "https://arxiv.org/abs/2407.06581"
-    },
-    {
-     "at": "2026-12-03T11:22:42Z",
-     "source": "chat",
-     "project": null,
-     "context": "縦の相対（小さな間隔の差）を読むのが VLM は苦手という根拠",
-     "url": "https://arxiv.org/abs/2407.06581"
-    },
-    {
-     "at": "2026-12-03T11:26:32Z",
-     "source": "chat",
-     "project": null,
-     "context": "本文で確認: 符号化器には情報があり言葉にする段で失敗",
-     "url": "https://arxiv.org/abs/2407.06581"
-    },
-    {
-     "at": "2026-12-03T12:23:52Z",
-     "source": "chat",
-     "project": null,
-     "context": "序論の下書きで、VLMの低次視覚課題の弱点として引用",
-     "url": "https://arxiv.org/abs/2407.06581"
-    },
-    {
-     "at": "2026-12-03T13:48:02Z",
-     "source": "chat",
-     "project": null,
-     "context": "急所1: 近い・重なる要素でVLMが崩れる（Rと辿りにくさの交絡）",
-     "url": "https://arxiv.org/abs/2407.06581"
-    },
-    {
-     "at": "2026-12-03T23:20:02Z",
-     "source": "chat",
-     "project": null,
-     "context": "線の交差の判定などでVLMが失敗する先行例（記憶から）",
-     "url": "https://arxiv.org/abs/2407.06581"
-    },
-    {
-     "at": "2026-12-05T09:20:35Z",
-     "source": "chat",
-     "project": null,
-     "context": "線が近いと失敗。色の認識の文献か確認する流れで参照",
-     "url": "https://arxiv.org/abs/2407.06581"
-    },
-    {
-     "at": "2026-12-05T15:54:21Z",
-     "source": "chat",
-     "project": null,
-     "context": "Codex調査：線の交差数・単色経路の追跡が苦手、解像度は効かない",
-     "url": "https://arxiv.org/abs/2407.06581"
-    },
-    {
-     "at": "2026-12-05T18:33:06Z",
-     "source": "chat",
-     "project": null,
-     "context": "黒線の条件では単色の線の追跡の誤りが混ざる根拠",
-     "url": "https://arxiv.org/abs/2407.06581"
-    },
-    {
-     "at": "2026-12-05T19:34:47Z",
-     "source": "chat",
-     "project": null,
-     "context": "既存研究ボード：matplotlibで描いた単純図形",
-     "url": "https://arxiv.org/abs/2407.06581"
-    }
-   ],
-   "title": "Vision language models are blind: failing to translate detailed visual features into words",
-   "authors": [
-    "Pooyan Rahmanzadehgervi",
-    "Logan Bolton",
-    "Mohammad Reza Taesiri",
-    "A. Nguyen"
-   ],
-   "year": 2024,
-   "venue": "Communications AI & Computing",
-   "abstract": "Large language models with vision capabilities (VLMs), such as GPT-4o and Gemini 1.5 Pro, achieve impressive results on many image-text benchmarks. However, it is unclear whether they heavily rely on their language model’s knowledge to score high or actually analyze the image. To answer this question, we propose BlindTest, a benchmark of 7 simple vision tasks–including deciding whether two circles are in contact, counting intersections between lines, identifying which letter is circled in a word, and counting circles in an Olympic-style logo. Surprisingly, 8 state-of-the-art VLMs reach only 0.46 accuracy on average, Claude 3.5 Sonnet being the best with 0.78 accuracy, well below our expectation of perfect performance (1.0). We observe these failures across varying image resolutions, line thicknesses, and prompts. Even thinking models do not perform reliably on BlindTest. We observe that VLMs fail most consistently when shapes or letters overlap or lie close together, i.e., when close examination of the input image is required. In contrast, when the visual elements are spaced farther apart or simplified, VLM accuracy can rise to near-perfect accuracy. Further linear-probe analyses show that the vision encoders of VLMs do extract the necessary features to solve BlindTest. Yet, the language models fail to convert this information into correct words. We introduce BlindTest, a suite of seven visual tasks designed to probe basic visual cognitive abilities in vision language models. BlindTest exposes a gap between VLMs’ perception and what their language models can express.",
-   "tldr": "It is observed that VLMs fail most consistently when shapes or letters overlap or lie close together, i.e., when close examination of the input image is required, and when the visual elements are spaced farther apart or simplified, VLM accuracy can rise to near-perfect accuracy.",
-   "citationCount": 252,
-   "pdf": "https://www.nature.com/articles/s44488-026-00020-0.pdf",
-   "url": "https://www.semanticscholar.org/paper/ad12e9233dad5408da24b5581b05558f27b183f1",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "ad12e9233dad5408da24b5581b05558f27b183f1",
-    "arxiv": "2407.06581",
-    "doi": "10.1038/s44488-026-00020-0"
-   },
-   "key": "arxiv:2407.06581",
-   "verified": true,
-   "firstSeen": "2026-12-02T12:12:18Z",
-   "lastSeen": "2026-12-05T19:34:47Z"
-  },
-  {
-   "refs": [
-    {
      "at": "2026-12-05T17:59:29Z",
      "source": "chat",
      "project": null,
@@ -2115,61 +2851,6 @@
    "verified": true,
    "firstSeen": "2026-12-02T12:12:18Z",
    "lastSeen": "2026-12-05T19:34:47Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-03T07:19:14Z",
-     "source": "chat",
-     "project": null,
-     "context": "人は余白の相対でまとまりを判断するか（組の間隔の比）",
-     "url": "https://doi.org/10.1006/cogp.1997.0673"
-    },
-    {
-     "at": "2026-12-03T11:26:32Z",
-     "source": "chat",
-     "project": null,
-     "context": "Pure Distance Law の原典。起案者に PDF を依頼",
-     "url": null
-    },
-    {
-     "at": "2026-12-03T12:23:52Z",
-     "source": "chat",
-     "project": null,
-     "context": "序論の下書きで、近接によるまとまりの知覚として引用",
-     "url": null
-    },
-    {
-     "at": "2026-12-05T19:34:47Z",
-     "source": "chat",
-     "project": null,
-     "context": "既存研究ボード：Pure Distance Law（原典未読）",
-     "url": null
-    }
-   ],
-   "title": "On the lawfulness of grouping by proximity.",
-   "authors": [
-    "M. Kubovy",
-    "A. Holcombe",
-    "J. Wagemans"
-   ],
-   "year": 1998,
-   "venue": "Cognitive Psychology",
-   "abstract": null,
-   "tldr": "This analysis shows that relative strength of grouping into strips of dots of a particular orientation approximates a decreasing exponential function of the relative distance between dots in that orientation.",
-   "citationCount": 205,
-   "pdf": "https://www.sciencedirect.com/science/article/pii/S0010028597906733",
-   "url": "https://www.semanticscholar.org/paper/1c85dbf8f83d14d09d271bac5d25f9ecd05b030c",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "1c85dbf8f83d14d09d271bac5d25f9ecd05b030c",
-    "doi": "10.1006/cogp.1997.0673"
-   },
-   "key": "doi:10.1006/cogp.1997.0673",
-   "verified": true,
-   "firstSeen": "2026-12-03T07:19:14Z",
-   "lastSeen": "2026-12-05T19:34:47Z",
-   "matchedByTitle": true
   },
   {
    "refs": [
@@ -2570,69 +3251,6 @@
     "doi": "10.48550/arxiv.2409.02858"
    },
    "key": "arxiv:2409.02858",
-   "verified": true,
-   "firstSeen": "2026-12-01T15:59:13Z",
-   "lastSeen": "2026-12-05T15:39:08Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-01T15:59:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（波打ちの3指標をLP/QPで比較）",
-     "url": "https://arxiv.org/abs/2508.19802"
-    },
-    {
-     "at": "2026-12-02T18:21:25Z",
-     "source": "chat",
-     "project": "Storyline研究",
-     "context": "時間軸可変の案：最も近い先行研究。縦の動きの量をLP/QPで最小化、線の引き方も提案（本文未読）",
-     "url": "https://arxiv.org/abs/2508.19802"
-    },
-    {
-     "at": "2026-12-02T21:15:00Z",
-     "source": "chat",
-     "project": null,
-     "context": "揺れ最小化で線が直線＋角になる傾向の比較先",
-     "url": "https://arxiv.org/abs/2508.19802"
-    },
-    {
-     "at": "2026-12-03T08:01:56Z",
-     "source": "chat",
-     "project": null,
-     "context": "NarratiViz。並び固定でwiggle最適、HiGHSで無料",
-     "url": "https://arxiv.org/abs/2508.19802"
-    },
-    {
-     "at": "2026-12-05T15:39:08Z",
-     "source": "chat",
-     "project": null,
-     "context": "Codex指摘：NarratiVizの主論文。復帰位置を揺れ最小化に組み込む参考",
-     "url": "https://arxiv.org/abs/2508.19802"
-    }
-   ],
-   "title": "Optimizing Wiggle in Storylines",
-   "authors": [
-    "A. Dobler",
-    "Tim Hegemann",
-    "M. Nöllenburg",
-    "A. Wolff"
-   ],
-   "year": 2025,
-   "venue": "International Symposium Graph Drawing and Network Visualization",
-   "abstract": "A storyline visualization shows interactions between characters over time. Each character is represented by an x-monotone curve. Time is mapped to the x-axis, and groups of characters that interact at a particular point $t$ in time must be ordered consecutively in the y-dimension at $x=t$. The predominant objective in storyline optimization so far has been the minimization of crossings between (blocks of) characters. Building on this work, we investigate another important, but less studied quality criterion, namely the minimization of wiggle, i.e., the amount of vertical movement of the characters over time. Given a storyline instance together with an ordering of the characters at any point in time, we show that wiggle count minimization is NP-complete. In contrast, we provide algorithms based on mathematical programming to solve linear wiggle height minimization and quadratic wiggle height minimization efficiently. Finally, we introduce a new method for routing character curves that focuses on keeping distances between neighboring curves constant as long as they run in parallel. We have implemented our algorithms, and we conduct a case study that explores the differences between the three optimization objectives. We use existing benchmark data, but we also present a new use case for storylines, namely the visualization of rolling stock schedules in railway operation.",
-   "tldr": "This work investigates another important, but less studied quality criterion, namely the minimization of wiggle, i.e., the amount of vertical movement of the characters over time, and shows that wiggle count minimization is NP-complete.",
-   "citationCount": 3,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/56f0f9257d2e5cb699cdedd10e2dbd461f19e902",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "arxiv": "2508.19802",
-    "s2": "56f0f9257d2e5cb699cdedd10e2dbd461f19e902",
-    "doi": "10.48550/arxiv.2508.19802"
-   },
-   "key": "arxiv:2508.19802",
    "verified": true,
    "firstSeen": "2026-12-01T15:59:13Z",
    "lastSeen": "2026-12-05T15:39:08Z"
@@ -3421,236 +4039,6 @@
    "verified": true,
    "firstSeen": "2026-12-04T09:03:36Z",
    "lastSeen": "2026-12-04T09:03:36Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-09-29T20:21:38+00:00",
-     "source": "manual",
-     "project": null,
-     "context": "動作確認",
-     "url": "https://doi.org/10.1109/TVCG.2013.196"
-    },
-    {
-     "at": "2026-09-29T20:48:46Z",
-     "source": "chat",
-     "project": null,
-     "context": "卒論（Storyline可視化）の先行研究として記録",
-     "url": "https://www.semanticscholar.org/paper/1fdf9a918b8f549a30db2d191cb4796e6a67c99e"
-    },
-    {
-     "at": "2026-09-29T20:50:20Z",
-     "source": "chat",
-     "project": null,
-     "context": "場所を背景の色帯にするストーリーラインの例として紹介",
-     "url": null
-    },
-    {
-     "at": "2026-09-30T03:52:35Z",
-     "source": "chat",
-     "project": null,
-     "context": "たぐり×storyline。場所の階層をレイアウトに反映する先行例として参照",
-     "url": "https://doi.org/10.1109/tvcg.2013.196"
-    },
-    {
-     "at": "2026-10-13T03:09:11Z",
-     "source": "chat",
-     "project": null,
-     "context": "エクスパンダ講義の感想。線の並び順と隣接行列・固有値を結びつける根拠",
-     "url": "https://doi.org/10.1109/tvcg.2013.196"
-    },
-    {
-     "at": "2026-12-01T15:59:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（レイアウト手法の基本）",
-     "url": "https://doi.org/10.1109/tvcg.2013.196"
-    },
-    {
-     "at": "2026-12-02T10:10:42Z",
-     "source": "chat",
-     "project": "Storyline可視化",
-     "context": "卒研のベース手法。セッション定義・場所の木の扱いの比較",
-     "url": "https://doi.org/10.1109/tvcg.2013.196"
-    },
-    {
-     "at": "2026-12-02T11:56:16Z",
-     "source": "chat",
-     "project": null,
-     "context": "図から読む課題の正解データ形式（時刻ごとのセッション）の根拠",
-     "url": "https://doi.org/10.1109/tvcg.2013.196"
-    },
-    {
-     "at": "2026-12-02T14:27:42Z",
-     "source": "chat",
-     "project": "Storyline研究",
-     "context": "卒研コードの土台。S(t)対応表で実装と比べた",
-     "url": null
-    },
-    {
-     "at": "2026-12-02T21:15:00Z",
-     "source": "chat",
-     "project": null,
-     "context": "2乗の罰が動きを小さく散らし、曲線的に見える理由の説明",
-     "url": "https://doi.org/10.1109/tvcg.2013.196"
-    },
-    {
-     "at": "2026-12-03T09:02:56Z",
-     "source": "chat",
-     "project": null,
-     "context": "元のコードをnet8+Mosek11で動かし、論文との違いを確認",
-     "url": "https://doi.org/10.1109/tvcg.2013.196"
-    },
-    {
-     "at": "2026-12-03T11:03:43Z",
-     "source": "chat",
-     "project": null,
-     "context": "背景帯に近い概念として location tree（session を含む場所の階層）を確認",
-     "url": "https://doi.org/10.1109/tvcg.2013.196"
-    },
-    {
-     "at": "2026-12-03T12:23:52Z",
-     "source": "chat",
-     "project": null,
-     "context": "序論の下書きで、セッションの定義と基準手法として引用",
-     "url": null
-    },
-    {
-     "at": "2026-12-03T23:56:35Z",
-     "source": "chat",
-     "project": null,
-     "context": "卒論コード index_region_alpha_demo.html の5.2〜5.4節の下敷き",
-     "url": "https://doi.org/10.1109/tvcg.2013.196"
-    },
-    {
-     "at": "2026-12-04T03:44:16Z",
-     "source": "chat",
-     "project": null,
-     "context": "storylineの最適化手法の整理（順序・整列・圧縮の段階的最適化）",
-     "url": "https://doi.org/10.1109/tvcg.2013.196"
-    }
-   ],
-   "title": "StoryFlow: Tracking the Evolution of Stories",
-   "authors": [
-    "Shi-Xia Liu",
-    "Ying-Cai Wu",
-    "Enxun Wei",
-    "Mengchen Liu",
-    "Yang Liu"
-   ],
-   "year": 2013,
-   "venue": "IEEE Transactions on Visualization and Computer Graphics",
-   "abstract": null,
-   "tldr": null,
-   "citationCount": 244,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/1fdf9a918b8f549a30db2d191cb4796e6a67c99e",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "1fdf9a918b8f549a30db2d191cb4796e6a67c99e",
-    "doi": "10.1109/tvcg.2013.196"
-   },
-   "key": "doi:10.1109/tvcg.2013.196",
-   "verified": true,
-   "firstSeen": "2026-09-29T20:21:38+00:00",
-   "lastSeen": "2026-12-04T03:44:16Z",
-   "matchedByTitle": true
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-09-29T20:50:20Z",
-     "source": "chat",
-     "project": null,
-     "context": "源氏物語の可視化案でストーリーライン図の代表例として紹介",
-     "url": null
-    },
-    {
-     "at": "2026-09-29T21:07:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Tanahashi & Ma 2012。レイアウト最適化の基準を整理した古典",
-     "url": "https://doi.org/10.1109/tvcg.2012.212"
-    },
-    {
-     "at": "2026-12-01T15:59:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（交差・波打ち・余白の3基準を定式化）",
-     "url": "https://doi.org/10.1109/tvcg.2012.212"
-    },
-    {
-     "at": "2026-12-02T11:56:16Z",
-     "source": "chat",
-     "project": null,
-     "context": "XKCD風の図からセッション所属を読む課題の、セッション定義の根拠",
-     "url": null
-    },
-    {
-     "at": "2026-12-02T18:21:25Z",
-     "source": "chat",
-     "project": "Storyline研究",
-     "context": "交差・揺れ・余白の3基準の出典（Tanahashi & Ma, VIS 2012）",
-     "url": null
-    },
-    {
-     "at": "2026-12-03T08:00:50Z",
-     "source": "chat",
-     "project": null,
-     "context": "StoryFlowの比較相手・データの出典。線の間隔などの決め方を確認",
-     "url": "https://doi.org/10.1109/tvcg.2012.212"
-    },
-    {
-     "at": "2026-12-03T11:03:43Z",
-     "source": "chat",
-     "project": null,
-     "context": "背景の contour で場所・出来事を囲む描き方の元（StoryFlow が引用）",
-     "url": null
-    },
-    {
-     "at": "2026-12-03T12:23:52Z",
-     "source": "chat",
-     "project": null,
-     "context": "序論の下書きで、Storyline可視化の定義として引用",
-     "url": null
-    },
-    {
-     "at": "2026-12-03T13:48:02Z",
-     "source": "chat",
-     "project": null,
-     "context": "急所2: 実データ（Star Wars・Matrix・Inception）の出どころ",
-     "url": "https://doi.org/10.1109/tvcg.2012.212"
-    },
-    {
-     "at": "2026-12-04T03:44:16Z",
-     "source": "chat",
-     "project": null,
-     "context": "storylineの最適化手法の整理（遺伝的アルゴリズム）",
-     "url": "https://doi.org/10.1109/tvcg.2012.212"
-    }
-   ],
-   "title": "Design Considerations for Optimizing Storyline Visualizations",
-   "authors": [
-    "Yuzuru Tanahashi",
-    "K. Ma"
-   ],
-   "year": 2012,
-   "venue": "IEEE Transactions on Visualization and Computer Graphics",
-   "abstract": null,
-   "tldr": null,
-   "citationCount": 215,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/a88d7d5bed8f7b30b5ac50a1b250000ec4913f66",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "a88d7d5bed8f7b30b5ac50a1b250000ec4913f66",
-    "doi": "10.1109/tvcg.2012.212"
-   },
-   "key": "doi:10.1109/tvcg.2012.212",
-   "verified": true,
-   "firstSeen": "2026-09-29T20:50:20Z",
-   "lastSeen": "2026-12-04T03:44:16Z"
   },
   {
    "refs": [
@@ -8186,37 +8574,6 @@
      "at": "2026-12-03T11:54:06Z",
      "source": "chat",
      "project": null,
-     "context": "知覚の文献集め（記憶・ゲシュタルト）: common region",
-     "url": "https://doi.org/10.1016/0010-0285(92)90014-S"
-    }
-   ],
-   "title": "Common region: a new principle of perceptual grouping.",
-   "authors": [
-    "S. Palmer"
-   ],
-   "year": 1992,
-   "venue": "Cognitive Psychology",
-   "abstract": null,
-   "tldr": "Demonstrations analogous to Wertheimer's original displays show that this factor strongly influences perceived grouping and is capable of overcoming the effects of other powerful grouping factors such as proximity and similarity.",
-   "citationCount": 337,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/be61827f45f151a967eba27c58b7826d8e230d49",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "be61827f45f151a967eba27c58b7826d8e230d49",
-    "doi": "10.1016/0010-0285(92)90014-s"
-   },
-   "key": "doi:10.1016/0010-0285(92)90014-s",
-   "verified": true,
-   "firstSeen": "2026-12-03T11:54:06Z",
-   "lastSeen": "2026-12-03T11:54:06Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-03T11:54:06Z",
-     "source": "chat",
-     "project": null,
      "context": "知覚の文献集め（記憶・ゲシュタルト）: uniform connectedness",
      "url": "https://doi.org/10.3758/BF03200760"
     }
@@ -10348,38 +10705,6 @@
     "doi": "10.1167/9.12.13"
    },
    "key": "doi:10.1167/9.12.13",
-   "verified": true,
-   "firstSeen": "2026-12-03T11:53:27Z",
-   "lastSeen": "2026-12-03T11:53:27Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-03T11:53:27Z",
-     "source": "chat",
-     "project": null,
-     "context": "知覚の文献集め（注意）: crowding",
-     "url": "https://doi.org/10.1038/nn.2187"
-    }
-   ],
-   "title": "The uncrowded window of object recognition",
-   "authors": [
-    "D. Pelli",
-    "Katharine A. Tillman"
-   ],
-   "year": 2008,
-   "venue": "Nature Neuroscience",
-   "abstract": "It is now emerging that vision is usually limited by object spacing rather than size. The visual system recognizes an object by detecting and then combining its features. 'Crowding' occurs when objects are too close together and features from several objects are combined into a jumbled percept. Here, we review the explosion of studies on crowding—in grating discrimination, letter and face recognition, visual search, selective attention, and reading—and find a universal principle, the Bouma law. The critical spacing required to prevent crowding is equal for all objects, although the effect is weaker between dissimilar objects. Furthermore, critical spacing at the cortex is independent of object position, and critical spacing at the visual field is proportional to object distance from fixation. The region where object spacing exceeds critical spacing is the 'uncrowded window'. Observers cannot recognize objects outside of this window and its size limits the speed of reading and search.",
-   "tldr": "The explosion of studies on crowding is reviewed—in grating discrimination, letter and face recognition, visual search, selective attention, and reading—and a universal principle, the Bouma law is found, which is equal for all objects, although the effect is weaker between dissimilar objects.",
-   "citationCount": 692,
-   "pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2772078/",
-   "url": "https://www.semanticscholar.org/paper/06adae42f8c6bf2cd733db8515b1711cfed67ad1",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "06adae42f8c6bf2cd733db8515b1711cfed67ad1",
-    "doi": "10.1038/nn.2187"
-   },
-   "key": "doi:10.1038/nn.2187",
    "verified": true,
    "firstSeen": "2026-12-03T11:53:27Z",
    "lastSeen": "2026-12-03T11:53:27Z"
