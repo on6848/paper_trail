@@ -1,6 +1,128 @@
 {
- "updated": "2026-12-09T03:31:26+00:00",
+ "updated": "2026-12-09T04:17:33+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-09T02:04:43Z",
+     "source": "chat",
+     "project": null,
+     "context": "点の格子で近さのまとまりがべき乗則で変わる（Oyama 1961）",
+     "url": null
+    },
+    {
+     "at": "2026-12-09T02:04:43Z",
+     "source": "chat",
+     "project": null,
+     "context": "Weber の法則で近さのまとまりの境目を測った新しい研究",
+     "url": "https://www.researchgate.net/publication/389440132_Perceptual_Grouping_as_a_Function_of_Proximity"
+    },
+    {
+     "at": "2026-12-09T04:17:11Z",
+     "source": "chat",
+     "project": "Storyline 読解研究",
+     "context": "近さのまとまりが間隔の比のべき関数で変わる（刻みを対数にする根拠）",
+     "url": "https://doi.org/10.2466/pms.1961.13.3.305"
+    }
+   ],
+   "title": "Perceptual Grouping as a Function of Proximity",
+   "authors": [
+    "T. Oyama"
+   ],
+   "year": 1961,
+   "venue": null,
+   "abstract": null,
+   "tldr": "It is concluded that the relative dominance of each of two modes of perceptual grouping, measured by the time ratio of occurring, varies as a power function of the ratio of spatial separation, and the power is about -3.3%.",
+   "citationCount": 42,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/54d7e0b2ba73608a5f682daca0cd571182545a74",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "54d7e0b2ba73608a5f682daca0cd571182545a74",
+    "doi": "10.2466/pms.1961.13.3.305"
+   },
+   "key": "doi:10.2466/pms.1961.13.3.305",
+   "verified": true,
+   "firstSeen": "2026-12-09T02:04:43Z",
+   "lastSeen": "2026-12-09T04:17:11Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T07:19:14Z",
+     "source": "chat",
+     "project": null,
+     "context": "人は余白の相対でまとまりを判断するか（組の間隔の比）",
+     "url": "https://doi.org/10.1006/cogp.1997.0673"
+    },
+    {
+     "at": "2026-12-03T11:26:32Z",
+     "source": "chat",
+     "project": null,
+     "context": "Pure Distance Law の原典。起案者に PDF を依頼",
+     "url": null
+    },
+    {
+     "at": "2026-12-03T12:23:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "序論の下書きで、近接によるまとまりの知覚として引用",
+     "url": null
+    },
+    {
+     "at": "2026-12-05T19:34:47Z",
+     "source": "chat",
+     "project": null,
+     "context": "既存研究ボード：Pure Distance Law（原典未読）",
+     "url": null
+    },
+    {
+     "at": "2026-12-06T04:53:40Z",
+     "source": "chat",
+     "project": "Storyline AI",
+     "context": "近接による群化の強さは間隔の比で決まる（比1.5の根拠）",
+     "url": "https://doi.org/10.1006/cogp.1997.0673"
+    },
+    {
+     "at": "2026-12-09T01:41:20Z",
+     "source": "chat",
+     "project": null,
+     "context": "図の難しさを「隙間の比（相対の距離）」で定義する根拠（Pure Distance Law）",
+     "url": null
+    },
+    {
+     "at": "2026-12-09T04:17:11Z",
+     "source": "chat",
+     "project": "Storyline 読解研究",
+     "context": "細かい試しの刻みを R の対数で等間隔にする根拠",
+     "url": "https://doi.org/10.1006/cogp.1997.0673"
+    }
+   ],
+   "title": "On the lawfulness of grouping by proximity.",
+   "authors": [
+    "M. Kubovy",
+    "A. Holcombe",
+    "J. Wagemans"
+   ],
+   "year": 1998,
+   "venue": "Cognitive Psychology",
+   "abstract": null,
+   "tldr": "This analysis shows that relative strength of grouping into strips of dots of a particular orientation approximates a decreasing exponential function of the relative distance between dots in that orientation.",
+   "citationCount": 205,
+   "pdf": "https://www.sciencedirect.com/science/article/pii/S0010028597906733",
+   "url": "https://www.semanticscholar.org/paper/1c85dbf8f83d14d09d271bac5d25f9ecd05b030c",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "1c85dbf8f83d14d09d271bac5d25f9ecd05b030c",
+    "doi": "10.1006/cogp.1997.0673"
+   },
+   "key": "doi:10.1006/cogp.1997.0673",
+   "verified": true,
+   "firstSeen": "2026-12-03T07:19:14Z",
+   "lastSeen": "2026-12-09T04:17:11Z",
+   "matchedByTitle": true
+  },
   {
    "refs": [
     {
@@ -341,45 +463,6 @@
      "at": "2026-12-09T02:04:43Z",
      "source": "chat",
      "project": null,
-     "context": "点の格子で近さのまとまりがべき乗則で変わる（Oyama 1961）",
-     "url": null
-    },
-    {
-     "at": "2026-12-09T02:04:43Z",
-     "source": "chat",
-     "project": null,
-     "context": "Weber の法則で近さのまとまりの境目を測った新しい研究",
-     "url": "https://www.researchgate.net/publication/389440132_Perceptual_Grouping_as_a_Function_of_Proximity"
-    }
-   ],
-   "title": "Perceptual Grouping as a Function of Proximity",
-   "authors": [
-    "T. Oyama"
-   ],
-   "year": 1961,
-   "venue": null,
-   "abstract": null,
-   "tldr": "It is concluded that the relative dominance of each of two modes of perceptual grouping, measured by the time ratio of occurring, varies as a power function of the ratio of spatial separation, and the power is about -3.3%.",
-   "citationCount": 42,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/54d7e0b2ba73608a5f682daca0cd571182545a74",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "54d7e0b2ba73608a5f682daca0cd571182545a74",
-    "doi": "10.2466/pms.1961.13.3.305"
-   },
-   "key": "doi:10.2466/pms.1961.13.3.305",
-   "verified": true,
-   "firstSeen": "2026-12-09T02:04:43Z",
-   "lastSeen": "2026-12-09T02:04:43Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-09T02:04:43Z",
-     "source": "chat",
-     "project": null,
      "context": "要素の列の間隔の比で近さのまとまりを測った（1995）",
      "url": "https://www.sciencedirect.com/science/article/pii/004269899400173J"
     }
@@ -479,75 +562,6 @@
    "verified": true,
    "firstSeen": "2026-12-03T11:53:27Z",
    "lastSeen": "2026-12-09T01:47:48Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-03T07:19:14Z",
-     "source": "chat",
-     "project": null,
-     "context": "人は余白の相対でまとまりを判断するか（組の間隔の比）",
-     "url": "https://doi.org/10.1006/cogp.1997.0673"
-    },
-    {
-     "at": "2026-12-03T11:26:32Z",
-     "source": "chat",
-     "project": null,
-     "context": "Pure Distance Law の原典。起案者に PDF を依頼",
-     "url": null
-    },
-    {
-     "at": "2026-12-03T12:23:52Z",
-     "source": "chat",
-     "project": null,
-     "context": "序論の下書きで、近接によるまとまりの知覚として引用",
-     "url": null
-    },
-    {
-     "at": "2026-12-05T19:34:47Z",
-     "source": "chat",
-     "project": null,
-     "context": "既存研究ボード：Pure Distance Law（原典未読）",
-     "url": null
-    },
-    {
-     "at": "2026-12-06T04:53:40Z",
-     "source": "chat",
-     "project": "Storyline AI",
-     "context": "近接による群化の強さは間隔の比で決まる（比1.5の根拠）",
-     "url": "https://doi.org/10.1006/cogp.1997.0673"
-    },
-    {
-     "at": "2026-12-09T01:41:20Z",
-     "source": "chat",
-     "project": null,
-     "context": "図の難しさを「隙間の比（相対の距離）」で定義する根拠（Pure Distance Law）",
-     "url": null
-    }
-   ],
-   "title": "On the lawfulness of grouping by proximity.",
-   "authors": [
-    "M. Kubovy",
-    "A. Holcombe",
-    "J. Wagemans"
-   ],
-   "year": 1998,
-   "venue": "Cognitive Psychology",
-   "abstract": null,
-   "tldr": "This analysis shows that relative strength of grouping into strips of dots of a particular orientation approximates a decreasing exponential function of the relative distance between dots in that orientation.",
-   "citationCount": 205,
-   "pdf": "https://www.sciencedirect.com/science/article/pii/S0010028597906733",
-   "url": "https://www.semanticscholar.org/paper/1c85dbf8f83d14d09d271bac5d25f9ecd05b030c",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "1c85dbf8f83d14d09d271bac5d25f9ecd05b030c",
-    "doi": "10.1006/cogp.1997.0673"
-   },
-   "key": "doi:10.1006/cogp.1997.0673",
-   "verified": true,
-   "firstSeen": "2026-12-03T07:19:14Z",
-   "lastSeen": "2026-12-09T01:41:20Z",
-   "matchedByTitle": true
   },
   {
    "refs": [
