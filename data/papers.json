@@ -1,6 +1,142 @@
 {
- "updated": "2026-12-08T13:01:11+00:00",
+ "updated": "2026-12-09T00:58:32+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T20:50:20Z",
+     "source": "chat",
+     "project": null,
+     "context": "並び替え最適化の厳密解（ILP）の土台として紹介",
+     "url": null
+    },
+    {
+     "at": "2026-09-29T21:07:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Gronemann et al. GD 2016。多層交差最小化として定式化",
+     "url": "https://arxiv.org/abs/1608.08027"
+    },
+    {
+     "at": "2026-12-01T15:59:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（交差最小化の厳密解法）",
+     "url": "https://arxiv.org/abs/1608.08027"
+    },
+    {
+     "at": "2026-12-02T10:10:42Z",
+     "source": "chat",
+     "project": "Storyline可視化",
+     "context": "交差削減法の比較候補（厳密解法）",
+     "url": "https://doi.org/10.1007/978-3-319-50106-2_29"
+    },
+    {
+     "at": "2026-12-03T06:50:22Z",
+     "source": "chat",
+     "project": null,
+     "context": "合成図の大きさの根拠探し。実データの層の数（Table 2）",
+     "url": "https://arxiv.org/abs/1608.08027"
+    },
+    {
+     "at": "2026-12-03T12:23:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "序論の下書きで、交差最小化の手法として引用",
+     "url": null
+    },
+    {
+     "at": "2026-12-04T03:44:16Z",
+     "source": "chat",
+     "project": null,
+     "context": "storylineの最適化手法の整理（整数計画による交差数の厳密最小化）",
+     "url": "https://arxiv.org/abs/1608.08027"
+    },
+    {
+     "at": "2026-12-09T00:57:38Z",
+     "source": "chat",
+     "project": null,
+     "context": "Stanford GraphBase の小説を Storyline の実データに使った前例",
+     "url": "https://arxiv.org/abs/1608.08027"
+    }
+   ],
+   "title": "Crossing Minimization in Storyline Visualization",
+   "authors": [
+    "Martin Gronemann",
+    "M. Jünger",
+    "F. Liers",
+    "Francesco Mambelli"
+   ],
+   "year": 2016,
+   "venue": "International Symposium Graph Drawing and Network Visualization",
+   "abstract": "A storyline visualization is a layout that represents the temporal dynamics of social interactions along time by the convergence of chronological lines. Among the criteria oriented at improving aesthetics and legibility of a representation of this type, a small number of line crossings is the hardest to achieve. We model the crossing minimization in the storyline visualization problem as a multi-layer crossing minimization problem with tree constraints. Our algorithm can compute a layout with the minimum number of crossings of the chronological lines. Computational results demonstrate that it can solve instances with more than 100 interactions and with more than 100 chronological lines to optimality.",
+   "tldr": "The algorithm can compute a layout with the minimum number of crossings of the chronological lines in a storyline visualization problem as a multi-layer crossing minimization problem with tree constraints.",
+   "citationCount": 41,
+   "pdf": "https://arxiv.org/pdf/1608.08027",
+   "url": "https://www.semanticscholar.org/paper/ceb225d434b1c3b192e6b57b0e590eca3914e2be",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "ceb225d434b1c3b192e6b57b0e590eca3914e2be",
+    "arxiv": "1608.08027",
+    "doi": "10.1007/978-3-319-50106-2_29"
+   },
+   "key": "arxiv:1608.08027",
+   "verified": true,
+   "firstSeen": "2026-09-29T20:50:20Z",
+   "lastSeen": "2026-12-09T00:57:38Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T21:22:12Z",
+     "source": "chat",
+     "project": null,
+     "context": "要約:欧州の戯曲を人物網などで分析できるコーパス基盤DraCor。新規性:APIで戯曲の構造データを取り出せる",
+     "url": null
+    },
+    {
+     "at": "2026-09-30T03:52:35Z",
+     "source": "chat",
+     "project": null,
+     "context": "たぐり×storyline。既存の演劇可視化は戲曲内の登場人物が中心という対比で参照",
+     "url": null
+    },
+    {
+     "at": "2026-12-09T00:57:38Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline の実データ候補: DraCor（場面ごとの話者・ト書き、CC0 のコーパスあり）",
+     "url": null
+    }
+   ],
+   "title": "Programmable Corpora: Introducing DraCor, an Infrastructure for the Research on European Drama",
+   "authors": [
+    "F. Fischer",
+    "Ingo Börner",
+    "Mathias Göbel",
+    "A. Hechtl",
+    "Christopher Kittel",
+    "Carsten Milling",
+    "Peer Trilcke"
+   ],
+   "year": 2020,
+   "venue": null,
+   "abstract": null,
+   "tldr": "Although there have been some infrastructural developments of late, the main modus operandi in digital literary studies is still to apply a certain research method to an ephemeral corpus, where the results are somehow reproducible, in a worst-case scenario they are not reproducible at all.",
+   "citationCount": 59,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/8f3a48a00996c1a91c4a518e0e373c30c9d7f98f",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "8f3a48a00996c1a91c4a518e0e373c30c9d7f98f"
+   },
+   "key": "s2:8f3a48a00996c1a91c4a518e0e373c30c9d7f98f",
+   "verified": true,
+   "firstSeen": "2026-09-29T21:22:12Z",
+   "lastSeen": "2026-12-09T00:57:38Z"
+  },
   {
    "refs": [
     {
@@ -4768,84 +4904,6 @@
    "key": "doi:10.1109/tvcg.2025.3634228",
    "verified": true,
    "firstSeen": "2026-12-01T15:59:13Z",
-   "lastSeen": "2026-12-04T03:44:16Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-09-29T20:50:20Z",
-     "source": "chat",
-     "project": null,
-     "context": "並び替え最適化の厳密解（ILP）の土台として紹介",
-     "url": null
-    },
-    {
-     "at": "2026-09-29T21:07:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Gronemann et al. GD 2016。多層交差最小化として定式化",
-     "url": "https://arxiv.org/abs/1608.08027"
-    },
-    {
-     "at": "2026-12-01T15:59:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（交差最小化の厳密解法）",
-     "url": "https://arxiv.org/abs/1608.08027"
-    },
-    {
-     "at": "2026-12-02T10:10:42Z",
-     "source": "chat",
-     "project": "Storyline可視化",
-     "context": "交差削減法の比較候補（厳密解法）",
-     "url": "https://doi.org/10.1007/978-3-319-50106-2_29"
-    },
-    {
-     "at": "2026-12-03T06:50:22Z",
-     "source": "chat",
-     "project": null,
-     "context": "合成図の大きさの根拠探し。実データの層の数（Table 2）",
-     "url": "https://arxiv.org/abs/1608.08027"
-    },
-    {
-     "at": "2026-12-03T12:23:52Z",
-     "source": "chat",
-     "project": null,
-     "context": "序論の下書きで、交差最小化の手法として引用",
-     "url": null
-    },
-    {
-     "at": "2026-12-04T03:44:16Z",
-     "source": "chat",
-     "project": null,
-     "context": "storylineの最適化手法の整理（整数計画による交差数の厳密最小化）",
-     "url": "https://arxiv.org/abs/1608.08027"
-    }
-   ],
-   "title": "Crossing Minimization in Storyline Visualization",
-   "authors": [
-    "Martin Gronemann",
-    "M. Jünger",
-    "F. Liers",
-    "Francesco Mambelli"
-   ],
-   "year": 2016,
-   "venue": "International Symposium Graph Drawing and Network Visualization",
-   "abstract": "A storyline visualization is a layout that represents the temporal dynamics of social interactions along time by the convergence of chronological lines. Among the criteria oriented at improving aesthetics and legibility of a representation of this type, a small number of line crossings is the hardest to achieve. We model the crossing minimization in the storyline visualization problem as a multi-layer crossing minimization problem with tree constraints. Our algorithm can compute a layout with the minimum number of crossings of the chronological lines. Computational results demonstrate that it can solve instances with more than 100 interactions and with more than 100 chronological lines to optimality.",
-   "tldr": "The algorithm can compute a layout with the minimum number of crossings of the chronological lines in a storyline visualization problem as a multi-layer crossing minimization problem with tree constraints.",
-   "citationCount": 41,
-   "pdf": "https://arxiv.org/pdf/1608.08027",
-   "url": "https://www.semanticscholar.org/paper/ceb225d434b1c3b192e6b57b0e590eca3914e2be",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "ceb225d434b1c3b192e6b57b0e590eca3914e2be",
-    "arxiv": "1608.08027",
-    "doi": "10.1007/978-3-319-50106-2_29"
-   },
-   "key": "arxiv:1608.08027",
-   "verified": true,
-   "firstSeen": "2026-09-29T20:50:20Z",
    "lastSeen": "2026-12-04T03:44:16Z"
   },
   {
@@ -17753,50 +17811,6 @@
    "key": "arxiv:1509.04640",
    "verified": true,
    "firstSeen": "2026-09-30T03:40:41Z",
-   "lastSeen": "2026-09-30T03:52:35Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-09-29T21:22:12Z",
-     "source": "chat",
-     "project": null,
-     "context": "要約:欧州の戯曲を人物網などで分析できるコーパス基盤DraCor。新規性:APIで戯曲の構造データを取り出せる",
-     "url": null
-    },
-    {
-     "at": "2026-09-30T03:52:35Z",
-     "source": "chat",
-     "project": null,
-     "context": "たぐり×storyline。既存の演劇可視化は戲曲内の登場人物が中心という対比で参照",
-     "url": null
-    }
-   ],
-   "title": "Programmable Corpora: Introducing DraCor, an Infrastructure for the Research on European Drama",
-   "authors": [
-    "Frank Fischer",
-    "I. Börner",
-    "Mathias Göbel",
-    "Angelika Hechtl",
-    "C. Kittel",
-    "C. Milling",
-    "Peer Trilcke"
-   ],
-   "year": 2020,
-   "venue": null,
-   "abstract": null,
-   "tldr": "Although there have been some infrastructural developments of late, the main modus operandi in digital literary studies is still to apply a certain research method to an ephemeral corpus, where the results are somehow reproducible, in a worst-case scenario they are not reproducible at all.",
-   "citationCount": 58,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/8f3a48a00996c1a91c4a518e0e373c30c9d7f98f",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "8f3a48a00996c1a91c4a518e0e373c30c9d7f98f"
-   },
-   "key": "s2:8f3a48a00996c1a91c4a518e0e373c30c9d7f98f",
-   "verified": true,
-   "firstSeen": "2026-09-29T21:22:12Z",
    "lastSeen": "2026-09-30T03:52:35Z"
   },
   {
