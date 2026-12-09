@@ -1,0 +1,29 @@
+[
+ {
+  "url": "2604.08959",
+  "title": "How Do LLMs See Charts? A Comparative Study on High-Level Visualization Comprehension in Humans and LLMs",
+  "context": "教授宛てメール：同じ図で人とLLMを比べる先行研究として引用",
+  "project": "",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-09T12:23:01Z"
+ },
+ {
+  "url": "2605.15672",
+  "title": "VLMs Trace Without Tracking: Diagnosing Failures in Visual Path Following",
+  "context": "教授宛てメール：VLMの線の追跡の失敗を示す先行研究として引用",
+  "project": "",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-09T12:23:01Z"
+ },
+ {
+  "url": "2608.10195",
+  "title": "More Accurate, Less Human: Gestalt Grouping in Vision Models",
+  "context": "教授宛てメール：AIと人の群化の比較（近接は未検証）として引用",
+  "project": "",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-09T12:23:01Z"
+ }
+]
