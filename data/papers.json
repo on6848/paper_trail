@@ -1,6 +1,133 @@
 {
- "updated": "2026-12-09T01:48:43+00:00",
+ "updated": "2026-12-09T02:06:00+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T12:43:39Z",
+     "source": "chat",
+     "project": "Storyline",
+     "context": "VLMのまとまりの知覚を人と比較。近接は今後の課題",
+     "url": "https://arxiv.org/abs/2608.10195"
+    },
+    {
+     "at": "2026-12-03T13:48:02Z",
+     "source": "chat",
+     "project": null,
+     "context": "急所4: 人の基準の参考（VLMと人のまとまりの比較）",
+     "url": "https://arxiv.org/abs/2608.10195"
+    },
+    {
+     "at": "2026-12-05T21:17:38Z",
+     "source": "chat",
+     "project": null,
+     "context": "VIS 2026 workshop。視覚モデルのゲシュタルト。近さのまとまりは対象外",
+     "url": null
+    },
+    {
+     "at": "2026-12-05T21:26:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "VIS 2026 workshop。近さによるまとまりは含まない",
+     "url": "https://arxiv.org/abs/2608.10195"
+    },
+    {
+     "at": "2026-12-09T02:04:43Z",
+     "source": "chat",
+     "project": null,
+     "context": "近接は未検証で次の課題とされている",
+     "url": "https://arxiv.org/abs/2608.10195"
+    }
+   ],
+   "title": "More Accurate, Less Human: Gestalt Grouping in Vision Models",
+   "authors": [
+    "S. Athreya",
+    "S. Malladi"
+   ],
+   "year": 2026,
+   "venue": "arXiv.org",
+   "abstract": "Human vision organizes what it sees into wholes: same-colored points group into series, similar marks cohere into categories, and shapes complete into recognizable objects. These are the Gestalt operations that visualization design builds on. Whether vision models organize visual content this way has not been systematically tested. We introduce a behavioral battery that scores models against human data from prior perception studies on four grouping tasks: mark-color odd-one-out, color-series counting, silhouette recognition, and object odd-one-out. We apply it to 45 models across five training families: supervised, self-supervised, and contrastive vision-language encoders, open-weight VLMs, and closed foundation models. The battery reveals that agreement with human responses captures aspects of perceptual organization that conventional performance metrics fail to distinguish, with several closed models exhibiting substantially lower alignment than their benchmark accuracy would suggest. Scoring against published perception data therefore gives visualization research a reusable yardstick, requiring no new user study, for auditing whether the models now entering visualization pipelines organize what they see the way their human audience does.",
+   "tldr": "A behavioral battery is introduced that scores models against human data from prior perception studies on four grouping tasks: mark-color odd-one-out, color-series counting, silhouette recognition, and object odd-one-out, revealing aspects of perceptual organization that conventional performance metrics fail to distinguish.",
+   "citationCount": 0,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/c32a126ae9ce5b002216e763f27afe0291f13171",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "arxiv": "2608.10195",
+    "s2": "c32a126ae9ce5b002216e763f27afe0291f13171",
+    "doi": "10.48550/arxiv.2608.10195"
+   },
+   "key": "arxiv:2608.10195",
+   "verified": true,
+   "firstSeen": "2026-12-03T12:43:39Z",
+   "lastSeen": "2026-12-09T02:04:43Z",
+   "matchedByTitle": true
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-09T02:04:43Z",
+     "source": "chat",
+     "project": null,
+     "context": "点の格子で近さのまとまりがべき乗則で変わる（Oyama 1961）",
+     "url": null
+    }
+   ],
+   "title": "Perceptual Grouping as a Function of Proximity",
+   "authors": [
+    "T. Oyama"
+   ],
+   "year": 1961,
+   "venue": null,
+   "abstract": null,
+   "tldr": "It is concluded that the relative dominance of each of two modes of perceptual grouping, measured by the time ratio of occurring, varies as a power function of the ratio of spatial separation, and the power is about -3.3%.",
+   "citationCount": 42,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/54d7e0b2ba73608a5f682daca0cd571182545a74",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "54d7e0b2ba73608a5f682daca0cd571182545a74",
+    "doi": "10.2466/pms.1961.13.3.305"
+   },
+   "key": "doi:10.2466/pms.1961.13.3.305",
+   "verified": true,
+   "firstSeen": "2026-12-09T02:04:43Z",
+   "lastSeen": "2026-12-09T02:04:43Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-09T02:04:43Z",
+     "source": "chat",
+     "project": null,
+     "context": "要素の列の間隔の比で近さのまとまりを測った（1995）",
+     "url": "https://www.sciencedirect.com/science/article/pii/004269899400173J"
+    }
+   ],
+   "title": "Perceptual grouping by similarity and proximity: experimental results can be predicted by intensity autocorrelations.",
+   "authors": [
+    "Mercedes Barchilon Ben-Av",
+    "D. Sagi"
+   ],
+   "year": 1995,
+   "venue": "Vision Research",
+   "abstract": null,
+   "tldr": "A model for perceptual grouping based on measurements of spatial correlations is proposed and tested and suggests that correlations are measured across a limited spatial range, and that this range increases with processing time.",
+   "citationCount": 141,
+   "pdf": "https://www.sciencedirect.com/science/article/pii/004269899400173J/pdf",
+   "url": "https://www.semanticscholar.org/paper/a197d1ed7fa4edc89212c1a5c67fe69615708ca2",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "a197d1ed7fa4edc89212c1a5c67fe69615708ca2",
+    "doi": "10.1016/0042-6989(94)00173-j"
+   },
+   "key": "doi:10.1016/0042-6989(94)00173-j",
+   "verified": true,
+   "firstSeen": "2026-12-09T02:04:43Z",
+   "lastSeen": "2026-12-09T02:04:43Z"
+  },
   {
    "refs": [
     {
@@ -39,6 +166,116 @@
    "key": "doi:10.1167/7.2.17",
    "verified": true,
    "firstSeen": "2026-12-03T11:53:27Z",
+   "lastSeen": "2026-12-09T01:47:48Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T20:50:20Z",
+     "source": "chat",
+     "project": null,
+     "context": "源氏物語の可視化案でストーリーライン図の代表例として紹介",
+     "url": null
+    },
+    {
+     "at": "2026-09-29T21:07:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Tanahashi & Ma 2012。レイアウト最適化の基準を整理した古典",
+     "url": "https://doi.org/10.1109/tvcg.2012.212"
+    },
+    {
+     "at": "2026-12-01T15:59:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（交差・波打ち・余白の3基準を定式化）",
+     "url": "https://doi.org/10.1109/tvcg.2012.212"
+    },
+    {
+     "at": "2026-12-02T11:56:16Z",
+     "source": "chat",
+     "project": null,
+     "context": "XKCD風の図からセッション所属を読む課題の、セッション定義の根拠",
+     "url": null
+    },
+    {
+     "at": "2026-12-02T18:21:25Z",
+     "source": "chat",
+     "project": "Storyline研究",
+     "context": "交差・揺れ・余白の3基準の出典（Tanahashi & Ma, VIS 2012）",
+     "url": null
+    },
+    {
+     "at": "2026-12-03T08:00:50Z",
+     "source": "chat",
+     "project": null,
+     "context": "StoryFlowの比較相手・データの出典。線の間隔などの決め方を確認",
+     "url": "https://doi.org/10.1109/tvcg.2012.212"
+    },
+    {
+     "at": "2026-12-03T11:03:43Z",
+     "source": "chat",
+     "project": null,
+     "context": "背景の contour で場所・出来事を囲む描き方の元（StoryFlow が引用）",
+     "url": null
+    },
+    {
+     "at": "2026-12-03T12:23:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "序論の下書きで、Storyline可視化の定義として引用",
+     "url": null
+    },
+    {
+     "at": "2026-12-03T13:48:02Z",
+     "source": "chat",
+     "project": null,
+     "context": "急所2: 実データ（Star Wars・Matrix・Inception）の出どころ",
+     "url": "https://doi.org/10.1109/tvcg.2012.212"
+    },
+    {
+     "at": "2026-12-04T03:44:16Z",
+     "source": "chat",
+     "project": null,
+     "context": "storylineの最適化手法の整理（遺伝的アルゴリズム）",
+     "url": "https://doi.org/10.1109/tvcg.2012.212"
+    },
+    {
+     "at": "2026-12-06T04:53:40Z",
+     "source": "chat",
+     "project": "Storyline AI",
+     "context": "線幅・間隔の値の確認先（本文未確認）",
+     "url": "https://doi.org/10.1109/tvcg.2012.212"
+    },
+    {
+     "at": "2026-12-09T01:47:48Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline の図の質を交差・揺れ・余白で測る前例（難しさの軸の候補）",
+     "url": null
+    }
+   ],
+   "title": "Design Considerations for Optimizing Storyline Visualizations",
+   "authors": [
+    "Yuzuru Tanahashi",
+    "K. Ma"
+   ],
+   "year": 2012,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 215,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/a88d7d5bed8f7b30b5ac50a1b250000ec4913f66",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "a88d7d5bed8f7b30b5ac50a1b250000ec4913f66",
+    "doi": "10.1109/tvcg.2012.212"
+   },
+   "key": "doi:10.1109/tvcg.2012.212",
+   "verified": true,
+   "firstSeen": "2026-09-29T20:50:20Z",
    "lastSeen": "2026-12-09T01:47:48Z"
   },
   {
@@ -1507,109 +1744,6 @@
   {
    "refs": [
     {
-     "at": "2026-09-29T20:50:20Z",
-     "source": "chat",
-     "project": null,
-     "context": "源氏物語の可視化案でストーリーライン図の代表例として紹介",
-     "url": null
-    },
-    {
-     "at": "2026-09-29T21:07:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Tanahashi & Ma 2012。レイアウト最適化の基準を整理した古典",
-     "url": "https://doi.org/10.1109/tvcg.2012.212"
-    },
-    {
-     "at": "2026-12-01T15:59:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（交差・波打ち・余白の3基準を定式化）",
-     "url": "https://doi.org/10.1109/tvcg.2012.212"
-    },
-    {
-     "at": "2026-12-02T11:56:16Z",
-     "source": "chat",
-     "project": null,
-     "context": "XKCD風の図からセッション所属を読む課題の、セッション定義の根拠",
-     "url": null
-    },
-    {
-     "at": "2026-12-02T18:21:25Z",
-     "source": "chat",
-     "project": "Storyline研究",
-     "context": "交差・揺れ・余白の3基準の出典（Tanahashi & Ma, VIS 2012）",
-     "url": null
-    },
-    {
-     "at": "2026-12-03T08:00:50Z",
-     "source": "chat",
-     "project": null,
-     "context": "StoryFlowの比較相手・データの出典。線の間隔などの決め方を確認",
-     "url": "https://doi.org/10.1109/tvcg.2012.212"
-    },
-    {
-     "at": "2026-12-03T11:03:43Z",
-     "source": "chat",
-     "project": null,
-     "context": "背景の contour で場所・出来事を囲む描き方の元（StoryFlow が引用）",
-     "url": null
-    },
-    {
-     "at": "2026-12-03T12:23:52Z",
-     "source": "chat",
-     "project": null,
-     "context": "序論の下書きで、Storyline可視化の定義として引用",
-     "url": null
-    },
-    {
-     "at": "2026-12-03T13:48:02Z",
-     "source": "chat",
-     "project": null,
-     "context": "急所2: 実データ（Star Wars・Matrix・Inception）の出どころ",
-     "url": "https://doi.org/10.1109/tvcg.2012.212"
-    },
-    {
-     "at": "2026-12-04T03:44:16Z",
-     "source": "chat",
-     "project": null,
-     "context": "storylineの最適化手法の整理（遺伝的アルゴリズム）",
-     "url": "https://doi.org/10.1109/tvcg.2012.212"
-    },
-    {
-     "at": "2026-12-06T04:53:40Z",
-     "source": "chat",
-     "project": "Storyline AI",
-     "context": "線幅・間隔の値の確認先（本文未確認）",
-     "url": "https://doi.org/10.1109/tvcg.2012.212"
-    }
-   ],
-   "title": "Design Considerations for Optimizing Storyline Visualizations",
-   "authors": [
-    "Yuzuru Tanahashi",
-    "K. Ma"
-   ],
-   "year": 2012,
-   "venue": "IEEE Transactions on Visualization and Computer Graphics",
-   "abstract": null,
-   "tldr": null,
-   "citationCount": 215,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/a88d7d5bed8f7b30b5ac50a1b250000ec4913f66",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "a88d7d5bed8f7b30b5ac50a1b250000ec4913f66",
-    "doi": "10.1109/tvcg.2012.212"
-   },
-   "key": "doi:10.1109/tvcg.2012.212",
-   "verified": true,
-   "firstSeen": "2026-09-29T20:50:20Z",
-   "lastSeen": "2026-12-06T04:53:40Z"
-  },
-  {
-   "refs": [
-    {
      "at": "2026-12-03T11:54:06Z",
      "source": "chat",
      "project": null,
@@ -2543,61 +2677,6 @@
    "verified": true,
    "firstSeen": "2026-12-05T23:40:37Z",
    "lastSeen": "2026-12-05T23:40:37Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-03T12:43:39Z",
-     "source": "chat",
-     "project": "Storyline",
-     "context": "VLMのまとまりの知覚を人と比較。近接は今後の課題",
-     "url": "https://arxiv.org/abs/2608.10195"
-    },
-    {
-     "at": "2026-12-03T13:48:02Z",
-     "source": "chat",
-     "project": null,
-     "context": "急所4: 人の基準の参考（VLMと人のまとまりの比較）",
-     "url": "https://arxiv.org/abs/2608.10195"
-    },
-    {
-     "at": "2026-12-05T21:17:38Z",
-     "source": "chat",
-     "project": null,
-     "context": "VIS 2026 workshop。視覚モデルのゲシュタルト。近さのまとまりは対象外",
-     "url": null
-    },
-    {
-     "at": "2026-12-05T21:26:52Z",
-     "source": "chat",
-     "project": null,
-     "context": "VIS 2026 workshop。近さによるまとまりは含まない",
-     "url": "https://arxiv.org/abs/2608.10195"
-    }
-   ],
-   "title": "More Accurate, Less Human: Gestalt Grouping in Vision Models",
-   "authors": [
-    "S. Athreya",
-    "S. Malladi"
-   ],
-   "year": 2026,
-   "venue": "arXiv.org",
-   "abstract": "Human vision organizes what it sees into wholes: same-colored points group into series, similar marks cohere into categories, and shapes complete into recognizable objects. These are the Gestalt operations that visualization design builds on. Whether vision models organize visual content this way has not been systematically tested. We introduce a behavioral battery that scores models against human data from prior perception studies on four grouping tasks: mark-color odd-one-out, color-series counting, silhouette recognition, and object odd-one-out. We apply it to 45 models across five training families: supervised, self-supervised, and contrastive vision-language encoders, open-weight VLMs, and closed foundation models. The battery reveals that agreement with human responses captures aspects of perceptual organization that conventional performance metrics fail to distinguish, with several closed models exhibiting substantially lower alignment than their benchmark accuracy would suggest. Scoring against published perception data therefore gives visualization research a reusable yardstick, requiring no new user study, for auditing whether the models now entering visualization pipelines organize what they see the way their human audience does.",
-   "tldr": "A behavioral battery is introduced that scores models against human data from prior perception studies on four grouping tasks: mark-color odd-one-out, color-series counting, silhouette recognition, and object odd-one-out, revealing aspects of perceptual organization that conventional performance metrics fail to distinguish.",
-   "citationCount": 0,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/c32a126ae9ce5b002216e763f27afe0291f13171",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "arxiv": "2608.10195",
-    "s2": "c32a126ae9ce5b002216e763f27afe0291f13171",
-    "doi": "10.48550/arxiv.2608.10195"
-   },
-   "key": "arxiv:2608.10195",
-   "verified": true,
-   "firstSeen": "2026-12-03T12:43:39Z",
-   "lastSeen": "2026-12-05T21:26:52Z",
-   "matchedByTitle": true
   },
   {
    "refs": [
