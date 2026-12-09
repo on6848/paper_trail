@@ -1,0 +1,24 @@
+[
+ {
+  "url": "10.1109/TVCG.2013.196",
+  "title": "StoryFlow: Tracking the Evolution of Stories",
+  "context": "隙間の比3の出どころ。値の理由は書いていない",
+  "project": "",
+  "tags": [
+   "Storyline"
+  ],
+  "source": "chat",
+  "at": "2026-12-09T02:07:35Z"
+ },
+ {
+  "url": "10.1109/TVCG.2012.212",
+  "title": "Design Considerations for Optimizing Storyline Visualizations",
+  "context": "線の間隔の値を書いていないことの確認",
+  "project": "",
+  "tags": [
+   "Storyline"
+  ],
+  "source": "chat",
+  "at": "2026-12-09T02:07:35Z"
+ }
+]
