@@ -1,0 +1,62 @@
+[
+ {
+  "url": "",
+  "title": "Perceptual grouping as a function of proximity",
+  "context": "点の格子で近さのまとまりがべき乗則で変わる（Oyama 1961）",
+  "project": "",
+  "tags": [
+   "ゲシュタルト",
+   "近接"
+  ],
+  "source": "chat",
+  "at": "2026-12-09T02:04:43Z"
+ },
+ {
+  "url": "https://www.sciencedirect.com/science/article/pii/S0042698910001537",
+  "title": "Detection vs. grouping thresholds for elements differing in spacing, size and luminance. An alternative approach towards the psychophysics of Gestalten",
+  "context": "気づく境目とまとまる境目は約5倍違う",
+  "project": "",
+  "tags": [
+   "ゲシュタルト",
+   "近接"
+  ],
+  "source": "chat",
+  "at": "2026-12-09T02:04:43Z"
+ },
+ {
+  "url": "https://www.sciencedirect.com/science/article/pii/004269899400173J",
+  "title": "Perceptual grouping by similarity and proximity: experimental results can be predicted by intensity autocorrelations",
+  "context": "要素の列の間隔の比で近さのまとまりを測った（1995）",
+  "project": "",
+  "tags": [
+   "ゲシュタルト",
+   "近接"
+  ],
+  "source": "chat",
+  "at": "2026-12-09T02:04:43Z"
+ },
+ {
+  "url": "2608.10195",
+  "title": "More Accurate, Less Human: Gestalt Grouping in Vision Models",
+  "context": "近接は未検証で次の課題とされている",
+  "project": "",
+  "tags": [
+   "ゲシュタルト",
+   "VLM"
+  ],
+  "source": "chat",
+  "at": "2026-12-09T02:04:43Z"
+ },
+ {
+  "url": "https://www.researchgate.net/publication/389440132_Perceptual_Grouping_as_a_Function_of_Proximity",
+  "title": "Perceptual Grouping as a Function of Proximity",
+  "context": "Weber の法則で近さのまとまりの境目を測った新しい研究",
+  "project": "",
+  "tags": [
+   "ゲシュタルト",
+   "近接"
+  ],
+  "source": "chat",
+  "at": "2026-12-09T02:04:43Z"
+ }
+]
