@@ -1,52 +1,6 @@
 {
- "updated": "2026-12-09T04:17:33+00:00",
+ "updated": "2026-12-09T06:57:43+00:00",
  "papers": [
-  {
-   "refs": [
-    {
-     "at": "2026-12-09T02:04:43Z",
-     "source": "chat",
-     "project": null,
-     "context": "点の格子で近さのまとまりがべき乗則で変わる（Oyama 1961）",
-     "url": null
-    },
-    {
-     "at": "2026-12-09T02:04:43Z",
-     "source": "chat",
-     "project": null,
-     "context": "Weber の法則で近さのまとまりの境目を測った新しい研究",
-     "url": "https://www.researchgate.net/publication/389440132_Perceptual_Grouping_as_a_Function_of_Proximity"
-    },
-    {
-     "at": "2026-12-09T04:17:11Z",
-     "source": "chat",
-     "project": "Storyline 読解研究",
-     "context": "近さのまとまりが間隔の比のべき関数で変わる（刻みを対数にする根拠）",
-     "url": "https://doi.org/10.2466/pms.1961.13.3.305"
-    }
-   ],
-   "title": "Perceptual Grouping as a Function of Proximity",
-   "authors": [
-    "T. Oyama"
-   ],
-   "year": 1961,
-   "venue": null,
-   "abstract": null,
-   "tldr": "It is concluded that the relative dominance of each of two modes of perceptual grouping, measured by the time ratio of occurring, varies as a power function of the ratio of spatial separation, and the power is about -3.3%.",
-   "citationCount": 42,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/54d7e0b2ba73608a5f682daca0cd571182545a74",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "54d7e0b2ba73608a5f682daca0cd571182545a74",
-    "doi": "10.2466/pms.1961.13.3.305"
-   },
-   "key": "doi:10.2466/pms.1961.13.3.305",
-   "verified": true,
-   "firstSeen": "2026-12-09T02:04:43Z",
-   "lastSeen": "2026-12-09T04:17:11Z"
-  },
   {
    "refs": [
     {
@@ -97,6 +51,13 @@
      "project": "Storyline 読解研究",
      "context": "細かい試しの刻みを R の対数で等間隔にする根拠",
      "url": "https://doi.org/10.1006/cogp.1997.0673"
+    },
+    {
+     "at": "2026-12-09T06:57:03Z",
+     "source": "chat",
+     "project": null,
+     "context": "H1の具体化：人は距離の比で近さのまとまりを判断する（人の基準の根拠）",
+     "url": "https://doi.org/10.1006/cogp.1997.0673"
     }
    ],
    "title": "On the lawfulness of grouping by proximity.",
@@ -120,8 +81,196 @@
    "key": "doi:10.1006/cogp.1997.0673",
    "verified": true,
    "firstSeen": "2026-12-03T07:19:14Z",
-   "lastSeen": "2026-12-09T04:17:11Z",
+   "lastSeen": "2026-12-09T06:57:03Z",
    "matchedByTitle": true
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T12:43:39Z",
+     "source": "chat",
+     "project": "Storyline",
+     "context": "VLMのまとまりの知覚を人と比較。近接は今後の課題",
+     "url": "https://arxiv.org/abs/2608.10195"
+    },
+    {
+     "at": "2026-12-03T13:48:02Z",
+     "source": "chat",
+     "project": null,
+     "context": "急所4: 人の基準の参考（VLMと人のまとまりの比較）",
+     "url": "https://arxiv.org/abs/2608.10195"
+    },
+    {
+     "at": "2026-12-05T21:17:38Z",
+     "source": "chat",
+     "project": null,
+     "context": "VIS 2026 workshop。視覚モデルのゲシュタルト。近さのまとまりは対象外",
+     "url": null
+    },
+    {
+     "at": "2026-12-05T21:26:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "VIS 2026 workshop。近さによるまとまりは含まない",
+     "url": "https://arxiv.org/abs/2608.10195"
+    },
+    {
+     "at": "2026-12-09T02:04:43Z",
+     "source": "chat",
+     "project": null,
+     "context": "近接は未検証で次の課題とされている",
+     "url": "https://arxiv.org/abs/2608.10195"
+    },
+    {
+     "at": "2026-12-09T06:57:03Z",
+     "source": "chat",
+     "project": null,
+     "context": "H1の具体化：AIと人を同じ群化課題で比べる前例（近接は未検証）",
+     "url": "https://arxiv.org/abs/2608.10195"
+    }
+   ],
+   "title": "More Accurate, Less Human: Gestalt Grouping in Vision Models",
+   "authors": [
+    "S. Athreya",
+    "S. Malladi"
+   ],
+   "year": 2026,
+   "venue": "arXiv.org",
+   "abstract": "Human vision organizes what it sees into wholes: same-colored points group into series, similar marks cohere into categories, and shapes complete into recognizable objects. These are the Gestalt operations that visualization design builds on. Whether vision models organize visual content this way has not been systematically tested. We introduce a behavioral battery that scores models against human data from prior perception studies on four grouping tasks: mark-color odd-one-out, color-series counting, silhouette recognition, and object odd-one-out. We apply it to 45 models across five training families: supervised, self-supervised, and contrastive vision-language encoders, open-weight VLMs, and closed foundation models. The battery reveals that agreement with human responses captures aspects of perceptual organization that conventional performance metrics fail to distinguish, with several closed models exhibiting substantially lower alignment than their benchmark accuracy would suggest. Scoring against published perception data therefore gives visualization research a reusable yardstick, requiring no new user study, for auditing whether the models now entering visualization pipelines organize what they see the way their human audience does.",
+   "tldr": "A behavioral battery is introduced that scores models against human data from prior perception studies on four grouping tasks: mark-color odd-one-out, color-series counting, silhouette recognition, and object odd-one-out, revealing aspects of perceptual organization that conventional performance metrics fail to distinguish.",
+   "citationCount": 0,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/c32a126ae9ce5b002216e763f27afe0291f13171",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "arxiv": "2608.10195",
+    "s2": "c32a126ae9ce5b002216e763f27afe0291f13171",
+    "doi": "10.48550/arxiv.2608.10195"
+   },
+   "key": "arxiv:2608.10195",
+   "verified": true,
+   "firstSeen": "2026-12-03T12:43:39Z",
+   "lastSeen": "2026-12-09T06:57:03Z",
+   "matchedByTitle": true
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T12:40:03Z",
+     "source": "chat",
+     "project": "Storyline",
+     "context": "NTT下書きの「LLMは値を列挙して読む」の出典として本文で確認",
+     "url": "https://arxiv.org/abs/2604.08959"
+    },
+    {
+     "at": "2026-12-03T13:38:28Z",
+     "source": "chat",
+     "project": null,
+     "context": "画像の表現と座標の表現で読み方が変わる前提として参照",
+     "url": "https://arxiv.org/abs/2604.08959"
+    },
+    {
+     "at": "2026-12-05T12:00:15Z",
+     "source": "chat",
+     "project": null,
+     "context": "AIは全体の傾向より値の列挙に寄る（全体把握の関連研究）",
+     "url": "https://arxiv.org/abs/2604.08959"
+    },
+    {
+     "at": "2026-12-05T12:11:28Z",
+     "source": "chat",
+     "project": "Storyline 近さの読み",
+     "context": "LLM は傾向より値・範囲を列挙しがち（全体傾向の把握）",
+     "url": "https://arxiv.org/abs/2604.08959"
+    },
+    {
+     "at": "2026-12-05T19:34:47Z",
+     "source": "chat",
+     "project": null,
+     "context": "既存研究ボード：LLMは値を列挙して読む",
+     "url": "https://arxiv.org/abs/2604.08959"
+    },
+    {
+     "at": "2026-12-09T06:57:03Z",
+     "source": "chat",
+     "project": null,
+     "context": "H1の具体化：同じ図で人とLLMを比べる設計の前例",
+     "url": "https://arxiv.org/abs/2604.08959"
+    }
+   ],
+   "title": "How Do LLMs See Charts? A Comparative Study on High-Level Visualization Comprehension in Humans and LLMs",
+   "authors": [
+    "Hyotaek Jeon",
+    "Hyunwook Lee",
+    "Minjeong Shin",
+    "Tapendra Pandey",
+    "Joohee Kim",
+    "Shinwook Seon",
+    "Daeun Jeong",
+    "Sungahn Ko",
+    "Ghulam Jilani Quadri"
+   ],
+   "year": 2026,
+   "venue": "arXiv",
+   "abstract": "Designers often create visualizations to achieve specific high-level analytical or communication goals. These goals require people to extract complex and interconnected data patterns. Prior perceptual studies of visualization effectiveness have focused on low-level tasks, such as estimating statistical quantities, and have recently explored high-level comprehension of visualization. Despite the growing use of Large Language Models (LLMs) as visualization interpreters, how their interpretations relate to human understanding or what reasoning processes underlie their responses remains insufficiently understood. In this work, we explore LLMs' visualization comprehension, examining the alignment between designers' communicative goals and what their audience sees in a visualization. We have conducted a qualitative study to investigate the gap between human interpretative strategies and the reasoning pathways of LLMs across three types of visualizations, line graphs, bar graphs, and scatterplots, to identify the high-level patterns generated by LLMs using three prompt conditions. Our analysis results indicate that LLMs exhibit a consistent interpretative strategy that remains unchanged across prompt constraints. Furthermore, we observe two distinct approaches: humans naturally synthesize data into trend-centric narratives, whereas LLMs persist with a structural enumeration of comparisons and numerical ranges. Lastly, we see LLMs achieve visualization comprehension through mechanisms distinct from human intuition, pointing to critical challenges and new opportunities for visualization design.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2604.08959",
+   "url": "https://arxiv.org/abs/2604.08959",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2604.08959"
+   },
+   "key": "arxiv:2604.08959",
+   "verified": true,
+   "firstSeen": "2026-12-03T12:40:03Z",
+   "lastSeen": "2026-12-09T06:57:03Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-09T02:04:43Z",
+     "source": "chat",
+     "project": null,
+     "context": "点の格子で近さのまとまりがべき乗則で変わる（Oyama 1961）",
+     "url": null
+    },
+    {
+     "at": "2026-12-09T02:04:43Z",
+     "source": "chat",
+     "project": null,
+     "context": "Weber の法則で近さのまとまりの境目を測った新しい研究",
+     "url": "https://www.researchgate.net/publication/389440132_Perceptual_Grouping_as_a_Function_of_Proximity"
+    },
+    {
+     "at": "2026-12-09T04:17:11Z",
+     "source": "chat",
+     "project": "Storyline 読解研究",
+     "context": "近さのまとまりが間隔の比のべき関数で変わる（刻みを対数にする根拠）",
+     "url": "https://doi.org/10.2466/pms.1961.13.3.305"
+    }
+   ],
+   "title": "Perceptual Grouping as a Function of Proximity",
+   "authors": [
+    "T. Oyama"
+   ],
+   "year": 1961,
+   "venue": null,
+   "abstract": null,
+   "tldr": "It is concluded that the relative dominance of each of two modes of perceptual grouping, measured by the time ratio of occurring, varies as a power function of the ratio of spatial separation, and the power is about -3.3%.",
+   "citationCount": 42,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/54d7e0b2ba73608a5f682daca0cd571182545a74",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "54d7e0b2ba73608a5f682daca0cd571182545a74",
+    "doi": "10.2466/pms.1961.13.3.305"
+   },
+   "key": "doi:10.2466/pms.1961.13.3.305",
+   "verified": true,
+   "firstSeen": "2026-12-09T02:04:43Z",
+   "lastSeen": "2026-12-09T04:17:11Z"
   },
   {
    "refs": [
@@ -393,68 +542,6 @@
    "verified": true,
    "firstSeen": "2026-09-29T20:21:38+00:00",
    "lastSeen": "2026-12-09T02:07:35Z",
-   "matchedByTitle": true
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-03T12:43:39Z",
-     "source": "chat",
-     "project": "Storyline",
-     "context": "VLMのまとまりの知覚を人と比較。近接は今後の課題",
-     "url": "https://arxiv.org/abs/2608.10195"
-    },
-    {
-     "at": "2026-12-03T13:48:02Z",
-     "source": "chat",
-     "project": null,
-     "context": "急所4: 人の基準の参考（VLMと人のまとまりの比較）",
-     "url": "https://arxiv.org/abs/2608.10195"
-    },
-    {
-     "at": "2026-12-05T21:17:38Z",
-     "source": "chat",
-     "project": null,
-     "context": "VIS 2026 workshop。視覚モデルのゲシュタルト。近さのまとまりは対象外",
-     "url": null
-    },
-    {
-     "at": "2026-12-05T21:26:52Z",
-     "source": "chat",
-     "project": null,
-     "context": "VIS 2026 workshop。近さによるまとまりは含まない",
-     "url": "https://arxiv.org/abs/2608.10195"
-    },
-    {
-     "at": "2026-12-09T02:04:43Z",
-     "source": "chat",
-     "project": null,
-     "context": "近接は未検証で次の課題とされている",
-     "url": "https://arxiv.org/abs/2608.10195"
-    }
-   ],
-   "title": "More Accurate, Less Human: Gestalt Grouping in Vision Models",
-   "authors": [
-    "S. Athreya",
-    "S. Malladi"
-   ],
-   "year": 2026,
-   "venue": "arXiv.org",
-   "abstract": "Human vision organizes what it sees into wholes: same-colored points group into series, similar marks cohere into categories, and shapes complete into recognizable objects. These are the Gestalt operations that visualization design builds on. Whether vision models organize visual content this way has not been systematically tested. We introduce a behavioral battery that scores models against human data from prior perception studies on four grouping tasks: mark-color odd-one-out, color-series counting, silhouette recognition, and object odd-one-out. We apply it to 45 models across five training families: supervised, self-supervised, and contrastive vision-language encoders, open-weight VLMs, and closed foundation models. The battery reveals that agreement with human responses captures aspects of perceptual organization that conventional performance metrics fail to distinguish, with several closed models exhibiting substantially lower alignment than their benchmark accuracy would suggest. Scoring against published perception data therefore gives visualization research a reusable yardstick, requiring no new user study, for auditing whether the models now entering visualization pipelines organize what they see the way their human audience does.",
-   "tldr": "A behavioral battery is introduced that scores models against human data from prior perception studies on four grouping tasks: mark-color odd-one-out, color-series counting, silhouette recognition, and object odd-one-out, revealing aspects of perceptual organization that conventional performance metrics fail to distinguish.",
-   "citationCount": 0,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/c32a126ae9ce5b002216e763f27afe0291f13171",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "arxiv": "2608.10195",
-    "s2": "c32a126ae9ce5b002216e763f27afe0291f13171",
-    "doi": "10.48550/arxiv.2608.10195"
-   },
-   "key": "arxiv:2608.10195",
-   "verified": true,
-   "firstSeen": "2026-12-03T12:43:39Z",
-   "lastSeen": "2026-12-09T02:04:43Z",
    "matchedByTitle": true
   },
   {
@@ -3755,72 +3842,6 @@
    "key": "arxiv:2605.15672",
    "verified": true,
    "firstSeen": "2026-12-02T12:12:18Z",
-   "lastSeen": "2026-12-05T19:34:47Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-03T12:40:03Z",
-     "source": "chat",
-     "project": "Storyline",
-     "context": "NTT下書きの「LLMは値を列挙して読む」の出典として本文で確認",
-     "url": "https://arxiv.org/abs/2604.08959"
-    },
-    {
-     "at": "2026-12-03T13:38:28Z",
-     "source": "chat",
-     "project": null,
-     "context": "画像の表現と座標の表現で読み方が変わる前提として参照",
-     "url": "https://arxiv.org/abs/2604.08959"
-    },
-    {
-     "at": "2026-12-05T12:00:15Z",
-     "source": "chat",
-     "project": null,
-     "context": "AIは全体の傾向より値の列挙に寄る（全体把握の関連研究）",
-     "url": "https://arxiv.org/abs/2604.08959"
-    },
-    {
-     "at": "2026-12-05T12:11:28Z",
-     "source": "chat",
-     "project": "Storyline 近さの読み",
-     "context": "LLM は傾向より値・範囲を列挙しがち（全体傾向の把握）",
-     "url": "https://arxiv.org/abs/2604.08959"
-    },
-    {
-     "at": "2026-12-05T19:34:47Z",
-     "source": "chat",
-     "project": null,
-     "context": "既存研究ボード：LLMは値を列挙して読む",
-     "url": "https://arxiv.org/abs/2604.08959"
-    }
-   ],
-   "title": "How Do LLMs See Charts? A Comparative Study on High-Level Visualization Comprehension in Humans and LLMs",
-   "authors": [
-    "Hyotaek Jeon",
-    "Hyunwook Lee",
-    "Minjeong Shin",
-    "Tapendra Pandey",
-    "Joohee Kim",
-    "Shinwook Seon",
-    "Daeun Jeong",
-    "Sungahn Ko",
-    "Ghulam Jilani Quadri"
-   ],
-   "year": 2026,
-   "venue": "arXiv",
-   "abstract": "Designers often create visualizations to achieve specific high-level analytical or communication goals. These goals require people to extract complex and interconnected data patterns. Prior perceptual studies of visualization effectiveness have focused on low-level tasks, such as estimating statistical quantities, and have recently explored high-level comprehension of visualization. Despite the growing use of Large Language Models (LLMs) as visualization interpreters, how their interpretations relate to human understanding or what reasoning processes underlie their responses remains insufficiently understood. In this work, we explore LLMs' visualization comprehension, examining the alignment between designers' communicative goals and what their audience sees in a visualization. We have conducted a qualitative study to investigate the gap between human interpretative strategies and the reasoning pathways of LLMs across three types of visualizations, line graphs, bar graphs, and scatterplots, to identify the high-level patterns generated by LLMs using three prompt conditions. Our analysis results indicate that LLMs exhibit a consistent interpretative strategy that remains unchanged across prompt constraints. Furthermore, we observe two distinct approaches: humans naturally synthesize data into trend-centric narratives, whereas LLMs persist with a structural enumeration of comparisons and numerical ranges. Lastly, we see LLMs achieve visualization comprehension through mechanisms distinct from human intuition, pointing to critical challenges and new opportunities for visualization design.",
-   "tldr": null,
-   "citationCount": null,
-   "pdf": "https://arxiv.org/pdf/2604.08959",
-   "url": "https://arxiv.org/abs/2604.08959",
-   "metaSource": "arxiv",
-   "ids": {
-    "arxiv": "2604.08959"
-   },
-   "key": "arxiv:2604.08959",
-   "verified": true,
-   "firstSeen": "2026-12-03T12:40:03Z",
    "lastSeen": "2026-12-05T19:34:47Z"
   },
   {
