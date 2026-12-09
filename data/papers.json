@@ -1,6 +1,807 @@
 {
- "updated": "2026-12-09T19:22:32+00:00",
+ "updated": "2026-12-09T22:24:52+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T20:21:38+00:00",
+     "source": "manual",
+     "project": null,
+     "context": "動作確認",
+     "url": "https://arxiv.org/abs/1706.03762"
+    },
+    {
+     "at": "2026-12-09T19:18:54Z",
+     "source": "chat",
+     "project": null,
+     "context": "G検定 路線図の系譜図：Transformer",
+     "url": "https://arxiv.org/abs/1706.03762"
+    },
+    {
+     "at": "2026-12-09T22:20:59Z",
+     "source": "chat",
+     "project": null,
+     "context": "G検定サイト第5章：Transformerの出典",
+     "url": "https://arxiv.org/abs/1706.03762"
+    }
+   ],
+   "title": "Attention is All you Need",
+   "authors": [
+    "Ashish Vaswani",
+    "Noam Shazeer",
+    "N. Parmar",
+    "J. Uszkoreit",
+    "L. Jones",
+    "Aidan N. Gomez",
+    "L. Kaiser",
+    "I. Polosukhin"
+   ],
+   "year": 2017,
+   "venue": "Neural Information Processing Systems",
+   "abstract": "The dominant sequence transduction models are based on complex recurrent or convolutional neural networks in an encoder-decoder configuration. The best performing models also connect the encoder and decoder through an attention mechanism. We propose a new simple network architecture, the Transformer, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely. Experiments on two machine translation tasks show these models to be superior in quality while being more parallelizable and requiring significantly less time to train. Our model achieves 28.4 BLEU on the WMT 2014 English-to-German translation task, improving over the existing best results, including ensembles by over 2 BLEU. On the WMT 2014 English-to-French translation task, our model establishes a new single-model state-of-the-art BLEU score of 41.8 after training for 3.5 days on eight GPUs, a small fraction of the training costs of the best models from the literature. We show that the Transformer generalizes well to other tasks by applying it successfully to English constituency parsing both with large and limited training data.",
+   "tldr": "A new simple network architecture, the Transformer, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely is proposed, which generalizes well to other tasks by applying it successfully to English constituency parsing both with large and limited training data.",
+   "citationCount": 208293,
+   "pdf": "https://arxiv.org/pdf/1706.03762",
+   "url": "https://www.semanticscholar.org/paper/204e3073870fae3d05bcbc2f6a8e263d9b72e776",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "arxiv": "1706.03762",
+    "s2": "204e3073870fae3d05bcbc2f6a8e263d9b72e776",
+    "doi": "10.48550/arxiv.1706.03762"
+   },
+   "key": "arxiv:1706.03762",
+   "verified": true,
+   "firstSeen": "2026-09-29T20:21:38+00:00",
+   "lastSeen": "2026-12-09T22:20:59Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-09T19:18:54Z",
+     "source": "chat",
+     "project": null,
+     "context": "G検定 路線図の系譜図：ResNet",
+     "url": "https://arxiv.org/abs/1512.03385"
+    },
+    {
+     "at": "2026-12-09T22:20:59Z",
+     "source": "chat",
+     "project": null,
+     "context": "G検定サイト第5章：ResNetの出典",
+     "url": "https://arxiv.org/abs/1512.03385"
+    }
+   ],
+   "title": "Deep Residual Learning for Image Recognition",
+   "authors": [
+    "Kaiming He",
+    "X. Zhang",
+    "Shaoqing Ren",
+    "Jian Sun"
+   ],
+   "year": 2015,
+   "venue": "Computer Vision and Pattern Recognition",
+   "abstract": "Deeper neural networks are more difficult to train. We present a residual learning framework to ease the training of networks that are substantially deeper than those used previously. We explicitly reformulate the layers as learning residual functions with reference to the layer inputs, instead of learning unreferenced functions. We provide comprehensive empirical evidence showing that these residual networks are easier to optimize, and can gain accuracy from considerably increased depth. On the ImageNet dataset we evaluate residual nets with a depth of up to 152 layers - 8× deeper than VGG nets [40] but still having lower complexity. An ensemble of these residual nets achieves 3.57% error on the ImageNet test set. This result won the 1st place on the ILSVRC 2015 classification task. We also present analysis on CIFAR-10 with 100 and 1000 layers. The depth of representations is of central importance for many visual recognition tasks. Solely due to our extremely deep representations, we obtain a 28% relative improvement on the COCO object detection dataset. Deep residual nets are foundations of our submissions to ILSVRC & COCO 2015 competitions1, where we also won the 1st places on the tasks of ImageNet detection, ImageNet localization, COCO detection, and COCO segmentation.",
+   "tldr": "This work presents a residual learning framework to ease the training of networks that are substantially deeper than those used previously, and provides comprehensive empirical evidence showing that these residual networks are easier to optimize, and can gain accuracy from considerably increased depth.",
+   "citationCount": 251501,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/2c03df8b48bf3fa39054345bafabfeff15bfd11d",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "2c03df8b48bf3fa39054345bafabfeff15bfd11d",
+    "arxiv": "1512.03385",
+    "doi": "10.1109/cvpr.2016.90"
+   },
+   "key": "arxiv:1512.03385",
+   "verified": true,
+   "firstSeen": "2026-12-09T19:18:54Z",
+   "lastSeen": "2026-12-09T22:20:59Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-09T19:18:54Z",
+     "source": "chat",
+     "project": null,
+     "context": "G検定 路線図の系譜図：CLIP",
+     "url": "https://arxiv.org/abs/2103.00020"
+    },
+    {
+     "at": "2026-12-09T22:20:59Z",
+     "source": "chat",
+     "project": null,
+     "context": "G検定サイト第6章：CLIPの出典",
+     "url": "https://arxiv.org/abs/2103.00020"
+    }
+   ],
+   "title": "Learning Transferable Visual Models From Natural Language Supervision",
+   "authors": [
+    "A. Radford",
+    "Jong Wook Kim",
+    "Chris Hallacy",
+    "A. Ramesh",
+    "G. Goh",
+    "S. Agarwal",
+    "G. Sastry",
+    "Amanda Askell",
+    "Pamela Mishkin",
+    "Jack Clark",
+    "G. Krueger",
+    "I. Sutskever"
+   ],
+   "year": 2021,
+   "venue": "International Conference on Machine Learning",
+   "abstract": "State-of-the-art computer vision systems are trained to predict a fixed set of predetermined object categories. This restricted form of supervision limits their generality and usability since additional labeled data is needed to specify any other visual concept. Learning directly from raw text about images is a promising alternative which leverages a much broader source of supervision. We demonstrate that the simple pre-training task of predicting which caption goes with which image is an efficient and scalable way to learn SOTA image representations from scratch on a dataset of 400 million (image, text) pairs collected from the internet. After pre-training, natural language is used to reference learned visual concepts (or describe new ones) enabling zero-shot transfer of the model to downstream tasks. We study the performance of this approach by benchmarking on over 30 different existing computer vision datasets, spanning tasks such as OCR, action recognition in videos, geo-localization, and many types of fine-grained object classification. The model transfers non-trivially to most tasks and is often competitive with a fully supervised baseline without the need for any dataset specific training. For instance, we match the accuracy of the original ResNet-50 on ImageNet zero-shot without needing to use any of the 1.28 million training examples it was trained on. We release our code and pre-trained model weights at https://github.com/OpenAI/CLIP.",
+   "tldr": "It is demonstrated that the simple pre-training task of predicting which caption goes with which image is an efficient and scalable way to learn SOTA image representations from scratch on a dataset of 400 million (image, text) pairs collected from the internet.",
+   "citationCount": 62695,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/6f870f7f02a8c59c3e23f407f3ef00dd1dcf8fc4",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "arxiv": "2103.00020",
+    "s2": "6f870f7f02a8c59c3e23f407f3ef00dd1dcf8fc4",
+    "doi": "10.48550/arxiv.2103.00020"
+   },
+   "key": "arxiv:2103.00020",
+   "verified": true,
+   "firstSeen": "2026-12-09T19:18:54Z",
+   "lastSeen": "2026-12-09T22:20:59Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-09T19:18:54Z",
+     "source": "chat",
+     "project": null,
+     "context": "G検定 路線図の系譜図：GAN",
+     "url": "https://arxiv.org/abs/1406.2661"
+    },
+    {
+     "at": "2026-12-09T22:20:59Z",
+     "source": "chat",
+     "project": null,
+     "context": "G検定サイト第6章：GANの出典",
+     "url": "https://arxiv.org/abs/1406.2661"
+    }
+   ],
+   "title": "Generative adversarial networks",
+   "authors": [
+    "I. Goodfellow",
+    "J. Pouget-Abadie",
+    "Mehdi Mirza",
+    "Bing Xu",
+    "D. Warde-Farley",
+    "Sherjil Ozair",
+    "A. Courville",
+    "Y. Bengio"
+   ],
+   "year": 2014,
+   "venue": "Communications of the ACM",
+   "abstract": "Generative adversarial networks are a kind of artificial intelligence algorithm designed to solve the generative modeling problem. The goal of a generative model is to study a collection of training examples and learn the probability distribution that generated them. Generative Adversarial Networks (GANs) are then able to generate more examples from the estimated probability distribution. Generative models based on deep learning are common, but GANs are among the most successful generative models (especially in terms of their ability to generate realistic high-resolution images). GANs have been successfully applied to a wide variety of tasks (mostly in research settings) but continue to present unique challenges and research opportunities because they are based on game theory while most other approaches to generative modeling are based on optimization.",
+   "tldr": "Generative adversarial networks have been successfully applied to a wide variety of tasks but continue to present unique challenges and research opportunities because they are based on game theory while most other approaches to generative modeling are based on optimization.",
+   "citationCount": 7839,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/13bc4e683075bdd6a3f0155241c276a772d4aa06",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "arxiv": "1406.2661",
+    "s2": "13bc4e683075bdd6a3f0155241c276a772d4aa06",
+    "doi": "10.1145/3422622"
+   },
+   "key": "arxiv:1406.2661",
+   "verified": true,
+   "firstSeen": "2026-12-09T19:18:54Z",
+   "lastSeen": "2026-12-09T22:20:59Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-09T19:18:54Z",
+     "source": "chat",
+     "project": null,
+     "context": "G検定 路線図の系譜図：拡散モデル",
+     "url": "https://arxiv.org/abs/2006.11239"
+    },
+    {
+     "at": "2026-12-09T22:20:59Z",
+     "source": "chat",
+     "project": null,
+     "context": "G検定サイト第6章：拡散モデルの発展",
+     "url": "https://arxiv.org/abs/2006.11239"
+    }
+   ],
+   "title": "Denoising Diffusion Probabilistic Models",
+   "authors": [
+    "Jonathan Ho",
+    "Ajay Jain",
+    "Pieter Abbeel"
+   ],
+   "year": 2020,
+   "venue": "arXiv",
+   "abstract": "We present high quality image synthesis results using diffusion probabilistic models, a class of latent variable models inspired by considerations from nonequilibrium thermodynamics. Our best results are obtained by training on a weighted variational bound designed according to a novel connection between diffusion probabilistic models and denoising score matching with Langevin dynamics, and our models naturally admit a progressive lossy decompression scheme that can be interpreted as a generalization of autoregressive decoding. On the unconditional CIFAR10 dataset, we obtain an Inception score of 9.46 and a state-of-the-art FID score of 3.17. On 256x256 LSUN, we obtain sample quality similar to ProgressiveGAN. Our implementation is available at https://github.com/hojonathanho/diffusion",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2006.11239",
+   "url": "https://arxiv.org/abs/2006.11239",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2006.11239"
+   },
+   "key": "arxiv:2006.11239",
+   "verified": true,
+   "firstSeen": "2026-12-09T19:18:54Z",
+   "lastSeen": "2026-12-09T22:20:59Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-09T19:18:54Z",
+     "source": "chat",
+     "project": null,
+     "context": "G検定 路線図の系譜図：PPO",
+     "url": "https://arxiv.org/abs/1707.06347"
+    },
+    {
+     "at": "2026-12-09T22:20:59Z",
+     "source": "chat",
+     "project": null,
+     "context": "G検定サイト第6章：PPOの出典",
+     "url": "https://arxiv.org/abs/1707.06347"
+    }
+   ],
+   "title": "Proximal Policy Optimization Algorithms",
+   "authors": [
+    "John D. Schulman",
+    "F. Wolski",
+    "Prafulla Dhariwal",
+    "A. Radford",
+    "Oleg Klimov"
+   ],
+   "year": 2017,
+   "venue": "arXiv.org",
+   "abstract": "We propose a new family of policy gradient methods for reinforcement learning, which alternate between sampling data through interaction with the environment, and optimizing a \"surrogate\" objective function using stochastic gradient ascent. Whereas standard policy gradient methods perform one gradient update per data sample, we propose a novel objective function that enables multiple epochs of minibatch updates. The new methods, which we call proximal policy optimization (PPO), have some of the benefits of trust region policy optimization (TRPO), but they are much simpler to implement, more general, and have better sample complexity (empirically). Our experiments test PPO on a collection of benchmark tasks, including simulated robotic locomotion and Atari game playing, and we show that PPO outperforms other online policy gradient methods, and overall strikes a favorable balance between sample complexity, simplicity, and wall-time.",
+   "tldr": "A new family of policy gradient methods for reinforcement learning, which alternate between sampling data through interaction with the environment, and optimizing a \"surrogate\" objective function using stochastic gradient ascent, are proposed.",
+   "citationCount": 34796,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/dce6f9d4017b1785979e7520fd0834ef8cf02f4b",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "dce6f9d4017b1785979e7520fd0834ef8cf02f4b",
+    "arxiv": "1707.06347",
+    "doi": "10.48550/arxiv.1707.06347"
+   },
+   "key": "arxiv:1707.06347",
+   "verified": true,
+   "firstSeen": "2026-12-09T19:18:54Z",
+   "lastSeen": "2026-12-09T22:20:59Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-09T22:20:59Z",
+     "source": "chat",
+     "project": null,
+     "context": "G検定サイト第1章：チューリングテストの出典",
+     "url": null
+    }
+   ],
+   "title": "Computing Machinery and Intelligence",
+   "authors": [
+    "A. Turing"
+   ],
+   "year": 1950,
+   "venue": "The Philosophy of Artificial Intelligence",
+   "abstract": null,
+   "tldr": "If the meaning of the words “machine” and “think” are to be found by examining how they are commonly used it is difficult to escape the conclusion that the meaning and the answer to the question, “Can machines think?” is to be sought in a statistical survey such as a Gallup poll.",
+   "citationCount": 12654,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/2d5673caa9e6af3a7b82a43f19ee920992db07ad",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "2d5673caa9e6af3a7b82a43f19ee920992db07ad",
+    "doi": "10.1093/mind/lix.236.433"
+   },
+   "key": "doi:10.1093/mind/lix.236.433",
+   "verified": true,
+   "firstSeen": "2026-12-09T22:20:59Z",
+   "lastSeen": "2026-12-09T22:20:59Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-09T22:20:59Z",
+     "source": "chat",
+     "project": null,
+     "context": "G検定サイト第1章：中国語の部屋の出典",
+     "url": null
+    }
+   ],
+   "title": "Minds, brains, and programs",
+   "authors": [
+    "J. Searle"
+   ],
+   "year": 1980,
+   "venue": "Behavioral and Brain Sciences",
+   "abstract": null,
+   "tldr": "Only a machine could think, and only very special kinds of machines, namely brains and machines with internal causal powers equivalent to those of brains, are suggested to be sufficient for thinking.",
+   "citationCount": 6055,
+   "pdf": "http://cogprints.org/7150/1/10.1.1.83.5248.pdf",
+   "url": "https://www.semanticscholar.org/paper/bfa035c0e723f8f540500db038ca6e26d599029d",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "bfa035c0e723f8f540500db038ca6e26d599029d",
+    "doi": "10.1017/s0140525x00005756"
+   },
+   "key": "doi:10.1017/s0140525x00005756",
+   "verified": true,
+   "firstSeen": "2026-12-09T22:20:59Z",
+   "lastSeen": "2026-12-09T22:20:59Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-09T22:20:59Z",
+     "source": "chat",
+     "project": null,
+     "context": "G検定サイト第2章：ILSVRC誤り率の出典",
+     "url": "https://arxiv.org/abs/1409.0575"
+    }
+   ],
+   "title": "ImageNet Large Scale Visual Recognition Challenge",
+   "authors": [
+    "O. Russakovsky",
+    "Jia Deng",
+    "Hao Su",
+    "J. Krause",
+    "S. Satheesh",
+    "Sean Ma",
+    "Zhiheng Huang",
+    "A. Karpathy",
+    "A. Khosla",
+    "Michael S. Bernstein",
+    "A. Berg",
+    "Li Fei-Fei"
+   ],
+   "year": 2014,
+   "venue": "International Journal of Computer Vision",
+   "abstract": "The ImageNet Large Scale Visual Recognition Challenge is a benchmark in object category classification and detection on hundreds of object categories and millions of images. The challenge has been run annually from 2010 to present, attracting participation from more than fifty institutions. This paper describes the creation of this benchmark dataset and the advances in object recognition that have been possible as a result. We discuss the challenges of collecting large-scale ground truth annotation, highlight key breakthroughs in categorical object recognition, provide a detailed analysis of the current state of the field of large-scale image classification and object detection, and compare the state-of-the-art computer vision accuracy with human accuracy. We conclude with lessons learned in the 5 years of the challenge, and propose future directions and improvements.",
+   "tldr": "The creation of this benchmark dataset and the advances in object recognition that have been possible as a result are described, and the state-of-the-art computer vision accuracy with human accuracy is compared.",
+   "citationCount": 44977,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/e74f9b7f8eec6ba4704c206b93bc8079af3da4bd",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "e74f9b7f8eec6ba4704c206b93bc8079af3da4bd",
+    "arxiv": "1409.0575",
+    "doi": "10.1007/s11263-015-0816-y"
+   },
+   "key": "arxiv:1409.0575",
+   "verified": true,
+   "firstSeen": "2026-12-09T22:20:59Z",
+   "lastSeen": "2026-12-09T22:20:59Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-09T22:20:59Z",
+     "source": "chat",
+     "project": null,
+     "context": "G検定サイト第2章：AlphaGoの出典",
+     "url": null
+    }
+   ],
+   "title": "Mastering the game of Go with deep neural networks and tree search",
+   "authors": [
+    "D. Silver",
+    "A. Huang",
+    "Chris J. Maddison",
+    "A. Guez",
+    "L. Sifre",
+    "George A. Van Den Driessche",
+    "J. Schrittwieser",
+    "I. Antonoglou",
+    "V. Panneershelvam",
+    "Marc Lanctot",
+    "S. Dieleman",
+    "D. Grewe",
+    "John Nham",
+    "N. Kalchbrenner",
+    "I. Sutskever",
+    "T. Lillicrap",
+    "M. Leach",
+    "K. Kavukcuoglu",
+    "T. Graepel",
+    "D. Hassabis"
+   ],
+   "year": 2016,
+   "venue": "Nature",
+   "abstract": null,
+   "tldr": "Using this search algorithm, the program AlphaGo achieved a 99.8% winning rate against other Go programs, and defeated the human European Go champion by 5 games to 0.5, the first time that a computer program has defeated a human professional player in the full-sized game of Go.",
+   "citationCount": 19856,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/846aedd869a00c09b40f1f1f35673cb22bc87490",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "846aedd869a00c09b40f1f1f35673cb22bc87490",
+    "doi": "10.1038/nature16961"
+   },
+   "key": "doi:10.1038/nature16961",
+   "verified": true,
+   "firstSeen": "2026-12-09T22:20:59Z",
+   "lastSeen": "2026-12-09T22:20:59Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-09T22:20:59Z",
+     "source": "chat",
+     "project": null,
+     "context": "G検定サイト第5章：正規化層の発展",
+     "url": "https://arxiv.org/abs/1502.03167"
+    }
+   ],
+   "title": "Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift",
+   "authors": [
+    "Sergey Ioffe",
+    "Christian Szegedy"
+   ],
+   "year": 2015,
+   "venue": "arXiv",
+   "abstract": "Training Deep Neural Networks is complicated by the fact that the distribution of each layer's inputs changes during training, as the parameters of the previous layers change. This slows down the training by requiring lower learning rates and careful parameter initialization, and makes it notoriously hard to train models with saturating nonlinearities. We refer to this phenomenon as internal covariate shift, and address the problem by normalizing layer inputs. Our method draws its strength from making normalization a part of the model architecture and performing the normalization for each training mini-batch. Batch Normalization allows us to use much higher learning rates and be less careful about initialization. It also acts as a regularizer, in some cases eliminating the need for Dropout. Applied to a state-of-the-art image classification model, Batch Normalization achieves the same accuracy with 14 times fewer training steps, and beats the original model by a significant margin. Using an ensemble of batch-normalized networks, we improve upon the best published result on ImageNet classification: reaching 4.9% top-5 validation error (and 4.8% test error), exceeding the accuracy of human raters.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/1502.03167",
+   "url": "https://arxiv.org/abs/1502.03167",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "1502.03167"
+   },
+   "key": "arxiv:1502.03167",
+   "verified": true,
+   "firstSeen": "2026-12-09T22:20:59Z",
+   "lastSeen": "2026-12-09T22:20:59Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-09T22:20:59Z",
+     "source": "chat",
+     "project": null,
+     "context": "G検定サイト第4章：最適化手法の発展",
+     "url": "https://arxiv.org/abs/1412.6980"
+    }
+   ],
+   "title": "Adam: A Method for Stochastic Optimization",
+   "authors": [
+    "Diederik P. Kingma",
+    "Jimmy Ba"
+   ],
+   "year": 2014,
+   "venue": "arXiv",
+   "abstract": "We introduce Adam, an algorithm for first-order gradient-based optimization of stochastic objective functions, based on adaptive estimates of lower-order moments. The method is straightforward to implement, is computationally efficient, has little memory requirements, is invariant to diagonal rescaling of the gradients, and is well suited for problems that are large in terms of data and/or parameters. The method is also appropriate for non-stationary objectives and problems with very noisy and/or sparse gradients. The hyper-parameters have intuitive interpretations and typically require little tuning. Some connections to related algorithms, on which Adam was inspired, are discussed. We also analyze the theoretical convergence properties of the algorithm and provide a regret bound on the convergence rate that is comparable to the best known results under the online convex optimization framework. Empirical results demonstrate that Adam works well in practice and compares favorably to other stochastic optimization methods. Finally, we discuss AdaMax, a variant of Adam based on the infinity norm.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/1412.6980",
+   "url": "https://arxiv.org/abs/1412.6980",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "1412.6980"
+   },
+   "key": "arxiv:1412.6980",
+   "verified": true,
+   "firstSeen": "2026-12-09T22:20:59Z",
+   "lastSeen": "2026-12-09T22:20:59Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-09T22:20:59Z",
+     "source": "chat",
+     "project": null,
+     "context": "G検定サイト第3・4章：二重降下の発展",
+     "url": "https://arxiv.org/abs/1912.02292"
+    }
+   ],
+   "title": "Deep Double Descent: Where Bigger Models and More Data Hurt",
+   "authors": [
+    "Preetum Nakkiran",
+    "Gal Kaplun",
+    "Yamini Bansal",
+    "Tristan Yang",
+    "Boaz Barak",
+    "Ilya Sutskever"
+   ],
+   "year": 2019,
+   "venue": "arXiv",
+   "abstract": "We show that a variety of modern deep learning tasks exhibit a \"double-descent\" phenomenon where, as we increase model size, performance first gets worse and then gets better. Moreover, we show that double descent occurs not just as a function of model size, but also as a function of the number of training epochs. We unify the above phenomena by defining a new complexity measure we call the effective model complexity and conjecture a generalized double descent with respect to this measure. Furthermore, our notion of model complexity allows us to identify certain regimes where increasing (even quadrupling) the number of train samples actually hurts test performance.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/1912.02292",
+   "url": "https://arxiv.org/abs/1912.02292",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "1912.02292"
+   },
+   "key": "arxiv:1912.02292",
+   "verified": true,
+   "firstSeen": "2026-12-09T22:20:59Z",
+   "lastSeen": "2026-12-09T22:20:59Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-09T22:20:59Z",
+     "source": "chat",
+     "project": null,
+     "context": "G検定サイト第6章：転移学習の発展",
+     "url": "https://arxiv.org/abs/2106.09685"
+    }
+   ],
+   "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+   "authors": [
+    "J. Hu",
+    "Ye-Long Shen",
+    "Phillip Wallis",
+    "Zeyuan Allen-Zhu",
+    "Yuanzhi Li",
+    "She-An Wang",
+    "Lu Wang",
+    "Wei-Zhu Chen"
+   ],
+   "year": 2021,
+   "venue": "International Conference on Learning Representations",
+   "abstract": "An important paradigm of natural language processing consists of large-scale pre-training on general domain data and adaptation to particular tasks or domains. As we pre-train larger models, full fine-tuning, which retrains all model parameters, becomes less feasible. Using GPT-3 175B as an example -- deploying independent instances of fine-tuned models, each with 175B parameters, is prohibitively expensive. We propose Low-Rank Adaptation, or LoRA, which freezes the pre-trained model weights and injects trainable rank decomposition matrices into each layer of the Transformer architecture, greatly reducing the number of trainable parameters for downstream tasks. Compared to GPT-3 175B fine-tuned with Adam, LoRA can reduce the number of trainable parameters by 10,000 times and the GPU memory requirement by 3 times. LoRA performs on-par or better than fine-tuning in model quality on RoBERTa, DeBERTa, GPT-2, and GPT-3, despite having fewer trainable parameters, a higher training throughput, and, unlike adapters, no additional inference latency. We also provide an empirical investigation into rank-deficiency in language model adaptation, which sheds light on the efficacy of LoRA. We release a package that facilitates the integration of LoRA with PyTorch models and provide our implementations and model checkpoints for RoBERTa, DeBERTa, and GPT-2 at https://github.com/microsoft/LoRA.",
+   "tldr": "Low-Rank Adaptation, or LoRA, is proposed, which freezes the pre-trained model weights and injects trainable rank decomposition matrices into each layer of the Transformer architecture, greatly reducing the number of trainable parameters for downstream tasks.",
+   "citationCount": 27478,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/a8ca46b171467ceb2d7652fbfb67fe701ad86092",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "a8ca46b171467ceb2d7652fbfb67fe701ad86092",
+    "arxiv": "2106.09685",
+    "doi": "10.48550/arxiv.2106.09685"
+   },
+   "key": "arxiv:2106.09685",
+   "verified": true,
+   "firstSeen": "2026-12-09T22:20:59Z",
+   "lastSeen": "2026-12-09T22:20:59Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-09T22:20:59Z",
+     "source": "chat",
+     "project": null,
+     "context": "G検定サイト第6章：LIMEの出典",
+     "url": "https://arxiv.org/abs/1602.04938"
+    }
+   ],
+   "title": "\"Why Should I Trust You?\": Explaining the Predictions of Any Classifier",
+   "authors": [
+    "Marco Tulio Ribeiro",
+    "Sameer Singh",
+    "Carlos Guestrin"
+   ],
+   "year": 2016,
+   "venue": "arXiv",
+   "abstract": "Despite widespread adoption, machine learning models remain mostly black boxes. Understanding the reasons behind predictions is, however, quite important in assessing trust, which is fundamental if one plans to take action based on a prediction, or when choosing whether to deploy a new model. Such understanding also provides insights into the model, which can be used to transform an untrustworthy model or prediction into a trustworthy one. In this work, we propose LIME, a novel explanation technique that explains the predictions of any classifier in an interpretable and faithful manner, by learning an interpretable model locally around the prediction. We also propose a method to explain models by presenting representative individual predictions and their explanations in a non-redundant way, framing the task as a submodular optimization problem. We demonstrate the flexibility of these methods by explaining different models for text (e.g. random forests) and image classification (e.g. neural networks). We show the utility of explanations via novel experiments, both simulated and with human subjects, on various scenarios that require trust: deciding if one should trust a prediction, choosing between models, improving an untrustworthy classifier, and identifying why a classifier should not be trusted.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/1602.04938",
+   "url": "https://arxiv.org/abs/1602.04938",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "1602.04938"
+   },
+   "key": "arxiv:1602.04938",
+   "verified": true,
+   "firstSeen": "2026-12-09T22:20:59Z",
+   "lastSeen": "2026-12-09T22:20:59Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-09T22:20:59Z",
+     "source": "chat",
+     "project": null,
+     "context": "G検定サイト第6・10章：SHAPの出典",
+     "url": "https://arxiv.org/abs/1705.07874"
+    }
+   ],
+   "title": "A Unified Approach to Interpreting Model Predictions",
+   "authors": [
+    "Scott Lundberg",
+    "Su-In Lee"
+   ],
+   "year": 2017,
+   "venue": "arXiv",
+   "abstract": "Understanding why a model makes a certain prediction can be as crucial as the prediction's accuracy in many applications. However, the highest accuracy for large modern datasets is often achieved by complex models that even experts struggle to interpret, such as ensemble or deep learning models, creating a tension between accuracy and interpretability. In response, various methods have recently been proposed to help users interpret the predictions of complex models, but it is often unclear how these methods are related and when one method is preferable over another. To address this problem, we present a unified framework for interpreting predictions, SHAP (SHapley Additive exPlanations). SHAP assigns each feature an importance value for a particular prediction. Its novel components include: (1) the identification of a new class of additive feature importance measures, and (2) theoretical results showing there is a unique solution in this class with a set of desirable properties. The new class unifies six existing methods, notable because several recent methods in the class lack the proposed desirable properties. Based on insights from this unification, we present new methods that show improved computational performance and/or better consistency with human intuition than previous approaches.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/1705.07874",
+   "url": "https://arxiv.org/abs/1705.07874",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "1705.07874"
+   },
+   "key": "arxiv:1705.07874",
+   "verified": true,
+   "firstSeen": "2026-12-09T22:20:59Z",
+   "lastSeen": "2026-12-09T22:20:59Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-09T22:20:59Z",
+     "source": "chat",
+     "project": null,
+     "context": "G検定サイト第6章：スケーリング則の出典",
+     "url": "https://arxiv.org/abs/2001.08361"
+    }
+   ],
+   "title": "Scaling Laws for Neural Language Models",
+   "authors": [
+    "Jared Kaplan",
+    "Sam McCandlish",
+    "Tom Henighan",
+    "Tom B. Brown",
+    "Benjamin Chess",
+    "Rewon Child",
+    "Scott Gray",
+    "Alec Radford",
+    "Jeffrey Wu",
+    "Dario Amodei"
+   ],
+   "year": 2020,
+   "venue": "arXiv",
+   "abstract": "We study empirical scaling laws for language model performance on the cross-entropy loss. The loss scales as a power-law with model size, dataset size, and the amount of compute used for training, with some trends spanning more than seven orders of magnitude. Other architectural details such as network width or depth have minimal effects within a wide range. Simple equations govern the dependence of overfitting on model/dataset size and the dependence of training speed on model size. These relationships allow us to determine the optimal allocation of a fixed compute budget. Larger models are significantly more sample-efficient, such that optimally compute-efficient training involves training very large models on a relatively modest amount of data and stopping significantly before convergence.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2001.08361",
+   "url": "https://arxiv.org/abs/2001.08361",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2001.08361"
+   },
+   "key": "arxiv:2001.08361",
+   "verified": true,
+   "firstSeen": "2026-12-09T22:20:59Z",
+   "lastSeen": "2026-12-09T22:20:59Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-09T22:20:59Z",
+     "source": "chat",
+     "project": null,
+     "context": "G検定サイト第7章：MLOpsの発展",
+     "url": null
+    }
+   ],
+   "title": "Hidden Technical Debt in Machine Learning Systems",
+   "authors": [
+    "D. Sculley",
+    "Gary Holt",
+    "Daniel Golovin",
+    "E. Davydov",
+    "Todd Phillips",
+    "D. Ebner",
+    "Vinay Chaudhary",
+    "Michael Young",
+    "Jean-François Crespo",
+    "Dan Dennison"
+   ],
+   "year": 2015,
+   "venue": "Neural Information Processing Systems",
+   "abstract": null,
+   "tldr": "It is found it is common to incur massive ongoing maintenance costs in real-world ML systems, and several ML-specific risk factors to account for in system design are explored.",
+   "citationCount": 2047,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/1eb131a34fbb508a9dd8b646950c65901d6f1a5b",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "1eb131a34fbb508a9dd8b646950c65901d6f1a5b"
+   },
+   "key": "s2:1eb131a34fbb508a9dd8b646950c65901d6f1a5b",
+   "verified": true,
+   "firstSeen": "2026-12-09T22:20:59Z",
+   "lastSeen": "2026-12-09T22:20:59Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-09T22:20:59Z",
+     "source": "chat",
+     "project": null,
+     "context": "G検定サイト第10章：公平性の発展",
+     "url": null
+    }
+   ],
+   "title": "Gender Shades: Intersectional Accuracy Disparities in Commercial Gender Classification",
+   "authors": [
+    "J. Buolamwini",
+    "T. Gebru"
+   ],
+   "year": 2018,
+   "venue": "FAT",
+   "abstract": null,
+   "tldr": "The substantial disparities in the accuracy of classifying darker females, lighter females, darker males, and lighter males in gender classiﬁcation systems require urgent attention if commercial companies are to build genuinely fair, transparent and accountable facial analysis algorithms.",
+   "citationCount": 6059,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/18858cc936947fc96b5c06bbe3c6c2faa5614540",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "18858cc936947fc96b5c06bbe3c6c2faa5614540"
+   },
+   "key": "s2:18858cc936947fc96b5c06bbe3c6c2faa5614540",
+   "verified": true,
+   "firstSeen": "2026-12-09T22:20:59Z",
+   "lastSeen": "2026-12-09T22:20:59Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-09T22:20:59Z",
+     "source": "chat",
+     "project": null,
+     "context": "G検定サイト第6章・年表：GPT-3の出典",
+     "url": "https://arxiv.org/abs/2005.14165"
+    }
+   ],
+   "title": "Language Models are Few-Shot Learners",
+   "authors": [
+    "Tom B. Brown",
+    "Benjamin Mann",
+    "Nick Ryder",
+    "Melanie Subbiah",
+    "Jared Kaplan",
+    "Prafulla Dhariwal",
+    "Arvind Neelakantan",
+    "Pranav Shyam",
+    "Girish Sastry",
+    "Amanda Askell",
+    "Sandhini Agarwal",
+    "Ariel Herbert-Voss",
+    "Gretchen Krueger",
+    "Tom Henighan",
+    "Rewon Child",
+    "Aditya Ramesh",
+    "Daniel M. Ziegler",
+    "Jeffrey Wu",
+    "Clemens Winter",
+    "Christopher Hesse",
+    "Mark Chen",
+    "Eric Sigler",
+    "Mateusz Litwin",
+    "Scott Gray",
+    "Benjamin Chess",
+    "Jack Clark",
+    "Christopher Berner",
+    "Sam McCandlish",
+    "Alec Radford",
+    "Ilya Sutskever",
+    "Dario Amodei"
+   ],
+   "year": 2020,
+   "venue": "arXiv",
+   "abstract": "Recent work has demonstrated substantial gains on many NLP tasks and benchmarks by pre-training on a large corpus of text followed by fine-tuning on a specific task. While typically task-agnostic in architecture, this method still requires task-specific fine-tuning datasets of thousands or tens of thousands of examples. By contrast, humans can generally perform a new language task from only a few examples or from simple instructions - something which current NLP systems still largely struggle to do. Here we show that scaling up language models greatly improves task-agnostic, few-shot performance, sometimes even reaching competitiveness with prior state-of-the-art fine-tuning approaches. Specifically, we train GPT-3, an autoregressive language model with 175 billion parameters, 10x more than any previous non-sparse language model, and test its performance in the few-shot setting. For all tasks, GPT-3 is applied without any gradient updates or fine-tuning, with tasks and few-shot demonstrations specified purely via text interaction with the model. GPT-3 achieves strong performance on many NLP datasets, including translation, question-answering, and cloze tasks, as well as several tasks that require on-the-fly reasoning or domain adaptation, such as unscrambling words, using a novel word in a sentence, or performing 3-digit arithmetic. At the same time, we also identify some datasets where GPT-3's few-shot learning still struggles, as well as some datasets where GPT-3 faces methodological issues related to training on large web corpora. Finally, we find that GPT-3 can generate samples of news articles which human evaluators have difficulty distinguishing from articles written by humans. We discuss broader societal impacts of this finding and of GPT-3 in general.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2005.14165",
+   "url": "https://arxiv.org/abs/2005.14165",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2005.14165"
+   },
+   "key": "arxiv:2005.14165",
+   "verified": true,
+   "firstSeen": "2026-12-09T22:20:59Z",
+   "lastSeen": "2026-12-09T22:20:59Z"
+  },
   {
    "refs": [
     {
@@ -54,85 +855,6 @@
   {
    "refs": [
     {
-     "at": "2026-09-29T20:21:38+00:00",
-     "source": "manual",
-     "project": null,
-     "context": "動作確認",
-     "url": "https://arxiv.org/abs/1706.03762"
-    },
-    {
-     "at": "2026-12-09T19:18:54Z",
-     "source": "chat",
-     "project": null,
-     "context": "G検定 路線図の系譜図：Transformer",
-     "url": "https://arxiv.org/abs/1706.03762"
-    }
-   ],
-   "title": "Attention Is All You Need",
-   "authors": [
-    "Ashish Vaswani",
-    "Noam Shazeer",
-    "Niki Parmar",
-    "Jakob Uszkoreit",
-    "Llion Jones",
-    "Aidan N. Gomez",
-    "Lukasz Kaiser",
-    "Illia Polosukhin"
-   ],
-   "year": 2017,
-   "venue": "arXiv",
-   "abstract": "The dominant sequence transduction models are based on complex recurrent or convolutional neural networks in an encoder-decoder configuration. The best performing models also connect the encoder and decoder through an attention mechanism. We propose a new simple network architecture, the Transformer, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely. Experiments on two machine translation tasks show these models to be superior in quality while being more parallelizable and requiring significantly less time to train. Our model achieves 28.4 BLEU on the WMT 2014 English-to-German translation task, improving over the existing best results, including ensembles by over 2 BLEU. On the WMT 2014 English-to-French translation task, our model establishes a new single-model state-of-the-art BLEU score of 41.8 after training for 3.5 days on eight GPUs, a small fraction of the training costs of the best models from the literature. We show that the Transformer generalizes well to other tasks by applying it successfully to English constituency parsing both with large and limited training data.",
-   "tldr": null,
-   "citationCount": null,
-   "pdf": "https://arxiv.org/pdf/1706.03762",
-   "url": "https://arxiv.org/abs/1706.03762",
-   "metaSource": "arxiv",
-   "ids": {
-    "arxiv": "1706.03762"
-   },
-   "key": "arxiv:1706.03762",
-   "verified": true,
-   "firstSeen": "2026-09-29T20:21:38+00:00",
-   "lastSeen": "2026-12-09T19:18:54Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-09T19:18:54Z",
-     "source": "chat",
-     "project": null,
-     "context": "G検定 路線図の系譜図：ResNet",
-     "url": "https://arxiv.org/abs/1512.03385"
-    }
-   ],
-   "title": "Deep Residual Learning for Image Recognition",
-   "authors": [
-    "Kaiming He",
-    "X. Zhang",
-    "Shaoqing Ren",
-    "Jian Sun"
-   ],
-   "year": 2015,
-   "venue": "Computer Vision and Pattern Recognition",
-   "abstract": "Deeper neural networks are more difficult to train. We present a residual learning framework to ease the training of networks that are substantially deeper than those used previously. We explicitly reformulate the layers as learning residual functions with reference to the layer inputs, instead of learning unreferenced functions. We provide comprehensive empirical evidence showing that these residual networks are easier to optimize, and can gain accuracy from considerably increased depth. On the ImageNet dataset we evaluate residual nets with a depth of up to 152 layers - 8× deeper than VGG nets [40] but still having lower complexity. An ensemble of these residual nets achieves 3.57% error on the ImageNet test set. This result won the 1st place on the ILSVRC 2015 classification task. We also present analysis on CIFAR-10 with 100 and 1000 layers. The depth of representations is of central importance for many visual recognition tasks. Solely due to our extremely deep representations, we obtain a 28% relative improvement on the COCO object detection dataset. Deep residual nets are foundations of our submissions to ILSVRC & COCO 2015 competitions1, where we also won the 1st places on the tasks of ImageNet detection, ImageNet localization, COCO detection, and COCO segmentation.",
-   "tldr": "This work presents a residual learning framework to ease the training of networks that are substantially deeper than those used previously, and provides comprehensive empirical evidence showing that these residual networks are easier to optimize, and can gain accuracy from considerably increased depth.",
-   "citationCount": 251498,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/2c03df8b48bf3fa39054345bafabfeff15bfd11d",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "2c03df8b48bf3fa39054345bafabfeff15bfd11d",
-    "arxiv": "1512.03385",
-    "doi": "10.1109/cvpr.2016.90"
-   },
-   "key": "arxiv:1512.03385",
-   "verified": true,
-   "firstSeen": "2026-12-09T19:18:54Z",
-   "lastSeen": "2026-12-09T19:18:54Z"
-  },
-  {
-   "refs": [
-    {
      "at": "2026-12-09T19:18:54Z",
      "source": "chat",
      "project": null,
@@ -162,47 +884,6 @@
     "acl": "N19-1423"
    },
    "key": "arxiv:1810.04805",
-   "verified": true,
-   "firstSeen": "2026-12-09T19:18:54Z",
-   "lastSeen": "2026-12-09T19:18:54Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-09T19:18:54Z",
-     "source": "chat",
-     "project": null,
-     "context": "G検定 路線図の系譜図：CLIP",
-     "url": "https://arxiv.org/abs/2103.00020"
-    }
-   ],
-   "title": "Learning Transferable Visual Models From Natural Language Supervision",
-   "authors": [
-    "Alec Radford",
-    "Jong Wook Kim",
-    "Chris Hallacy",
-    "Aditya Ramesh",
-    "Gabriel Goh",
-    "Sandhini Agarwal",
-    "Girish Sastry",
-    "Amanda Askell",
-    "Pamela Mishkin",
-    "Jack Clark",
-    "Gretchen Krueger",
-    "Ilya Sutskever"
-   ],
-   "year": 2021,
-   "venue": "arXiv",
-   "abstract": "State-of-the-art computer vision systems are trained to predict a fixed set of predetermined object categories. This restricted form of supervision limits their generality and usability since additional labeled data is needed to specify any other visual concept. Learning directly from raw text about images is a promising alternative which leverages a much broader source of supervision. We demonstrate that the simple pre-training task of predicting which caption goes with which image is an efficient and scalable way to learn SOTA image representations from scratch on a dataset of 400 million (image, text) pairs collected from the internet. After pre-training, natural language is used to reference learned visual concepts (or describe new ones) enabling zero-shot transfer of the model to downstream tasks. We study the performance of this approach by benchmarking on over 30 different existing computer vision datasets, spanning tasks such as OCR, action recognition in videos, geo-localization, and many types of fine-grained object classification. The model transfers non-trivially to most tasks and is often competitive with a fully supervised baseline without the need for any dataset specific training. For instance, we match the accuracy of the original ResNet-50 on ImageNet zero-shot without needing to use any of the 1.28 million training examples it was trained on. We release our code and pre-trained model weights at https://github.com/OpenAI/CLIP.",
-   "tldr": null,
-   "citationCount": null,
-   "pdf": "https://arxiv.org/pdf/2103.00020",
-   "url": "https://arxiv.org/abs/2103.00020",
-   "metaSource": "arxiv",
-   "ids": {
-    "arxiv": "2103.00020"
-   },
-   "key": "arxiv:2103.00020",
    "verified": true,
    "firstSeen": "2026-12-09T19:18:54Z",
    "lastSeen": "2026-12-09T19:18:54Z"
@@ -419,43 +1100,6 @@
      "at": "2026-12-09T19:18:54Z",
      "source": "chat",
      "project": null,
-     "context": "G検定 路線図の系譜図：GAN",
-     "url": "https://arxiv.org/abs/1406.2661"
-    }
-   ],
-   "title": "Generative Adversarial Networks",
-   "authors": [
-    "Ian J. Goodfellow",
-    "Jean Pouget-Abadie",
-    "Mehdi Mirza",
-    "Bing Xu",
-    "David Warde-Farley",
-    "Sherjil Ozair",
-    "Aaron Courville",
-    "Yoshua Bengio"
-   ],
-   "year": 2014,
-   "venue": "arXiv",
-   "abstract": "We propose a new framework for estimating generative models via an adversarial process, in which we simultaneously train two models: a generative model G that captures the data distribution, and a discriminative model D that estimates the probability that a sample came from the training data rather than G. The training procedure for G is to maximize the probability of D making a mistake. This framework corresponds to a minimax two-player game. In the space of arbitrary functions G and D, a unique solution exists, with G recovering the training data distribution and D equal to 1/2 everywhere. In the case where G and D are defined by multilayer perceptrons, the entire system can be trained with backpropagation. There is no need for any Markov chains or unrolled approximate inference networks during either training or generation of samples. Experiments demonstrate the potential of the framework through qualitative and quantitative evaluation of the generated samples.",
-   "tldr": null,
-   "citationCount": null,
-   "pdf": "https://arxiv.org/pdf/1406.2661",
-   "url": "https://arxiv.org/abs/1406.2661",
-   "metaSource": "arxiv",
-   "ids": {
-    "arxiv": "1406.2661"
-   },
-   "key": "arxiv:1406.2661",
-   "verified": true,
-   "firstSeen": "2026-12-09T19:18:54Z",
-   "lastSeen": "2026-12-09T19:18:54Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-09T19:18:54Z",
-     "source": "chat",
-     "project": null,
      "context": "G検定 路線図の系譜図：VAE",
      "url": "https://arxiv.org/abs/1312.6114"
     }
@@ -479,38 +1123,6 @@
     "doi": "10.48550/arxiv.1312.6114"
    },
    "key": "arxiv:1312.6114",
-   "verified": true,
-   "firstSeen": "2026-12-09T19:18:54Z",
-   "lastSeen": "2026-12-09T19:18:54Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-09T19:18:54Z",
-     "source": "chat",
-     "project": null,
-     "context": "G検定 路線図の系譜図：拡散モデル",
-     "url": "https://arxiv.org/abs/2006.11239"
-    }
-   ],
-   "title": "Denoising Diffusion Probabilistic Models",
-   "authors": [
-    "Jonathan Ho",
-    "Ajay Jain",
-    "Pieter Abbeel"
-   ],
-   "year": 2020,
-   "venue": "arXiv",
-   "abstract": "We present high quality image synthesis results using diffusion probabilistic models, a class of latent variable models inspired by considerations from nonequilibrium thermodynamics. Our best results are obtained by training on a weighted variational bound designed according to a novel connection between diffusion probabilistic models and denoising score matching with Langevin dynamics, and our models naturally admit a progressive lossy decompression scheme that can be interpreted as a generalization of autoregressive decoding. On the unconditional CIFAR10 dataset, we obtain an Inception score of 9.46 and a state-of-the-art FID score of 3.17. On 256x256 LSUN, we obtain sample quality similar to ProgressiveGAN. Our implementation is available at https://github.com/hojonathanho/diffusion",
-   "tldr": null,
-   "citationCount": null,
-   "pdf": "https://arxiv.org/pdf/2006.11239",
-   "url": "https://arxiv.org/abs/2006.11239",
-   "metaSource": "arxiv",
-   "ids": {
-    "arxiv": "2006.11239"
-   },
-   "key": "arxiv:2006.11239",
    "verified": true,
    "firstSeen": "2026-12-09T19:18:54Z",
    "lastSeen": "2026-12-09T19:18:54Z"
@@ -547,42 +1159,6 @@
     "arxiv": "1312.5602"
    },
    "key": "arxiv:1312.5602",
-   "verified": true,
-   "firstSeen": "2026-12-09T19:18:54Z",
-   "lastSeen": "2026-12-09T19:18:54Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-09T19:18:54Z",
-     "source": "chat",
-     "project": null,
-     "context": "G検定 路線図の系譜図：PPO",
-     "url": "https://arxiv.org/abs/1707.06347"
-    }
-   ],
-   "title": "Proximal Policy Optimization Algorithms",
-   "authors": [
-    "John D. Schulman",
-    "F. Wolski",
-    "Prafulla Dhariwal",
-    "A. Radford",
-    "Oleg Klimov"
-   ],
-   "year": 2017,
-   "venue": "arXiv.org",
-   "abstract": "We propose a new family of policy gradient methods for reinforcement learning, which alternate between sampling data through interaction with the environment, and optimizing a \"surrogate\" objective function using stochastic gradient ascent. Whereas standard policy gradient methods perform one gradient update per data sample, we propose a novel objective function that enables multiple epochs of minibatch updates. The new methods, which we call proximal policy optimization (PPO), have some of the benefits of trust region policy optimization (TRPO), but they are much simpler to implement, more general, and have better sample complexity (empirically). Our experiments test PPO on a collection of benchmark tasks, including simulated robotic locomotion and Atari game playing, and we show that PPO outperforms other online policy gradient methods, and overall strikes a favorable balance between sample complexity, simplicity, and wall-time.",
-   "tldr": "A new family of policy gradient methods for reinforcement learning, which alternate between sampling data through interaction with the environment, and optimizing a \"surrogate\" objective function using stochastic gradient ascent, are proposed.",
-   "citationCount": 34796,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/dce6f9d4017b1785979e7520fd0834ef8cf02f4b",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "dce6f9d4017b1785979e7520fd0834ef8cf02f4b",
-    "arxiv": "1707.06347",
-    "doi": "10.48550/arxiv.1707.06347"
-   },
-   "key": "arxiv:1707.06347",
    "verified": true,
    "firstSeen": "2026-12-09T19:18:54Z",
    "lastSeen": "2026-12-09T19:18:54Z"
