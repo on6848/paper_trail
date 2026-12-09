@@ -1,6 +1,115 @@
 {
- "updated": "2026-12-09T01:41:53+00:00",
+ "updated": "2026-12-09T01:48:43+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:53:27Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（注意）: visual clutter",
+     "url": "https://doi.org/10.1167/7.2.17"
+    },
+    {
+     "at": "2026-12-09T01:47:48Z",
+     "source": "chat",
+     "project": null,
+     "context": "図の難しさを複数の量から作る前例（視覚的な混雑の指標）",
+     "url": "https://doi.org/10.1167/7.2.17"
+    }
+   ],
+   "title": "Measuring visual clutter.",
+   "authors": [
+    "R. Rosenholtz",
+    "Yuanzhen Li",
+    "L. Nakano"
+   ],
+   "year": 2007,
+   "venue": "Journal of Vision",
+   "abstract": "Visual clutter concerns designers of user interfaces and information visualizations. This should not surprise visual perception researchers because excess and/or disorganized display items can cause crowding, masking, decreased recognition performance due to occlusion, greater difficulty at both segmenting a scene and performing visual search, and so on. Given a reliable measure of the visual clutter in a display, designers could optimize display clutter. Furthermore, a measure of visual clutter could help generalize models like Guided Search (J. M. Wolfe, 1994) by providing a substitute for \"set size\" more easily computable on more complex and natural imagery. In this article, we present and test several measures of visual clutter, which operate on arbitrary images as input. The first is a new version of the Feature Congestion measure of visual clutter presented in R. Rosenholtz, Y. Li, S. Mansfield, and Z. Jin (2005). This Feature Congestion measure of visual clutter is based on the analogy that the more cluttered a display or scene is, the more difficult it would be to add a new item that would reliably draw attention. A second measure of visual clutter, Subband Entropy, is based on the notion that clutter is related to the visual information in the display. Finally, we test a third measure, Edge Density, used by M. L. Mack and A. Oliva (2004) as a measure of subjective visual complexity. We explore the use of these measures as stand-ins for set size in visual search models and demonstrate that they correlate well with search performance in complex imagery. This includes the search-in-clutter displays of J. M. Wolfe, A. Oliva, T. S. Horowitz, S. Butcher, and A. Bompas (2002) and Bravo and Farid (2004), as well as new search experiments. An additional experiment suggests that color variability, accounted for by Feature Congestion but not the Edge Density measure or the Subband Entropy measure, does matter for visual clutter.",
+   "tldr": "Several measures of visual clutter are presented and used as stand-ins for set size in visual search models and demonstrate that they correlate well with search performance in complex imagery.",
+   "citationCount": 923,
+   "pdf": "https://doi.org/10.1167/7.2.17",
+   "url": "https://www.semanticscholar.org/paper/c8318039383ab2963c3b7778db5f71fcb4a00f32",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "c8318039383ab2963c3b7778db5f71fcb4a00f32",
+    "doi": "10.1167/7.2.17"
+   },
+   "key": "doi:10.1167/7.2.17",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:53:27Z",
+   "lastSeen": "2026-12-09T01:47:48Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T07:19:14Z",
+     "source": "chat",
+     "project": null,
+     "context": "人は余白の相対でまとまりを判断するか（組の間隔の比）",
+     "url": "https://doi.org/10.1006/cogp.1997.0673"
+    },
+    {
+     "at": "2026-12-03T11:26:32Z",
+     "source": "chat",
+     "project": null,
+     "context": "Pure Distance Law の原典。起案者に PDF を依頼",
+     "url": null
+    },
+    {
+     "at": "2026-12-03T12:23:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "序論の下書きで、近接によるまとまりの知覚として引用",
+     "url": null
+    },
+    {
+     "at": "2026-12-05T19:34:47Z",
+     "source": "chat",
+     "project": null,
+     "context": "既存研究ボード：Pure Distance Law（原典未読）",
+     "url": null
+    },
+    {
+     "at": "2026-12-06T04:53:40Z",
+     "source": "chat",
+     "project": "Storyline AI",
+     "context": "近接による群化の強さは間隔の比で決まる（比1.5の根拠）",
+     "url": "https://doi.org/10.1006/cogp.1997.0673"
+    },
+    {
+     "at": "2026-12-09T01:41:20Z",
+     "source": "chat",
+     "project": null,
+     "context": "図の難しさを「隙間の比（相対の距離）」で定義する根拠（Pure Distance Law）",
+     "url": null
+    }
+   ],
+   "title": "On the lawfulness of grouping by proximity.",
+   "authors": [
+    "M. Kubovy",
+    "A. Holcombe",
+    "J. Wagemans"
+   ],
+   "year": 1998,
+   "venue": "Cognitive Psychology",
+   "abstract": null,
+   "tldr": "This analysis shows that relative strength of grouping into strips of dots of a particular orientation approximates a decreasing exponential function of the relative distance between dots in that orientation.",
+   "citationCount": 205,
+   "pdf": "https://www.sciencedirect.com/science/article/pii/S0010028597906733",
+   "url": "https://www.semanticscholar.org/paper/1c85dbf8f83d14d09d271bac5d25f9ecd05b030c",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "1c85dbf8f83d14d09d271bac5d25f9ecd05b030c",
+    "doi": "10.1006/cogp.1997.0673"
+   },
+   "key": "doi:10.1006/cogp.1997.0673",
+   "verified": true,
+   "firstSeen": "2026-12-03T07:19:14Z",
+   "lastSeen": "2026-12-09T01:41:20Z",
+   "matchedByTitle": true
+  },
   {
    "refs": [
     {
@@ -1324,68 +1433,6 @@
    "verified": true,
    "firstSeen": "2026-12-02T12:12:18Z",
    "lastSeen": "2026-12-06T04:53:40Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-03T07:19:14Z",
-     "source": "chat",
-     "project": null,
-     "context": "人は余白の相対でまとまりを判断するか（組の間隔の比）",
-     "url": "https://doi.org/10.1006/cogp.1997.0673"
-    },
-    {
-     "at": "2026-12-03T11:26:32Z",
-     "source": "chat",
-     "project": null,
-     "context": "Pure Distance Law の原典。起案者に PDF を依頼",
-     "url": null
-    },
-    {
-     "at": "2026-12-03T12:23:52Z",
-     "source": "chat",
-     "project": null,
-     "context": "序論の下書きで、近接によるまとまりの知覚として引用",
-     "url": null
-    },
-    {
-     "at": "2026-12-05T19:34:47Z",
-     "source": "chat",
-     "project": null,
-     "context": "既存研究ボード：Pure Distance Law（原典未読）",
-     "url": null
-    },
-    {
-     "at": "2026-12-06T04:53:40Z",
-     "source": "chat",
-     "project": "Storyline AI",
-     "context": "近接による群化の強さは間隔の比で決まる（比1.5の根拠）",
-     "url": "https://doi.org/10.1006/cogp.1997.0673"
-    }
-   ],
-   "title": "On the lawfulness of grouping by proximity.",
-   "authors": [
-    "M. Kubovy",
-    "A. Holcombe",
-    "J. Wagemans"
-   ],
-   "year": 1998,
-   "venue": "Cognitive Psychology",
-   "abstract": null,
-   "tldr": "This analysis shows that relative strength of grouping into strips of dots of a particular orientation approximates a decreasing exponential function of the relative distance between dots in that orientation.",
-   "citationCount": 205,
-   "pdf": "https://www.sciencedirect.com/science/article/pii/S0010028597906733",
-   "url": "https://www.semanticscholar.org/paper/1c85dbf8f83d14d09d271bac5d25f9ecd05b030c",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "1c85dbf8f83d14d09d271bac5d25f9ecd05b030c",
-    "doi": "10.1006/cogp.1997.0673"
-   },
-   "key": "doi:10.1006/cogp.1997.0673",
-   "verified": true,
-   "firstSeen": "2026-12-03T07:19:14Z",
-   "lastSeen": "2026-12-06T04:53:40Z",
-   "matchedByTitle": true
   },
   {
    "refs": [
@@ -11320,39 +11367,6 @@
     "doi": "10.1080/00335558008248231"
    },
    "key": "doi:10.1080/00335558008248231",
-   "verified": true,
-   "firstSeen": "2026-12-03T11:53:27Z",
-   "lastSeen": "2026-12-03T11:53:27Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-03T11:53:27Z",
-     "source": "chat",
-     "project": null,
-     "context": "知覚の文献集め（注意）: visual clutter",
-     "url": "https://doi.org/10.1167/7.2.17"
-    }
-   ],
-   "title": "Measuring visual clutter.",
-   "authors": [
-    "R. Rosenholtz",
-    "Yuanzhen Li",
-    "L. Nakano"
-   ],
-   "year": 2007,
-   "venue": "Journal of Vision",
-   "abstract": "Visual clutter concerns designers of user interfaces and information visualizations. This should not surprise visual perception researchers because excess and/or disorganized display items can cause crowding, masking, decreased recognition performance due to occlusion, greater difficulty at both segmenting a scene and performing visual search, and so on. Given a reliable measure of the visual clutter in a display, designers could optimize display clutter. Furthermore, a measure of visual clutter could help generalize models like Guided Search (J. M. Wolfe, 1994) by providing a substitute for \"set size\" more easily computable on more complex and natural imagery. In this article, we present and test several measures of visual clutter, which operate on arbitrary images as input. The first is a new version of the Feature Congestion measure of visual clutter presented in R. Rosenholtz, Y. Li, S. Mansfield, and Z. Jin (2005). This Feature Congestion measure of visual clutter is based on the analogy that the more cluttered a display or scene is, the more difficult it would be to add a new item that would reliably draw attention. A second measure of visual clutter, Subband Entropy, is based on the notion that clutter is related to the visual information in the display. Finally, we test a third measure, Edge Density, used by M. L. Mack and A. Oliva (2004) as a measure of subjective visual complexity. We explore the use of these measures as stand-ins for set size in visual search models and demonstrate that they correlate well with search performance in complex imagery. This includes the search-in-clutter displays of J. M. Wolfe, A. Oliva, T. S. Horowitz, S. Butcher, and A. Bompas (2002) and Bravo and Farid (2004), as well as new search experiments. An additional experiment suggests that color variability, accounted for by Feature Congestion but not the Edge Density measure or the Subband Entropy measure, does matter for visual clutter.",
-   "tldr": "Several measures of visual clutter are presented and used as stand-ins for set size in visual search models and demonstrate that they correlate well with search performance in complex imagery.",
-   "citationCount": 920,
-   "pdf": "https://doi.org/10.1167/7.2.17",
-   "url": "https://www.semanticscholar.org/paper/c8318039383ab2963c3b7778db5f71fcb4a00f32",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "c8318039383ab2963c3b7778db5f71fcb4a00f32",
-    "doi": "10.1167/7.2.17"
-   },
-   "key": "doi:10.1167/7.2.17",
    "verified": true,
    "firstSeen": "2026-12-03T11:53:27Z",
    "lastSeen": "2026-12-03T11:53:27Z"
