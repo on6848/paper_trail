@@ -1,0 +1,222 @@
+[
+ {
+  "url": "1706.03762",
+  "title": "Attention Is All You Need",
+  "context": "G検定 路線図の系譜図：Transformer",
+  "project": "",
+  "tags": [
+   "G検定"
+  ],
+  "source": "chat",
+  "at": "2026-12-09T19:18:54Z"
+ },
+ {
+  "url": "1512.03385",
+  "title": "Deep Residual Learning for Image Recognition",
+  "context": "G検定 路線図の系譜図：ResNet",
+  "project": "",
+  "tags": [
+   "G検定"
+  ],
+  "source": "chat",
+  "at": "2026-12-09T19:18:54Z"
+ },
+ {
+  "url": "1810.04805",
+  "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+  "context": "G検定 路線図の系譜図：BERT",
+  "project": "",
+  "tags": [
+   "G検定"
+  ],
+  "source": "chat",
+  "at": "2026-12-09T19:18:54Z"
+ },
+ {
+  "url": "2010.11929",
+  "title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
+  "context": "G検定 路線図の系譜図：Vision Transformer",
+  "project": "",
+  "tags": [
+   "G検定"
+  ],
+  "source": "chat",
+  "at": "2026-12-09T19:18:54Z"
+ },
+ {
+  "url": "2103.00020",
+  "title": "Learning Transferable Visual Models From Natural Language Supervision",
+  "context": "G検定 路線図の系譜図：CLIP",
+  "project": "",
+  "tags": [
+   "G検定"
+  ],
+  "source": "chat",
+  "at": "2026-12-09T19:18:54Z"
+ },
+ {
+  "url": "1409.1556",
+  "title": "Very Deep Convolutional Networks for Large-Scale Image Recognition",
+  "context": "G検定 路線図の系譜図：VGG",
+  "project": "",
+  "tags": [
+   "G検定"
+  ],
+  "source": "chat",
+  "at": "2026-12-09T19:18:54Z"
+ },
+ {
+  "url": "1409.4842",
+  "title": "Going Deeper with Convolutions",
+  "context": "G検定 路線図の系譜図：GoogLeNet",
+  "project": "",
+  "tags": [
+   "G検定"
+  ],
+  "source": "chat",
+  "at": "2026-12-09T19:18:54Z"
+ },
+ {
+  "url": "1506.01497",
+  "title": "Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks",
+  "context": "G検定 路線図の系譜図：Faster R-CNN",
+  "project": "",
+  "tags": [
+   "G検定"
+  ],
+  "source": "chat",
+  "at": "2026-12-09T19:18:54Z"
+ },
+ {
+  "url": "1703.06870",
+  "title": "Mask R-CNN",
+  "context": "G検定 路線図の系譜図：Mask R-CNN",
+  "project": "",
+  "tags": [
+   "G検定"
+  ],
+  "source": "chat",
+  "at": "2026-12-09T19:18:54Z"
+ },
+ {
+  "url": "1505.04597",
+  "title": "U-Net: Convolutional Networks for Biomedical Image Segmentation",
+  "context": "G検定 路線図の系譜図：U-Net",
+  "project": "",
+  "tags": [
+   "G検定"
+  ],
+  "source": "chat",
+  "at": "2026-12-09T19:18:54Z"
+ },
+ {
+  "url": "1409.0473",
+  "title": "Neural Machine Translation by Jointly Learning to Align and Translate",
+  "context": "G検定 路線図の系譜図：Attention",
+  "project": "",
+  "tags": [
+   "G検定"
+  ],
+  "source": "chat",
+  "at": "2026-12-09T19:18:54Z"
+ },
+ {
+  "url": "1406.2661",
+  "title": "Generative Adversarial Networks",
+  "context": "G検定 路線図の系譜図：GAN",
+  "project": "",
+  "tags": [
+   "G検定"
+  ],
+  "source": "chat",
+  "at": "2026-12-09T19:18:54Z"
+ },
+ {
+  "url": "1312.6114",
+  "title": "Auto-Encoding Variational Bayes",
+  "context": "G検定 路線図の系譜図：VAE",
+  "project": "",
+  "tags": [
+   "G検定"
+  ],
+  "source": "chat",
+  "at": "2026-12-09T19:18:54Z"
+ },
+ {
+  "url": "2006.11239",
+  "title": "Denoising Diffusion Probabilistic Models",
+  "context": "G検定 路線図の系譜図：拡散モデル",
+  "project": "",
+  "tags": [
+   "G検定"
+  ],
+  "source": "chat",
+  "at": "2026-12-09T19:18:54Z"
+ },
+ {
+  "url": "1312.5602",
+  "title": "Playing Atari with Deep Reinforcement Learning",
+  "context": "G検定 路線図の系譜図：DQN",
+  "project": "",
+  "tags": [
+   "G検定"
+  ],
+  "source": "chat",
+  "at": "2026-12-09T19:18:54Z"
+ },
+ {
+  "url": "1707.06347",
+  "title": "Proximal Policy Optimization Algorithms",
+  "context": "G検定 路線図の系譜図：PPO",
+  "project": "",
+  "tags": [
+   "G検定"
+  ],
+  "source": "chat",
+  "at": "2026-12-09T19:18:54Z"
+ },
+ {
+  "url": "1706.03741",
+  "title": "Deep Reinforcement Learning from Human Preferences",
+  "context": "G検定 路線図の系譜図：RLHF",
+  "project": "",
+  "tags": [
+   "G検定"
+  ],
+  "source": "chat",
+  "at": "2026-12-09T19:18:54Z"
+ },
+ {
+  "url": "1905.11946",
+  "title": "EfficientNet: Rethinking Model Scaling for Convolutional Neural Networks",
+  "context": "G検定 路線図の系譜図：EfficientNet",
+  "project": "",
+  "tags": [
+   "G検定"
+  ],
+  "source": "chat",
+  "at": "2026-12-09T19:18:54Z"
+ },
+ {
+  "url": "1301.3781",
+  "title": "Efficient Estimation of Word Representations in Vector Space",
+  "context": "G検定 路線図の系譜図：word2vec",
+  "project": "",
+  "tags": [
+   "G検定"
+  ],
+  "source": "chat",
+  "at": "2026-12-09T19:18:54Z"
+ },
+ {
+  "url": "1803.08494",
+  "title": "Group Normalization",
+  "context": "G検定 路線図：正規化層4種類の図の出典",
+  "project": "",
+  "tags": [
+   "G検定"
+  ],
+  "source": "chat",
+  "at": "2026-12-09T19:18:54Z"
+ }
+]
