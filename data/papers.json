@@ -1,6 +1,40 @@
 {
- "updated": "2026-12-10T16:03:11+00:00",
+ "updated": "2026-12-10T18:59:11+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-10T18:58:33Z",
+     "source": "chat",
+     "project": null,
+     "context": "AIメトロ第2章のサハミ注釈（ナイーブベイズによる迷惑メール判定）",
+     "url": null
+    }
+   ],
+   "title": "A Bayesian Approach to Filtering Junk E-Mail",
+   "authors": [
+    "M. Sahami",
+    "S. Dumais",
+    "D. Heckerman",
+    "E. Horvitz"
+   ],
+   "year": 1998,
+   "venue": "AAAI Conference on Artificial Intelligence",
+   "abstract": null,
+   "tldr": "This work examines methods for the automated construction of filters to eliminate such unwanted messages from a user’s mail stream, and shows the efficacy of such filters in a real world usage scenario, arguing that this technology is mature enough for deployment.",
+   "citationCount": 1718,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/916177807ecbf0d78f2f64d756d4cecbaa3102a3",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "916177807ecbf0d78f2f64d756d4cecbaa3102a3"
+   },
+   "key": "s2:916177807ecbf0d78f2f64d756d4cecbaa3102a3",
+   "verified": true,
+   "firstSeen": "2026-12-10T18:58:33Z",
+   "lastSeen": "2026-12-10T18:58:33Z"
+  },
   {
    "refs": [
     {
@@ -143,7 +177,7 @@
    "venue": "The AI Magazine",
    "abstract": null,
    "tldr": "The 1956 Dartmouth summer research project on artificial intelligence was initiated by this August 31, 1955 proposal, authored by John McCarthy, Marvin Minsky, Nathaniel Rochester, and Claude Shannon, along with the short autobiographical statements of the proposers.",
-   "citationCount": 2103,
+   "citationCount": 2106,
    "pdf": "",
    "url": "https://www.semanticscholar.org/paper/38e61d9a65aa483ad0fb4a219fe54d4e6a2f6c36",
    "metaSource": "semanticscholar",
