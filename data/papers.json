@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-10T07:28:57+00:00",
+ "updated": "2026-12-10T16:03:11+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-10T16:02:25Z",
+     "source": "chat",
+     "project": "AIメトロ",
+     "context": "G検定サイト3章：ウォード法で平方和の増加量を使う理由の根拠",
+     "url": null
+    }
+   ],
+   "title": "Hierarchical Grouping to Optimize an Objective Function",
+   "authors": [
+    "J. H. Ward"
+   ],
+   "year": 1963,
+   "venue": null,
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 21703,
+   "pdf": "http://rcin.org.pl/Content/61625",
+   "url": "https://www.semanticscholar.org/paper/8eced091ab3e3fd0b1747896cff082711c510d4a",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "8eced091ab3e3fd0b1747896cff082711c510d4a",
+    "doi": "10.1080/01621459.1963.10500845"
+   },
+   "key": "doi:10.1080/01621459.1963.10500845",
+   "verified": true,
+   "firstSeen": "2026-12-10T16:02:25Z",
+   "lastSeen": "2026-12-10T16:02:25Z"
+  },
   {
    "refs": [
     {
