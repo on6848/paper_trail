@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T02:14:26+00:00",
+ "updated": "2026-12-10T07:28:57+00:00",
  "papers": [
   {
    "refs": [
@@ -87,6 +87,41 @@
      "url": "https://spectrum.ieee.org/dartmouth-ai-workshop"
     }
    ],
+   "firstSeen": "2026-12-10T01:22:51Z",
+   "lastSeen": "2026-12-10T01:22:51Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-10T01:22:51Z",
+     "source": "chat",
+     "project": null,
+     "context": "ダートマス会議の年・場所・目的の根拠（本文の出典）",
+     "url": null
+    }
+   ],
+   "title": "A Proposal for the Dartmouth Summer Research Project on Artificial Intelligence, August 31, 1955",
+   "authors": [
+    "John McCarthy",
+    "M. Minsky",
+    "N. Rochester",
+    "C. Shannon"
+   ],
+   "year": 2006,
+   "venue": "The AI Magazine",
+   "abstract": null,
+   "tldr": "The 1956 Dartmouth summer research project on artificial intelligence was initiated by this August 31, 1955 proposal, authored by John McCarthy, Marvin Minsky, Nathaniel Rochester, and Claude Shannon, along with the short autobiographical statements of the proposers.",
+   "citationCount": 2103,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/38e61d9a65aa483ad0fb4a219fe54d4e6a2f6c36",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "38e61d9a65aa483ad0fb4a219fe54d4e6a2f6c36",
+    "doi": "10.1609/aimag.v27i4.1904"
+   },
+   "key": "doi:10.1609/aimag.v27i4.1904",
+   "verified": true,
    "firstSeen": "2026-12-10T01:22:51Z",
    "lastSeen": "2026-12-10T01:22:51Z"
   },
