@@ -1,6 +1,65 @@
 {
- "updated": "2026-12-10T01:16:50+00:00",
+ "updated": "2026-12-10T01:23:40+00:00",
  "papers": [
+  {
+   "key": "url:https://spectrum.ieee.org/dartmouth-ai-workshop",
+   "title": "The Meeting of the Minds That Launched AI",
+   "authors": [],
+   "year": null,
+   "venue": null,
+   "abstract": null,
+   "tldr": null,
+   "citationCount": null,
+   "pdf": null,
+   "url": "https://spectrum.ieee.org/dartmouth-ai-workshop",
+   "ids": {
+    "url": "https://spectrum.ieee.org/dartmouth-ai-workshop"
+   },
+   "verified": false,
+   "refs": [
+    {
+     "at": "2026-12-10T01:22:51Z",
+     "source": "chat",
+     "project": null,
+     "context": "ダートマス会議の集合写真の撮影場所と所蔵の根拠",
+     "url": "https://spectrum.ieee.org/dartmouth-ai-workshop"
+    }
+   ],
+   "firstSeen": "2026-12-10T01:22:51Z",
+   "lastSeen": "2026-12-10T01:22:51Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-10T01:16:18Z",
+     "source": "chat",
+     "project": null,
+     "context": "表は比べる値を列（縦）に並べると読みやすい、という規則の根拠として",
+     "url": null
+    }
+   ],
+   "title": "Rudiments of Numeracy",
+   "authors": [
+    "A. Ehrenberg"
+   ],
+   "year": 1977,
+   "venue": null,
+   "abstract": null,
+   "tldr": "Many tables of data are badly presented, as if their producers either did not know what the data were saying or were not letting on.",
+   "citationCount": 142,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/fb375046c5e23ebb1058acec0c6aa7d0aa3e7ed6",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "fb375046c5e23ebb1058acec0c6aa7d0aa3e7ed6",
+    "doi": "10.2307/2344922"
+   },
+   "key": "doi:10.2307/2344922",
+   "verified": true,
+   "firstSeen": "2026-12-10T01:16:18Z",
+   "lastSeen": "2026-12-10T01:16:18Z"
+  },
   {
    "refs": [
     {
