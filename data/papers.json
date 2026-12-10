@@ -1,6 +1,68 @@
 {
- "updated": "2026-12-10T01:23:40+00:00",
+ "updated": "2026-12-10T02:14:26+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-10T02:13:35Z",
+     "source": "chat",
+     "project": "G検定 路線図",
+     "context": "G検定サイトのSHRDLUの説明・図の根拠（対話例）",
+     "url": "https://doi.org/10.1016/0010-0285(72)90002-3"
+    }
+   ],
+   "title": "Understanding natural language",
+   "authors": [
+    "T. Winograd"
+   ],
+   "year": 1972,
+   "venue": null,
+   "abstract": null,
+   "tldr": "A computer system for understanding English that contains a parser, a recognition grammar of English, programs for semantic analysis, and a general problem solving system based on the belief that in modeling language understanding, it must deal in an integrated way with all of the aspects of language—syntax, semantics, and inference.",
+   "citationCount": 2757,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/de4961a6431b9553d9f13319236570a9f033fcab",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "de4961a6431b9553d9f13319236570a9f033fcab",
+    "doi": "10.1016/0010-0285(72)90002-3"
+   },
+   "key": "doi:10.1016/0010-0285(72)90002-3",
+   "verified": true,
+   "firstSeen": "2026-12-10T02:13:35Z",
+   "lastSeen": "2026-12-10T02:13:35Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-10T02:13:35Z",
+     "source": "chat",
+     "project": "G検定 路線図",
+     "context": "αβ法の説明の発展欄で引用",
+     "url": "https://doi.org/10.1016/0004-3702(75)90019-3"
+    }
+   ],
+   "title": "An analysis of alpha-beta pruning",
+   "authors": [
+    "Donald E. Knuth",
+    "Ronald W. Moore"
+   ],
+   "year": 1975,
+   "venue": "Artificial Intelligence",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 626,
+   "pdf": null,
+   "url": "https://doi.org/10.1016/0004-3702(75)90019-3",
+   "metaSource": "crossref",
+   "ids": {
+    "doi": "10.1016/0004-3702(75)90019-3"
+   },
+   "key": "doi:10.1016/0004-3702(75)90019-3",
+   "verified": true,
+   "firstSeen": "2026-12-10T02:13:35Z",
+   "lastSeen": "2026-12-10T02:13:35Z"
+  },
   {
    "key": "url:https://spectrum.ieee.org/dartmouth-ai-workshop",
    "title": "The Meeting of the Minds That Launched AI",
