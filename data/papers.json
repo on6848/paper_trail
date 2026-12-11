@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T05:05:51+00:00",
+ "updated": "2026-12-11T05:32:12+00:00",
  "papers": [
   {
    "refs": [
@@ -100,6 +100,13 @@
      "project": null,
      "context": "黒線でyesを取りこぼした結果と、線の追跡の失敗との関係（PROBE-TRACE の根拠）",
      "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-11T05:31:34Z",
+     "source": "chat",
+     "project": null,
+     "context": "名前を各時刻に置くと白黒の見落としが消えた（線の特定が詰まり所）との対応",
+     "url": "https://arxiv.org/abs/2605.15672"
     }
    ],
    "title": "VLMs Trace Without Tracking: Diagnosing Failures in Visual Path Following",
@@ -127,7 +134,7 @@
    "key": "arxiv:2605.15672",
    "verified": true,
    "firstSeen": "2026-12-02T12:12:18Z",
-   "lastSeen": "2026-12-11T05:05:18Z"
+   "lastSeen": "2026-12-11T05:31:34Z"
   },
   {
    "refs": [
