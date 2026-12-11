@@ -1,6 +1,464 @@
 {
- "updated": "2026-12-11T09:04:57+00:00",
+ "updated": "2026-12-11T09:36:21+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-11T08:10:56Z",
+     "source": "chat",
+     "project": null,
+     "context": "修論：AIの自己説明（誤答の理由）は内部の処理の根拠にならない",
+     "url": "https://arxiv.org/abs/2305.04388"
+    },
+    {
+     "at": "2026-12-11T08:47:45Z",
+     "source": "chat",
+     "project": null,
+     "context": "修論概要本の省略監査：偏りを生む特徴の全列挙",
+     "url": "https://arxiv.org/abs/2305.04388"
+    },
+    {
+     "at": "2026-12-11T09:34:00Z",
+     "source": "chat",
+     "project": null,
+     "context": "修論概要の本の引用照合（CoT の説明は偏りに触れない）",
+     "url": "https://arxiv.org/abs/2305.04388"
+    }
+   ],
+   "title": "Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting",
+   "authors": [
+    "Miles Turpin",
+    "Julian Michael",
+    "Ethan Perez",
+    "Sam Bowman"
+   ],
+   "year": 2023,
+   "venue": "Neural Information Processing Systems",
+   "abstract": "Large Language Models (LLMs) can achieve strong performance on many tasks by producing step-by-step reasoning before giving a final output, often referred to as chain-of-thought reasoning (CoT). It is tempting to interpret these CoT explanations as the LLM's process for solving a task. This level of transparency into LLMs' predictions would yield significant safety benefits. However, we find that CoT explanations can systematically misrepresent the true reason for a model's prediction. We demonstrate that CoT explanations can be heavily influenced by adding biasing features to model inputs--e.g., by reordering the multiple-choice options in a few-shot prompt to make the answer always\"(A)\"--which models systematically fail to mention in their explanations. When we bias models toward incorrect answers, they frequently generate CoT explanations rationalizing those answers. This causes accuracy to drop by as much as 36% on a suite of 13 tasks from BIG-Bench Hard, when testing with GPT-3.5 from OpenAI and Claude 1.0 from Anthropic. On a social-bias task, model explanations justify giving answers in line with stereotypes without mentioning the influence of these social biases. Our findings indicate that CoT explanations can be plausible yet misleading, which risks increasing our trust in LLMs without guaranteeing their safety. Building more transparent and explainable systems will require either improving CoT faithfulness through targeted efforts or abandoning CoT in favor of alternative methods.",
+   "tldr": "It is found that CoT explanations can be plausible yet misleading, which risks increasing trust in LLMs without guaranteeing their safety, and building more transparent and explainable systems will require either improving CoT faithfulness through targeted efforts or abandoning CoT in favor of alternative methods.",
+   "citationCount": 2365,
+   "pdf": "http://arxiv.org/pdf/2305.04388",
+   "url": "https://www.semanticscholar.org/paper/7dc928f41e15f65f1267bd87b0fcfcc7e715cb56",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "7dc928f41e15f65f1267bd87b0fcfcc7e715cb56",
+    "arxiv": "2305.04388",
+    "doi": "10.48550/arxiv.2305.04388"
+   },
+   "key": "arxiv:2305.04388",
+   "verified": true,
+   "firstSeen": "2026-12-11T08:10:56Z",
+   "lastSeen": "2026-12-11T09:34:00Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T12:12:18Z",
+     "source": "chat",
+     "project": "storyline-vlm-reading",
+     "context": "近くの線があると線の追跡が崩れる。束の中の間隔の効き目の予想",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-03T06:43:12Z",
+     "source": "chat",
+     "project": null,
+     "context": "交差なしでも近い線へ乗り移る誤り。線の間隔とAIの読み取りの根拠",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-03T11:22:42Z",
+     "source": "chat",
+     "project": null,
+     "context": "横の相対（前後の time frame）には線をたどる必要。VLM はそこが弱い根拠",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-03T11:26:32Z",
+     "source": "chat",
+     "project": null,
+     "context": "本文で確認: 線の追跡は符号化器から崩れ、指示でも安定しない",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-03T12:23:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "序論の下書きで、隣の線へ乗り移る誤りとして引用",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-03T13:38:28Z",
+     "source": "chat",
+     "project": null,
+     "context": "pilot2 の画像と数値の差を視覚の損失と言い切れない根拠（隣の線への乗り移り）",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-03T13:48:02Z",
+     "source": "chat",
+     "project": null,
+     "context": "急所1: 画像の誤りが線の追跡の失敗か意味の取り違えかの切り分け",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-05T09:20:35Z",
+     "source": "chat",
+     "project": null,
+     "context": "近くの線へ乗り移る。色の近い線が誤りを増やす仕組みの候補",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-05T12:00:15Z",
+     "source": "chat",
+     "project": null,
+     "context": "色・近い線で線の追跡が崩れるか（色の関連研究）",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-05T12:11:28Z",
+     "source": "chat",
+     "project": "Storyline 近さの読み",
+     "context": "色ではなく近くの似た線が線の追跡を誤らせる根拠",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-05T19:34:47Z",
+     "source": "chat",
+     "project": null,
+     "context": "既存研究ボード：線の追跡と隣の線への乗り移り",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-09T12:23:01Z",
+     "source": "chat",
+     "project": null,
+     "context": "教授宛てメール：VLMの線の追跡の失敗を示す先行研究として引用",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-11T04:44:39Z",
+     "source": "chat",
+     "project": null,
+     "context": "近い線への乗り移り。Storyline の読みすぎ・黒線の確かめに関わる",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-11T05:05:18Z",
+     "source": "chat",
+     "project": null,
+     "context": "黒線でyesを取りこぼした結果と、線の追跡の失敗との関係（PROBE-TRACE の根拠）",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-11T05:31:34Z",
+     "source": "chat",
+     "project": null,
+     "context": "名前を各時刻に置くと白黒の見落としが消えた（線の特定が詰まり所）との対応",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-11T06:40:30Z",
+     "source": "chat",
+     "project": null,
+     "context": "近くの線へ乗り移る追跡誤り（線の追跡の段階）",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-11T08:47:45Z",
+     "source": "chat",
+     "project": null,
+     "context": "修論概要本の省略監査：線たどりの誤りの型の全列挙",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-11T09:34:00Z",
+     "source": "chat",
+     "project": null,
+     "context": "Ullman・Jolicoeur の二次確認元として引用一覧を確認",
+     "url": "https://arxiv.org/abs/2605.15672"
+    }
+   ],
+   "title": "VLMs Trace Without Tracking: Diagnosing Failures in Visual Path Following",
+   "authors": [
+    "Hyesoo Hong",
+    "Minsoo Kim",
+    "Wonje Jeung",
+    "Sangyeon Yoon",
+    "Dongjae Jeon",
+    "Albert No"
+   ],
+   "year": 2026,
+   "venue": "arXiv.org",
+   "abstract": "Vision-language models (VLMs) perform strongly on multimodal benchmarks, yet their ability to reliably follow continuous visual structure remains unclear. We focus on path following, a basic operation that requires following a selected path through successive visual continuations. Before considering complex factors such as crossings or overlaps, we first test whether current VLMs can robustly follow a simple continuous line under controlled settings that remove such confounds. Across frontier models, we find that tracing is already fragile, with this vulnerability manifesting as unstable path preservation in the presence of other nearby paths. Analysis of internal representations shows that information needed to determine the correct path continuation becomes weaker, with this degradation already emerging in the visual encoding stage. Common remedies do not resolve this weakness: model scaling provides limited improvement, additional reasoning provides uneven gains at substantial cost, and explicit tracing instructions fail to stabilize performance. The same path-preservation failures and sensitivity to nearby paths persist in visually richer and more realistic settings, suggesting that current VLMs lack a robust mechanism for following a selected path.",
+   "tldr": "This work tests whether current VLMs can robustly follow a simple continuous line under controlled settings that remove such confounds, and finds that tracing is already fragile, with this vulnerability manifesting as unstable path preservation in the presence of other nearby paths.",
+   "citationCount": 1,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/8da14db068281c65704a4d0c17d1cd7d2b8a3c6b",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "8da14db068281c65704a4d0c17d1cd7d2b8a3c6b",
+    "arxiv": "2605.15672",
+    "doi": "10.48550/arxiv.2605.15672"
+   },
+   "key": "arxiv:2605.15672",
+   "verified": true,
+   "firstSeen": "2026-12-02T12:12:18Z",
+   "lastSeen": "2026-12-11T09:34:00Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-11T06:40:30Z",
+     "source": "chat",
+     "project": null,
+     "context": "抽出も計算もできるのに直接回答で失敗する「合成失敗」",
+     "url": "https://arxiv.org/abs/2609.33694"
+    },
+    {
+     "at": "2026-12-11T08:47:45Z",
+     "source": "chat",
+     "project": null,
+     "context": "修論概要本の省略監査：StateLens 5 モデルの値",
+     "url": "https://arxiv.org/abs/2609.33694"
+    },
+    {
+     "at": "2026-12-11T09:34:00Z",
+     "source": "chat",
+     "project": null,
+     "context": "修論概要の本の引用照合（StateLens・合成の失敗 40.2〜75.6%）",
+     "url": "https://arxiv.org/abs/2609.33694"
+    }
+   ],
+   "title": "Seeing and Solving Are Not Enough for Vision-Language Models",
+   "authors": [
+    "Zi-Heng Wang",
+    "Shi-Ying Dong",
+    "Ming-Xuan Xie",
+    "Yi-Lin Liu",
+    "Da-Yan Wu",
+    "Yang Li",
+    "Peng-Wen Dai"
+   ],
+   "year": 2026,
+   "venue": "arXiv.org",
+   "abstract": "Vision-language models (VLMs) answer visual questions by extracting visual information from an image and reasoning over it. However, final-answer accuracy cannot tell whether an error arises from extraction, solving, or combining the two. To investigate this issue, we propose StateLens, which reverses conventional question construction by first verifying the visual information sufficient to determine the answer and then generating questions from it. On each constructed question, StateLens evaluates extraction, solving, and direct answering separately, and further decouples chain-of-thought (CoT) supervision into visual facts and derivations. Across five VLMs, composition failures, where extraction and solving both succeed yet direct answering fails, account for 40.2-75.6% of direct-answering errors on StateLens ChartQA and remain frequent across multi-structure and scene tasks. Moreover, writing visual facts before the answer repairs 90.2-99.6% of these failures, explicit derivations mainly benefit multi-step arithmetic, and correct answers can still rely on wrong visual facts. Motivated by these findings, we propose Parallax, which pairs direct answering with a reasoning challenger and learns when to trust reasoning through source-bound answer verification against the image. On the original ChartQA benchmark, Parallax improves accuracy from 86.68% to 91.44%, outperforming CoT prompting, native thinking, and larger VLMs. On the StateLens ChartQA benchmark, it further recovers 98.8% of repairable composition failures.",
+   "tldr": "StateLens, which reverses conventional question construction by first verifying the visual information sufficient to determine the answer and then generating questions from it, and Parallax, which pairs direct answering with a reasoning challenger and learns when to trust reasoning through source-bound answer verification against the image.",
+   "citationCount": 1,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/723c747018ac580b00e53e830590189966c2ba3e",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "arxiv": "2609.33694",
+    "s2": "723c747018ac580b00e53e830590189966c2ba3e",
+    "doi": "10.48550/arxiv.2609.33694"
+   },
+   "key": "arxiv:2609.33694",
+   "verified": true,
+   "firstSeen": "2026-12-11T06:40:30Z",
+   "lastSeen": "2026-12-11T09:34:00Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-11T06:40:30Z",
+     "source": "chat",
+     "project": null,
+     "context": "操作ごとに失敗の型を分ける枠組み",
+     "url": "https://arxiv.org/abs/2607.16094"
+    },
+    {
+     "at": "2026-12-11T08:47:45Z",
+     "source": "chat",
+     "project": null,
+     "context": "修論概要本の省略監査：7 つの操作の全列挙",
+     "url": "https://arxiv.org/abs/2607.16094"
+    },
+    {
+     "at": "2026-12-11T09:34:00Z",
+     "source": "chat",
+     "project": null,
+     "context": "修論概要の本の引用照合（操作ごとの失敗の型）",
+     "url": "https://arxiv.org/abs/2607.16094"
+    }
+   ],
+   "title": "How Do VLMs Fail? Vision-Operation Misalignment in Compositional VQA",
+   "authors": [
+    "Navya Gupta",
+    "Bing-Jie Xu",
+    "Avinash Anand",
+    "Timothy Liu",
+    "Zheng-Chen Zhang"
+   ],
+   "year": 2026,
+   "venue": "Proceedings of the 34th ACM International Conference on Multimedia",
+   "abstract": "Compositional visual question answering requires Vision-Language Models (VLMs) to execute multiple reasoning operations like object selection, spatial relation resolution, and attribute verification. Despite strong aggregate performance, the mechanistic basis of VLM failures on this task remains underexplored. To address this gap, we analyze vision–operation misalignment in VLMs by examining how failures relate to specific reasoning operations and the internal computational pathways through which they arise and propagate. We introduce an Operation-centric mechanistic framework that decomposes VLM failures by both the reasoning operation where they originate and the internal computational pathway through which they propagate. Our analysis reveals four dominant failure modes: grounding failure, reasoning failure, attribute extraction failure, and language-prior dominance, each characterized by a distinct relationship between visual grounding strength and answer correctness. Through three complementary causal interventions applied across all transformer layers, we find that object-selection failures are associated primarily with feedforward computation, multi-step relational failures with late-layer direct attention, and attribute-extraction failures with answer-position feedforward computation. Validation on VSR further shows that single-step spatial failures are concentrated at object-position encoding, distinguishing them from multi-step relational composition. These findings reveal distinct computational bottlenecks across operation types and provide a principled basis for targeted diagnosis of VLM failures in multimedia reasoning.",
+   "tldr": "An Operation-centric mechanistic framework is introduced that decomposes VLM failures by both the reasoning operation where they originate and the internal computational pathway through which they propagate and provides a principled basis for targeted diagnosis of VLM failures in multimedia reasoning.",
+   "citationCount": 1,
+   "pdf": "https://doi.org/10.1145/3767308.3836446",
+   "url": "https://www.semanticscholar.org/paper/f801347d9d442473ffc5f76487154f2fc29cc2c7",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "arxiv": "2607.16094",
+    "s2": "f801347d9d442473ffc5f76487154f2fc29cc2c7",
+    "doi": "10.1145/3767308.3836446"
+   },
+   "key": "arxiv:2607.16094",
+   "verified": true,
+   "firstSeen": "2026-12-11T06:40:30Z",
+   "lastSeen": "2026-12-11T09:34:00Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-11T08:15:09Z",
+     "source": "chat",
+     "project": null,
+     "context": "修論：読みすぎ・取りこぼしを信号検出理論の用語で定義する",
+     "url": null
+    },
+    {
+     "at": "2026-12-11T09:34:00Z",
+     "source": "chat",
+     "project": null,
+     "context": "修論概要の本の用語（ヒット・誤警報）の出典候補。書誌のみ確認",
+     "url": null
+    }
+   ],
+   "title": "Signal detection theory and psychophysics",
+   "authors": [
+    "D. Green",
+    "J. Swets"
+   ],
+   "year": 1966,
+   "venue": null,
+   "abstract": null,
+   "tldr": "This book discusses statistical decision theory and sensory processes in signal detection theory and psychophysics and describes how these processes affect decision-making.",
+   "citationCount": 12730,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/faf2933887410cb110cd7c68487cb0dd81d363ee",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "faf2933887410cb110cd7c68487cb0dd81d363ee"
+   },
+   "key": "s2:faf2933887410cb110cd7c68487cb0dd81d363ee",
+   "verified": true,
+   "firstSeen": "2026-12-11T08:15:09Z",
+   "lastSeen": "2026-12-11T09:34:00Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-11T06:40:30Z",
+     "source": "chat",
+     "project": null,
+     "context": "Ullman 1984、曲線追跡は逐次的な視覚操作（二次確認）",
+     "url": null
+    },
+    {
+     "at": "2026-12-11T09:34:00Z",
+     "source": "chat",
+     "project": null,
+     "context": "修論概要の本の引用照合（曲線の追跡は逐次的な操作）",
+     "url": "https://doi.org/10.1016/0010-0277(84)90023-4"
+    }
+   ],
+   "title": "Visual routines.",
+   "authors": [
+    "S. Ullman"
+   ],
+   "year": 1984,
+   "venue": "Cognition",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 0,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/567590840119c99f86ecd46198f108ce8947672f",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "567590840119c99f86ecd46198f108ce8947672f",
+    "doi": "10.1016/0010-0277(84)90023-4"
+   },
+   "key": "doi:10.1016/0010-0277(84)90023-4",
+   "verified": true,
+   "firstSeen": "2026-12-11T06:40:30Z",
+   "lastSeen": "2026-12-11T09:34:00Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-11T06:40:30Z",
+     "source": "chat",
+     "project": null,
+     "context": "Jolicoeur, Ullman & Mackay 1986 人の曲線追跡（二次確認）",
+     "url": null
+    },
+    {
+     "at": "2026-12-11T09:34:00Z",
+     "source": "chat",
+     "project": null,
+     "context": "修論概要の本の引用照合（曲線の追跡の反応時間）",
+     "url": "https://doi.org/10.3758/bf03198373"
+    }
+   ],
+   "title": "Curve tracing: A possible basic operation in the perception of spatial relations",
+   "authors": [
+    "P. Jolicoeur",
+    "S. Ullman",
+    "Marilynn Mackay"
+   ],
+   "year": 1986,
+   "venue": "Memory & Cognition",
+   "abstract": null,
+   "tldr": "The two experiments suggest that fast internal tracing of curves is employed by the visual system in the perception of certain shape properties and spatial relations and that people can trace curves in a visual display internally at high speed.",
+   "citationCount": 139,
+   "pdf": "https://link.springer.com/content/pdf/10.3758/BF03198373.pdf",
+   "url": "https://www.semanticscholar.org/paper/e55e64cb33492c9812a9b0179fd145f476debad7",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "e55e64cb33492c9812a9b0179fd145f476debad7",
+    "doi": "10.3758/bf03198373"
+   },
+   "key": "doi:10.3758/bf03198373",
+   "verified": true,
+   "firstSeen": "2026-12-11T06:40:30Z",
+   "lastSeen": "2026-12-11T09:34:00Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-11T09:34:00Z",
+     "source": "chat",
+     "project": null,
+     "context": "修論概要の本の用語（ヒット・誤警報）の出典候補。書誌のみ確認",
+     "url": null
+    }
+   ],
+   "title": "Detection theory: A user's guide, 2nd ed.",
+   "authors": [
+    "N. Macmillan",
+    "C. D. Creelman"
+   ],
+   "year": 2005,
+   "venue": null,
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 2304,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/2f6d45f0a18fc99e8cedd35d261691f12eca1700",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "2f6d45f0a18fc99e8cedd35d261691f12eca1700"
+   },
+   "key": "s2:2f6d45f0a18fc99e8cedd35d261691f12eca1700",
+   "verified": true,
+   "firstSeen": "2026-12-11T09:34:00Z",
+   "lastSeen": "2026-12-11T09:34:00Z"
+  },
   {
    "refs": [
     {
@@ -2970,48 +3428,6 @@
   {
    "refs": [
     {
-     "at": "2026-12-11T08:10:56Z",
-     "source": "chat",
-     "project": null,
-     "context": "修論：AIの自己説明（誤答の理由）は内部の処理の根拠にならない",
-     "url": "https://arxiv.org/abs/2305.04388"
-    },
-    {
-     "at": "2026-12-11T08:47:45Z",
-     "source": "chat",
-     "project": null,
-     "context": "修論概要本の省略監査：偏りを生む特徴の全列挙",
-     "url": "https://arxiv.org/abs/2305.04388"
-    }
-   ],
-   "title": "Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting",
-   "authors": [
-    "Miles Turpin",
-    "Julian Michael",
-    "Ethan Perez",
-    "Sam Bowman"
-   ],
-   "year": 2023,
-   "venue": "Neural Information Processing Systems",
-   "abstract": "Large Language Models (LLMs) can achieve strong performance on many tasks by producing step-by-step reasoning before giving a final output, often referred to as chain-of-thought reasoning (CoT). It is tempting to interpret these CoT explanations as the LLM's process for solving a task. This level of transparency into LLMs' predictions would yield significant safety benefits. However, we find that CoT explanations can systematically misrepresent the true reason for a model's prediction. We demonstrate that CoT explanations can be heavily influenced by adding biasing features to model inputs--e.g., by reordering the multiple-choice options in a few-shot prompt to make the answer always\"(A)\"--which models systematically fail to mention in their explanations. When we bias models toward incorrect answers, they frequently generate CoT explanations rationalizing those answers. This causes accuracy to drop by as much as 36% on a suite of 13 tasks from BIG-Bench Hard, when testing with GPT-3.5 from OpenAI and Claude 1.0 from Anthropic. On a social-bias task, model explanations justify giving answers in line with stereotypes without mentioning the influence of these social biases. Our findings indicate that CoT explanations can be plausible yet misleading, which risks increasing our trust in LLMs without guaranteeing their safety. Building more transparent and explainable systems will require either improving CoT faithfulness through targeted efforts or abandoning CoT in favor of alternative methods.",
-   "tldr": "It is found that CoT explanations can be plausible yet misleading, which risks increasing trust in LLMs without guaranteeing their safety, and building more transparent and explainable systems will require either improving CoT faithfulness through targeted efforts or abandoning CoT in favor of alternative methods.",
-   "citationCount": 2365,
-   "pdf": "http://arxiv.org/pdf/2305.04388",
-   "url": "https://www.semanticscholar.org/paper/7dc928f41e15f65f1267bd87b0fcfcc7e715cb56",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "7dc928f41e15f65f1267bd87b0fcfcc7e715cb56",
-    "arxiv": "2305.04388",
-    "doi": "10.48550/arxiv.2305.04388"
-   },
-   "key": "arxiv:2305.04388",
-   "verified": true,
-   "firstSeen": "2026-12-11T08:10:56Z",
-   "lastSeen": "2026-12-11T08:47:45Z"
-  },
-  {
-   "refs": [
-    {
      "at": "2026-12-03T12:43:39Z",
      "source": "chat",
      "project": "Storyline",
@@ -3272,155 +3688,6 @@
      "at": "2026-12-02T12:12:18Z",
      "source": "chat",
      "project": "storyline-vlm-reading",
-     "context": "近くの線があると線の追跡が崩れる。束の中の間隔の効き目の予想",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-03T06:43:12Z",
-     "source": "chat",
-     "project": null,
-     "context": "交差なしでも近い線へ乗り移る誤り。線の間隔とAIの読み取りの根拠",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-03T11:22:42Z",
-     "source": "chat",
-     "project": null,
-     "context": "横の相対（前後の time frame）には線をたどる必要。VLM はそこが弱い根拠",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-03T11:26:32Z",
-     "source": "chat",
-     "project": null,
-     "context": "本文で確認: 線の追跡は符号化器から崩れ、指示でも安定しない",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-03T12:23:52Z",
-     "source": "chat",
-     "project": null,
-     "context": "序論の下書きで、隣の線へ乗り移る誤りとして引用",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-03T13:38:28Z",
-     "source": "chat",
-     "project": null,
-     "context": "pilot2 の画像と数値の差を視覚の損失と言い切れない根拠（隣の線への乗り移り）",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-03T13:48:02Z",
-     "source": "chat",
-     "project": null,
-     "context": "急所1: 画像の誤りが線の追跡の失敗か意味の取り違えかの切り分け",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-05T09:20:35Z",
-     "source": "chat",
-     "project": null,
-     "context": "近くの線へ乗り移る。色の近い線が誤りを増やす仕組みの候補",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-05T12:00:15Z",
-     "source": "chat",
-     "project": null,
-     "context": "色・近い線で線の追跡が崩れるか（色の関連研究）",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-05T12:11:28Z",
-     "source": "chat",
-     "project": "Storyline 近さの読み",
-     "context": "色ではなく近くの似た線が線の追跡を誤らせる根拠",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-05T19:34:47Z",
-     "source": "chat",
-     "project": null,
-     "context": "既存研究ボード：線の追跡と隣の線への乗り移り",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-09T12:23:01Z",
-     "source": "chat",
-     "project": null,
-     "context": "教授宛てメール：VLMの線の追跡の失敗を示す先行研究として引用",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-11T04:44:39Z",
-     "source": "chat",
-     "project": null,
-     "context": "近い線への乗り移り。Storyline の読みすぎ・黒線の確かめに関わる",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-11T05:05:18Z",
-     "source": "chat",
-     "project": null,
-     "context": "黒線でyesを取りこぼした結果と、線の追跡の失敗との関係（PROBE-TRACE の根拠）",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-11T05:31:34Z",
-     "source": "chat",
-     "project": null,
-     "context": "名前を各時刻に置くと白黒の見落としが消えた（線の特定が詰まり所）との対応",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-11T06:40:30Z",
-     "source": "chat",
-     "project": null,
-     "context": "近くの線へ乗り移る追跡誤り（線の追跡の段階）",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-11T08:47:45Z",
-     "source": "chat",
-     "project": null,
-     "context": "修論概要本の省略監査：線たどりの誤りの型の全列挙",
-     "url": "https://arxiv.org/abs/2605.15672"
-    }
-   ],
-   "title": "VLMs Trace Without Tracking: Diagnosing Failures in Visual Path Following",
-   "authors": [
-    "Hyesoo Hong",
-    "Minsoo Kim",
-    "Wonje Jeung",
-    "Sangyeon Yoon",
-    "Dongjae Jeon",
-    "Albert No"
-   ],
-   "year": 2026,
-   "venue": "arXiv.org",
-   "abstract": "Vision-language models (VLMs) perform strongly on multimodal benchmarks, yet their ability to reliably follow continuous visual structure remains unclear. We focus on path following, a basic operation that requires following a selected path through successive visual continuations. Before considering complex factors such as crossings or overlaps, we first test whether current VLMs can robustly follow a simple continuous line under controlled settings that remove such confounds. Across frontier models, we find that tracing is already fragile, with this vulnerability manifesting as unstable path preservation in the presence of other nearby paths. Analysis of internal representations shows that information needed to determine the correct path continuation becomes weaker, with this degradation already emerging in the visual encoding stage. Common remedies do not resolve this weakness: model scaling provides limited improvement, additional reasoning provides uneven gains at substantial cost, and explicit tracing instructions fail to stabilize performance. The same path-preservation failures and sensitivity to nearby paths persist in visually richer and more realistic settings, suggesting that current VLMs lack a robust mechanism for following a selected path.",
-   "tldr": "This work tests whether current VLMs can robustly follow a simple continuous line under controlled settings that remove such confounds, and finds that tracing is already fragile, with this vulnerability manifesting as unstable path preservation in the presence of other nearby paths.",
-   "citationCount": 1,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/8da14db068281c65704a4d0c17d1cd7d2b8a3c6b",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "8da14db068281c65704a4d0c17d1cd7d2b8a3c6b",
-    "arxiv": "2605.15672",
-    "doi": "10.48550/arxiv.2605.15672"
-   },
-   "key": "arxiv:2605.15672",
-   "verified": true,
-   "firstSeen": "2026-12-02T12:12:18Z",
-   "lastSeen": "2026-12-11T08:47:45Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-02T12:12:18Z",
-     "source": "chat",
-     "project": "storyline-vlm-reading",
      "context": "VLMは線の交差・経路追跡が苦手。Storyline読み取りの失敗の予想根拠",
      "url": "https://arxiv.org/abs/2407.06581"
     },
@@ -3656,126 +3923,6 @@
    "verified": true,
    "firstSeen": "2026-12-04T09:03:36Z",
    "lastSeen": "2026-12-11T08:47:45Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-11T06:40:30Z",
-     "source": "chat",
-     "project": null,
-     "context": "抽出も計算もできるのに直接回答で失敗する「合成失敗」",
-     "url": "https://arxiv.org/abs/2609.33694"
-    },
-    {
-     "at": "2026-12-11T08:47:45Z",
-     "source": "chat",
-     "project": null,
-     "context": "修論概要本の省略監査：StateLens 5 モデルの値",
-     "url": "https://arxiv.org/abs/2609.33694"
-    }
-   ],
-   "title": "Seeing and Solving Are Not Enough for Vision-Language Models",
-   "authors": [
-    "Zi-Heng Wang",
-    "Shi-Ying Dong",
-    "Ming-Xuan Xie",
-    "Yi-Lin Liu",
-    "Da-Yan Wu",
-    "Yang Li",
-    "Peng-Wen Dai"
-   ],
-   "year": 2026,
-   "venue": "arXiv.org",
-   "abstract": "Vision-language models (VLMs) answer visual questions by extracting visual information from an image and reasoning over it. However, final-answer accuracy cannot tell whether an error arises from extraction, solving, or combining the two. To investigate this issue, we propose StateLens, which reverses conventional question construction by first verifying the visual information sufficient to determine the answer and then generating questions from it. On each constructed question, StateLens evaluates extraction, solving, and direct answering separately, and further decouples chain-of-thought (CoT) supervision into visual facts and derivations. Across five VLMs, composition failures, where extraction and solving both succeed yet direct answering fails, account for 40.2-75.6% of direct-answering errors on StateLens ChartQA and remain frequent across multi-structure and scene tasks. Moreover, writing visual facts before the answer repairs 90.2-99.6% of these failures, explicit derivations mainly benefit multi-step arithmetic, and correct answers can still rely on wrong visual facts. Motivated by these findings, we propose Parallax, which pairs direct answering with a reasoning challenger and learns when to trust reasoning through source-bound answer verification against the image. On the original ChartQA benchmark, Parallax improves accuracy from 86.68% to 91.44%, outperforming CoT prompting, native thinking, and larger VLMs. On the StateLens ChartQA benchmark, it further recovers 98.8% of repairable composition failures.",
-   "tldr": "StateLens, which reverses conventional question construction by first verifying the visual information sufficient to determine the answer and then generating questions from it, and Parallax, which pairs direct answering with a reasoning challenger and learns when to trust reasoning through source-bound answer verification against the image.",
-   "citationCount": 1,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/723c747018ac580b00e53e830590189966c2ba3e",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "arxiv": "2609.33694",
-    "s2": "723c747018ac580b00e53e830590189966c2ba3e",
-    "doi": "10.48550/arxiv.2609.33694"
-   },
-   "key": "arxiv:2609.33694",
-   "verified": true,
-   "firstSeen": "2026-12-11T06:40:30Z",
-   "lastSeen": "2026-12-11T08:47:45Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-11T06:40:30Z",
-     "source": "chat",
-     "project": null,
-     "context": "操作ごとに失敗の型を分ける枠組み",
-     "url": "https://arxiv.org/abs/2607.16094"
-    },
-    {
-     "at": "2026-12-11T08:47:45Z",
-     "source": "chat",
-     "project": null,
-     "context": "修論概要本の省略監査：7 つの操作の全列挙",
-     "url": "https://arxiv.org/abs/2607.16094"
-    }
-   ],
-   "title": "How Do VLMs Fail? Vision-Operation Misalignment in Compositional VQA",
-   "authors": [
-    "Navya Gupta",
-    "Bing-Jie Xu",
-    "Avinash Anand",
-    "Timothy Liu",
-    "Zheng-Chen Zhang"
-   ],
-   "year": 2026,
-   "venue": "Proceedings of the 34th ACM International Conference on Multimedia",
-   "abstract": "Compositional visual question answering requires Vision-Language Models (VLMs) to execute multiple reasoning operations like object selection, spatial relation resolution, and attribute verification. Despite strong aggregate performance, the mechanistic basis of VLM failures on this task remains underexplored. To address this gap, we analyze vision–operation misalignment in VLMs by examining how failures relate to specific reasoning operations and the internal computational pathways through which they arise and propagate. We introduce an Operation-centric mechanistic framework that decomposes VLM failures by both the reasoning operation where they originate and the internal computational pathway through which they propagate. Our analysis reveals four dominant failure modes: grounding failure, reasoning failure, attribute extraction failure, and language-prior dominance, each characterized by a distinct relationship between visual grounding strength and answer correctness. Through three complementary causal interventions applied across all transformer layers, we find that object-selection failures are associated primarily with feedforward computation, multi-step relational failures with late-layer direct attention, and attribute-extraction failures with answer-position feedforward computation. Validation on VSR further shows that single-step spatial failures are concentrated at object-position encoding, distinguishing them from multi-step relational composition. These findings reveal distinct computational bottlenecks across operation types and provide a principled basis for targeted diagnosis of VLM failures in multimedia reasoning.",
-   "tldr": "An Operation-centric mechanistic framework is introduced that decomposes VLM failures by both the reasoning operation where they originate and the internal computational pathway through which they propagate and provides a principled basis for targeted diagnosis of VLM failures in multimedia reasoning.",
-   "citationCount": 1,
-   "pdf": "https://doi.org/10.1145/3767308.3836446",
-   "url": "https://www.semanticscholar.org/paper/f801347d9d442473ffc5f76487154f2fc29cc2c7",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "arxiv": "2607.16094",
-    "s2": "f801347d9d442473ffc5f76487154f2fc29cc2c7",
-    "doi": "10.1145/3767308.3836446"
-   },
-   "key": "arxiv:2607.16094",
-   "verified": true,
-   "firstSeen": "2026-12-11T06:40:30Z",
-   "lastSeen": "2026-12-11T08:47:45Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-11T08:15:09Z",
-     "source": "chat",
-     "project": null,
-     "context": "修論：読みすぎ・取りこぼしを信号検出理論の用語で定義する",
-     "url": null
-    }
-   ],
-   "title": "Signal detection theory and psychophysics",
-   "authors": [
-    "D. Green",
-    "J. Swets"
-   ],
-   "year": 1966,
-   "venue": null,
-   "abstract": null,
-   "tldr": "This book discusses statistical decision theory and sensory processes in signal detection theory and psychophysics and describes how these processes affect decision-making.",
-   "citationCount": 12730,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/faf2933887410cb110cd7c68487cb0dd81d363ee",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "faf2933887410cb110cd7c68487cb0dd81d363ee"
-   },
-   "key": "s2:faf2933887410cb110cd7c68487cb0dd81d363ee",
-   "verified": true,
-   "firstSeen": "2026-12-11T08:15:09Z",
-   "lastSeen": "2026-12-11T08:15:09Z"
   },
   {
    "refs": [
@@ -4834,72 +4981,6 @@
     "s2": "cd3929c6e994a712739b907f06622eb814e18881"
    },
    "key": "s2:cd3929c6e994a712739b907f06622eb814e18881",
-   "verified": true,
-   "firstSeen": "2026-12-11T06:40:30Z",
-   "lastSeen": "2026-12-11T06:40:30Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-11T06:40:30Z",
-     "source": "chat",
-     "project": null,
-     "context": "Ullman 1984、曲線追跡は逐次的な視覚操作（二次確認）",
-     "url": null
-    }
-   ],
-   "title": "Visual routines",
-   "authors": [
-    "S. Ullman"
-   ],
-   "year": 1984,
-   "venue": "Cognition",
-   "abstract": null,
-   "tldr": null,
-   "citationCount": 707,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/afc51a561ae5a6bcdf615435ce88f6d3c16fec77",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "afc51a561ae5a6bcdf615435ce88f6d3c16fec77",
-    "doi": "10.1016/0010-0277(84)90023-4"
-   },
-   "key": "doi:10.1016/0010-0277(84)90023-4",
-   "verified": true,
-   "firstSeen": "2026-12-11T06:40:30Z",
-   "lastSeen": "2026-12-11T06:40:30Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-11T06:40:30Z",
-     "source": "chat",
-     "project": null,
-     "context": "Jolicoeur, Ullman & Mackay 1986 人の曲線追跡（二次確認）",
-     "url": null
-    }
-   ],
-   "title": "Curve tracing: A possible basic operation in the perception of spatial relations",
-   "authors": [
-    "P. Jolicoeur",
-    "S. Ullman",
-    "Marilynn Mackay"
-   ],
-   "year": 1986,
-   "venue": "Memory & Cognition",
-   "abstract": null,
-   "tldr": "The two experiments suggest that fast internal tracing of curves is employed by the visual system in the perception of certain shape properties and spatial relations and that people can trace curves in a visual display internally at high speed.",
-   "citationCount": 139,
-   "pdf": "https://link.springer.com/content/pdf/10.3758/BF03198373.pdf",
-   "url": "https://www.semanticscholar.org/paper/e55e64cb33492c9812a9b0179fd145f476debad7",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "e55e64cb33492c9812a9b0179fd145f476debad7",
-    "doi": "10.3758/bf03198373"
-   },
-   "key": "doi:10.3758/bf03198373",
    "verified": true,
    "firstSeen": "2026-12-11T06:40:30Z",
    "lastSeen": "2026-12-11T06:40:30Z"
