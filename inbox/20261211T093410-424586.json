@@ -1,0 +1,95 @@
+[
+ {
+  "url": "2609.33694",
+  "title": "Seeing and Solving Are Not Enough for Vision-Language Models",
+  "context": "修論概要の本の引用照合（StateLens・合成の失敗 40.2〜75.6%）",
+  "project": "",
+  "tags": [
+   "VLM",
+   "引用照合"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T09:34:00Z"
+ },
+ {
+  "url": "2305.04388",
+  "title": "Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting",
+  "context": "修論概要の本の引用照合（CoT の説明は偏りに触れない）",
+  "project": "",
+  "tags": [
+   "引用照合"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T09:34:00Z"
+ },
+ {
+  "url": "10.1016/0010-0277(84)90023-4",
+  "title": "Visual routines",
+  "context": "修論概要の本の引用照合（曲線の追跡は逐次的な操作）",
+  "project": "",
+  "tags": [
+   "引用照合"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T09:34:00Z"
+ },
+ {
+  "url": "10.3758/BF03198373",
+  "title": "Curve tracing: A possible basic operation in the perception of spatial relations",
+  "context": "修論概要の本の引用照合（曲線の追跡の反応時間）",
+  "project": "",
+  "tags": [
+   "引用照合"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T09:34:00Z"
+ },
+ {
+  "url": "2607.16094",
+  "title": "How Do VLMs Fail? Vision-Operation Misalignment in Compositional VQA",
+  "context": "修論概要の本の引用照合（操作ごとの失敗の型）",
+  "project": "",
+  "tags": [
+   "VLM",
+   "引用照合"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T09:34:00Z"
+ },
+ {
+  "url": "2605.15672",
+  "title": "VLMs Trace Without Tracking: Diagnosing Failures in Visual Path Following",
+  "context": "Ullman・Jolicoeur の二次確認元として引用一覧を確認",
+  "project": "",
+  "tags": [
+   "VLM",
+   "引用照合"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T09:34:00Z"
+ },
+ {
+  "url": "",
+  "title": "Signal Detection Theory and Psychophysics",
+  "context": "修論概要の本の用語（ヒット・誤警報）の出典候補。書誌のみ確認",
+  "project": "",
+  "tags": [
+   "信号検出理論",
+   "引用照合"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T09:34:00Z"
+ },
+ {
+  "url": "",
+  "title": "Detection Theory: A User's Guide (2nd ed.)",
+  "context": "修論概要の本の用語（ヒット・誤警報）の出典候補。書誌のみ確認",
+  "project": "",
+  "tags": [
+   "信号検出理論",
+   "引用照合"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T09:34:00Z"
+ }
+]
