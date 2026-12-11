@@ -1,6 +1,297 @@
 {
- "updated": "2026-12-11T10:32:38+00:00",
+ "updated": "2026-12-11T10:48:36+00:00",
  "papers": [
+  {
+   "key": "title:手書き文書画像からの周期的な罫線の除去および行切り出し",
+   "title": "手書き文書画像からの周期的な罫線の除去および行切り出し",
+   "authors": [],
+   "year": null,
+   "venue": null,
+   "abstract": null,
+   "tldr": null,
+   "citationCount": null,
+   "pdf": null,
+   "url": null,
+   "ids": {
+    "title": "手書き文書画像からの周期的な罫線の除去および行切り出し"
+   },
+   "verified": false,
+   "refs": [
+    {
+     "at": "2026-12-11T10:47:32Z",
+     "source": "chat",
+     "project": null,
+     "context": "日本語で「過分割・過統合」を並べて使う用例（電子情報通信学会 PRMU 1999）",
+     "url": null
+    }
+   ],
+   "firstSeen": "2026-12-11T10:47:32Z",
+   "lastSeen": "2026-12-11T10:47:32Z"
+  },
+  {
+   "key": "title:ニューラルネットワークを応用した領域の分割・併合法",
+   "title": "ニューラルネットワークを応用した領域の分割・併合法",
+   "authors": [],
+   "year": null,
+   "venue": null,
+   "abstract": null,
+   "tldr": null,
+   "citationCount": null,
+   "pdf": null,
+   "url": null,
+   "ids": {
+    "title": "ニューラルネットワークを応用した領域の分割・併合法"
+   },
+   "verified": false,
+   "refs": [
+    {
+     "at": "2026-12-11T10:47:32Z",
+     "source": "chat",
+     "project": null,
+     "context": "日本語の「過併合領域」の用例（電子情報通信学会総合大会 1995）",
+     "url": null
+    }
+   ],
+   "firstSeen": "2026-12-11T10:47:32Z",
+   "lastSeen": "2026-12-11T10:47:32Z"
+  },
+  {
+   "key": "title:遺伝的アルゴリズムを用いた画像の領域分割に関する一考察",
+   "title": "遺伝的アルゴリズムを用いた画像の領域分割に関する一考察",
+   "authors": [],
+   "year": null,
+   "venue": null,
+   "abstract": null,
+   "tldr": null,
+   "citationCount": null,
+   "pdf": null,
+   "url": null,
+   "ids": {
+    "title": "遺伝的アルゴリズムを用いた画像の領域分割に関する一考察"
+   },
+   "verified": false,
+   "refs": [
+    {
+     "at": "2026-12-11T10:47:32Z",
+     "source": "chat",
+     "project": null,
+     "context": "日本語の「細分化や過併合」の用例（信学技報 1995）",
+     "url": null
+    }
+   ],
+   "firstSeen": "2026-12-11T10:47:32Z",
+   "lastSeen": "2026-12-11T10:47:32Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-11T10:47:26Z",
+     "source": "chat",
+     "project": null,
+     "context": "過統合・過分割（merge/split error）を画素対で定義する出典の確認",
+     "url": "https://doi.org/10.3389/fnana.2015.00142"
+    }
+   ],
+   "title": "Crowdsourcing the creation of image segmentation algorithms for connectomics",
+   "authors": [
+    "Ignacio Arganda-Carreras",
+    "Srinivas C. Turaga",
+    "D. Berger",
+    "D. Ciresan",
+    "Alessandro Giusti",
+    "L. Gambardella",
+    "J. Schmidhuber",
+    "Dmitry Laptev",
+    "Sarvesh Dwivedi",
+    "J. Buhmann",
+    "Ting Liu",
+    "Mojtaba Seyedhosseini",
+    "T. Tasdizen",
+    "L. Kamentsky",
+    "Radim Burget",
+    "Václav Uher",
+    "Xiao Tan",
+    "Changming Sun",
+    "T. Pham",
+    "Erhan Bas",
+    "M. G. Uzunbas",
+    "Albert Cardona",
+    "J. Schindelin",
+    "H. Seung"
+   ],
+   "year": 2015,
+   "venue": "Frontiers in Neuroanatomy",
+   "abstract": "To stimulate progress in automating the reconstruction of neural circuits, we organized the first international challenge on 2D segmentation of electron microscopic (EM) images of the brain. Participants submitted boundary maps predicted for a test set of images, and were scored based on their agreement with a consensus of human expert annotations. The winning team had no prior experience with EM images, and employed a convolutional network. This “deep learning” approach has since become accepted as a standard for segmentation of EM images. The challenge has continued to accept submissions, and the best so far has resulted from cooperation between two teams. The challenge has probably saturated, as algorithms cannot progress beyond limits set by ambiguities inherent in 2D scoring and the size of the test dataset. Retrospective evaluation of the challenge scoring system reveals that it was not sufficiently robust to variations in the widths of neurite borders. We propose a solution to this problem, which should be useful for a future 3D segmentation challenge.",
+   "tldr": null,
+   "citationCount": 384,
+   "pdf": "https://www.frontiersin.org/articles/10.3389/fnana.2015.00142/pdf",
+   "url": "https://www.semanticscholar.org/paper/e07e61de05d30a348cb7b4cb38aede541f80941c",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "e07e61de05d30a348cb7b4cb38aede541f80941c",
+    "doi": "10.3389/fnana.2015.00142"
+   },
+   "key": "doi:10.3389/fnana.2015.00142",
+   "verified": true,
+   "firstSeen": "2026-12-11T10:47:26Z",
+   "lastSeen": "2026-12-11T10:47:26Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-11T10:47:26Z",
+     "source": "chat",
+     "project": null,
+     "context": "画素対の Rand index と split/merger error の出典確認",
+     "url": "https://arxiv.org/abs/0911.5372"
+    }
+   ],
+   "title": "Maximin affinity learning of image segmentation",
+   "authors": [
+    "Srinivas C. Turaga",
+    "K. Briggman",
+    "M. Helmstaedter",
+    "W. Denk",
+    "H. Seung"
+   ],
+   "year": 2009,
+   "venue": "Neural Information Processing Systems",
+   "abstract": "Images can be segmented by first using a classifier to predict an affinity graph that reflects the degree to which image pixels must be grouped together and then partitioning the graph to yield a segmentation. Machine learning has been applied to the affinity classifier to produce affinity graphs that are good in the sense of minimizing edge misclassification rates. However, this error measure is only indirectly related to the quality of segmentations produced by ultimately partitioning the affinity graph. We present the first machine learning algorithm for training a classifier to produce affinity graphs that are good in the sense of producing segmentations that directly minimize the Rand index, a well known segmentation performance measure. The Rand index measures segmentation performance by quantifying the classification of the connectivity of image pixel pairs after segmentation. By using the simple graph partitioning algorithm of finding the connected components of the thresholded affinity graph, we are able to train an affinity classifier to directly minimize the Rand index of segmentations resulting from the graph partitioning. Our learning algorithm corresponds to the learning of maximin affinities between image pixel pairs, which are predictive of the pixel-pair connectivity.",
+   "tldr": "This work presents the first machine learning algorithm for training a classifier to produce affinity graphs that are good in the sense of producing segmentations that directly minimize the Rand index, a well known segmentation performance measure.",
+   "citationCount": 154,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/07ef1b52b9fbb25cec28f65d030e44237c8f3f5b",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "07ef1b52b9fbb25cec28f65d030e44237c8f3f5b",
+    "arxiv": "0911.5372",
+    "doi": "10.48550/arxiv.0911.5372"
+   },
+   "key": "arxiv:0911.5372",
+   "verified": true,
+   "firstSeen": "2026-12-11T10:47:26Z",
+   "lastSeen": "2026-12-11T10:47:26Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-11T10:47:26Z",
+     "source": "chat",
+     "project": null,
+     "context": "Rand error を画素対で定義、split/merger の扱いを確認",
+     "url": "https://doi.org/10.1109/cvpr.2010.5539950"
+    }
+   ],
+   "title": "Boundary Learning by Optimization with Topological Constraints",
+   "authors": [
+    "V. Jain",
+    "B. Bollmann",
+    "Mark Richardson",
+    "D. Berger",
+    "M. Helmstaedter",
+    "K. Briggman",
+    "W. Denk",
+    "Jared B. Bowden",
+    "John M. Mendenhall",
+    "W. Abraham",
+    "K. Harris",
+    "N. Kasthuri",
+    "K. Hayworth",
+    "R. Schalek",
+    "J. Tapia",
+    "J. Lichtman",
+    "H. Seung"
+   ],
+   "year": 2010,
+   "venue": "2010 IEEE Computer Society Conference on Computer Vision and Pattern Recognition",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 157,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/a8f6abd8794269194119f6e129012b8d4c94371d",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "a8f6abd8794269194119f6e129012b8d4c94371d",
+    "doi": "10.1109/cvpr.2010.5539950"
+   },
+   "key": "doi:10.1109/cvpr.2010.5539950",
+   "verified": true,
+   "firstSeen": "2026-12-11T10:47:26Z",
+   "lastSeen": "2026-12-11T10:47:26Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-11T10:47:26Z",
+     "source": "chat",
+     "project": null,
+     "context": "VI を過分割=false split と過少分割=false merge に分解する出典",
+     "url": "https://arxiv.org/abs/1303.6163"
+    }
+   ],
+   "title": "Machine learning of hierarchical clustering to segment 2D and 3D images",
+   "authors": [
+    "Juan Nunez-Iglesias",
+    "Ryan Kennedy",
+    "Toufiq Parag",
+    "Jianbo Shi",
+    "Dmitri B. Chklovskii"
+   ],
+   "year": 2013,
+   "venue": "arXiv",
+   "abstract": "We aim to improve segmentation through the use of machine learning tools during region agglomeration. We propose an active learning approach for performing hierarchical agglomerative segmentation from superpixels. Our method combines multiple features at all scales of the agglomerative process, works for data with an arbitrary number of dimensions, and scales to very large datasets. We advocate the use of variation of information to measure segmentation accuracy, particularly in 3D electron microscopy (EM) images of neural tissue, and using this metric demonstrate an improvement over competing algorithms in EM and natural images.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/1303.6163",
+   "url": "https://arxiv.org/abs/1303.6163",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "1303.6163",
+    "doi": "10.1371/journal.pone.0071715"
+   },
+   "key": "arxiv:1303.6163",
+   "verified": true,
+   "firstSeen": "2026-12-11T10:47:26Z",
+   "lastSeen": "2026-12-11T10:47:26Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-11T10:47:26Z",
+     "source": "chat",
+     "project": null,
+     "context": "ボクセル対の同一/別セグメントの重み定義（MALIS）を確認",
+     "url": "https://arxiv.org/abs/1709.02974"
+    }
+   ],
+   "title": "A Deep Structured Learning Approach Towards Automating Connectome Reconstruction from 3D Electron Micrographs",
+   "authors": [
+    "Jan Funke",
+    "Fabian Tschopp",
+    "William Grisaitis",
+    "Arlo Sheridan",
+    "Chandan Singh",
+    "S. Saalfeld",
+    "Srinivas C. Turaga"
+   ],
+   "year": 2017,
+   "venue": "arXiv.org",
+   "abstract": "We present a deep structured learning method for neuron segmentation from 3D electron microscopy (EM) which improves significantly upon the state of the art in terms of accuracy and scalability. Our method consists of a 3D U-Net classifier predicting affinity graphs on voxels, followed by iterative region agglomeration. We train the U-Net using a new structured loss based on MALIS that encourages topological correctness. Our extension consists of two parts: First, an $O(n\\log(n))$ method to compute the loss gradient, improving over the originally proposed $O(n^2)$ algorithm. Second, we compute the gradient in two separate passes to avoid spurious contributions in early training stages. Our affinity predictions are accurate enough that simple agglomeration outperforms more involved methods used earlier on inferior predictions. We present results on three datasets (CREMI, FIB, and SegEM) of different imaging techniques and animals and achieve improvements over previous results of 27%, 15%, and 250%. Our findings suggest that a single 3D segmentation strategy can be applied to both isotropic and anisotropic EM data. The runtime of our method scales with $O(n)$ in the size of the volume and achieves a throughput of about 2.6 seconds per megavoxel, allowing processing of very large datasets.",
+   "tldr": "The findings suggest that a single 3D segmentation strategy can be applied to both isotropic and anisotropic EM data, and the method consists of a 3D U-Net classifier predicting affinity graphs on voxels, followed by iterative region agglomeration.",
+   "citationCount": 27,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/dec1eaeb9a70993ea01b4c81cb5a44f454e03961",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "dec1eaeb9a70993ea01b4c81cb5a44f454e03961",
+    "arxiv": "1709.02974",
+    "doi": "10.48550/arxiv.1709.02974"
+   },
+   "key": "arxiv:1709.02974",
+   "verified": true,
+   "firstSeen": "2026-12-11T10:47:26Z",
+   "lastSeen": "2026-12-11T10:47:26Z"
+  },
   {
    "refs": [
     {
