@@ -1,6 +1,101 @@
 {
- "updated": "2026-12-11T08:14:40+00:00",
+ "updated": "2026-12-11T08:15:58+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-11T08:15:09Z",
+     "source": "chat",
+     "project": null,
+     "context": "修論：読みすぎ・取りこぼしを信号検出理論の用語で定義する",
+     "url": null
+    }
+   ],
+   "title": "Signal detection theory and psychophysics",
+   "authors": [
+    "D. Green",
+    "J. Swets"
+   ],
+   "year": 1966,
+   "venue": null,
+   "abstract": null,
+   "tldr": "This book discusses statistical decision theory and sensory processes in signal detection theory and psychophysics and describes how these processes affect decision-making.",
+   "citationCount": 12730,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/faf2933887410cb110cd7c68487cb0dd81d363ee",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "faf2933887410cb110cd7c68487cb0dd81d363ee"
+   },
+   "key": "s2:faf2933887410cb110cd7c68487cb0dd81d363ee",
+   "verified": true,
+   "firstSeen": "2026-12-11T08:15:09Z",
+   "lastSeen": "2026-12-11T08:15:09Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-11T08:15:09Z",
+     "source": "chat",
+     "project": null,
+     "context": "修論：ヒット率・誤警報率と d′・c の計算",
+     "url": null
+    }
+   ],
+   "title": "Detection Theory: A User's Guide",
+   "authors": [
+    "N. Macmillan",
+    "C. D. Creelman"
+   ],
+   "year": 1991,
+   "venue": null,
+   "abstract": null,
+   "tldr": "This book discusses Detection and Discrimination of Compound Stimuli: Tools for Multidimensional Detection Theory and Multi-Interval Discrimination Designs and Adaptive Methods for Estimating Empirical Thresholds.",
+   "citationCount": 7529,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/0298d6522869f141ad1fd6c8a4cbf2fb80c3ead3",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "0298d6522869f141ad1fd6c8a4cbf2fb80c3ead3"
+   },
+   "key": "s2:0298d6522869f141ad1fd6c8a4cbf2fb80c3ead3",
+   "verified": true,
+   "firstSeen": "2026-12-11T08:15:09Z",
+   "lastSeen": "2026-12-11T08:15:09Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-11T08:15:09Z",
+     "source": "chat",
+     "project": null,
+     "context": "修論：「判断できない」を棄権（abstention）として扱う前例",
+     "url": "https://arxiv.org/abs/1705.08500"
+    }
+   ],
+   "title": "Selective Classification for Deep Neural Networks",
+   "authors": [
+    "Yonatan Geifman",
+    "Ran El-Yaniv"
+   ],
+   "year": 2017,
+   "venue": "arXiv",
+   "abstract": "Selective classification techniques (also known as reject option) have not yet been considered in the context of deep neural networks (DNNs). These techniques can potentially significantly improve DNNs prediction performance by trading-off coverage. In this paper we propose a method to construct a selective classifier given a trained neural network. Our method allows a user to set a desired risk level. At test time, the classifier rejects instances as needed, to grant the desired risk (with high probability). Empirical results over CIFAR and ImageNet convincingly demonstrate the viability of our method, which opens up possibilities to operate DNNs in mission-critical applications. For example, using our method an unprecedented 2% error in top-5 ImageNet classification can be guaranteed with probability 99.9%, and almost 60% test coverage.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/1705.08500",
+   "url": "https://arxiv.org/abs/1705.08500",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "1705.08500"
+   },
+   "key": "arxiv:1705.08500",
+   "verified": true,
+   "firstSeen": "2026-12-11T08:15:09Z",
+   "lastSeen": "2026-12-11T08:15:09Z"
+  },
   {
    "refs": [
     {
