@@ -1,0 +1,50 @@
+[
+ {
+  "url": "2605.15672",
+  "title": "VLMs Trace Without Tracking: Diagnosing Failures in Visual Path Following",
+  "context": "近い線への乗り移り。Storyline の読みすぎ・黒線の確かめに関わる",
+  "project": "",
+  "tags": [
+   "VLM",
+   "線の追跡",
+   "Storyline"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T04:44:39Z"
+ },
+ {
+  "url": "2604.10999",
+  "title": "TraversalBench: Challenging paths to follow for vision language models",
+  "context": "同じ論文で比べられた線の追跡のベンチマーク",
+  "project": "",
+  "tags": [
+   "VLM",
+   "線の追跡"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T04:44:39Z"
+ },
+ {
+  "url": "2407.06581",
+  "title": "Vision language models are blind",
+  "context": "近い・重なる図形で失敗。符号化器には情報がある",
+  "project": "",
+  "tags": [
+   "VLM"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T04:44:39Z"
+ },
+ {
+  "url": "",
+  "title": "VLMs have tunnel vision: Evaluating nonlocal visual reasoning in leading VLMs",
+  "context": "Circuit Connections 課題の出典（Berman & Deng, NeurIPS 2025）",
+  "project": "",
+  "tags": [
+   "VLM",
+   "線の追跡"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T04:44:39Z"
+ }
+]
