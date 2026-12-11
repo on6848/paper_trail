@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T05:32:12+00:00",
+ "updated": "2026-12-11T06:42:23+00:00",
  "papers": [
   {
    "refs": [
@@ -107,6 +107,13 @@
      "project": null,
      "context": "名前を各時刻に置くと白黒の見落としが消えた（線の特定が詰まり所）との対応",
      "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-11T06:40:30Z",
+     "source": "chat",
+     "project": null,
+     "context": "近くの線へ乗り移る追跡誤り（線の追跡の段階）",
+     "url": "https://arxiv.org/abs/2605.15672"
     }
    ],
    "title": "VLMs Trace Without Tracking: Diagnosing Failures in Visual Path Following",
@@ -134,7 +141,7 @@
    "key": "arxiv:2605.15672",
    "verified": true,
    "firstSeen": "2026-12-02T12:12:18Z",
-   "lastSeen": "2026-12-11T05:31:34Z"
+   "lastSeen": "2026-12-11T06:40:30Z"
   },
   {
    "refs": [
@@ -228,6 +235,13 @@
      "project": null,
      "context": "近い・重なる図形で失敗。符号化器には情報がある",
      "url": "https://arxiv.org/abs/2407.06581"
+    },
+    {
+     "at": "2026-12-11T06:40:30Z",
+     "source": "chat",
+     "project": null,
+     "context": "線の交差・経路追跡など単純な視覚課題での失敗",
+     "url": "https://arxiv.org/abs/2407.06581"
     }
    ],
    "title": "Vision language models are blind: failing to translate detailed visual features into words",
@@ -254,7 +268,234 @@
    "key": "arxiv:2407.06581",
    "verified": true,
    "firstSeen": "2026-12-02T12:12:18Z",
-   "lastSeen": "2026-12-11T04:44:39Z"
+   "lastSeen": "2026-12-11T06:40:30Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T12:43:39Z",
+     "source": "chat",
+     "project": "Storyline",
+     "context": "VLMはラベルを最も近い要素に結びつける。近さ優先",
+     "url": "https://arxiv.org/abs/2611.38849"
+    },
+    {
+     "at": "2026-12-05T12:00:15Z",
+     "source": "chat",
+     "project": null,
+     "context": "線の色でラベルを塗ると読み違いが減る（色の関連研究）",
+     "url": "https://arxiv.org/abs/2611.38849"
+    },
+    {
+     "at": "2026-12-05T12:11:28Z",
+     "source": "chat",
+     "project": "Storyline 近さの読み",
+     "context": "色分けラベルで近いラベルへの誤結合が減る根拠",
+     "url": "https://arxiv.org/abs/2611.38849"
+    },
+    {
+     "at": "2026-12-11T06:40:30Z",
+     "source": "chat",
+     "project": null,
+     "context": "ラベルを最寄り要素に結びつける誤り（線の特定の段階）",
+     "url": "https://arxiv.org/abs/2611.38849"
+    }
+   ],
+   "title": "TerraArt: Reading without Binding in Map and Chart Understanding",
+   "authors": [
+    "T. Kawakatsu",
+    "N. Ly",
+    "A. Takasu"
+   ],
+   "year": 2026,
+   "venue": "arXiv",
+   "abstract": "We ask whether vision-language models (VLMs) can understand maps and charts. We take understanding to mean binding each printed number to the geometric element it labels, a line, a point or a region, and reasoning from that binding; reading the number alone is not enough. Our label-placement probes test this binding with contour plots in which every printed value stays on its own line and only which value lies nearest a query point changes. GPT-6.1 Sol answered 0.986 of the control items correctly, where the nearest label belongs to the innermost line around the query point, but only 0.586 of the conflict items, where it belongs to the next line outward; in post hoc runs, Claude Opus 5.5 fell from 0.96 to 0.48 and Claude Fable 5.2 from 0.99 to 0.75. In a post hoc analysis, conflict accuracy was below chance (one-sided, uncorrected) in 9 of the 12 open and GPT models, so most models follow the nearest label rather than guess. In most models the drop is not a misreading, since it remained on items whose two values the model had transcribed correctly. The same placement also lowered accuracy on isobar charts, scatter plots with group labels and contour maps drawn from real terrain. Not one of 11 training-free interventions and tools removed the drop in any open model, and upscaling the whole image by two left it in place in all seven open models with a significant drop. LoRA fine-tuning on contour plots removed the drop there in three of four runs but not on figure types that were not in its training data. On terrain maps, the same placement changed the answer to whether a trail crosses a given contour line in seven of the ten open models that we tested. Current VLMs thus read the labels of maps and charts but tend to bind them to the nearest element.",
+   "tldr": "Current VLMs thus read the labels of maps and charts but tend to bind them to the nearest element, and the same placement changed the answer to whether a trail crosses a given contour line in seven of the ten open models that the authors tested.",
+   "citationCount": 0,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/8a339e2cc81686e04f5060903275616d3d96039d",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "8a339e2cc81686e04f5060903275616d3d96039d",
+    "arxiv": "2611.38849"
+   },
+   "key": "arxiv:2611.38849",
+   "verified": true,
+   "firstSeen": "2026-12-03T12:43:39Z",
+   "lastSeen": "2026-12-11T06:40:30Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-04T09:03:36Z",
+     "source": "chat",
+     "project": null,
+     "context": "図の誤りは推論より読み取り・対応づけで起きる",
+     "url": "https://arxiv.org/abs/2608.13766"
+    },
+    {
+     "at": "2026-12-11T06:40:30Z",
+     "source": "chat",
+     "project": null,
+     "context": "5段階分解の根拠：知覚・対応付け・推論を別々に測る先行研究",
+     "url": "https://arxiv.org/abs/2608.13766"
+    }
+   ],
+   "title": "ChartProbe: A Diagnostic Study on Visual Reasoning through Perception, Grounding, and Simple Reasoning",
+   "authors": [
+    "Mahsa Khoshnoodi",
+    "Sarah Adel Bargal"
+   ],
+   "year": 2026,
+   "venue": "arXiv.org",
+   "abstract": "Vision-language models (VLMs) remain unreliable on chart questions that require reasoning over visual quantities, and this weakness is usually attributed to a reasoning deficit and addressed with more reasoning supervision. We ask whether the difficulty lies in reasoning itself, or in the simpler skills that reasoning operates on: reading the plotted elements (\\emph{perception}), locating them and binding them to their labels (\\emph{grounding}), and performing single-step computations such as ranking, totals, and differences (\\emph{simple reasoning}). We introduce \\textbf{ChartProbe}, a diagnostic framework whose probes are generated directly from the code that renders each chart, so every gold answer is exact by construction, needs no human annotation, and attributes each failure to a single skill. ChartProbe enables an intervention prior work does not attempt: instead of synthesizing complex-reasoning data, we withhold complex questions and reasoning traces entirely, fine-tune on one simple skill at a time, and measure transfer to held-out complex-reasoning questions. Across three open-weight VLMs, supervising the simpler skills alone produces large gains on complex-reasoning questions the model never trained on: where these skills are weak and the model can be taught to read the image, training them recovers much of complex reasoning at no reasoning-data cost. The gains hold across three out-of-distribution settings: an unseen chart type (pie charts), a human-written benchmark disjoint from our images and templates (ChartQA), and a non-chart visual domain (CLEVR). Complex visual reasoning can therefore improve without complex-reasoning supervision.",
+   "tldr": "ChartProbe is introduced, a diagnostic framework whose probes are generated directly from the code that renders each chart, so every gold answer is exact by construction, needs no human annotation, and attributes each failure to a single skill.",
+   "citationCount": 1,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/edc928ff763f33797d608862a0a2c23025ee14ba",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "arxiv": "2608.13766",
+    "s2": "edc928ff763f33797d608862a0a2c23025ee14ba",
+    "doi": "10.48550/arxiv.2608.13766"
+   },
+   "key": "arxiv:2608.13766",
+   "verified": true,
+   "firstSeen": "2026-12-04T09:03:36Z",
+   "lastSeen": "2026-12-11T06:40:30Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-11T06:40:30Z",
+     "source": "chat",
+     "project": null,
+     "context": "抽出も計算もできるのに直接回答で失敗する「合成失敗」",
+     "url": "https://arxiv.org/abs/2609.33694"
+    }
+   ],
+   "title": "Seeing and Solving Are Not Enough for Vision-Language Models",
+   "authors": [
+    "Ziheng Wang",
+    "Shiying Dong",
+    "Mingxuan Xie",
+    "Yilin Liu",
+    "Dayan Wu",
+    "Yang Li",
+    "Pengwen Dai"
+   ],
+   "year": 2026,
+   "venue": "arXiv",
+   "abstract": "Vision-language models (VLMs) answer visual questions by extracting visual information from an image and reasoning over it. However, final-answer accuracy cannot tell whether an error arises from extraction, solving, or combining the two. To investigate this issue, we propose StateLens, which reverses conventional question construction by first verifying the visual information sufficient to determine the answer and then generating questions from it. On each constructed question, StateLens evaluates extraction, solving, and direct answering separately, and further decouples chain-of-thought (CoT) supervision into visual facts and derivations. Across five VLMs, composition failures, where extraction and solving both succeed yet direct answering fails, account for 40.2-75.6% of direct-answering errors on StateLens ChartQA and remain frequent across multi-structure and scene tasks. Moreover, writing visual facts before the answer repairs 90.2-99.6% of these failures, explicit derivations mainly benefit multi-step arithmetic, and correct answers can still rely on wrong visual facts. Motivated by these findings, we propose Parallax, which pairs direct answering with a reasoning challenger and learns when to trust reasoning through source-bound answer verification against the image. On the original ChartQA benchmark, Parallax improves accuracy from 86.68% to 91.44%, outperforming CoT prompting, native thinking, and larger VLMs. On the StateLens ChartQA benchmark, it further recovers 98.8% of repairable composition failures.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2609.33694",
+   "url": "https://arxiv.org/abs/2609.33694",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2609.33694"
+   },
+   "key": "arxiv:2609.33694",
+   "verified": true,
+   "firstSeen": "2026-12-11T06:40:30Z",
+   "lastSeen": "2026-12-11T06:40:30Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-11T06:40:30Z",
+     "source": "chat",
+     "project": null,
+     "context": "操作ごとに失敗の型を分ける枠組み",
+     "url": "https://arxiv.org/abs/2607.16094"
+    }
+   ],
+   "title": "How Do VLMs Fail? Vision-Operation Misalignment in Compositional VQA",
+   "authors": [
+    "Navya Gupta",
+    "Bingjie Xu",
+    "Avinash Anand",
+    "Timothy Liu",
+    "Zhengchen Zhang"
+   ],
+   "year": 2026,
+   "venue": "arXiv",
+   "abstract": "Compositional visual question answering requires Vision-Language Models (VLMs) to execute multiple reasoning operations like object selection, spatial relation resolution, and attribute verification. Despite strong aggregate performance, the mechanistic basis of VLM failures on this task remains underexplored. To address this gap, we analyze vision-operation misalignment in VLMs by examining how failures relate to specific reasoning operations and the internal computational pathways through which they arise and propagate. We introduce an Operation-centric mechanistic framework that decomposes VLM failures by both the reasoning operation where they originate and the internal computational pathway through which they propagate. Our analysis reveals four dominant failure modes: grounding failure, reasoning failure, attribute extraction failure, and language-prior dominance, each characterized by a distinct relationship between visual grounding strength and answer correctness. Through three complementary causal interventions applied across all transformer layers, we find that object-selection failures are associated primarily with feedforward computation, multi-step relational failures with late-layer direct attention, and attribute-extraction failures with answer-position feedforward computation. Validation on VSR further shows that single-step spatial failures are concentrated at object-position encoding, distinguishing them from multi-step relational composition. These findings reveal distinct computational bottlenecks across operation types and provide a principled basis for targeted diagnosis of VLM failures in multimedia reasoning.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2607.16094",
+   "url": "https://arxiv.org/abs/2607.16094",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2607.16094"
+   },
+   "key": "arxiv:2607.16094",
+   "verified": true,
+   "firstSeen": "2026-12-11T06:40:30Z",
+   "lastSeen": "2026-12-11T06:40:30Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-11T06:40:30Z",
+     "source": "chat",
+     "project": null,
+     "context": "人のグラフ理解の段階モデル（二次確認）",
+     "url": null
+    }
+   ],
+   "title": "A theory of graph comprehension.",
+   "authors": [
+    "S. Pinker"
+   ],
+   "year": 1990,
+   "venue": null,
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 582,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/cd3929c6e994a712739b907f06622eb814e18881",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "cd3929c6e994a712739b907f06622eb814e18881"
+   },
+   "key": "s2:cd3929c6e994a712739b907f06622eb814e18881",
+   "verified": true,
+   "firstSeen": "2026-12-11T06:40:30Z",
+   "lastSeen": "2026-12-11T06:40:30Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-11T06:40:30Z",
+     "source": "chat",
+     "project": null,
+     "context": "Ullman 1984、曲線追跡は逐次的な視覚操作（二次確認）",
+     "url": null
+    }
+   ],
+   "title": "Visual routines",
+   "authors": [
+    "S. Ullman"
+   ],
+   "year": 1984,
+   "venue": "Cognition",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 707,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/afc51a561ae5a6bcdf615435ce88f6d3c16fec77",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "afc51a561ae5a6bcdf615435ce88f6d3c16fec77",
+    "doi": "10.1016/0010-0277(84)90023-4"
+   },
+   "key": "doi:10.1016/0010-0277(84)90023-4",
+   "verified": true,
+   "firstSeen": "2026-12-11T06:40:30Z",
+   "lastSeen": "2026-12-11T06:40:30Z"
   },
   {
    "refs": [
@@ -6996,53 +7237,6 @@
   {
    "refs": [
     {
-     "at": "2026-12-03T12:43:39Z",
-     "source": "chat",
-     "project": "Storyline",
-     "context": "VLMはラベルを最も近い要素に結びつける。近さ優先",
-     "url": "https://arxiv.org/abs/2611.38849"
-    },
-    {
-     "at": "2026-12-05T12:00:15Z",
-     "source": "chat",
-     "project": null,
-     "context": "線の色でラベルを塗ると読み違いが減る（色の関連研究）",
-     "url": "https://arxiv.org/abs/2611.38849"
-    },
-    {
-     "at": "2026-12-05T12:11:28Z",
-     "source": "chat",
-     "project": "Storyline 近さの読み",
-     "context": "色分けラベルで近いラベルへの誤結合が減る根拠",
-     "url": "https://arxiv.org/abs/2611.38849"
-    }
-   ],
-   "title": "TerraArt: Reading without Binding in Map and Chart Understanding",
-   "authors": [
-    "T. Kawakatsu",
-    "N. Ly",
-    "A. Takasu"
-   ],
-   "year": 2026,
-   "venue": "arXiv",
-   "abstract": "We ask whether vision-language models (VLMs) can understand maps and charts. We take understanding to mean binding each printed number to the geometric element it labels, a line, a point or a region, and reasoning from that binding; reading the number alone is not enough. Our label-placement probes test this binding with contour plots in which every printed value stays on its own line and only which value lies nearest a query point changes. GPT-6.1 Sol answered 0.986 of the control items correctly, where the nearest label belongs to the innermost line around the query point, but only 0.586 of the conflict items, where it belongs to the next line outward; in post hoc runs, Claude Opus 5.5 fell from 0.96 to 0.48 and Claude Fable 5.2 from 0.99 to 0.75. In a post hoc analysis, conflict accuracy was below chance (one-sided, uncorrected) in 9 of the 12 open and GPT models, so most models follow the nearest label rather than guess. In most models the drop is not a misreading, since it remained on items whose two values the model had transcribed correctly. The same placement also lowered accuracy on isobar charts, scatter plots with group labels and contour maps drawn from real terrain. Not one of 11 training-free interventions and tools removed the drop in any open model, and upscaling the whole image by two left it in place in all seven open models with a significant drop. LoRA fine-tuning on contour plots removed the drop there in three of four runs but not on figure types that were not in its training data. On terrain maps, the same placement changed the answer to whether a trail crosses a given contour line in seven of the ten open models that we tested. Current VLMs thus read the labels of maps and charts but tend to bind them to the nearest element.",
-   "tldr": "Current VLMs thus read the labels of maps and charts but tend to bind them to the nearest element, and the same placement changed the answer to whether a trail crosses a given contour line in seven of the ten open models that the authors tested.",
-   "citationCount": 0,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/8a339e2cc81686e04f5060903275616d3d96039d",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "8a339e2cc81686e04f5060903275616d3d96039d",
-    "arxiv": "2611.38849"
-   },
-   "key": "arxiv:2611.38849",
-   "verified": true,
-   "firstSeen": "2026-12-03T12:43:39Z",
-   "lastSeen": "2026-12-05T12:11:28Z"
-  },
-  {
-   "refs": [
-    {
      "at": "2026-12-05T12:00:15Z",
      "source": "chat",
      "project": null,
@@ -7321,37 +7515,6 @@
    "verified": true,
    "firstSeen": "2026-12-04T09:03:36Z",
    "lastSeen": "2026-12-04T09:20:02Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-04T09:03:36Z",
-     "source": "chat",
-     "project": null,
-     "context": "図の誤りは推論より読み取り・対応づけで起きる",
-     "url": "https://arxiv.org/abs/2608.13766"
-    }
-   ],
-   "title": "ChartProbe: A Diagnostic Study on Visual Reasoning through Perception, Grounding, and Simple Reasoning",
-   "authors": [
-    "Mahsa Khoshnoodi",
-    "Sarah Adel Bargal"
-   ],
-   "year": 2026,
-   "venue": "arXiv",
-   "abstract": "Vision-language models (VLMs) remain unreliable on chart questions that require reasoning over visual quantities, and this weakness is usually attributed to a reasoning deficit and addressed with more reasoning supervision. We ask whether the difficulty lies in reasoning itself, or in the simpler skills that reasoning operates on: reading the plotted elements (\\emph{perception}), locating them and binding them to their labels (\\emph{grounding}), and performing single-step computations such as ranking, totals, and differences (\\emph{simple reasoning}). We introduce \\textbf{ChartProbe}, a diagnostic framework whose probes are generated directly from the code that renders each chart, so every gold answer is exact by construction, needs no human annotation, and attributes each failure to a single skill. ChartProbe enables an intervention prior work does not attempt: instead of synthesizing complex-reasoning data, we withhold complex questions and reasoning traces entirely, fine-tune on one simple skill at a time, and measure transfer to held-out complex-reasoning questions. Across three open-weight VLMs, supervising the simpler skills alone produces large gains on complex-reasoning questions the model never trained on: where these skills are weak and the model can be taught to read the image, training them recovers much of complex reasoning at no reasoning-data cost. The gains hold across three out-of-distribution settings: an unseen chart type (pie charts), a human-written benchmark disjoint from our images and templates (ChartQA), and a non-chart visual domain (CLEVR). Complex visual reasoning can therefore improve without complex-reasoning supervision.",
-   "tldr": null,
-   "citationCount": null,
-   "pdf": "https://arxiv.org/pdf/2608.13766",
-   "url": "https://arxiv.org/abs/2608.13766",
-   "metaSource": "arxiv",
-   "ids": {
-    "arxiv": "2608.13766"
-   },
-   "key": "arxiv:2608.13766",
-   "verified": true,
-   "firstSeen": "2026-12-04T09:03:36Z",
-   "lastSeen": "2026-12-04T09:03:36Z"
   },
   {
    "refs": [
