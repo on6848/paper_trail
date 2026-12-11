@@ -1,6 +1,211 @@
 {
- "updated": "2026-12-11T09:53:22+00:00",
+ "updated": "2026-12-11T10:06:55+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T20:50:20Z",
+     "source": "chat",
+     "project": null,
+     "context": "向きのある辺を持つストーリーライン系手法の例",
+     "url": null
+    },
+    {
+     "at": "2026-09-29T21:07:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Kim, Card, Heer 2010。storylineに近い系譜の時系列可視化",
+     "url": null
+    },
+    {
+     "at": "2026-12-01T15:59:33Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（系図。周辺手法）",
+     "url": "https://doi.org/10.1145/1842993.1843035"
+    },
+    {
+     "at": "2026-12-11T08:50:53Z",
+     "source": "chat",
+     "project": null,
+     "context": "横の長さが寿命を表す事例（総説経由）",
+     "url": "https://doi.org/10.1145/1842993.1843035"
+    },
+    {
+     "at": "2026-12-11T10:06:07Z",
+     "source": "chat",
+     "project": null,
+     "context": "線の横の長さが寿命を表すことを本文で確認",
+     "url": "https://doi.org/10.1145/1842993.1843035"
+    }
+   ],
+   "title": "Tracing genealogical data with TimeNets",
+   "authors": [
+    "Nam Wook Kim",
+    "S. Card",
+    "Jeffrey Heer"
+   ],
+   "year": 2010,
+   "venue": "International Working Conference on Advanced Visual Interfaces",
+   "abstract": null,
+   "tldr": "TimeNets, a new visualization technique for genealogical data that facilitates perception of temporal trends and provides a substrate for communicating non-hierarchical patterns such as divorce, remarriage, and plural marriage is presented.",
+   "citationCount": 88,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/24f0231e58fc41ee6c293f31b3eeb2244215da62",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "24f0231e58fc41ee6c293f31b3eeb2244215da62",
+    "doi": "10.1145/1842993.1843035"
+   },
+   "key": "doi:10.1145/1842993.1843035",
+   "verified": true,
+   "firstSeen": "2026-09-29T20:50:20Z",
+   "lastSeen": "2026-12-11T10:06:07Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-01T15:59:25Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（映像から登場人物の交流）",
+     "url": null
+    },
+    {
+     "at": "2026-12-11T08:50:53Z",
+     "source": "chat",
+     "project": null,
+     "context": "近さ・分離を微分可能な関数で最適化（総説経由）",
+     "url": "https://doi.org/10.1109/cvpr.2014.111"
+    },
+    {
+     "at": "2026-12-11T10:06:07Z",
+     "source": "chat",
+     "project": null,
+     "context": "近さの損失・最小分離・点線の表示を本文で確認",
+     "url": "https://doi.org/10.1109/cvpr.2014.111"
+    }
+   ],
+   "title": "StoryGraphs: Visualizing Character Interactions as a Timeline",
+   "authors": [
+    "Makarand Tapaswi",
+    "M. Bäuml",
+    "R. Stiefelhagen"
+   ],
+   "year": 2014,
+   "venue": "2014 IEEE Conference on Computer Vision and Pattern Recognition",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 70,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/beed70985ea523474fe0903fbb1dbae98b7fbe73",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "beed70985ea523474fe0903fbb1dbae98b7fbe73",
+    "doi": "10.1109/cvpr.2014.111"
+   },
+   "key": "doi:10.1109/cvpr.2014.111",
+   "verified": true,
+   "firstSeen": "2026-12-01T15:59:25Z",
+   "lastSeen": "2026-12-11T10:06:07Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-01T15:59:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（HTN計画による生成）",
+     "url": "https://doi.org/10.20380/gi2018.05"
+    },
+    {
+     "at": "2026-12-11T08:50:53Z",
+     "source": "chat",
+     "project": null,
+     "context": "Time Step の用語と複数の時間軸（総説経由）",
+     "url": null
+    },
+    {
+     "at": "2026-12-11T10:06:07Z",
+     "source": "chat",
+     "project": null,
+     "context": "time step と複数の時間軸を本文で確認",
+     "url": "https://doi.org/10.20380/gi2018.05"
+    }
+   ],
+   "title": "Yarn: Generating Storyline Visualizations Using HTN Planning",
+   "authors": [
+    "Kalpesh Padia",
+    "K. Bandara",
+    "Christopher G. Healey"
+   ],
+   "year": 2018,
+   "venue": "Graphics Interface",
+   "abstract": null,
+   "tldr": "Yarn is presented, a system for generating and visualizing narratives with multiple timelines, which can also visualize single-participant events in the narrative and enables pairwise comparison of the multiple narrative timelines.",
+   "citationCount": 17,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/bbd2016162af6b442d304931e11ff8829d80e20d",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "bbd2016162af6b442d304931e11ff8829d80e20d",
+    "doi": "10.20380/gi2018.05"
+   },
+   "key": "doi:10.20380/gi2018.05",
+   "verified": true,
+   "firstSeen": "2026-12-01T15:59:13Z",
+   "lastSeen": "2026-12-11T10:06:07Z",
+   "matchedByTitle": true
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-01T15:59:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（主人公を直線に保つ制約）",
+     "url": null
+    },
+    {
+     "at": "2026-12-11T08:50:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "block crossing で出来事を支持する事例（総説経由）",
+     "url": "https://doi.org/10.4230/lipics.gd.2024.26"
+    },
+    {
+     "at": "2026-12-11T10:06:07Z",
+     "source": "chat",
+     "project": null,
+     "context": "サーベイの事例一覧の確かめ直しで本文を読んだ（block crossing の支持）",
+     "url": "https://doi.org/10.4230/lipics.gd.2024.26"
+    }
+   ],
+   "title": "Storylines with a Protagonist",
+   "authors": [
+    "Tim Hegemann",
+    "A. Wolff"
+   ],
+   "year": 2024,
+   "venue": "International Symposium Graph Drawing and Network Visualization",
+   "abstract": null,
+   "tldr": "An algorithm for bundling a sequence of pairwise crossings into a sequence of few block crossings (in the absence of meetings) exploits a connection to a rectangle dissection problem and presents a new heuristic for computing two-sided storylines with few block crossings.",
+   "citationCount": 4,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/d8da23be0432b07fcf8e1b2a6f82962e45fdaba1",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "d8da23be0432b07fcf8e1b2a6f82962e45fdaba1",
+    "doi": "10.4230/lipics.gd.2024.26"
+   },
+   "key": "doi:10.4230/lipics.gd.2024.26",
+   "verified": true,
+   "firstSeen": "2026-12-01T15:59:13Z",
+   "lastSeen": "2026-12-11T10:06:07Z"
+  },
   {
    "refs": [
     {
@@ -1345,61 +1550,6 @@
   {
    "refs": [
     {
-     "at": "2026-09-29T20:50:20Z",
-     "source": "chat",
-     "project": null,
-     "context": "向きのある辺を持つストーリーライン系手法の例",
-     "url": null
-    },
-    {
-     "at": "2026-09-29T21:07:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Kim, Card, Heer 2010。storylineに近い系譜の時系列可視化",
-     "url": null
-    },
-    {
-     "at": "2026-12-01T15:59:33Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（系図。周辺手法）",
-     "url": "https://doi.org/10.1145/1842993.1843035"
-    },
-    {
-     "at": "2026-12-11T08:50:53Z",
-     "source": "chat",
-     "project": null,
-     "context": "横の長さが寿命を表す事例（総説経由）",
-     "url": "https://doi.org/10.1145/1842993.1843035"
-    }
-   ],
-   "title": "Tracing genealogical data with TimeNets",
-   "authors": [
-    "Nam Wook Kim",
-    "S. Card",
-    "Jeffrey Heer"
-   ],
-   "year": 2010,
-   "venue": "International Working Conference on Advanced Visual Interfaces",
-   "abstract": null,
-   "tldr": "TimeNets, a new visualization technique for genealogical data that facilitates perception of temporal trends and provides a substrate for communicating non-hierarchical patterns such as divorce, remarriage, and plural marriage is presented.",
-   "citationCount": 88,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/24f0231e58fc41ee6c293f31b3eeb2244215da62",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "24f0231e58fc41ee6c293f31b3eeb2244215da62",
-    "doi": "10.1145/1842993.1843035"
-   },
-   "key": "doi:10.1145/1842993.1843035",
-   "verified": true,
-   "firstSeen": "2026-09-29T20:50:20Z",
-   "lastSeen": "2026-12-11T08:50:53Z"
-  },
-  {
-   "refs": [
-    {
      "at": "2026-12-01T15:59:33Z",
      "source": "chat",
      "project": null,
@@ -1568,47 +1718,6 @@
      "at": "2026-12-01T15:59:25Z",
      "source": "chat",
      "project": null,
-     "context": "Storyline可視化の網羅調査（映像から登場人物の交流）",
-     "url": null
-    },
-    {
-     "at": "2026-12-11T08:50:53Z",
-     "source": "chat",
-     "project": null,
-     "context": "近さ・分離を微分可能な関数で最適化（総説経由）",
-     "url": "https://doi.org/10.1109/cvpr.2014.111"
-    }
-   ],
-   "title": "StoryGraphs: Visualizing Character Interactions as a Timeline",
-   "authors": [
-    "Makarand Tapaswi",
-    "M. Bäuml",
-    "R. Stiefelhagen"
-   ],
-   "year": 2014,
-   "venue": "2014 IEEE Conference on Computer Vision and Pattern Recognition",
-   "abstract": null,
-   "tldr": null,
-   "citationCount": 70,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/beed70985ea523474fe0903fbb1dbae98b7fbe73",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "beed70985ea523474fe0903fbb1dbae98b7fbe73",
-    "doi": "10.1109/cvpr.2014.111"
-   },
-   "key": "doi:10.1109/cvpr.2014.111",
-   "verified": true,
-   "firstSeen": "2026-12-01T15:59:25Z",
-   "lastSeen": "2026-12-11T08:50:53Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-01T15:59:25Z",
-     "source": "chat",
-     "project": null,
      "context": "Storyline可視化の網羅調査（会議の振り返り）",
      "url": "https://doi.org/10.1109/tvcg.2018.2816203"
     },
@@ -1645,47 +1754,6 @@
    "verified": true,
    "firstSeen": "2026-12-01T15:59:25Z",
    "lastSeen": "2026-12-11T08:50:53Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-01T15:59:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（HTN計画による生成）",
-     "url": "https://doi.org/10.20380/gi2018.05"
-    },
-    {
-     "at": "2026-12-11T08:50:53Z",
-     "source": "chat",
-     "project": null,
-     "context": "Time Step の用語と複数の時間軸（総説経由）",
-     "url": null
-    }
-   ],
-   "title": "Yarn: Generating Storyline Visualizations Using HTN Planning",
-   "authors": [
-    "Kalpesh Padia",
-    "K. Bandara",
-    "Christopher G. Healey"
-   ],
-   "year": 2018,
-   "venue": "Graphics Interface",
-   "abstract": null,
-   "tldr": "Yarn is presented, a system for generating and visualizing narratives with multiple timelines, which can also visualize single-participant events in the narrative and enables pairwise comparison of the multiple narrative timelines.",
-   "citationCount": 17,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/bbd2016162af6b442d304931e11ff8829d80e20d",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "bbd2016162af6b442d304931e11ff8829d80e20d",
-    "doi": "10.20380/gi2018.05"
-   },
-   "key": "doi:10.20380/gi2018.05",
-   "verified": true,
-   "firstSeen": "2026-12-01T15:59:13Z",
-   "lastSeen": "2026-12-11T08:50:53Z",
-   "matchedByTitle": true
   },
   {
    "refs": [
@@ -3591,46 +3659,6 @@
    "key": "doi:10.1016/j.cag.2025.104169",
    "verified": true,
    "firstSeen": "2026-12-01T15:59:25Z",
-   "lastSeen": "2026-12-11T08:50:52Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-01T15:59:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（主人公を直線に保つ制約）",
-     "url": null
-    },
-    {
-     "at": "2026-12-11T08:50:52Z",
-     "source": "chat",
-     "project": null,
-     "context": "block crossing で出来事を支持する事例（総説経由）",
-     "url": "https://doi.org/10.4230/lipics.gd.2024.26"
-    }
-   ],
-   "title": "Storylines with a Protagonist",
-   "authors": [
-    "Tim Hegemann",
-    "A. Wolff"
-   ],
-   "year": 2024,
-   "venue": "International Symposium Graph Drawing and Network Visualization",
-   "abstract": null,
-   "tldr": "An algorithm for bundling a sequence of pairwise crossings into a sequence of few block crossings (in the absence of meetings) exploits a connection to a rectangle dissection problem and presents a new heuristic for computing two-sided storylines with few block crossings.",
-   "citationCount": 4,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/d8da23be0432b07fcf8e1b2a6f82962e45fdaba1",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "d8da23be0432b07fcf8e1b2a6f82962e45fdaba1",
-    "doi": "10.4230/lipics.gd.2024.26"
-   },
-   "key": "doi:10.4230/lipics.gd.2024.26",
-   "verified": true,
-   "firstSeen": "2026-12-01T15:59:13Z",
    "lastSeen": "2026-12-11T08:50:52Z"
   },
   {
