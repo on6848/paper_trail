@@ -1,0 +1,46 @@
+[
+ {
+  "url": "10.1126/science.103.2684.677",
+  "title": "On the Theory of Scales of Measurement",
+  "context": "xkcd 657 の表現と尺度水準の対応表（1.1）の枠組み",
+  "project": "",
+  "tags": [
+   "情報可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T09:50:59Z"
+ },
+ {
+  "url": "10.1145/22949.22950",
+  "title": "Automating the Design of Graphical Presentations of Relational Information",
+  "context": "expressiveness と effectiveness、尺度別の知覚課題の順位（Fig.15）",
+  "project": "",
+  "tags": [
+   "情報可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T09:50:59Z"
+ },
+ {
+  "url": "",
+  "title": "Visualization Analysis and Design",
+  "context": "5章 marks and channels、magnitude / identity チャネルの順位",
+  "project": "",
+  "tags": [
+   "情報可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T09:50:59Z"
+ },
+ {
+  "url": "",
+  "title": "Semiology of Graphics: Diagrams, Networks, Maps",
+  "context": "視覚変数の原典（本文は未確認）",
+  "project": "",
+  "tags": [
+   "情報可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T09:50:59Z"
+ }
+]
