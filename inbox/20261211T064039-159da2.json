@@ -1,0 +1,112 @@
+[
+ {
+  "url": "2608.13766",
+  "title": "ChartProbe: A Diagnostic Study on Visual Reasoning through Perception, Grounding, and Simple Reasoning",
+  "context": "5段階分解の根拠：知覚・対応付け・推論を別々に測る先行研究",
+  "project": "",
+  "tags": [
+   "VLM",
+   "チャート読解",
+   "段階分解"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T06:40:30Z"
+ },
+ {
+  "url": "2609.33694",
+  "title": "Seeing and Solving Are Not Enough for Vision-Language Models",
+  "context": "抽出も計算もできるのに直接回答で失敗する「合成失敗」",
+  "project": "",
+  "tags": [
+   "VLM",
+   "チャート読解",
+   "段階分解"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T06:40:30Z"
+ },
+ {
+  "url": "2611.38849",
+  "title": "TerraArt: Reading without Binding in Map and Chart Understanding",
+  "context": "ラベルを最寄り要素に結びつける誤り（線の特定の段階）",
+  "project": "",
+  "tags": [
+   "VLM",
+   "チャート読解"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T06:40:30Z"
+ },
+ {
+  "url": "2605.15672",
+  "title": "VLMs Trace Without Tracking: Diagnosing Failures in Visual Path Following",
+  "context": "近くの線へ乗り移る追跡誤り（線の追跡の段階）",
+  "project": "",
+  "tags": [
+   "VLM",
+   "線の追跡"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T06:40:30Z"
+ },
+ {
+  "url": "2607.16094",
+  "title": "How Do VLMs Fail? Vision-Operation Misalignment in Compositional VQA",
+  "context": "操作ごとに失敗の型を分ける枠組み",
+  "project": "",
+  "tags": [
+   "VLM",
+   "段階分解"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T06:40:30Z"
+ },
+ {
+  "url": "2407.06581",
+  "title": "Vision language models are blind",
+  "context": "線の交差・経路追跡など単純な視覚課題での失敗",
+  "project": "",
+  "tags": [
+   "VLM",
+   "線の追跡"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T06:40:30Z"
+ },
+ {
+  "url": "",
+  "title": "A theory of graph comprehension",
+  "context": "人のグラフ理解の段階モデル（二次確認）",
+  "project": "",
+  "tags": [
+   "グラフ理解",
+   "認知"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T06:40:30Z"
+ },
+ {
+  "url": "",
+  "title": "Visual routines",
+  "context": "Ullman 1984、曲線追跡は逐次的な視覚操作（二次確認）",
+  "project": "",
+  "tags": [
+   "認知",
+   "線の追跡"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T06:40:30Z"
+ },
+ {
+  "url": "",
+  "title": "Curve tracing: A possible basic operation in the perception of spatial relations",
+  "context": "Jolicoeur, Ullman & Mackay 1986 人の曲線追跡（二次確認）",
+  "project": "",
+  "tags": [
+   "認知",
+   "線の追跡"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T06:40:30Z"
+ }
+]
