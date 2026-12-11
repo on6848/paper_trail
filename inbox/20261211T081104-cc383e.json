@@ -1,0 +1,13 @@
+[
+ {
+  "url": "2305.04388",
+  "title": "Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting",
+  "context": "修論：AIの自己説明（誤答の理由）は内部の処理の根拠にならない",
+  "project": "",
+  "tags": [
+   "VLM"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T08:10:56Z"
+ }
+]
