@@ -1,6 +1,154 @@
 {
- "updated": "2026-12-11T06:51:22+00:00",
+ "updated": "2026-12-11T07:10:57+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T20:50:20Z",
+     "source": "chat",
+     "project": null,
+     "context": "ストーリーライン可視化の最新サーベイ（CGF 2026）として紹介",
+     "url": null
+    },
+    {
+     "at": "2026-09-29T21:07:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の最新サーベイ（2026）。文献全体の地図として",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-01T15:59:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査の土台（EuroVis 2026 STAR、53本を分類）",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-02T10:10:42Z",
+     "source": "chat",
+     "project": "Storyline可視化",
+     "context": "セッション用語・階層・粒度の整理に使ったサーベイ",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-02T14:27:42Z",
+     "source": "chat",
+     "project": "Storyline研究",
+     "context": "Storylineサーベイ。Stratilineを安定性の例として紹介",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-03T08:15:55Z",
+     "source": "chat",
+     "project": null,
+     "context": "起案者から受け取った総説PDF。手法の分類の元",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-03T11:13:51Z",
+     "source": "chat",
+     "project": null,
+     "context": "近さが social な関係も表すと書く。Spacing と Proximity の目的の区別",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-03T12:23:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "序論の下書きで、交差最小化の前提が未検証である根拠に引用",
+     "url": null
+    },
+    {
+     "at": "2026-12-04T03:44:16Z",
+     "source": "chat",
+     "project": null,
+     "context": "storylineの最適化手法の整理（サーベイ）",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-05T15:39:08Z",
+     "source": "chat",
+     "project": null,
+     "context": "Codex紹介：近接とコンテナ・イベント表現を別符号化として整理したサーベイ",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-05T19:34:47Z",
+     "source": "chat",
+     "project": null,
+     "context": "既存研究ボード：storyline描画の3段の手順",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-05T21:17:38Z",
+     "source": "chat",
+     "project": null,
+     "context": "EuroVis 2026 の Storyline の論文はこの総説のみ",
+     "url": null
+    },
+    {
+     "at": "2026-12-06T04:53:40Z",
+     "source": "chat",
+     "project": "Storyline AI",
+     "context": "間隔を目的にした研究は2件のみ、近接の原理",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-09T07:13:31Z",
+     "source": "chat",
+     "project": null,
+     "context": "修論の課題案で関連研究サーベイとして引用",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-09T07:24:58Z",
+     "source": "chat",
+     "project": "修士論文",
+     "context": "差分表[1]：最適化の目的の分類に粒度間の一貫性がないことを本文で確認",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-11T06:50:02Z",
+     "source": "chat",
+     "project": null,
+     "context": "第1章：読みやすさの前提が未検証と書く総説",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-11T07:09:57Z",
+     "source": "chat",
+     "project": null,
+     "context": "第1章：総説の正式な題名（S. Di Bartolomeo ほか、CGF 2026）",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    }
+   ],
+   "title": "The\n Story(line)\n So Far: A Survey on Storyline Visualization",
+   "authors": [
+    "S. Di Bartolomeo",
+    "A. Dobler",
+    "V. Filipov",
+    "M. Nöllenburg",
+    "H. Ehlers"
+   ],
+   "year": 2026,
+   "venue": "Computer graphics forum (Print)",
+   "abstract": "\n Storyline visualizations model narratives as temporal networks, using x‐monotone lines to represent entities and their interactions over time. This technique offers an intuitive way to reveal structural patterns over time, such as character co‐occurrence and narrative flow. Storylines represent a visualization approach with growing interest from the visualization community and applications in diverse contexts. Researchers have developed various layout algorithms and formalized a set of optimization objectives with the goal of automating their generation and balancing their readability, graph aesthetics, and efficiency. These methods vary in their algorithmic formulations and implementations as well as the visual elements they support, such as labels, grouping, or continuity preservation across time. This state‐of‐the‐art report maps the current landscape of storyline visualization approaches, with a specific focus on the visual structures, optimization objectives, and the characteristic of the layout algorithms that generate these.",
+   "tldr": "This state‐of‐the‐art report maps the current landscape of storyline visualization approaches, with a specific focus on the visual structures, optimization objectives, and the characteristic of the layout algorithms that generate these.",
+   "citationCount": 1,
+   "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/cgf.70499",
+   "url": "https://www.semanticscholar.org/paper/584c01df65dc14b6a7f9f3ecfd72e5d9417e89db",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "584c01df65dc14b6a7f9f3ecfd72e5d9417e89db",
+    "doi": "10.1111/cgf.70499"
+   },
+   "key": "doi:10.1111/cgf.70499",
+   "verified": true,
+   "firstSeen": "2026-09-29T20:50:20Z",
+   "lastSeen": "2026-12-11T07:09:57Z"
+  },
   {
    "refs": [
     {
@@ -176,147 +324,6 @@
    "firstSeen": "2026-09-29T20:21:38+00:00",
    "lastSeen": "2026-12-11T06:50:02Z",
    "matchedByTitle": true
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-09-29T20:50:20Z",
-     "source": "chat",
-     "project": null,
-     "context": "ストーリーライン可視化の最新サーベイ（CGF 2026）として紹介",
-     "url": null
-    },
-    {
-     "at": "2026-09-29T21:07:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の最新サーベイ（2026）。文献全体の地図として",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-01T15:59:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査の土台（EuroVis 2026 STAR、53本を分類）",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-02T10:10:42Z",
-     "source": "chat",
-     "project": "Storyline可視化",
-     "context": "セッション用語・階層・粒度の整理に使ったサーベイ",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-02T14:27:42Z",
-     "source": "chat",
-     "project": "Storyline研究",
-     "context": "Storylineサーベイ。Stratilineを安定性の例として紹介",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-03T08:15:55Z",
-     "source": "chat",
-     "project": null,
-     "context": "起案者から受け取った総説PDF。手法の分類の元",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-03T11:13:51Z",
-     "source": "chat",
-     "project": null,
-     "context": "近さが social な関係も表すと書く。Spacing と Proximity の目的の区別",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-03T12:23:52Z",
-     "source": "chat",
-     "project": null,
-     "context": "序論の下書きで、交差最小化の前提が未検証である根拠に引用",
-     "url": null
-    },
-    {
-     "at": "2026-12-04T03:44:16Z",
-     "source": "chat",
-     "project": null,
-     "context": "storylineの最適化手法の整理（サーベイ）",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-05T15:39:08Z",
-     "source": "chat",
-     "project": null,
-     "context": "Codex紹介：近接とコンテナ・イベント表現を別符号化として整理したサーベイ",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-05T19:34:47Z",
-     "source": "chat",
-     "project": null,
-     "context": "既存研究ボード：storyline描画の3段の手順",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-05T21:17:38Z",
-     "source": "chat",
-     "project": null,
-     "context": "EuroVis 2026 の Storyline の論文はこの総説のみ",
-     "url": null
-    },
-    {
-     "at": "2026-12-06T04:53:40Z",
-     "source": "chat",
-     "project": "Storyline AI",
-     "context": "間隔を目的にした研究は2件のみ、近接の原理",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-09T07:13:31Z",
-     "source": "chat",
-     "project": null,
-     "context": "修論の課題案で関連研究サーベイとして引用",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-09T07:24:58Z",
-     "source": "chat",
-     "project": "修士論文",
-     "context": "差分表[1]：最適化の目的の分類に粒度間の一貫性がないことを本文で確認",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-11T06:50:02Z",
-     "source": "chat",
-     "project": null,
-     "context": "第1章：読みやすさの前提が未検証と書く総説",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    }
-   ],
-   "title": "The\n Story(line)\n So Far: A Survey on Storyline Visualization",
-   "authors": [
-    "S. Di Bartolomeo",
-    "A. Dobler",
-    "V. Filipov",
-    "M. Nöllenburg",
-    "H. Ehlers"
-   ],
-   "year": 2026,
-   "venue": "Computer graphics forum (Print)",
-   "abstract": "\n Storyline visualizations model narratives as temporal networks, using x‐monotone lines to represent entities and their interactions over time. This technique offers an intuitive way to reveal structural patterns over time, such as character co‐occurrence and narrative flow. Storylines represent a visualization approach with growing interest from the visualization community and applications in diverse contexts. Researchers have developed various layout algorithms and formalized a set of optimization objectives with the goal of automating their generation and balancing their readability, graph aesthetics, and efficiency. These methods vary in their algorithmic formulations and implementations as well as the visual elements they support, such as labels, grouping, or continuity preservation across time. This state‐of‐the‐art report maps the current landscape of storyline visualization approaches, with a specific focus on the visual structures, optimization objectives, and the characteristic of the layout algorithms that generate these.",
-   "tldr": "This state‐of‐the‐art report maps the current landscape of storyline visualization approaches, with a specific focus on the visual structures, optimization objectives, and the characteristic of the layout algorithms that generate these.",
-   "citationCount": 1,
-   "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/cgf.70499",
-   "url": "https://www.semanticscholar.org/paper/584c01df65dc14b6a7f9f3ecfd72e5d9417e89db",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "584c01df65dc14b6a7f9f3ecfd72e5d9417e89db",
-    "doi": "10.1111/cgf.70499"
-   },
-   "key": "doi:10.1111/cgf.70499",
-   "verified": true,
-   "firstSeen": "2026-09-29T20:50:20Z",
-   "lastSeen": "2026-12-11T06:50:02Z"
   },
   {
    "refs": [
@@ -903,6 +910,33 @@
    "key": "doi:10.1145/1879211.1879219",
    "verified": true,
    "firstSeen": "2026-09-29T21:07:13Z",
+   "lastSeen": "2026-12-11T06:50:02Z"
+  },
+  {
+   "key": "title:movie narrative charts (xkcd 657)",
+   "title": "Movie narrative charts (xkcd 657)",
+   "authors": [],
+   "year": null,
+   "venue": null,
+   "abstract": null,
+   "tldr": null,
+   "citationCount": null,
+   "pdf": null,
+   "url": null,
+   "ids": {
+    "title": "movie narrative charts (xkcd 657)"
+   },
+   "verified": false,
+   "refs": [
+    {
+     "at": "2026-12-11T06:50:02Z",
+     "source": "chat",
+     "project": null,
+     "context": "第1章の既存研究：Storyline が広まった手描きの図",
+     "url": null
+    }
+   ],
+   "firstSeen": "2026-12-11T06:50:02Z",
    "lastSeen": "2026-12-11T06:50:02Z"
   },
   {
