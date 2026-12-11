@@ -1,6 +1,243 @@
 {
- "updated": "2026-12-11T10:48:47+00:00",
+ "updated": "2026-12-11T10:53:26+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T20:50:20Z",
+     "source": "chat",
+     "project": null,
+     "context": "源氏物語の可視化案でストーリーライン図の代表例として紹介",
+     "url": null
+    },
+    {
+     "at": "2026-09-29T21:07:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Tanahashi & Ma 2012。レイアウト最適化の基準を整理した古典",
+     "url": "https://doi.org/10.1109/tvcg.2012.212"
+    },
+    {
+     "at": "2026-12-01T15:59:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（交差・波打ち・余白の3基準を定式化）",
+     "url": "https://doi.org/10.1109/tvcg.2012.212"
+    },
+    {
+     "at": "2026-12-02T11:56:16Z",
+     "source": "chat",
+     "project": null,
+     "context": "XKCD風の図からセッション所属を読む課題の、セッション定義の根拠",
+     "url": null
+    },
+    {
+     "at": "2026-12-02T18:21:25Z",
+     "source": "chat",
+     "project": "Storyline研究",
+     "context": "交差・揺れ・余白の3基準の出典（Tanahashi & Ma, VIS 2012）",
+     "url": null
+    },
+    {
+     "at": "2026-12-03T08:00:50Z",
+     "source": "chat",
+     "project": null,
+     "context": "StoryFlowの比較相手・データの出典。線の間隔などの決め方を確認",
+     "url": "https://doi.org/10.1109/tvcg.2012.212"
+    },
+    {
+     "at": "2026-12-03T11:03:43Z",
+     "source": "chat",
+     "project": null,
+     "context": "背景の contour で場所・出来事を囲む描き方の元（StoryFlow が引用）",
+     "url": null
+    },
+    {
+     "at": "2026-12-03T12:23:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "序論の下書きで、Storyline可視化の定義として引用",
+     "url": null
+    },
+    {
+     "at": "2026-12-03T13:48:02Z",
+     "source": "chat",
+     "project": null,
+     "context": "急所2: 実データ（Star Wars・Matrix・Inception）の出どころ",
+     "url": "https://doi.org/10.1109/tvcg.2012.212"
+    },
+    {
+     "at": "2026-12-04T03:44:16Z",
+     "source": "chat",
+     "project": null,
+     "context": "storylineの最適化手法の整理（遺伝的アルゴリズム）",
+     "url": "https://doi.org/10.1109/tvcg.2012.212"
+    },
+    {
+     "at": "2026-12-06T04:53:40Z",
+     "source": "chat",
+     "project": "Storyline AI",
+     "context": "線幅・間隔の値の確認先（本文未確認）",
+     "url": "https://doi.org/10.1109/tvcg.2012.212"
+    },
+    {
+     "at": "2026-12-09T01:47:48Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline の図の質を交差・揺れ・余白で測る前例（難しさの軸の候補）",
+     "url": null
+    },
+    {
+     "at": "2026-12-09T02:07:35Z",
+     "source": "chat",
+     "project": null,
+     "context": "線の間隔の値を書いていないことの確認",
+     "url": "https://doi.org/10.1109/tvcg.2012.212"
+    },
+    {
+     "at": "2026-12-09T07:24:58Z",
+     "source": "chat",
+     "project": "修士論文",
+     "context": "差分表[2]：重み付き和の多目的最適化の先例",
+     "url": "https://doi.org/10.1109/tvcg.2012.212"
+    },
+    {
+     "at": "2026-12-11T06:50:02Z",
+     "source": "chat",
+     "project": null,
+     "context": "第1章の既存研究：交差・wiggle・余白の設計の考え方",
+     "url": null
+    },
+    {
+     "at": "2026-12-11T08:50:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "隣接・非隣接の基準と slot（総説経由）",
+     "url": "https://doi.org/10.1109/tvcg.2012.212"
+    },
+    {
+     "at": "2026-12-11T10:11:01Z",
+     "source": "chat",
+     "project": null,
+     "context": "修論1.4既存研究：原典PDFを入手できず二次資料で記述",
+     "url": "https://doi.org/10.1109/tvcg.2012.212"
+    },
+    {
+     "at": "2026-12-11T10:53:03Z",
+     "source": "chat",
+     "project": null,
+     "context": "修論1.4既存研究：原典PDFで1ページ資料を書き直し",
+     "url": "https://doi.org/10.1109/tvcg.2012.212"
+    }
+   ],
+   "title": "Design Considerations for Optimizing Storyline Visualizations",
+   "authors": [
+    "Yuzuru Tanahashi",
+    "K. Ma"
+   ],
+   "year": 2012,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 215,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/a88d7d5bed8f7b30b5ac50a1b250000ec4913f66",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "a88d7d5bed8f7b30b5ac50a1b250000ec4913f66",
+    "doi": "10.1109/tvcg.2012.212"
+   },
+   "key": "doi:10.1109/tvcg.2012.212",
+   "verified": true,
+   "firstSeen": "2026-09-29T20:50:20Z",
+   "lastSeen": "2026-12-11T10:53:03Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-01T15:59:25Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（三つ組の関係）",
+     "url": "https://doi.org/10.1145/3633519"
+    },
+    {
+     "at": "2026-12-03T11:13:51Z",
+     "source": "chat",
+     "project": null,
+     "context": "関係のあるキャラクターの線を近づける Proximity の目的（総説の説明で確認）",
+     "url": "https://doi.org/10.1145/3633519"
+    },
+    {
+     "at": "2026-12-03T11:24:26Z",
+     "source": "chat",
+     "project": null,
+     "context": "関係のある組を寄せる Proximity。関係の定義は作り手が先に決める",
+     "url": "https://doi.org/10.1145/3633519"
+    },
+    {
+     "at": "2026-12-03T11:35:04Z",
+     "source": "chat",
+     "project": null,
+     "context": "起案者のPDFで本文確認。同じevent内でtripletのentityを寄せる目的(式5)",
+     "url": "https://doi.org/10.1145/3633519"
+    },
+    {
+     "at": "2026-12-11T06:50:02Z",
+     "source": "chat",
+     "project": null,
+     "context": "第1章の既存研究：関係のある人物の線を近づける",
+     "url": "https://doi.org/10.1145/3633519"
+    },
+    {
+     "at": "2026-12-11T08:50:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "総説の Proximity の唯一の例",
+     "url": "https://doi.org/10.1145/3633519"
+    },
+    {
+     "at": "2026-12-11T10:11:01Z",
+     "source": "chat",
+     "project": null,
+     "context": "修論1.4既存研究：原典PDFを入手できず二次資料で記述",
+     "url": "https://doi.org/10.1145/3633519"
+    },
+    {
+     "at": "2026-12-11T10:53:03Z",
+     "source": "chat",
+     "project": null,
+     "context": "修論1.4既存研究：原典PDFで1ページ資料を書き直し",
+     "url": "https://doi.org/10.1145/3633519"
+    }
+   ],
+   "title": "E2Storyline: Visualizing the Relationship with Triplet Entities and Event Discovery",
+   "authors": [
+    "Yunchao Wang",
+    "Guo-Dao Sun",
+    "Zi-Hao Zhu",
+    "Tong Li",
+    "Ling Chen",
+    "Rong-Hua Liang"
+   ],
+   "year": 2023,
+   "venue": "ACM Transactions on Intelligent Systems and Technology",
+   "abstract": "The narrative progression of events, evolving into a cohesive story, relies on the entity-entity relationships. Among the plethora of visualization techniques, storyline visualization has gained significant recognition for its effectiveness in offering an overview of story trends, revealing entity relationships, and facilitating visual communication. However, existing methods for storyline visualization often fall short in accurately depicting the specific relationships between entities. In this study, we present E2Storyline, a novel approach that emphasizes simplicity and aesthetics of layout while effectively conveying entity-entity relationships to users. To achieve this, we begin by extracting entity-entity relationships from textual data and representing them as subject-predicate-object (SPO) triplets, thereby obtaining structured data. By considering three types of design requirements, we establish new optimization objectives and model the layout problem using multi-objective optimization (MOO) techniques. The aforementioned SPO triplets, together with time and event information, are incorporated into the optimization model to ensure a straightforward and easily comprehensible storyline layout. Through a qualitative user study, we determine that a pixel-based view is the most suitable method for displaying the relationships between entities. Finally, we apply E2Storyline to real-world data, including movie synopses and live text commentaries. Through comprehensive case studies, we demonstrate that E2Storyline enables users to better extract information from stories and comprehend the relationships between entities.",
+   "tldr": "A novel approach that emphasizes simplicity and aesthetics of layout while effectively conveying entity-entity relationships to users is presented, and it is demonstrated that E2Storyline enables users to better extract information from stories and comprehend the relationships between entities.",
+   "citationCount": 9,
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3633519",
+   "url": "https://www.semanticscholar.org/paper/344b4cd7428e669cb7c5c38fedb07aa8b6962560",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "344b4cd7428e669cb7c5c38fedb07aa8b6962560",
+    "doi": "10.1145/3633519"
+   },
+   "key": "doi:10.1145/3633519",
+   "verified": true,
+   "firstSeen": "2026-12-01T15:59:25Z",
+   "lastSeen": "2026-12-11T10:53:03Z"
+  },
   {
    "key": "title:手書き文書画像からの周期的な罫線の除去および行切り出し",
    "title": "手書き文書画像からの周期的な罫線の除去および行切り出し",
@@ -711,151 +948,6 @@
   {
    "refs": [
     {
-     "at": "2026-09-29T20:50:20Z",
-     "source": "chat",
-     "project": null,
-     "context": "源氏物語の可視化案でストーリーライン図の代表例として紹介",
-     "url": null
-    },
-    {
-     "at": "2026-09-29T21:07:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Tanahashi & Ma 2012。レイアウト最適化の基準を整理した古典",
-     "url": "https://doi.org/10.1109/tvcg.2012.212"
-    },
-    {
-     "at": "2026-12-01T15:59:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（交差・波打ち・余白の3基準を定式化）",
-     "url": "https://doi.org/10.1109/tvcg.2012.212"
-    },
-    {
-     "at": "2026-12-02T11:56:16Z",
-     "source": "chat",
-     "project": null,
-     "context": "XKCD風の図からセッション所属を読む課題の、セッション定義の根拠",
-     "url": null
-    },
-    {
-     "at": "2026-12-02T18:21:25Z",
-     "source": "chat",
-     "project": "Storyline研究",
-     "context": "交差・揺れ・余白の3基準の出典（Tanahashi & Ma, VIS 2012）",
-     "url": null
-    },
-    {
-     "at": "2026-12-03T08:00:50Z",
-     "source": "chat",
-     "project": null,
-     "context": "StoryFlowの比較相手・データの出典。線の間隔などの決め方を確認",
-     "url": "https://doi.org/10.1109/tvcg.2012.212"
-    },
-    {
-     "at": "2026-12-03T11:03:43Z",
-     "source": "chat",
-     "project": null,
-     "context": "背景の contour で場所・出来事を囲む描き方の元（StoryFlow が引用）",
-     "url": null
-    },
-    {
-     "at": "2026-12-03T12:23:52Z",
-     "source": "chat",
-     "project": null,
-     "context": "序論の下書きで、Storyline可視化の定義として引用",
-     "url": null
-    },
-    {
-     "at": "2026-12-03T13:48:02Z",
-     "source": "chat",
-     "project": null,
-     "context": "急所2: 実データ（Star Wars・Matrix・Inception）の出どころ",
-     "url": "https://doi.org/10.1109/tvcg.2012.212"
-    },
-    {
-     "at": "2026-12-04T03:44:16Z",
-     "source": "chat",
-     "project": null,
-     "context": "storylineの最適化手法の整理（遺伝的アルゴリズム）",
-     "url": "https://doi.org/10.1109/tvcg.2012.212"
-    },
-    {
-     "at": "2026-12-06T04:53:40Z",
-     "source": "chat",
-     "project": "Storyline AI",
-     "context": "線幅・間隔の値の確認先（本文未確認）",
-     "url": "https://doi.org/10.1109/tvcg.2012.212"
-    },
-    {
-     "at": "2026-12-09T01:47:48Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline の図の質を交差・揺れ・余白で測る前例（難しさの軸の候補）",
-     "url": null
-    },
-    {
-     "at": "2026-12-09T02:07:35Z",
-     "source": "chat",
-     "project": null,
-     "context": "線の間隔の値を書いていないことの確認",
-     "url": "https://doi.org/10.1109/tvcg.2012.212"
-    },
-    {
-     "at": "2026-12-09T07:24:58Z",
-     "source": "chat",
-     "project": "修士論文",
-     "context": "差分表[2]：重み付き和の多目的最適化の先例",
-     "url": "https://doi.org/10.1109/tvcg.2012.212"
-    },
-    {
-     "at": "2026-12-11T06:50:02Z",
-     "source": "chat",
-     "project": null,
-     "context": "第1章の既存研究：交差・wiggle・余白の設計の考え方",
-     "url": null
-    },
-    {
-     "at": "2026-12-11T08:50:52Z",
-     "source": "chat",
-     "project": null,
-     "context": "隣接・非隣接の基準と slot（総説経由）",
-     "url": "https://doi.org/10.1109/tvcg.2012.212"
-    },
-    {
-     "at": "2026-12-11T10:11:01Z",
-     "source": "chat",
-     "project": null,
-     "context": "修論1.4既存研究：原典PDFを入手できず二次資料で記述",
-     "url": "https://doi.org/10.1109/tvcg.2012.212"
-    }
-   ],
-   "title": "Design Considerations for Optimizing Storyline Visualizations",
-   "authors": [
-    "Yuzuru Tanahashi",
-    "K. Ma"
-   ],
-   "year": 2012,
-   "venue": "IEEE Transactions on Visualization and Computer Graphics",
-   "abstract": null,
-   "tldr": null,
-   "citationCount": 215,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/a88d7d5bed8f7b30b5ac50a1b250000ec4913f66",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "a88d7d5bed8f7b30b5ac50a1b250000ec4913f66",
-    "doi": "10.1109/tvcg.2012.212"
-   },
-   "key": "doi:10.1109/tvcg.2012.212",
-   "verified": true,
-   "firstSeen": "2026-09-29T20:50:20Z",
-   "lastSeen": "2026-12-11T10:11:01Z"
-  },
-  {
-   "refs": [
-    {
      "at": "2026-09-29T21:07:13Z",
      "source": "chat",
      "project": null,
@@ -1225,84 +1317,6 @@
    "firstSeen": "2026-09-29T21:07:13Z",
    "lastSeen": "2026-12-11T10:11:01Z",
    "matchedByTitle": true
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-01T15:59:25Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（三つ組の関係）",
-     "url": "https://doi.org/10.1145/3633519"
-    },
-    {
-     "at": "2026-12-03T11:13:51Z",
-     "source": "chat",
-     "project": null,
-     "context": "関係のあるキャラクターの線を近づける Proximity の目的（総説の説明で確認）",
-     "url": "https://doi.org/10.1145/3633519"
-    },
-    {
-     "at": "2026-12-03T11:24:26Z",
-     "source": "chat",
-     "project": null,
-     "context": "関係のある組を寄せる Proximity。関係の定義は作り手が先に決める",
-     "url": "https://doi.org/10.1145/3633519"
-    },
-    {
-     "at": "2026-12-03T11:35:04Z",
-     "source": "chat",
-     "project": null,
-     "context": "起案者のPDFで本文確認。同じevent内でtripletのentityを寄せる目的(式5)",
-     "url": "https://doi.org/10.1145/3633519"
-    },
-    {
-     "at": "2026-12-11T06:50:02Z",
-     "source": "chat",
-     "project": null,
-     "context": "第1章の既存研究：関係のある人物の線を近づける",
-     "url": "https://doi.org/10.1145/3633519"
-    },
-    {
-     "at": "2026-12-11T08:50:52Z",
-     "source": "chat",
-     "project": null,
-     "context": "総説の Proximity の唯一の例",
-     "url": "https://doi.org/10.1145/3633519"
-    },
-    {
-     "at": "2026-12-11T10:11:01Z",
-     "source": "chat",
-     "project": null,
-     "context": "修論1.4既存研究：原典PDFを入手できず二次資料で記述",
-     "url": "https://doi.org/10.1145/3633519"
-    }
-   ],
-   "title": "E2Storyline: Visualizing the Relationship with Triplet Entities and Event Discovery",
-   "authors": [
-    "Yunchao Wang",
-    "Guo-Dao Sun",
-    "Zi-Hao Zhu",
-    "Tong Li",
-    "Ling Chen",
-    "Rong-Hua Liang"
-   ],
-   "year": 2023,
-   "venue": "ACM Transactions on Intelligent Systems and Technology",
-   "abstract": "The narrative progression of events, evolving into a cohesive story, relies on the entity-entity relationships. Among the plethora of visualization techniques, storyline visualization has gained significant recognition for its effectiveness in offering an overview of story trends, revealing entity relationships, and facilitating visual communication. However, existing methods for storyline visualization often fall short in accurately depicting the specific relationships between entities. In this study, we present E2Storyline, a novel approach that emphasizes simplicity and aesthetics of layout while effectively conveying entity-entity relationships to users. To achieve this, we begin by extracting entity-entity relationships from textual data and representing them as subject-predicate-object (SPO) triplets, thereby obtaining structured data. By considering three types of design requirements, we establish new optimization objectives and model the layout problem using multi-objective optimization (MOO) techniques. The aforementioned SPO triplets, together with time and event information, are incorporated into the optimization model to ensure a straightforward and easily comprehensible storyline layout. Through a qualitative user study, we determine that a pixel-based view is the most suitable method for displaying the relationships between entities. Finally, we apply E2Storyline to real-world data, including movie synopses and live text commentaries. Through comprehensive case studies, we demonstrate that E2Storyline enables users to better extract information from stories and comprehend the relationships between entities.",
-   "tldr": "A novel approach that emphasizes simplicity and aesthetics of layout while effectively conveying entity-entity relationships to users is presented, and it is demonstrated that E2Storyline enables users to better extract information from stories and comprehend the relationships between entities.",
-   "citationCount": 9,
-   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3633519",
-   "url": "https://www.semanticscholar.org/paper/344b4cd7428e669cb7c5c38fedb07aa8b6962560",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "344b4cd7428e669cb7c5c38fedb07aa8b6962560",
-    "doi": "10.1145/3633519"
-   },
-   "key": "doi:10.1145/3633519",
-   "verified": true,
-   "firstSeen": "2026-12-01T15:59:25Z",
-   "lastSeen": "2026-12-11T10:11:01Z"
   },
   {
    "refs": [
