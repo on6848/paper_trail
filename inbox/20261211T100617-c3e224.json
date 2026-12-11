@@ -1,0 +1,62 @@
+[
+ {
+  "url": "10.4230/LIPIcs.GD.2024.26",
+  "title": "Storylines with a Protagonist",
+  "context": "サーベイの事例一覧の確かめ直しで本文を読んだ（block crossing の支持）",
+  "project": "",
+  "tags": [
+   "storyline",
+   "Storyline可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T10:06:07Z"
+ },
+ {
+  "url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol357-gd2025/LIPIcs.GD.2025.41/LIPIcs.GD.2025.41.pdf",
+  "title": "Graph Drawing Contest Report",
+  "context": "33年ごとの螺旋の Storyline（GD 2025 のコンテスト報告）を本文で確認",
+  "project": "",
+  "tags": [
+   "storyline",
+   "Storyline可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T10:06:07Z"
+ },
+ {
+  "url": "10.1109/CVPR.2014.111",
+  "title": "StoryGraphs: Visualizing Character Interactions as a Timeline",
+  "context": "近さの損失・最小分離・点線の表示を本文で確認",
+  "project": "",
+  "tags": [
+   "storyline",
+   "Storyline可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T10:06:07Z"
+ },
+ {
+  "url": "10.20380/GI2018.05",
+  "title": "Yarn: Generating Storyline Visualizations Using HTN Planning",
+  "context": "time step と複数の時間軸を本文で確認",
+  "project": "",
+  "tags": [
+   "storyline",
+   "Storyline可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T10:06:07Z"
+ },
+ {
+  "url": "10.1145/1842993.1843035",
+  "title": "Tracing genealogical data with TimeNets",
+  "context": "線の横の長さが寿命を表すことを本文で確認",
+  "project": "",
+  "tags": [
+   "storyline",
+   "Storyline可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T10:06:07Z"
+ }
+]
