@@ -1,0 +1,62 @@
+[
+ {
+  "url": "10.3389/fnana.2015.00142",
+  "title": "Crowdsourcing the creation of image segmentation algorithms for connectomics",
+  "context": "過統合・過分割（merge/split error）を画素対で定義する出典の確認",
+  "project": "",
+  "tags": [
+   "用語の出典",
+   "領域分割の評価"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T10:47:26Z"
+ },
+ {
+  "url": "0911.5372",
+  "title": "Maximin affinity learning of image segmentation",
+  "context": "画素対の Rand index と split/merger error の出典確認",
+  "project": "",
+  "tags": [
+   "用語の出典",
+   "領域分割の評価"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T10:47:26Z"
+ },
+ {
+  "url": "10.1109/CVPR.2010.5539950",
+  "title": "Boundary Learning by Optimization with Topological Constraints",
+  "context": "Rand error を画素対で定義、split/merger の扱いを確認",
+  "project": "",
+  "tags": [
+   "用語の出典",
+   "領域分割の評価"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T10:47:26Z"
+ },
+ {
+  "url": "1303.6163",
+  "title": "Machine learning of hierarchical clustering to segment 2D and 3D images",
+  "context": "VI を過分割=false split と過少分割=false merge に分解する出典",
+  "project": "",
+  "tags": [
+   "用語の出典",
+   "領域分割の評価"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T10:47:26Z"
+ },
+ {
+  "url": "1709.02974",
+  "title": "Large Scale Image Segmentation with Structured Loss based Deep Learning for Connectome Reconstruction",
+  "context": "ボクセル対の同一/別セグメントの重み定義（MALIS）を確認",
+  "project": "",
+  "tags": [
+   "用語の出典",
+   "領域分割の評価"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T10:47:26Z"
+ }
+]
