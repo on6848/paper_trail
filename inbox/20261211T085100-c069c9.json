@@ -1,0 +1,222 @@
+[
+ {
+  "url": "10.1111/cgf.70499",
+  "title": "The Story(line) So Far: A Survey on Storyline Visualization",
+  "context": "修論の文献事例一覧（時間軸の横幅・近接の設計）の元の総説",
+  "project": "",
+  "tags": [
+   "Storyline可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T08:50:52Z"
+ },
+ {
+  "url": "10.1109/TVCG.2013.196",
+  "title": "StoryFlow: Tracking the Evolution of Stories",
+  "context": "d_in・d_out の制約と線形の時間軸の事例",
+  "project": "",
+  "tags": [
+   "Storyline可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T08:50:52Z"
+ },
+ {
+  "url": "1608.08027",
+  "title": "Crossing Minimization in Storyline Visualization",
+  "context": "tree constraint と場面の時刻に置く layer の事例",
+  "project": "",
+  "tags": [
+   "Storyline可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T08:50:52Z"
+ },
+ {
+  "url": "2009.00249",
+  "title": "PlotThread: Creating Expressive Storyline Visualizations using Reinforcement Learning",
+  "context": "C1・C2 の原則と Scaling・Attracting/Repelling の事例",
+  "project": "",
+  "tags": [
+   "Storyline可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T08:50:52Z"
+ },
+ {
+  "url": "2508.19802",
+  "title": "Optimizing Wiggle in Storylines",
+  "context": "time step 間の横幅の LP と (Δ,Δ')-nice の間隔の事例",
+  "project": "",
+  "tags": [
+   "Storyline可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T08:50:52Z"
+ },
+ {
+  "url": "2302.14213",
+  "title": "Crossing Minimization in Time Interval Storylines",
+  "context": "時間区間に横幅を割り当てる唯一の時間モデルの事例",
+  "project": "",
+  "tags": [
+   "Storyline可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T08:50:52Z"
+ },
+ {
+  "url": "2409.02858",
+  "title": "Revisiting ILP Models for Exact Crossing Minimization in Storyline Drawings",
+  "context": "時間は順序のみ表すこと・出来事の連続制約の事例",
+  "project": "",
+  "tags": [
+   "Storyline可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T08:50:52Z"
+ },
+ {
+  "url": "1609.00321",
+  "title": "Block Crossings in Storyline Visualizations",
+  "context": "δ_group・δ_sep と interval の事例",
+  "project": "",
+  "tags": [
+   "Storyline可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T08:50:52Z"
+ },
+ {
+  "url": "1709.01055",
+  "title": "Computing Storyline Visualizations with Few Block Crossings",
+  "context": "出来事の順序のみを表す図と contiguous block の事例",
+  "project": "",
+  "tags": [
+   "Storyline可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T08:50:52Z"
+ },
+ {
+  "url": "1509.00442",
+  "title": "On Minimizing Crossings in Storyline Visualizations",
+  "context": "δ_group・δ_separate の定義の事例",
+  "project": "",
+  "tags": [
+   "Storyline可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T08:50:52Z"
+ },
+ {
+  "url": "2008.04125",
+  "title": "Storyline Visualizations with Ubiquitous Actors",
+  "context": "隣接・分離の3原則と1年単位の時刻の事例",
+  "project": "",
+  "tags": [
+   "Storyline可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T08:50:52Z"
+ },
+ {
+  "url": "2408.08992",
+  "title": "SpreadLine: Visualizing Egocentric Dynamic Influence",
+  "context": "時刻間の幅を伸ばす操作と重要度による近さの事例",
+  "project": "",
+  "tags": [
+   "Storyline可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T08:50:52Z"
+ },
+ {
+  "url": "2411.05435",
+  "title": "StoryExplorer: A Visualization Framework for Storyline Generation of Textual Narratives",
+  "context": "StoryFlow の配置を使う事例・断片の期間の調整",
+  "project": "",
+  "tags": [
+   "Storyline可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T08:50:52Z"
+ },
+ {
+  "url": "10.1145/1879211.1879219",
+  "title": "Software evolution storylines",
+  "context": "線を隣接させ群を離す最初の規則（総説経由）",
+  "project": "",
+  "tags": [
+   "Storyline可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T08:50:52Z"
+ },
+ {
+  "url": "10.1109/TVCG.2012.212",
+  "title": "Design considerations for optimizing storyline visualizations",
+  "context": "隣接・非隣接の基準と slot（総説経由）",
+  "project": "",
+  "tags": [
+   "Storyline可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T08:50:52Z"
+ },
+ {
+  "url": "10.1109/TVCG.2018.2864899",
+  "title": "iStoryline: Effective convergence to hand-drawn storylines",
+  "context": "C1・C2 の出典と Scaling・Bending（総説経由）",
+  "project": "",
+  "tags": [
+   "Storyline可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T08:50:52Z"
+ },
+ {
+  "url": "10.1145/3633519",
+  "title": "E2storyline: Visualizing the relationship with triplet entities and event discovery",
+  "context": "総説の Proximity の唯一の例",
+  "project": "",
+  "tags": [
+   "Storyline可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T08:50:52Z"
+ },
+ {
+  "url": "10.1016/j.cag.2025.104169",
+  "title": "Visualizing nba information via storylines",
+  "context": "総説 Table 2 の Separation の唯一の例",
+  "project": "",
+  "tags": [
+   "Storyline可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T08:50:52Z"
+ },
+ {
+  "url": "10.4230/LIPIcs.GD.2024.26",
+  "title": "Storylines with a protagonist",
+  "context": "block crossing で出来事を支持する事例（総説経由）",
+  "project": "",
+  "tags": [
+   "Storyline可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T08:50:52Z"
+ },
+ {
+  "url": "10.1109/TVCG.2025.3634228",
+  "title": "F2 stories: A modular framework for multi-objective optimization of storylines with a focus on fairness",
+  "context": "縦に隣り合う人物を等間隔とする事例（総説経由）",
+  "project": "",
+  "tags": [
+   "Storyline可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T08:50:52Z"
+ }
+]
