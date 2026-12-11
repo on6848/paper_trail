@@ -1,6 +1,45 @@
 {
- "updated": "2026-12-11T08:00:06+00:00",
+ "updated": "2026-12-11T08:05:20+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-11T08:04:45Z",
+     "source": "chat",
+     "project": null,
+     "context": "修論概要2.1：LLMに図を渡す前に画像を表へ変換する例",
+     "url": "https://arxiv.org/abs/2212.10505"
+    }
+   ],
+   "title": "DePlot: One-shot visual language reasoning by plot-to-table translation",
+   "authors": [
+    "Fangyu Liu",
+    "Julian Martin Eisenschlos",
+    "Francesco Piccinno",
+    "Syrine Krichene",
+    "Chenxi Pang",
+    "Kenton Lee",
+    "Mandar Joshi",
+    "Wenhu Chen",
+    "Nigel Collier",
+    "Yasemin Altun"
+   ],
+   "year": 2022,
+   "venue": "arXiv",
+   "abstract": "Visual language such as charts and plots is ubiquitous in the human world. Comprehending plots and charts requires strong reasoning skills. Prior state-of-the-art (SOTA) models require at least tens of thousands of training examples and their reasoning capabilities are still much limited, especially on complex human-written queries. This paper presents the first one-shot solution to visual language reasoning. We decompose the challenge of visual language reasoning into two steps: (1) plot-to-text translation, and (2) reasoning over the translated text. The key in this method is a modality conversion module, named as DePlot, which translates the image of a plot or chart to a linearized table. The output of DePlot can then be directly used to prompt a pretrained large language model (LLM), exploiting the few-shot reasoning capabilities of LLMs. To obtain DePlot, we standardize the plot-to-table task by establishing unified task formats and metrics, and train DePlot end-to-end on this task. DePlot can then be used off-the-shelf together with LLMs in a plug-and-play fashion. Compared with a SOTA model finetuned on more than >28k data points, DePlot+LLM with just one-shot prompting achieves a 24.0% improvement over finetuned SOTA on human-written queries from the task of chart QA.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2212.10505",
+   "url": "https://arxiv.org/abs/2212.10505",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2212.10505"
+   },
+   "key": "arxiv:2212.10505",
+   "verified": true,
+   "firstSeen": "2026-12-11T08:04:45Z",
+   "lastSeen": "2026-12-11T08:04:45Z"
+  },
   {
    "refs": [
     {
