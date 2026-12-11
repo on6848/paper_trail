@@ -1,0 +1,101 @@
+[
+ {
+  "url": "2611.35723",
+  "title": "GestaltBench",
+  "context": "修論概要本の省略監査：知覚体制化 12 課題・11 VLM の全列挙",
+  "project": "",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-11T08:47:45Z"
+ },
+ {
+  "url": "2605.15672",
+  "title": "",
+  "context": "修論概要本の省略監査：線たどりの誤りの型の全列挙",
+  "project": "",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-11T08:47:45Z"
+ },
+ {
+  "url": "2611.38849",
+  "title": "",
+  "context": "修論概要本の省略監査：TerraArt 14 モデルの正答率",
+  "project": "",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-11T08:47:45Z"
+ },
+ {
+  "url": "2609.33694",
+  "title": "",
+  "context": "修論概要本の省略監査：StateLens 5 モデルの値",
+  "project": "",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-11T08:47:45Z"
+ },
+ {
+  "url": "2607.16094",
+  "title": "",
+  "context": "修論概要本の省略監査：7 つの操作の全列挙",
+  "project": "",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-11T08:47:45Z"
+ },
+ {
+  "url": "2305.04388",
+  "title": "Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting",
+  "context": "修論概要本の省略監査：偏りを生む特徴の全列挙",
+  "project": "",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-11T08:47:45Z"
+ },
+ {
+  "url": "2407.06581",
+  "title": "Vision language models are blind",
+  "context": "修論概要本の省略監査：BlindTest 7 課題の全列挙",
+  "project": "",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-11T08:47:45Z"
+ },
+ {
+  "url": "2608.13766",
+  "title": "",
+  "context": "修論概要本の省略監査：ChartProbe 26 種の設問型",
+  "project": "",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-11T08:47:45Z"
+ },
+ {
+  "url": "2608.10195",
+  "title": "",
+  "context": "修論概要本の省略監査：群化 4 課題と 7 VLM",
+  "project": "",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-11T08:47:45Z"
+ },
+ {
+  "url": "2510.21740",
+  "title": "",
+  "context": "修論概要本の省略監査：基礎課題と集合課題の全列挙",
+  "project": "",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-11T08:47:45Z"
+ },
+ {
+  "url": "2602.10138",
+  "title": "",
+  "context": "修論概要本の省略監査：図表読解の弱点の全列挙",
+  "project": "",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-11T08:47:45Z"
+ }
+]
