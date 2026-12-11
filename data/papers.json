@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T08:55:44+00:00",
+ "updated": "2026-12-11T09:04:57+00:00",
  "papers": [
   {
    "refs": [
@@ -1143,6 +1143,41 @@
      "url": "https://xkcd.com/657/"
     }
    ],
+   "firstSeen": "2026-12-11T08:50:53Z",
+   "lastSeen": "2026-12-11T08:50:53Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-11T08:50:53Z",
+     "source": "chat",
+     "project": null,
+     "context": "円形の時間（33年で折り返す）の事例（総説経由）",
+     "url": "https://doi.org/10.4230/lipics.gd.2025.41"
+    }
+   ],
+   "title": "Graph Drawing Contest Report (Graph Drawing Contest Report)",
+   "authors": [
+    "Sara Di Bartolomeo",
+    "Henry Förster",
+    "Soeren Terziadis",
+    "Jules Wulms"
+   ],
+   "year": 2026,
+   "venue": "International Symposium Graph Drawing and Network Visualization",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 0,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/6ad8b7e2f8334bde82f2ebad63a4b0e84c9fe9a8",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "6ad8b7e2f8334bde82f2ebad63a4b0e84c9fe9a8",
+    "doi": "10.4230/lipics.gd.2026.38"
+   },
+   "key": "doi:10.4230/lipics.gd.2026.38",
+   "verified": true,
    "firstSeen": "2026-12-11T08:50:53Z",
    "lastSeen": "2026-12-11T08:50:53Z"
   },
