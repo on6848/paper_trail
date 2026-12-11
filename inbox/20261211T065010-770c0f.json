@@ -1,0 +1,102 @@
+[
+ {
+  "url": "",
+  "title": "Movie narrative charts (xkcd 657)",
+  "context": "第1章の既存研究：Storyline が広まった手描きの図",
+  "project": "",
+  "tags": [
+   "Storyline"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T06:50:02Z"
+ },
+ {
+  "url": "",
+  "title": "Software evolution storylines",
+  "context": "第1章の既存研究：自動配置の初期の例",
+  "project": "",
+  "tags": [
+   "Storyline"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T06:50:02Z"
+ },
+ {
+  "url": "",
+  "title": "Design considerations for optimizing storyline visualizations",
+  "context": "第1章の既存研究：交差・wiggle・余白の設計の考え方",
+  "project": "",
+  "tags": [
+   "Storyline"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T06:50:02Z"
+ },
+ {
+  "url": "10.1109/TVCG.2013.196",
+  "title": "StoryFlow: Tracking the evolution of stories",
+  "context": "第1章：データの持ち方と ordering・alignment・compaction",
+  "project": "",
+  "tags": [
+   "Storyline"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T06:50:02Z"
+ },
+ {
+  "url": "10.1109/TVCG.2018.2864899",
+  "title": "iStoryline: Effective convergence to hand-drawn storylines",
+  "context": "第1章の既存研究：手描きの表現の整理",
+  "project": "",
+  "tags": [
+   "Storyline"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T06:50:02Z"
+ },
+ {
+  "url": "2009.00249",
+  "title": "PlotThread: Creating expressive storyline visualizations using reinforcement learning",
+  "context": "第1章の既存研究：線のまとまりを近づける・離す操作",
+  "project": "",
+  "tags": [
+   "Storyline"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T06:50:02Z"
+ },
+ {
+  "url": "10.1145/3633519",
+  "title": "E2Storyline",
+  "context": "第1章の既存研究：関係のある人物の線を近づける",
+  "project": "",
+  "tags": [
+   "Storyline"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T06:50:02Z"
+ },
+ {
+  "url": "2508.19802",
+  "title": "Optimizing Wiggle in Storylines",
+  "context": "第1章の既存研究：NarratiViz",
+  "project": "",
+  "tags": [
+   "Storyline"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T06:50:02Z"
+ },
+ {
+  "url": "10.1111/cgf.70499",
+  "title": "Storyline visualization survey (Di Bartolomeo et al., CGF 2026)",
+  "context": "第1章：読みやすさの前提が未検証と書く総説",
+  "project": "",
+  "tags": [
+   "Storyline",
+   "サーベイ"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T06:50:02Z"
+ }
+]
