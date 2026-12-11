@@ -1,0 +1,81 @@
+[
+ {
+  "url": "2304.08485",
+  "title": "Visual Instruction Tuning",
+  "context": "修論概要2.1：射影型VLM（LLaVA）の例",
+  "project": "",
+  "tags": [
+   "VLM"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T08:05:33Z"
+ },
+ {
+  "url": "2204.14198",
+  "title": "Flamingo: a Visual Language Model for Few-Shot Learning",
+  "context": "修論概要2.1：クロスアテンション型VLMの例",
+  "project": "",
+  "tags": [
+   "VLM"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T08:05:33Z"
+ },
+ {
+  "url": "2301.12597",
+  "title": "BLIP-2: Bootstrapping Language-Image Pre-training with Frozen Image Encoders and Large Language Models",
+  "context": "修論概要2.1：Q-Former による問い合わせ型VLM",
+  "project": "",
+  "tags": [
+   "VLM"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T08:05:33Z"
+ },
+ {
+  "url": "2405.09818",
+  "title": "Chameleon: Mixed-Modal Early-Fusion Foundation Models",
+  "context": "修論概要2.1：画像と文字を一緒に学習する型",
+  "project": "",
+  "tags": [
+   "VLM"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T08:05:33Z"
+ },
+ {
+  "url": "2210.03347",
+  "title": "Pix2Struct: Screenshot Parsing as Pretraining for Visual Language Understanding",
+  "context": "修論概要2.1：図表に特化したモデル",
+  "project": "",
+  "tags": [
+   "VLM",
+   "図表理解"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T08:05:33Z"
+ },
+ {
+  "url": "2212.09662",
+  "title": "MatCha: Enhancing Visual Language Pretraining with Math Reasoning and Chart Derendering",
+  "context": "修論概要2.1：図表に特化したモデル",
+  "project": "",
+  "tags": [
+   "VLM",
+   "図表理解"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T08:05:33Z"
+ },
+ {
+  "url": "2103.00020",
+  "title": "Learning Transferable Visual Models From Natural Language Supervision",
+  "context": "修論概要2.1：VLMの視覚エンコーダの事前学習（CLIP）",
+  "project": "",
+  "tags": [
+   "VLM"
+  ],
+  "source": "chat",
+  "at": "2026-12-11T08:05:33Z"
+ }
+]
