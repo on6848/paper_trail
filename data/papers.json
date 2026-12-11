@@ -1,6 +1,191 @@
 {
- "updated": "2026-12-11T07:10:57+00:00",
+ "updated": "2026-12-11T08:00:06+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:26Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（メンタルマップ）: mental map",
+     "url": "https://doi.org/10.1006/jvlc.1995.1010"
+    },
+    {
+     "at": "2026-12-09T07:24:58Z",
+     "source": "chat",
+     "project": "修士論文",
+     "context": "差分表[17]：前後の図をそろえる考え方の出典",
+     "url": "https://doi.org/10.1006/jvlc.1995.1010"
+    },
+    {
+     "at": "2026-12-11T07:59:37Z",
+     "source": "chat",
+     "project": null,
+     "context": "メンタルマップの定義（Misueほか1995、二次確認）",
+     "url": null
+    }
+   ],
+   "title": "Layout Adjustment and the Mental Map",
+   "authors": [
+    "K. Misue",
+    "P. Eades",
+    "W. Lai",
+    "K. Sugiyama"
+   ],
+   "year": 1995,
+   "venue": "Journal of Visual Languages and Computing",
+   "abstract": null,
+   "tldr": "This paper discusses some layout adjustment methods and the preservation of the 'mental map' of the diagram, and two kinds of layout adjustments are described, an algorithm for rearranging a diagram to avoid overlapping nodes and a method aimed at changing the focus of interest of the user without destroying the mental map.",
+   "citationCount": 682,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/8f3ea4c4374a59f2625a68e9498da03195f2efc0",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "8f3ea4c4374a59f2625a68e9498da03195f2efc0",
+    "doi": "10.1006/jvlc.1995.1010"
+   },
+   "key": "doi:10.1006/jvlc.1995.1010",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:26Z",
+   "lastSeen": "2026-12-11T07:59:37Z",
+   "matchedByTitle": true
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:26Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（メンタルマップ）: mental map",
+     "url": "https://doi.org/10.1007/978-3-540-70904-6_19"
+    },
+    {
+     "at": "2026-12-11T07:59:37Z",
+     "source": "chat",
+     "project": null,
+     "context": "メンタルマップの重要度の実験（SVEN経由、二次確認）",
+     "url": null
+    }
+   ],
+   "title": "How Important Is the \"Mental Map\"? - An Empirical Investigation of a Dynamic Graph Layout Algorithm",
+   "authors": [
+    "H. Purchase",
+    "E. Hoggan",
+    "Carsten Görg"
+   ],
+   "year": 2006,
+   "venue": "International Symposium Graph Drawing and Network Visualization",
+   "abstract": null,
+   "tldr": "This paper presents the first empirical analysis of a dynamic graph layout algorithm, focusing on the assumption that maintaining the \"mental map\" between time-slices assists with the comprehension of the evolving graph.",
+   "citationCount": 190,
+   "pdf": "https://link.springer.com/content/pdf/10.1007%2F978-3-540-70904-6_19.pdf",
+   "url": "https://www.semanticscholar.org/paper/0453a1285b6c0ef64e26b5b432bc1eb536db2343",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "0453a1285b6c0ef64e26b5b432bc1eb536db2343",
+    "doi": "10.1007/978-3-540-70904-6_19"
+   },
+   "key": "doi:10.1007/978-3-540-70904-6_19",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:26Z",
+   "lastSeen": "2026-12-11T07:59:37Z",
+   "matchedByTitle": true
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:26Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（メンタルマップ）: animation vs small multiples",
+     "url": "https://doi.org/10.1109/tvcg.2010.78"
+    },
+    {
+     "at": "2026-12-11T07:59:37Z",
+     "source": "chat",
+     "project": null,
+     "context": "動的グラフのメンタルマップ保持の実験（SVEN経由、二次確認）",
+     "url": null
+    }
+   ],
+   "title": "Animation, Small Multiples, and the Effect of Mental Map Preservation in Dynamic Graphs",
+   "authors": [
+    "D. Archambault",
+    "H. Purchase",
+    "Bruno Pinaud"
+   ],
+   "year": 2011,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 299,
+   "pdf": "https://hal.inria.fr/inria-00472423/file/smallMultAnim.pdf",
+   "url": "https://www.semanticscholar.org/paper/7fa0d8b0090289c00887ef4e66983ba6cfd3d2be",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "7fa0d8b0090289c00887ef4e66983ba6cfd3d2be",
+    "doi": "10.1109/tvcg.2010.78"
+   },
+   "key": "doi:10.1109/tvcg.2010.78",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:26Z",
+   "lastSeen": "2026-12-11T07:59:37Z",
+   "matchedByTitle": true
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T20:50:20Z",
+     "source": "chat",
+     "project": null,
+     "context": "書簡ストーリーライン案に最も近い先行研究、デモの拡張元",
+     "url": "https://arxiv.org/abs/1412.6706"
+    },
+    {
+     "at": "2026-09-29T21:11:08Z",
+     "source": "chat",
+     "project": null,
+     "context": "storylineの応用例。動的グラフの構造変化をstoryline形式で表示",
+     "url": "https://arxiv.org/abs/1412.6706"
+    },
+    {
+     "at": "2026-09-29T21:12:24Z",
+     "source": "chat",
+     "project": null,
+     "context": "要約:動的グラフの構造変化を線の合流と分岐で表示。新規性:storyline手法を一般の動的ネットワークへ拡張",
+     "url": "https://arxiv.org/abs/1412.6706"
+    },
+    {
+     "at": "2026-12-11T07:59:37Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storylineの長所：小分け図・アニメと比べた時間の空間配置",
+     "url": "https://arxiv.org/abs/1412.6706"
+    }
+   ],
+   "title": "SVEN: Informative Visual Representation of Complex Dynamic Structure",
+   "authors": [
+    "Dustin Arendt",
+    "Leslie M. Blaha"
+   ],
+   "year": 2014,
+   "venue": "arXiv.org",
+   "abstract": "Abstract : Graphs change over time, and typically variations on the small multiples or animation pattern is used to convey this dynamism visually. However, both of these classical techniques have significant drawbacks, so a new approach, Storyline Visualization of Events on a Network (SVEN) is proposed. SVEN builds on storyline techniques, conveying nodes as contiguous lines over time. SVEN encodes time in a natural manner, along the horizontal axis, and optimizes the vertical placement of storylines to decrease clutter (line crossings, straightness, and bends) in the drawing. This paper demonstrates SVEN on several different flavors of real-world dynamic data, and outlines the remaining near-term future work.",
+   "tldr": "SVEN encodes time in a natural manner, along the horizontal axis, and optimizes the vertical placement of storylines to decrease clutter (line crossings, straightness, and bends) in the drawing.",
+   "citationCount": 16,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/b555c0e78682ddc1c948f4e55bd6750df570e2b0",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "arxiv": "1412.6706",
+    "s2": "b555c0e78682ddc1c948f4e55bd6750df570e2b0",
+    "doi": "10.48550/arxiv.1412.6706"
+   },
+   "key": "arxiv:1412.6706",
+   "verified": true,
+   "firstSeen": "2026-09-29T20:50:20Z",
+   "lastSeen": "2026-12-11T07:59:37Z"
+  },
   {
    "refs": [
     {
@@ -4104,47 +4289,6 @@
    "key": "doi:10.1007/978-3-642-36763-2_42",
    "verified": true,
    "firstSeen": "2026-12-03T11:54:39Z",
-   "lastSeen": "2026-12-09T07:24:58Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-03T11:54:26Z",
-     "source": "chat",
-     "project": null,
-     "context": "知覚の文献集め（メンタルマップ）: mental map",
-     "url": "https://doi.org/10.1006/jvlc.1995.1010"
-    },
-    {
-     "at": "2026-12-09T07:24:58Z",
-     "source": "chat",
-     "project": "修士論文",
-     "context": "差分表[17]：前後の図をそろえる考え方の出典",
-     "url": "https://doi.org/10.1006/jvlc.1995.1010"
-    }
-   ],
-   "title": "Layout Adjustment and the Mental Map",
-   "authors": [
-    "K. Misue",
-    "P. Eades",
-    "W. Lai",
-    "K. Sugiyama"
-   ],
-   "year": 1995,
-   "venue": "Journal of Visual Languages and Computing",
-   "abstract": null,
-   "tldr": "This paper discusses some layout adjustment methods and the preservation of the 'mental map' of the diagram, and two kinds of layout adjustments are described, an algorithm for rearranging a diagram to avoid overlapping nodes and a method aimed at changing the focus of interest of the user without destroying the mental map.",
-   "citationCount": 682,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/8f3ea4c4374a59f2625a68e9498da03195f2efc0",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "8f3ea4c4374a59f2625a68e9498da03195f2efc0",
-    "doi": "10.1006/jvlc.1995.1010"
-   },
-   "key": "doi:10.1006/jvlc.1995.1010",
-   "verified": true,
-   "firstSeen": "2026-12-03T11:54:26Z",
    "lastSeen": "2026-12-09T07:24:58Z"
   },
   {
@@ -11552,72 +11696,6 @@
     "doi": "10.1057/ivs.2009.10"
    },
    "key": "doi:10.1057/ivs.2009.10",
-   "verified": true,
-   "firstSeen": "2026-12-03T11:54:26Z",
-   "lastSeen": "2026-12-03T11:54:26Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-03T11:54:26Z",
-     "source": "chat",
-     "project": null,
-     "context": "知覚の文献集め（メンタルマップ）: mental map",
-     "url": "https://doi.org/10.1007/978-3-540-70904-6_19"
-    }
-   ],
-   "title": "How Important Is the \"Mental Map\"? - An Empirical Investigation of a Dynamic Graph Layout Algorithm",
-   "authors": [
-    "H. Purchase",
-    "E. Hoggan",
-    "Carsten Görg"
-   ],
-   "year": 2006,
-   "venue": "International Symposium Graph Drawing and Network Visualization",
-   "abstract": null,
-   "tldr": "This paper presents the first empirical analysis of a dynamic graph layout algorithm, focusing on the assumption that maintaining the \"mental map\" between time-slices assists with the comprehension of the evolving graph.",
-   "citationCount": 189,
-   "pdf": "https://link.springer.com/content/pdf/10.1007%2F978-3-540-70904-6_19.pdf",
-   "url": "https://www.semanticscholar.org/paper/0453a1285b6c0ef64e26b5b432bc1eb536db2343",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "0453a1285b6c0ef64e26b5b432bc1eb536db2343",
-    "doi": "10.1007/978-3-540-70904-6_19"
-   },
-   "key": "doi:10.1007/978-3-540-70904-6_19",
-   "verified": true,
-   "firstSeen": "2026-12-03T11:54:26Z",
-   "lastSeen": "2026-12-03T11:54:26Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-03T11:54:26Z",
-     "source": "chat",
-     "project": null,
-     "context": "知覚の文献集め（メンタルマップ）: animation vs small multiples",
-     "url": "https://doi.org/10.1109/tvcg.2010.78"
-    }
-   ],
-   "title": "Animation, Small Multiples, and the Effect of Mental Map Preservation in Dynamic Graphs",
-   "authors": [
-    "D. Archambault",
-    "H. Purchase",
-    "Bruno Pinaud"
-   ],
-   "year": 2011,
-   "venue": "IEEE Transactions on Visualization and Computer Graphics",
-   "abstract": null,
-   "tldr": null,
-   "citationCount": 298,
-   "pdf": "https://hal.inria.fr/inria-00472423/file/smallMultAnim.pdf",
-   "url": "https://www.semanticscholar.org/paper/7fa0d8b0090289c00887ef4e66983ba6cfd3d2be",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "7fa0d8b0090289c00887ef4e66983ba6cfd3d2be",
-    "doi": "10.1109/tvcg.2010.78"
-   },
-   "key": "doi:10.1109/tvcg.2010.78",
    "verified": true,
    "firstSeen": "2026-12-03T11:54:26Z",
    "lastSeen": "2026-12-03T11:54:26Z"
@@ -20977,52 +21055,6 @@
    "key": "arxiv:2008.09552",
    "verified": true,
    "firstSeen": "2026-09-29T21:09:31Z",
-   "lastSeen": "2026-09-29T21:12:24Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-09-29T20:50:20Z",
-     "source": "chat",
-     "project": null,
-     "context": "書簡ストーリーライン案に最も近い先行研究、デモの拡張元",
-     "url": "https://arxiv.org/abs/1412.6706"
-    },
-    {
-     "at": "2026-09-29T21:11:08Z",
-     "source": "chat",
-     "project": null,
-     "context": "storylineの応用例。動的グラフの構造変化をstoryline形式で表示",
-     "url": "https://arxiv.org/abs/1412.6706"
-    },
-    {
-     "at": "2026-09-29T21:12:24Z",
-     "source": "chat",
-     "project": null,
-     "context": "要約:動的グラフの構造変化を線の合流と分岐で表示。新規性:storyline手法を一般の動的ネットワークへ拡張",
-     "url": "https://arxiv.org/abs/1412.6706"
-    }
-   ],
-   "title": "SVEN: Informative Visual Representation of Complex Dynamic Structure",
-   "authors": [
-    "Dustin L. Arendt",
-    "L. Blaha"
-   ],
-   "year": 2014,
-   "venue": "arXiv.org",
-   "abstract": "Abstract : Graphs change over time, and typically variations on the small multiples or animation pattern is used to convey this dynamism visually. However, both of these classical techniques have significant drawbacks, so a new approach, Storyline Visualization of Events on a Network (SVEN) is proposed. SVEN builds on storyline techniques, conveying nodes as contiguous lines over time. SVEN encodes time in a natural manner, along the horizontal axis, and optimizes the vertical placement of storylines to decrease clutter (line crossings, straightness, and bends) in the drawing. This paper demonstrates SVEN on several different flavors of real-world dynamic data, and outlines the remaining near-term future work.",
-   "tldr": "SVEN encodes time in a natural manner, along the horizontal axis, and optimizes the vertical placement of storylines to decrease clutter (line crossings, straightness, and bends) in the drawing.",
-   "citationCount": 16,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/b555c0e78682ddc1c948f4e55bd6750df570e2b0",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "arxiv": "1412.6706",
-    "s2": "b555c0e78682ddc1c948f4e55bd6750df570e2b0"
-   },
-   "key": "arxiv:1412.6706",
-   "verified": true,
-   "firstSeen": "2026-09-29T20:50:20Z",
    "lastSeen": "2026-09-29T21:12:24Z"
   },
   {
