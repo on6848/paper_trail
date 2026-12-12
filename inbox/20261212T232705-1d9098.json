@@ -1,0 +1,123 @@
+[
+ {
+  "url": "10.1037/h0048495",
+  "title": "Elements of a theory of human problem solving",
+  "context": "2.1 Logic Theoristの証明探索の図と38/52定理の根拠",
+  "project": "",
+  "tags": [
+   "人工知能史"
+  ],
+  "source": "chat",
+  "at": "2026-12-12T23:26:56Z"
+ },
+ {
+  "url": "10.1016/0004-3702(91)90055-O",
+  "title": "On the thresholds of knowledge",
+  "context": "2.2 知識が必要な理由（知識の原理）",
+  "project": "",
+  "tags": [
+   "人工知能史"
+  ],
+  "source": "chat",
+  "at": "2026-12-12T23:26:56Z"
+ },
+ {
+  "url": "10.1016/0004-3702(79)90014-6",
+  "title": "Interactive transfer of expertise: Acquisition of new inference rules",
+  "context": "2.2 インタビューシステムの例（TEIRESIAS）",
+  "project": "",
+  "tags": [
+   "人工知能史"
+  ],
+  "source": "chat",
+  "at": "2026-12-12T23:26:56Z"
+ },
+ {
+  "url": "10.1016/S0020-7373(85)80055-9",
+  "title": "A knowledge acquisition program for expert systems based on personal construct psychology",
+  "context": "2.2 インタビューシステムの例（ETS）",
+  "project": "",
+  "tags": [
+   "人工知能史"
+  ],
+  "source": "chat",
+  "at": "2026-12-12T23:26:56Z"
+ },
+ {
+  "url": "10.1145/2347736.2347755",
+  "title": "A few useful things to know about machine learning",
+  "context": "2.3 データへの依存",
+  "project": "",
+  "tags": [
+   "機械学習"
+  ],
+  "source": "chat",
+  "at": "2026-12-12T23:26:56Z"
+ },
+ {
+  "url": "10.1109/JPROC.1998.658762",
+  "title": "Cramming more components onto integrated circuits",
+  "context": "2.3 計算機性能の向上（ムーアの法則）",
+  "project": "",
+  "tags": [
+   "人工知能史"
+  ],
+  "source": "chat",
+  "at": "2026-12-12T23:26:56Z"
+ },
+ {
+  "url": "10.1109/N-SSC.2006.4804410",
+  "title": "Progress in digital integrated electronics",
+  "context": "2.3 ムーアの1975年の修正",
+  "project": "",
+  "tags": [
+   "人工知能史"
+  ],
+  "source": "chat",
+  "at": "2026-12-12T23:26:56Z"
+ },
+ {
+  "url": "10.1038/381607a0",
+  "title": "Emergence of simple-cell receptive field properties by learning a sparse code for natural images",
+  "context": "2.3 スパースコーディング（発展）",
+  "project": "",
+  "tags": [
+   "機械学習"
+  ],
+  "source": "chat",
+  "at": "2026-12-12T23:26:56Z"
+ },
+ {
+  "url": "",
+  "title": "Deep sparse rectifier neural networks",
+  "context": "2.4 活性化関数の改良（ReLU）",
+  "project": "",
+  "tags": [
+   "深層学習"
+  ],
+  "source": "chat",
+  "at": "2026-12-12T23:26:56Z"
+ },
+ {
+  "url": "10.1038/nature14236",
+  "title": "Human-level control through deep reinforcement learning",
+  "context": "2.4 DQN",
+  "project": "",
+  "tags": [
+   "深層学習"
+  ],
+  "source": "chat",
+  "at": "2026-12-12T23:26:56Z"
+ },
+ {
+  "url": "10.1609/aimag.v40i2.2850",
+  "title": "DARPA's explainable artificial intelligence (XAI) program",
+  "context": "2.4 説明可能性",
+  "project": "",
+  "tags": [
+   "深層学習"
+  ],
+  "source": "chat",
+  "at": "2026-12-12T23:26:56Z"
+ }
+]
