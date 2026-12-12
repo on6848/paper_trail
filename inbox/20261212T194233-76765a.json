@@ -1,0 +1,57 @@
+[
+ {
+  "url": "10.1002/(SICI)1097-4571(199009)41:6<391::AID-ASI1>3.0.CO;2-9",
+  "title": "Indexing by latent semantic analysis",
+  "context": "G検定サイトのトピックモデル（LSA）の図説の出典として追加",
+  "project": "AIメトロ",
+  "tags": [
+   "トピックモデル"
+  ],
+  "source": "chat",
+  "at": "2026-12-12T19:42:26Z"
+ },
+ {
+  "url": "10.1145/312624.312649",
+  "title": "Probabilistic latent semantic indexing",
+  "context": "G検定サイトのpLSAの図説の出典として追加",
+  "project": "AIメトロ",
+  "tags": [
+   "トピックモデル"
+  ],
+  "source": "chat",
+  "at": "2026-12-12T19:42:26Z"
+ },
+ {
+  "url": "",
+  "title": "Latent Dirichlet allocation",
+  "context": "G検定サイトのLDAの生成過程とpLSAとの違いの出典",
+  "project": "AIメトロ",
+  "tags": [
+   "トピックモデル"
+  ],
+  "source": "chat",
+  "at": "2026-12-12T19:42:26Z"
+ },
+ {
+  "url": "",
+  "title": "Visualizing data using t-SNE",
+  "context": "t-SNEで近さを確率分布で表す手順の説明の出典",
+  "project": "AIメトロ",
+  "tags": [
+   "次元削減"
+  ],
+  "source": "chat",
+  "at": "2026-12-12T19:42:26Z"
+ },
+ {
+  "url": "",
+  "title": "Multidimensional scaling: I. Theory and method",
+  "context": "古典的MDS（距離の表から座標を求める）の説明の出典",
+  "project": "AIメトロ",
+  "tags": [
+   "次元削減"
+  ],
+  "source": "chat",
+  "at": "2026-12-12T19:42:26Z"
+ }
+]
