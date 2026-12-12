@@ -1,6 +1,169 @@
 {
- "updated": "2026-12-12T09:18:03+00:00",
+ "updated": "2026-12-12T19:42:53+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-12T19:42:26Z",
+     "source": "chat",
+     "project": "AIメトロ",
+     "context": "G検定サイトのトピックモデル（LSA）の図説の出典として追加",
+     "url": "https://doi.org/10.1002/(sici)1097-4571(199009)41:6"
+    }
+   ],
+   "title": "Indexing by Latent Semantic Analysis",
+   "authors": [
+    "S. Deerwester",
+    "S. Dumais",
+    "G. Furnas",
+    "T. Landauer",
+    "R. Harshman"
+   ],
+   "year": 1990,
+   "venue": "Journal of the American Society for Information Science",
+   "abstract": null,
+   "tldr": "A new method for automatic indexing and retrieval to take advantage of implicit higher-order structure in the association of terms with documents (“semantic structure”) in order to improve the detection of relevant documents on the basis of terms found in queries.",
+   "citationCount": 12012,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/164125a65d42a791d2c1e108559344caef96d08b",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "164125a65d42a791d2c1e108559344caef96d08b",
+    "doi": "10.1002/(sici)1097-4571(199009)41:6%3c391::aid-asi1%3e3.0.co;2-9"
+   },
+   "key": "doi:10.1002/(sici)1097-4571(199009)41:6%3c391::aid-asi1%3e3.0.co;2-9",
+   "verified": true,
+   "firstSeen": "2026-12-12T19:42:26Z",
+   "lastSeen": "2026-12-12T19:42:26Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-12T19:42:26Z",
+     "source": "chat",
+     "project": "AIメトロ",
+     "context": "G検定サイトのpLSAの図説の出典として追加",
+     "url": "https://doi.org/10.1145/312624.312649"
+    }
+   ],
+   "title": "Probabilistic latent semantic indexing",
+   "authors": [
+    "Thomas Hofmann"
+   ],
+   "year": 1999,
+   "venue": "Annual International ACM SIGIR Conference on Research and Development in Information Retrieval",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 4307,
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/312624.312649",
+   "url": "https://www.semanticscholar.org/paper/69a2479a49154e3bd51e44e636ab5692ed20b142",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "69a2479a49154e3bd51e44e636ab5692ed20b142",
+    "doi": "10.1145/312624.312649"
+   },
+   "key": "doi:10.1145/312624.312649",
+   "verified": true,
+   "firstSeen": "2026-12-12T19:42:26Z",
+   "lastSeen": "2026-12-12T19:42:26Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-12T19:42:26Z",
+     "source": "chat",
+     "project": "AIメトロ",
+     "context": "G検定サイトのLDAの生成過程とpLSAとの違いの出典",
+     "url": null
+    }
+   ],
+   "title": "Latent Dirichlet Allocation",
+   "authors": [
+    "Si Chen",
+    "Yufei Wang"
+   ],
+   "year": 2009,
+   "venue": null,
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 42183,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/4574d77fff19e093782178595a8988a7f3aa1969",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "4574d77fff19e093782178595a8988a7f3aa1969"
+   },
+   "key": "s2:4574d77fff19e093782178595a8988a7f3aa1969",
+   "verified": true,
+   "firstSeen": "2026-12-12T19:42:26Z",
+   "lastSeen": "2026-12-12T19:42:26Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-12T19:42:26Z",
+     "source": "chat",
+     "project": "AIメトロ",
+     "context": "t-SNEで近さを確率分布で表す手順の説明の出典",
+     "url": null
+    }
+   ],
+   "title": "Visualizing Data using t-SNE",
+   "authors": [
+    "L. van der Maaten",
+    "Geoffrey E. Hinton"
+   ],
+   "year": 2008,
+   "venue": null,
+   "abstract": null,
+   "tldr": "A new technique called t-SNE that visualizes high-dimensional data by giving each datapoint a location in a two or three-dimensional map, a variation of Stochastic Neighbor Embedding that is much easier to optimize, and produces significantly better visualizations by reducing the tendency to crowd points together in the center of the map.",
+   "citationCount": 53464,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/1c46943103bd7b7a2c7be86859995a4144d1938b",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "1c46943103bd7b7a2c7be86859995a4144d1938b"
+   },
+   "key": "s2:1c46943103bd7b7a2c7be86859995a4144d1938b",
+   "verified": true,
+   "firstSeen": "2026-12-12T19:42:26Z",
+   "lastSeen": "2026-12-12T19:42:26Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-12T19:42:26Z",
+     "source": "chat",
+     "project": "AIメトロ",
+     "context": "古典的MDS（距離の表から座標を求める）の説明の出典",
+     "url": null
+    }
+   ],
+   "title": "Multidimensional scaling: I. Theory and method",
+   "authors": [
+    "W. Torgerson"
+   ],
+   "year": 1952,
+   "venue": null,
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 2414,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/16e0ed03f6fd71559965accf035ed8ca0c05fbed",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "16e0ed03f6fd71559965accf035ed8ca0c05fbed",
+    "doi": "10.1007/bf02288916"
+   },
+   "key": "doi:10.1007/bf02288916",
+   "verified": true,
+   "firstSeen": "2026-12-12T19:42:26Z",
+   "lastSeen": "2026-12-12T19:42:26Z"
+  },
   {
    "refs": [
     {
