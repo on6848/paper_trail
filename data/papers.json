@@ -1,6 +1,402 @@
 {
- "updated": "2026-12-12T23:28:31+00:00",
+ "updated": "2026-12-12T23:52:21+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-12T23:50:53Z",
+     "source": "chat",
+     "project": null,
+     "context": "3.1 k近傍法（発展）",
+     "url": "https://doi.org/10.1109/tit.1967.1053964"
+    }
+   ],
+   "title": "Nearest neighbor pattern classification",
+   "authors": [
+    "T. Cover",
+    "P. Hart"
+   ],
+   "year": 1967,
+   "venue": "IEEE Transactions on Information Theory",
+   "abstract": null,
+   "tldr": "The nearest neighbor decision rule assigns to an unclassified sample point the classification of the nearest of a set of previously classified points, so it may be said that half the classification information in an infinite sample set is contained in the nearest neighbor.",
+   "citationCount": 17301,
+   "pdf": "http://ssg.mit.edu/cal/abs/2000_spring/np_dens/classification/cover67.pdf",
+   "url": "https://www.semanticscholar.org/paper/0efb841403aa6252b39ae6975c1cc5410554ef7b",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "0efb841403aa6252b39ae6975c1cc5410554ef7b",
+    "doi": "10.1109/tit.1967.1053964"
+   },
+   "key": "doi:10.1109/tit.1967.1053964",
+   "verified": true,
+   "firstSeen": "2026-12-12T23:50:53Z",
+   "lastSeen": "2026-12-12T23:50:53Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-12T23:50:53Z",
+     "source": "chat",
+     "project": null,
+     "context": "3.1 マルチラベル分類",
+     "url": "https://doi.org/10.4018/jdwm.2007070101"
+    }
+   ],
+   "title": "Multi-Label Classification: An Overview",
+   "authors": [
+    "Grigorios Tsoumakas",
+    "I. Katakis"
+   ],
+   "year": 2007,
+   "venue": "International Journal of Data Warehousing and Mining",
+   "abstract": "Multi-label classification methods are increasingly required by modern applications, such as protein function classification, music categorization, and semantic scene classification. This article introduces the task of multi-label classification, organizes the sparse related literature into a structured presentation and performs comparative experimental results of certain multilabel classification methods. It also contributes the definition of concepts for the quantification of the multi-label nature of a data set.",
+   "tldr": "The task of multi-label classification is introduced, the sparse related literature is organizes into a structured presentation and comparative experimental results of certain multilabel classification methods are performed.",
+   "citationCount": 3100,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/a6ccfe1ac31444fb5a0d32b58182e0fb1b17c0e4",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "a6ccfe1ac31444fb5a0d32b58182e0fb1b17c0e4",
+    "doi": "10.4018/jdwm.2007070101"
+   },
+   "key": "doi:10.4018/jdwm.2007070101",
+   "verified": true,
+   "firstSeen": "2026-12-12T23:50:53Z",
+   "lastSeen": "2026-12-12T23:50:53Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-12T23:50:53Z",
+     "source": "chat",
+     "project": null,
+     "context": "3.2 PCAとSVDの関係",
+     "url": "https://doi.org/10.1098/rsta.2015.0202"
+    }
+   ],
+   "title": "Principal component analysis: a review and recent developments",
+   "authors": [
+    "I. Jolliffe",
+    "J. Cadima"
+   ],
+   "year": 2016,
+   "venue": "Philosophical Transactions of the Royal Society A: Mathematical, Physical and Engineering Sciences",
+   "abstract": null,
+   "tldr": "The basic ideas of PCA are introduced, discussing what it can and cannot do, and some variants of the technique have been developed that are tailored to various different data types and structures.",
+   "citationCount": 10837,
+   "pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4792409/",
+   "url": "https://www.semanticscholar.org/paper/5bc875d65df812f9617d8ba508c1c85f4d219b19",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "5bc875d65df812f9617d8ba508c1c85f4d219b19",
+    "doi": "10.1098/rsta.2015.0202"
+   },
+   "key": "doi:10.1098/rsta.2015.0202",
+   "verified": true,
+   "firstSeen": "2026-12-12T23:50:53Z",
+   "lastSeen": "2026-12-12T23:50:53Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-12T23:50:53Z",
+     "source": "chat",
+     "project": null,
+     "context": "3.2 推薦の方式",
+     "url": "https://doi.org/10.1109/tkde.2005.99"
+    }
+   ],
+   "title": "Toward the next generation of recommender systems: a survey of the state-of-the-art and possible extensions",
+   "authors": [
+    "G. Adomavicius",
+    "A. Tuzhilin"
+   ],
+   "year": 2005,
+   "venue": "IEEE Transactions on Knowledge and Data Engineering",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 11039,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/a51b7816d47a3985328531fdac8ca8a902fc6fb5",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "a51b7816d47a3985328531fdac8ca8a902fc6fb5",
+    "doi": "10.1109/tkde.2005.99"
+   },
+   "key": "doi:10.1109/tkde.2005.99",
+   "verified": true,
+   "firstSeen": "2026-12-12T23:50:53Z",
+   "lastSeen": "2026-12-12T23:50:53Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-12T23:50:53Z",
+     "source": "chat",
+     "project": null,
+     "context": "3.2 SVDの低ランク近似",
+     "url": "https://doi.org/10.1007/bf02288367"
+    }
+   ],
+   "title": "The approximation of one matrix by another of lower rank",
+   "authors": [
+    "C. Eckart",
+    "G. Young"
+   ],
+   "year": 1936,
+   "venue": null,
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 4701,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/8112c4305b88d85199267e9e03d3a0aca4432059",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "8112c4305b88d85199267e9e03d3a0aca4432059",
+    "doi": "10.1007/bf02288367"
+   },
+   "key": "doi:10.1007/bf02288367",
+   "verified": true,
+   "firstSeen": "2026-12-12T23:50:53Z",
+   "lastSeen": "2026-12-12T23:50:53Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-12T23:50:53Z",
+     "source": "chat",
+     "project": null,
+     "context": "3.3 SARSAの収束条件（発展）",
+     "url": null
+    }
+   ],
+   "title": "Convergence Results for Single-Step On-Policy Reinforcement-Learning Algorithms",
+   "authors": [
+    "Satinder Singh",
+    "T. Jaakkola",
+    "M. Littman",
+    "Csaba Szepesvari"
+   ],
+   "year": 2000,
+   "venue": "Machine-mediated learning",
+   "abstract": null,
+   "tldr": "This paper examines the convergence of single-step on-policy RL algorithms for control with both decaying exploration and persistent exploration and provides examples of exploration strategies that result in convergence to both optimal values and optimal policies.",
+   "citationCount": 765,
+   "pdf": "https://link.springer.com/content/pdf/10.1023/A:1007678930559.pdf",
+   "url": "https://www.semanticscholar.org/paper/712ec1bd9287ac210a7630ce03ca2b0930ebd351",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "712ec1bd9287ac210a7630ce03ca2b0930ebd351",
+    "doi": "10.1023/a:1007678930559"
+   },
+   "key": "doi:10.1023/a:1007678930559",
+   "verified": true,
+   "firstSeen": "2026-12-12T23:50:53Z",
+   "lastSeen": "2026-12-12T23:50:53Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-12T23:50:53Z",
+     "source": "chat",
+     "project": null,
+     "context": "3.3 強化学習の課題",
+     "url": null
+    }
+   ],
+   "title": "Challenges of real-world reinforcement learning: definitions, benchmarks and analysis",
+   "authors": [
+    "Gabriel Dulac-Arnold",
+    "N. Levine",
+    "Daniel J. Mankowitz",
+    "Jerry Li",
+    "Cosmin Paduraru",
+    "Sven Gowal",
+    "T. Hester"
+   ],
+   "year": 2021,
+   "venue": "Machine-mediated learning",
+   "abstract": null,
+   "tldr": "This work identifies and formalizes a series of independent challenges that embody the difficulties that must be addressed for RL to be commonly deployed in real-world systems and proposes an as an open-source benchmark.",
+   "citationCount": 933,
+   "pdf": "https://link.springer.com/content/pdf/10.1007/s10994-021-05961-4.pdf",
+   "url": "https://www.semanticscholar.org/paper/5f1adc14a77fb61aa463fac728397bd32e00b617",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "5f1adc14a77fb61aa463fac728397bd32e00b617",
+    "doi": "10.1007/s10994-021-05961-4"
+   },
+   "key": "doi:10.1007/s10994-021-05961-4",
+   "verified": true,
+   "firstSeen": "2026-12-12T23:50:53Z",
+   "lastSeen": "2026-12-12T23:50:53Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-12T23:50:53Z",
+     "source": "chat",
+     "project": null,
+     "context": "3.3 実環境での学習の難しさ",
+     "url": null
+    }
+   ],
+   "title": "Reinforcement learning in robotics: A survey",
+   "authors": [
+    "Jens Kober",
+    "J. Bagnell",
+    "Jan Peters"
+   ],
+   "year": 2013,
+   "venue": "Int. J. Robotics Res.",
+   "abstract": "Reinforcement learning offers to robotics a framework and set of tools for the design of sophisticated and hard-to-engineer behaviors. Conversely, the challenges of robotic problems provide both inspiration, impact, and validation for developments in reinforcement learning. The relationship between disciplines has sufficient promise to be likened to that between physics and mathematics. In this article, we attempt to strengthen the links between the two research communities by providing a survey of work in reinforcement learning for behavior generation in robots. We highlight both key challenges in robot reinforcement learning as well as notable successes. We discuss how contributions tamed the complexity of the domain and study the role of algorithms, representations, and prior knowledge in achieving these successes. As a result, a particular focus of our paper lies on the choice between model-based and model-free as well as between value-function-based and policy-search methods. By analyzing a simple problem in some detail we demonstrate how reinforcement learning approaches may be profitably applied, and we note throughout open questions and the tremendous potential for future research.",
+   "tldr": "This article attempts to strengthen the links between the two research communities by providing a survey of work in reinforcement learning for behavior generation in robots by highlighting both key challenges in robot reinforcement learning as well as notable successes.",
+   "citationCount": 4024,
+   "pdf": "https://doi.org/10.1184/r1/6560648",
+   "url": "https://www.semanticscholar.org/paper/65438e0ba226c1f97bd8a36333ebc3297b1a32fd",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "65438e0ba226c1f97bd8a36333ebc3297b1a32fd",
+    "doi": "10.1177/0278364913495721"
+   },
+   "key": "doi:10.1177/0278364913495721",
+   "verified": true,
+   "firstSeen": "2026-12-12T23:50:53Z",
+   "lastSeen": "2026-12-12T23:50:53Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-12T23:50:53Z",
+     "source": "chat",
+     "project": null,
+     "context": "3.3 Q学習の収束条件",
+     "url": "https://doi.org/10.1007/bf00992698"
+    }
+   ],
+   "title": "Q-learning",
+   "authors": [
+    "C. Watkins",
+    "P. Dayan"
+   ],
+   "year": 1992,
+   "venue": "Machine-mediated learning",
+   "abstract": null,
+   "tldr": "This paper presents and proves in detail a convergence theorem forQ-learning based on that outlined in Watkins (1989), showing thatQ-learning converges to the optimum action-values with probability 1 so long as all actions are repeatedly sampled in all states and the action-values are represented discretely.",
+   "citationCount": 645,
+   "pdf": "https://link.springer.com/content/pdf/10.1007/BF00992698.pdf",
+   "url": "https://www.semanticscholar.org/paper/03b7e51c52084ac1db5118342a00b5fbcfc587aa",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "03b7e51c52084ac1db5118342a00b5fbcfc587aa",
+    "doi": "10.1007/bf00992698"
+   },
+   "key": "doi:10.1007/bf00992698",
+   "verified": true,
+   "firstSeen": "2026-12-12T23:50:53Z",
+   "lastSeen": "2026-12-12T23:50:53Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-12T23:50:53Z",
+     "source": "chat",
+     "project": null,
+     "context": "3.4 バイアスとバリアンス",
+     "url": "https://doi.org/10.1162/neco.1992.4.1.1"
+    }
+   ],
+   "title": "Neural Networks and the Bias/Variance Dilemma",
+   "authors": [
+    "S. Geman",
+    "E. Bienenstock",
+    "R. Doursat"
+   ],
+   "year": 1992,
+   "venue": "Neural Computation",
+   "abstract": null,
+   "tldr": "It is suggested that current-generation feedforward neural networks are largely inadequate for difficult problems in machine perception and machine learning, regardless of parallel-versus-serial hardware or other implementation issues.",
+   "citationCount": 4208,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/a34e35dbbc6911fa7b94894dffdc0076a261b6f0",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "a34e35dbbc6911fa7b94894dffdc0076a261b6f0",
+    "doi": "10.1162/neco.1992.4.1.1"
+   },
+   "key": "doi:10.1162/neco.1992.4.1.1",
+   "verified": true,
+   "firstSeen": "2026-12-12T23:50:53Z",
+   "lastSeen": "2026-12-12T23:50:53Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-12T23:50:53Z",
+     "source": "chat",
+     "project": null,
+     "context": "3.4 不均衡データの評価",
+     "url": "https://doi.org/10.1109/tkde.2008.239"
+    }
+   ],
+   "title": "Learning from Imbalanced Data",
+   "authors": [
+    "Hai-Bo He",
+    "E. A. Garcia"
+   ],
+   "year": 2009,
+   "venue": "IEEE Transactions on Knowledge and Data Engineering",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 4788,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/6a97303b92477d95d1e6acf7b443ebe19a6beb60",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "6a97303b92477d95d1e6acf7b443ebe19a6beb60",
+    "doi": "10.1109/tkde.2008.239"
+   },
+   "key": "doi:10.1109/tkde.2008.239",
+   "verified": true,
+   "firstSeen": "2026-12-12T23:50:53Z",
+   "lastSeen": "2026-12-12T23:50:53Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-12T23:50:53Z",
+     "source": "chat",
+     "project": null,
+     "context": "3.4 PR曲線（発展）",
+     "url": "https://doi.org/10.1371/journal.pone.0118432"
+    }
+   ],
+   "title": "The Precision-Recall Plot Is More Informative than the ROC Plot When Evaluating Binary Classifiers on Imbalanced Datasets",
+   "authors": [
+    "Takaya Saito",
+    "M. Rehmsmeier"
+   ],
+   "year": 2015,
+   "venue": "PLoS ONE",
+   "abstract": "Binary classifiers are routinely evaluated with performance measures such as sensitivity and specificity, and performance is frequently illustrated with Receiver Operating Characteristics (ROC) plots. Alternative measures such as positive predictive value (PPV) and the associated Precision/Recall (PRC) plots are used less frequently. Many bioinformatics studies develop and evaluate classifiers that are to be applied to strongly imbalanced datasets in which the number of negatives outweighs the number of positives significantly. While ROC plots are visually appealing and provide an overview of a classifier's performance across a wide range of specificities, one can ask whether ROC plots could be misleading when applied in imbalanced classification scenarios. We show here that the visual interpretability of ROC plots in the context of imbalanced datasets can be deceptive with respect to conclusions about the reliability of classification performance, owing to an intuitive but wrong interpretation of specificity. PRC plots, on the other hand, can provide the viewer with an accurate prediction of future classification performance due to the fact that they evaluate the fraction of true positives among positive predictions. Our findings have potential implications for the interpretation of a large number of studies that use ROC plots on imbalanced datasets.",
+   "tldr": "It is shown that the visual interpretability of ROC plots in the context of imbalanced datasets can be deceptive with respect to conclusions about the reliability of classification performance, owing to an intuitive but wrong interpretation of specificity.",
+   "citationCount": 6082,
+   "pdf": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0118432&type=printable",
+   "url": "https://www.semanticscholar.org/paper/904627c2d5a91ab8cb1b682e42f06f1ca192aea6",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "904627c2d5a91ab8cb1b682e42f06f1ca192aea6",
+    "doi": "10.1371/journal.pone.0118432"
+   },
+   "key": "doi:10.1371/journal.pone.0118432",
+   "verified": true,
+   "firstSeen": "2026-12-12T23:50:53Z",
+   "lastSeen": "2026-12-12T23:50:53Z"
+  },
   {
    "refs": [
     {
