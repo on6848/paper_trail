@@ -1,6 +1,522 @@
 {
- "updated": "2026-12-12T19:42:53+00:00",
+ "updated": "2026-12-12T21:41:11+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-09T22:20:59Z",
+     "source": "chat",
+     "project": null,
+     "context": "G検定サイト第1章：中国語の部屋の出典",
+     "url": null
+    },
+    {
+     "at": "2026-12-12T21:40:07Z",
+     "source": "chat",
+     "project": "AIメトロ",
+     "context": "強いAI・弱いAI、中国語の部屋、機能主義への反論",
+     "url": "https://doi.org/10.1017/s0140525x00005756"
+    }
+   ],
+   "title": "Minds, brains, and programs",
+   "authors": [
+    "J. Searle"
+   ],
+   "year": 1980,
+   "venue": "Behavioral and Brain Sciences",
+   "abstract": null,
+   "tldr": "Only a machine could think, and only very special kinds of machines, namely brains and machines with internal causal powers equivalent to those of brains, are suggested to be sufficient for thinking.",
+   "citationCount": 6066,
+   "pdf": "http://cogprints.org/7150/1/10.1.1.83.5248.pdf",
+   "url": "https://www.semanticscholar.org/paper/bfa035c0e723f8f540500db038ca6e26d599029d",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "bfa035c0e723f8f540500db038ca6e26d599029d",
+    "doi": "10.1017/s0140525x00005756"
+   },
+   "key": "doi:10.1017/s0140525x00005756",
+   "verified": true,
+   "firstSeen": "2026-12-09T22:20:59Z",
+   "lastSeen": "2026-12-12T21:40:07Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-12T21:40:07Z",
+     "source": "chat",
+     "project": "AIメトロ",
+     "context": "第1章：知能の定義が定まらない理由の根拠",
+     "url": "https://doi.org/10.1007/s11023-007-9079-x"
+    }
+   ],
+   "title": "Universal Intelligence: A Definition of Machine Intelligence",
+   "authors": [
+    "S. Legg",
+    "Marcus Hutter"
+   ],
+   "year": 2007,
+   "venue": "Minds and Machines",
+   "abstract": "A fundamental problem in artificial intelligence is that nobody really knows what intelligence is. The problem is especially acute when we need to consider artificial systems which are significantly different to humans. In this paper we approach this problem in the following way: we take a number of well known informal definitions of human intelligence that have been given by experts, and extract their essential features. These are then mathematically formalised to produce a general measure of intelligence for arbitrary machines. We believe that this equation formally captures the concept of machine intelligence in the broadest reasonable sense. We then show how this formal definition is related to the theory of universal optimal learning agents. Finally, we survey the many other tests and definitions of intelligence that have been proposed for machines.",
+   "tldr": "A number of well known informal definitions of human intelligence are taken, and mathematically formalised to produce a general measure of intelligence for arbitrary machines that formally captures the concept of machine intelligence in the broadest reasonable sense.",
+   "citationCount": 831,
+   "pdf": "https://arxiv.org/pdf/0712.3329",
+   "url": "https://www.semanticscholar.org/paper/8e8ec502208f29ee9f78ded19226578e027ecd16",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "8e8ec502208f29ee9f78ded19226578e027ecd16",
+    "arxiv": "0712.3329",
+    "doi": "10.1007/s11023-007-9079-x"
+   },
+   "key": "arxiv:0712.3329",
+   "verified": true,
+   "firstSeen": "2026-12-12T21:40:07Z",
+   "lastSeen": "2026-12-12T21:40:07Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-12T21:40:07Z",
+     "source": "chat",
+     "project": "AIメトロ",
+     "context": "第1章発展欄：コモンセンス推論",
+     "url": "https://doi.org/10.1145/2701413"
+    }
+   ],
+   "title": "Commonsense reasoning and commonsense knowledge in artificial intelligence",
+   "authors": [
+    "Ernest Davis",
+    "G. Marcus"
+   ],
+   "year": 2015,
+   "venue": "Communications of the ACM",
+   "abstract": null,
+   "tldr": "AI has seen great advances of many kinds recently, but there is one critical area where progress has been extremely slow: ordinary commonsense.",
+   "citationCount": 546,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/2bf2c3598f1ee3a2fa22185cb2aaeb425de004ad",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "2bf2c3598f1ee3a2fa22185cb2aaeb425de004ad",
+    "doi": "10.1145/2701413"
+   },
+   "key": "doi:10.1145/2701413",
+   "verified": true,
+   "firstSeen": "2026-12-12T21:40:07Z",
+   "lastSeen": "2026-12-12T21:40:07Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-12T21:40:07Z",
+     "source": "chat",
+     "project": "AIメトロ",
+     "context": "第1章発展欄：物理記号システム仮説（計算主義）",
+     "url": "https://doi.org/10.1145/360018.360022"
+    }
+   ],
+   "title": "Computer science as empirical inquiry: symbols and search",
+   "authors": [
+    "A. Newell",
+    "H. Simon"
+   ],
+   "year": 1976,
+   "venue": "CACM",
+   "abstract": null,
+   "tldr": "Computer science is the study of the phenomena surrounding computers; the machine—not just the hardware, but the programmed, living machine—is the organism the authors study.",
+   "citationCount": 2845,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/af465996da89a302fae95c2fe22e54d2b79e4ac3",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "af465996da89a302fae95c2fe22e54d2b79e4ac3",
+    "doi": "10.1145/360018.360022"
+   },
+   "key": "doi:10.1145/360018.360022",
+   "verified": true,
+   "firstSeen": "2026-12-12T21:40:07Z",
+   "lastSeen": "2026-12-12T21:40:07Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-12T21:40:07Z",
+     "source": "chat",
+     "project": "AIメトロ",
+     "context": "第1章発展欄：哲学的ゾンビ",
+     "url": "https://doi.org/10.1093/aristoteliansupp/48.1.135"
+    }
+   ],
+   "title": "Zombies v. Materialists",
+   "authors": [
+    "R. Kirk",
+    "J. E. Squires"
+   ],
+   "year": 1974,
+   "venue": null,
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 173,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/2100ef40dde76df098997451c384aa1a58d9a1f4",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "2100ef40dde76df098997451c384aa1a58d9a1f4",
+    "doi": "10.1093/aristoteliansupp/48.1.135"
+   },
+   "key": "doi:10.1093/aristoteliansupp/48.1.135",
+   "verified": true,
+   "firstSeen": "2026-12-12T21:40:07Z",
+   "lastSeen": "2026-12-12T21:40:07Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-12T21:40:07Z",
+     "source": "chat",
+     "project": "AIメトロ",
+     "context": "第1章発展欄：拡張された心",
+     "url": "https://doi.org/10.1093/analys/58.1.7"
+    }
+   ],
+   "title": "The Extended Mind",
+   "authors": [
+    "A. Clark",
+    "D. Chalmers"
+   ],
+   "year": 1998,
+   "venue": "Analysis",
+   "abstract": "Where does the mind stop and the rest of the world begin? The question invites two standard replies. Some accept the intuitive demarcations of skin and skull, and say that what is outside the body is outside the mind. Others are impressed by arguments suggesting that the meaning of our words \"just ain't in the head\", and hold that this externalism about meaning carries over into an externalism about mind. We propose to pursue a third position. We will advocate an externalism about mind, but one that is in no way grounded in the debatable role of external reference in fixing the contents of our mental states. Rather, we advocate an *active externalism*, based on the active role of the environment in driving cognitive processes.",
+   "tldr": null,
+   "citationCount": 6356,
+   "pdf": "https://era.ed.ac.uk/bitstreams/aac16bf6-a3d8-4112-aeba-e442b164209e/download",
+   "url": "https://www.semanticscholar.org/paper/1be3feeb17c3520fbac6b5b652aa41feea596b2f",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "1be3feeb17c3520fbac6b5b652aa41feea596b2f",
+    "doi": "10.1093/analys/58.1.7"
+   },
+   "key": "doi:10.1093/analys/58.1.7",
+   "verified": true,
+   "firstSeen": "2026-12-12T21:40:07Z",
+   "lastSeen": "2026-12-12T21:40:07Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-12T21:40:07Z",
+     "source": "chat",
+     "project": "AIメトロ",
+     "context": "拡張された心への反論",
+     "url": "https://doi.org/10.1080/09515080120033571"
+    }
+   ],
+   "title": "The bounds of cognition",
+   "authors": [
+    "F. Adams",
+    "K. Aizawa"
+   ],
+   "year": 2001,
+   "venue": null,
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 903,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/d729002d45c826ea6d61d3f4b23c58b2791336fa",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "d729002d45c826ea6d61d3f4b23c58b2791336fa",
+    "doi": "10.1080/09515080120033571"
+   },
+   "key": "doi:10.1080/09515080120033571",
+   "verified": true,
+   "firstSeen": "2026-12-12T21:40:07Z",
+   "lastSeen": "2026-12-12T21:40:07Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-12T21:40:07Z",
+     "source": "chat",
+     "project": "AIメトロ",
+     "context": "第1章発展欄：身体性認知とロボット",
+     "url": "https://doi.org/10.1016/0004-3702(91)90053-m"
+    }
+   ],
+   "title": "Intelligence without Representation",
+   "authors": [
+    "R. Brooks"
+   ],
+   "year": 1991,
+   "venue": "Artificial Intelligence",
+   "abstract": null,
+   "tldr": "The fundamental decomposition of the intelligent system is not into independent information processing units which must interface with each other via representations, but into independent and parallel activity producers which all interface directly to the world through perception and action.",
+   "citationCount": 5632,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/74f05cd2e847a0472a28c475c78d1654422903a5",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "74f05cd2e847a0472a28c475c78d1654422903a5",
+    "doi": "10.1016/0004-3702(91)90053-m"
+   },
+   "key": "doi:10.1016/0004-3702(91)90053-m",
+   "verified": true,
+   "firstSeen": "2026-12-12T21:40:07Z",
+   "lastSeen": "2026-12-12T21:40:07Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-12T21:40:07Z",
+     "source": "chat",
+     "project": "AIメトロ",
+     "context": "第1章発展欄：意識の説明",
+     "url": "https://doi.org/10.2307/2183914"
+    }
+   ],
+   "title": "What Is It Like to Be a Bat?",
+   "authors": [
+    "Thomas Nagel"
+   ],
+   "year": 1974,
+   "venue": "The Philosophical Review",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 4704,
+   "pdf": null,
+   "url": "https://doi.org/10.2307/2183914",
+   "metaSource": "crossref",
+   "ids": {
+    "doi": "10.2307/2183914"
+   },
+   "key": "doi:10.2307/2183914",
+   "verified": true,
+   "firstSeen": "2026-12-12T21:40:07Z",
+   "lastSeen": "2026-12-12T21:40:07Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-12T21:40:07Z",
+     "source": "chat",
+     "project": "AIメトロ",
+     "context": "第1章発展欄：現象的意識とアクセス意識",
+     "url": "https://doi.org/10.1017/s0140525x00038188"
+    }
+   ],
+   "title": "On a confusion about a function of consciousness",
+   "authors": [
+    "N. Block"
+   ],
+   "year": 1995,
+   "venue": "Behavioral and Brain Sciences",
+   "abstract": null,
+   "tldr": "This target article uses as an example a form of reasoning about a function of “consciousness” based on the phenomenon of blindsight, where an obvious function of the machinery of accessconsciousness is illicitly transferred to phenomenal consciousness.",
+   "citationCount": 2539,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/6d2d514638ed5d1b9221118bf5fb5393ff7aec09",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "6d2d514638ed5d1b9221118bf5fb5393ff7aec09",
+    "doi": "10.1017/s0140525x00038188"
+   },
+   "key": "doi:10.1017/s0140525x00038188",
+   "verified": true,
+   "firstSeen": "2026-12-12T21:40:07Z",
+   "lastSeen": "2026-12-12T21:40:07Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-12T21:40:07Z",
+     "source": "chat",
+     "project": "AIメトロ",
+     "context": "第1章発展欄：汎用性と知能の測定",
+     "url": "https://arxiv.org/abs/1911.01547"
+    }
+   ],
+   "title": "On the Measure of Intelligence",
+   "authors": [
+    "F. Chollet"
+   ],
+   "year": 2019,
+   "venue": "arXiv.org",
+   "abstract": "To make deliberate progress towards more intelligent and more human-like artificial systems, we need to be following an appropriate feedback signal: we need to be able to define and evaluate intelligence in a way that enables comparisons between two systems, as well as comparisons with humans. Over the past hundred years, there has been an abundance of attempts to define and measure intelligence, across both the fields of psychology and AI. We summarize and critically assess these definitions and evaluation approaches, while making apparent the two historical conceptions of intelligence that have implicitly guided them. We note that in practice, the contemporary AI community still gravitates towards benchmarking intelligence by comparing the skill exhibited by AIs and humans at specific tasks such as board games and video games. We argue that solely measuring skill at any given task falls short of measuring intelligence, because skill is heavily modulated by prior knowledge and experience: unlimited priors or unlimited training data allow experimenters to \"buy\" arbitrary levels of skills for a system, in a way that masks the system's own generalization power. We then articulate a new formal definition of intelligence based on Algorithmic Information Theory, describing intelligence as skill-acquisition efficiency and highlighting the concepts of scope, generalization difficulty, priors, and experience. Using this definition, we propose a set of guidelines for what a general AI benchmark should look like. Finally, we present a benchmark closely following these guidelines, the Abstraction and Reasoning Corpus (ARC), built upon an explicit set of priors designed to be as close as possible to innate human priors. We argue that ARC can be used to measure a human-like form of general fluid intelligence and that it enables fair general intelligence comparisons between AI systems and humans.",
+   "tldr": "A new formal definition of intelligence is articulate, describing intelligence as skill-acquisition efficiency and highlighting the concepts of scope, generalization difficulty, priors, and experience, and a set of guidelines for what a general AI benchmark should look like are proposed.",
+   "citationCount": 0,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/261c25adc19c2d107403913e464ad5520a56a261",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "261c25adc19c2d107403913e464ad5520a56a261",
+    "arxiv": "1911.01547",
+    "doi": "10.48550/arxiv.1911.01547"
+   },
+   "key": "arxiv:1911.01547",
+   "verified": true,
+   "firstSeen": "2026-12-12T21:40:07Z",
+   "lastSeen": "2026-12-12T21:40:07Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-12T21:40:07Z",
+     "source": "chat",
+     "project": "AIメトロ",
+     "context": "第1章発展欄：機能主義（パトナム）",
+     "url": null
+    }
+   ],
+   "title": "On the proper domain of psychological predicates",
+   "authors": [
+    "Carrie Figdor"
+   ],
+   "year": 2017,
+   "venue": "Synthese",
+   "abstract": null,
+   "tldr": "This paper argues that claims that neurons prefer, plants and fruit flies decide, and bacteria communicate linguistically should enjoy default literal interpretation, and that reports of psychological properties in non-humans are as straightforward as they seem.",
+   "citationCount": 17,
+   "pdf": "https://philpapers.org/archive/FIGOTP.pdf",
+   "url": "https://www.semanticscholar.org/paper/177d6fe87ddc6058c5989f845695ae0668094390",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "177d6fe87ddc6058c5989f845695ae0668094390",
+    "doi": "10.1007/s11229-014-0603-2"
+   },
+   "key": "doi:10.1007/s11229-014-0603-2",
+   "verified": true,
+   "firstSeen": "2026-12-12T21:40:07Z",
+   "lastSeen": "2026-12-12T21:40:07Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-12T21:40:07Z",
+     "source": "chat",
+     "project": "AIメトロ",
+     "context": "機能主義への反論（中国国民の思考実験）",
+     "url": null
+    }
+   ],
+   "title": "Troubles with functionalism",
+   "authors": [
+    "N. Block"
+   ],
+   "year": 1993,
+   "venue": null,
+   "abstract": null,
+   "tldr": "Functionalism can be seen as a new incarnation of behaviorism, and functionalism replaces behaviorism's \"sensory inputs and mental states ' with \"dispositions to act and have certain mental states.\"",
+   "citationCount": 891,
+   "pdf": "https://conservancy.umn.edu/bitstreams/0f0b9819-ce7c-4f24-ae9e-8da0e588949c/download",
+   "url": "https://www.semanticscholar.org/paper/82f9eabb1a3bdb790d7fcd35f5796c34e19be789",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "82f9eabb1a3bdb790d7fcd35f5796c34e19be789",
+    "doi": "10.7551/mitpress/2111.003.0006"
+   },
+   "key": "doi:10.7551/mitpress/2111.003.0006",
+   "verified": true,
+   "firstSeen": "2026-12-12T21:40:07Z",
+   "lastSeen": "2026-12-12T21:40:07Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-12T21:40:07Z",
+     "source": "chat",
+     "project": "AIメトロ",
+     "context": "哲学的ゾンビへの反論",
+     "url": null
+    }
+   ],
+   "title": "The unimagined preposterousness of zombies",
+   "authors": [
+    "D. Dennett"
+   ],
+   "year": 1995,
+   "venue": null,
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 82,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/b8bef1e68f631b2c6885f425f3075eb20e951e2e",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "b8bef1e68f631b2c6885f425f3075eb20e951e2e",
+    "doi": "10.7551/mitpress/1663.003.0015"
+   },
+   "key": "doi:10.7551/mitpress/1663.003.0015",
+   "verified": true,
+   "firstSeen": "2026-12-12T21:40:07Z",
+   "lastSeen": "2026-12-12T21:40:07Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-12T21:40:07Z",
+     "source": "chat",
+     "project": "AIメトロ",
+     "context": "第1章発展欄：コモンセンス推論（Advice Taker）",
+     "url": null
+    }
+   ],
+   "title": "Programs with common sense",
+   "authors": [
+    "J. McCarthy"
+   ],
+   "year": 1960,
+   "venue": null,
+   "abstract": null,
+   "tldr": "This paper discusses programs to manipulate in a suitable formal language (most likely a part of the predicate calculus) common instrumental statements, where the basic program will draw immediate conclusions from a list of premises.",
+   "citationCount": 1370,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/494aedf82da4755badc1fe74e4d21cf5fc029e9d",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "494aedf82da4755badc1fe74e4d21cf5fc029e9d"
+   },
+   "key": "s2:494aedf82da4755badc1fe74e4d21cf5fc029e9d",
+   "verified": true,
+   "firstSeen": "2026-12-12T21:40:07Z",
+   "lastSeen": "2026-12-12T21:40:07Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-12T21:40:07Z",
+     "source": "chat",
+     "project": "AIメトロ",
+     "context": "シマウマの例の説明（利用者の質問）",
+     "url": null
+    }
+   ],
+   "title": "The Symbol Grounding Problem",
+   "authors": [
+    "S. Harnad"
+   ],
+   "year": 1990,
+   "venue": "arXiv.org",
+   "abstract": "There has been much discussion recently about the scope and limits of purely symbolic models of the mind and about the proper role of connectionism in cognitive modeling. This paper describes the \"symbol grounding problem\": How can the semantic interpretation of a formal symbol system be made intrinsic to the system, rather than just parasitic on the meanings in our heads? How can the meanings of the meaningless symbol tokens, manipulated solely on the basis of their (arbitrary) shapes, be grounded in anything but other meaningless symbols? The problem is analogous to trying to learn Chinese from a Chinese/Chinese dictionary alone. A candidate solution is sketched: Symbolic representations must be grounded bottom-up in nonsymbolic representations of two kinds: (1) \"iconic representations\" , which are analogs of the proximal sensory projections of distal objects and events, and (2) \"categorical representations\" , which are learned and innate feature-detectors that pick out the invariant features of object and event categories from their sensory projections. Elementary symbols are the names of these object and event categories, assigned on the basis of their (nonsymbolic) categorical representations. Higher-order (3) \"symbolic representations\" , grounded in these elementary symbols, consist of symbol strings describing category membership relations (e.g., \"An X is a Y that is Z\"). Connectionism is one natural candidate for the mechanism that learns the invariant features underlying categorical representations, thereby connecting names to the proximal projections of the distal objects they stand for. In this way connectionism can be seen as a complementary component in a hybrid nonsymbolic/symbolic model of the mind, rather than a rival to purely symbolic modeling. Such a hybrid model would not have an autonomous symbolic \"module,\" however; the symbolic functions would emerge as an intrinsically \"dedicated\" symbol system as a consequence of the bottom-up grounding of categories' names in their sensory representations. Symbol manipulation would be governed not just by the arbitrary shapes of the symbol tokens, but by the nonarbitrary shapes of the icons and category invariants in which they are grounded.",
+   "tldr": "The \"symbol grounding problem\" is described and connectionism can be seen as a complementary component in a hybrid nonsymbolic/symbolic model of the mind, rather than a rival to purely symbolic modeling.",
+   "citationCount": 4022,
+   "pdf": "https://arxiv.org/pdf/cs/9906002",
+   "url": "https://www.semanticscholar.org/paper/4106342a079eecadd4a4a1d39eabd4a50e0a7cd1",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "4106342a079eecadd4a4a1d39eabd4a50e0a7cd1",
+    "arxiv": "cs/9906002",
+    "doi": "10.1016/0167-2789(90)90087-6"
+   },
+   "key": "arxiv:cs/9906002",
+   "verified": true,
+   "firstSeen": "2026-12-12T21:40:07Z",
+   "lastSeen": "2026-12-12T21:40:07Z"
+  },
   {
    "refs": [
     {
@@ -6423,38 +6939,6 @@
     "doi": "10.1093/mind/lix.236.433"
    },
    "key": "doi:10.1093/mind/lix.236.433",
-   "verified": true,
-   "firstSeen": "2026-12-09T22:20:59Z",
-   "lastSeen": "2026-12-09T22:20:59Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-09T22:20:59Z",
-     "source": "chat",
-     "project": null,
-     "context": "G検定サイト第1章：中国語の部屋の出典",
-     "url": null
-    }
-   ],
-   "title": "Minds, brains, and programs",
-   "authors": [
-    "J. Searle"
-   ],
-   "year": 1980,
-   "venue": "Behavioral and Brain Sciences",
-   "abstract": null,
-   "tldr": "Only a machine could think, and only very special kinds of machines, namely brains and machines with internal causal powers equivalent to those of brains, are suggested to be sufficient for thinking.",
-   "citationCount": 6055,
-   "pdf": "http://cogprints.org/7150/1/10.1.1.83.5248.pdf",
-   "url": "https://www.semanticscholar.org/paper/bfa035c0e723f8f540500db038ca6e26d599029d",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "bfa035c0e723f8f540500db038ca6e26d599029d",
-    "doi": "10.1017/s0140525x00005756"
-   },
-   "key": "doi:10.1017/s0140525x00005756",
    "verified": true,
    "firstSeen": "2026-12-09T22:20:59Z",
    "lastSeen": "2026-12-09T22:20:59Z"
