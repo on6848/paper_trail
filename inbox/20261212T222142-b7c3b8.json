@@ -1,0 +1,182 @@
+[
+ {
+  "url": "",
+  "title": "A formal basis for the heuristic determination of minimum cost paths",
+  "context": "第2章2.1 A*探索の出典",
+  "project": "AIメトロ",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-12T22:21:28Z"
+ },
+ {
+  "url": "",
+  "title": "Efficient selectivity and backup operators in Monte-Carlo tree search",
+  "context": "2.1 MCTSの用語の由来",
+  "project": "AIメトロ",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-12T22:21:28Z"
+ },
+ {
+  "url": "",
+  "title": "The logic theory machine—A complex information processing system",
+  "context": "2.1 Logic Theorist",
+  "project": "AIメトロ",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-12T22:21:28Z"
+ },
+ {
+  "url": "",
+  "title": "Artificial intelligence: A general survey",
+  "context": "2.1 ライトヒル報告",
+  "project": "AIメトロ",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-12T22:21:28Z"
+ },
+ {
+  "url": "",
+  "title": "What is science for? The Lighthill report on artificial intelligence reinterpreted",
+  "context": "2.1 ライトヒル報告の再評価",
+  "project": "AIメトロ",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-12T22:21:28Z"
+ },
+ {
+  "url": "",
+  "title": "GRASP: A search algorithm for propositional satisfiability",
+  "context": "2.1 CDCL SATソルバー",
+  "project": "AIメトロ",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-12T22:21:28Z"
+ },
+ {
+  "url": "",
+  "title": "R1: A rule-based configurer of computer systems",
+  "context": "2.2 XCON（R1）",
+  "project": "AIメトロ",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-12T22:21:28Z"
+ },
+ {
+  "url": "",
+  "title": "Recognition of a hidden mineral deposit by an artificial intelligence program",
+  "context": "2.2 PROSPECTOR",
+  "project": "AIメトロ",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-12T22:21:28Z"
+ },
+ {
+  "url": "10.1016/S0019-9958(65)90241-X",
+  "title": "Fuzzy sets",
+  "context": "2.2 ファジィ論理",
+  "project": "AIメトロ",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-12T22:21:28Z"
+ },
+ {
+  "url": "10.1145/3447772",
+  "title": "Knowledge graphs",
+  "context": "2.2 知識グラフの定義",
+  "project": "AIメトロ",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-12T22:21:28Z"
+ },
+ {
+  "url": "10.1145/153520.153541",
+  "title": "Launching the new era",
+  "context": "2.2 第五世代コンピュータ",
+  "project": "AIメトロ",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-12T22:21:28Z"
+ },
+ {
+  "url": "10.1126/science.aaa8415",
+  "title": "Machine learning: Trends, perspectives, and prospects",
+  "context": "2.3 機械学習の定義",
+  "project": "AIメトロ",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-12T22:21:28Z"
+ },
+ {
+  "url": "10.1109/TPAMI.2013.50",
+  "title": "Representation learning: A review and new perspectives",
+  "context": "2.3 表現学習",
+  "project": "AIメトロ",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-12T22:21:28Z"
+ },
+ {
+  "url": "10.1109/TKDE.2009.191",
+  "title": "A survey on transfer learning",
+  "context": "2.3 転移学習",
+  "project": "AIメトロ",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-12T22:21:28Z"
+ },
+ {
+  "url": "10.1016/j.neunet.2014.09.003",
+  "title": "Deep learning in neural networks: An overview",
+  "context": "2.4 誤差逆伝播法の歴史",
+  "project": "AIメトロ",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-12T22:21:28Z"
+ },
+ {
+  "url": "10.1177/030631296026003005",
+  "title": "A sociological study of the official history of the perceptrons controversy",
+  "context": "2.4 パーセプトロン論争",
+  "project": "AIメトロ",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-12T22:21:28Z"
+ },
+ {
+  "url": "10.1007/BF01931367",
+  "title": "Taylor expansion of the accumulated rounding error",
+  "context": "2.4 自動微分の逆モード",
+  "project": "AIメトロ",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-12T22:21:28Z"
+ },
+ {
+  "url": "10.1073/pnas.79.8.2554",
+  "title": "Neural networks and physical systems with emergent collective computational abilities",
+  "context": "2.4 ホップフィールドネットワーク",
+  "project": "AIメトロ",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-12T22:21:28Z"
+ },
+ {
+  "url": "2203.15556",
+  "title": "Training compute-optimal large language models",
+  "context": "2.4 スケーリング則",
+  "project": "AIメトロ",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-12T22:21:28Z"
+ },
+ {
+  "url": "2210.03629",
+  "title": "ReAct: Synergizing reasoning and acting in language models",
+  "context": "2.4 AIエージェントの例",
+  "project": "AIメトロ",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-12T22:21:28Z"
+ }
+]
