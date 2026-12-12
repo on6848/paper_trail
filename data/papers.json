@@ -1,6 +1,664 @@
 {
- "updated": "2026-12-12T21:41:11+00:00",
+ "updated": "2026-12-12T22:22:38+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-12T22:21:28Z",
+     "source": "chat",
+     "project": "AIメトロ",
+     "context": "2.1 MCTSの用語の由来",
+     "url": null
+    }
+   ],
+   "title": "Efficient Selectivity and Backup Operators in Monte-Carlo Tree Search",
+   "authors": [
+    "Rémi Coulom"
+   ],
+   "year": 2006,
+   "venue": "Computers and Games",
+   "abstract": null,
+   "tldr": "A new framework to combine tree search with Monte-Carlo evaluation, that does not separate between a min-max phase and a Monte- carlo phase is presented, that provides finegrained control of the tree growth, at the level of individual simulations, and allows efficient selectivity.",
+   "citationCount": 1846,
+   "pdf": "https://inria.hal.science/inria-00116992v1/file/CG2006.pdf",
+   "url": "https://www.semanticscholar.org/paper/02cc6a5944d57d2353a55639c7b77336b94f29b6",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "02cc6a5944d57d2353a55639c7b77336b94f29b6",
+    "doi": "10.1007/978-3-540-75538-8_7"
+   },
+   "key": "doi:10.1007/978-3-540-75538-8_7",
+   "verified": true,
+   "firstSeen": "2026-12-12T22:21:28Z",
+   "lastSeen": "2026-12-12T22:21:28Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-12T22:21:28Z",
+     "source": "chat",
+     "project": "AIメトロ",
+     "context": "2.1 Logic Theorist",
+     "url": null
+    }
+   ],
+   "title": "The logic theory machine-A complex information processing system",
+   "authors": [
+    "A. Newell",
+    "H. Simon"
+   ],
+   "year": 1956,
+   "venue": "IRE Transactions on Information Theory",
+   "abstract": null,
+   "tldr": "A complex information processing system that is capable of discovering proofs for theorems in symbolic logic, written in a formal language, of the nature of a pseudo-code, suitable for coding for digital computers is described.",
+   "citationCount": 703,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/df1b7ec5e3feca2174fbd301e4915909c2fcae04",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "df1b7ec5e3feca2174fbd301e4915909c2fcae04",
+    "doi": "10.1109/tit.1956.1056797"
+   },
+   "key": "doi:10.1109/tit.1956.1056797",
+   "verified": true,
+   "firstSeen": "2026-12-12T22:21:28Z",
+   "lastSeen": "2026-12-12T22:21:28Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-12T22:21:28Z",
+     "source": "chat",
+     "project": "AIメトロ",
+     "context": "2.1 ライトヒル報告",
+     "url": null
+    }
+   ],
+   "title": "Artificial Intelligence : A General Survey",
+   "authors": [
+    "S. Sutherland",
+    "R. Needham"
+   ],
+   "year": 2012,
+   "venue": null,
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 125,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/b586d050caa00a827fd2b318742dc80a304a3675",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "b586d050caa00a827fd2b318742dc80a304a3675"
+   },
+   "key": "s2:b586d050caa00a827fd2b318742dc80a304a3675",
+   "verified": true,
+   "firstSeen": "2026-12-12T22:21:28Z",
+   "lastSeen": "2026-12-12T22:21:28Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-12T22:21:28Z",
+     "source": "chat",
+     "project": "AIメトロ",
+     "context": "2.1 ライトヒル報告の再評価",
+     "url": null
+    }
+   ],
+   "title": "What is science for? The Lighthill report on artificial intelligence reinterpreted.",
+   "authors": [
+    "J. Agar"
+   ],
+   "year": 2020,
+   "venue": "British Journal for the History of Science",
+   "abstract": "This paper uses a case study of a 1970s controversy in artificial-intelligence (AI) research to explore how scientists understand the relationships between research and practical applications. It is part of a project that seeks to map such relationships in order to enable better policy recommendations to be grounded empirically through historical evidence. In 1972 the mathematician James Lighthill submitted a report, published in 1973, on the state of artificial-intelligence research under way in the United Kingdom. The criticisms made in the report have been held to be a major cause behind the dramatic slowing down (subsequently called an 'AI winter') of such research. This paper has two aims, one narrow and one broad. The narrow aim is to inquire into the causes, motivations and content of the Lighthill report. I argue that behind James Lighthill's criticisms of a central part of artificial intelligence was a principle he held throughout his career - that the best research was tightly coupled to practical problem solving. I also show that the Science Research Council provided a preliminary steer to the direction of this apparently independent report. The broader aim of the paper is to map some of the ways that scientists (and in Lighthill's case, a mathematician) have articulated and justified relationships between research and practical, real-world problems, an issue previously identified as central to historical analysis of modern science. The paper therefore offers some deepened historical case studies of the processes identified in Agar's 'working-worlds' model.",
+   "tldr": "Behind James Lighthill's criticisms of a central part of artificial intelligence was a principle he held throughout his career - that the best research was tightly coupled to practical problem solving, an issue previously identified as central to historical analysis of modern science.",
+   "citationCount": 17,
+   "pdf": "https://discovery.ucl.ac.uk/id/eprint/10105726/3/Agar_What%20is%20science%20for%2C%20the%20Lighthill%20report%20and%20the%20purpose%20of%20artificial%20intelligence%20research%2C%20revised%20for%20BJHS.pdf",
+   "url": "https://www.semanticscholar.org/paper/1e236f0575352f8c17b8b6d0388e99793f446011",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "1e236f0575352f8c17b8b6d0388e99793f446011",
+    "doi": "10.1017/s0007087420000230"
+   },
+   "key": "doi:10.1017/s0007087420000230",
+   "verified": true,
+   "firstSeen": "2026-12-12T22:21:28Z",
+   "lastSeen": "2026-12-12T22:21:28Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-12T22:21:28Z",
+     "source": "chat",
+     "project": "AIメトロ",
+     "context": "2.1 CDCL SATソルバー",
+     "url": null
+    }
+   ],
+   "title": "GRASP: A Search Algorithm for Propositional Satisfiability",
+   "authors": [
+    "Joao Marques-Silva",
+    "K. Sakallah"
+   ],
+   "year": 1999,
+   "venue": "IEEE Trans. Computers",
+   "abstract": null,
+   "tldr": "Experimental results obtained from a large number of benchmarks indicate that application of the proposed conflict analysis techniques to SAT algorithms can be extremely effective for aLarge number of representative classes of SAT instances.",
+   "citationCount": 1677,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/38be6e613f2c30d21bffe8b468bc0cd46edba0d0",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "38be6e613f2c30d21bffe8b468bc0cd46edba0d0",
+    "doi": "10.1109/12.769433"
+   },
+   "key": "doi:10.1109/12.769433",
+   "verified": true,
+   "firstSeen": "2026-12-12T22:21:28Z",
+   "lastSeen": "2026-12-12T22:21:28Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-12T22:21:28Z",
+     "source": "chat",
+     "project": "AIメトロ",
+     "context": "2.2 XCON（R1）",
+     "url": null
+    }
+   ],
+   "title": "R1: A Rule-Based Configurer of Computer Systems",
+   "authors": [
+    "J. McDermott"
+   ],
+   "year": 1982,
+   "venue": "Artificial Intelligence",
+   "abstract": null,
+   "tldr": "R1 is a program that configures VAX-11/780 computer systems and uses Match as its principal problem solving method; it has sufficient knowledge of the configuration domain and of the peculiarities of the various configuration constraints that at each step in the configuration process, it simply recognizes what to do.",
+   "citationCount": 1037,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/1c698f17682d7fdf120853ff6c7901569587414d",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "1c698f17682d7fdf120853ff6c7901569587414d",
+    "doi": "10.1016/0004-3702(82)90021-2"
+   },
+   "key": "doi:10.1016/0004-3702(82)90021-2",
+   "verified": true,
+   "firstSeen": "2026-12-12T22:21:28Z",
+   "lastSeen": "2026-12-12T22:21:28Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-12T22:21:28Z",
+     "source": "chat",
+     "project": "AIメトロ",
+     "context": "2.2 PROSPECTOR",
+     "url": null
+    }
+   ],
+   "title": "Recognition of a Hidden Mineral Deposit by an Artificial Intelligence Program",
+   "authors": [
+    "A. Campbell",
+    "V. Hollister",
+    "R. Duda",
+    "P. Hart"
+   ],
+   "year": 1982,
+   "venue": "Science",
+   "abstract": null,
+   "tldr": "A computer program that uses artificial intelligence techniques has successfully identified the location of a porphyry molybdenum deposit in Washington State in what appears to be the first reported determination of the locations of mineralization by such a computer-based approach.",
+   "citationCount": 114,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/b1debe819676aface182d317f6b1deea8f0086c4",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "b1debe819676aface182d317f6b1deea8f0086c4",
+    "doi": "10.1126/science.217.4563.927"
+   },
+   "key": "doi:10.1126/science.217.4563.927",
+   "verified": true,
+   "firstSeen": "2026-12-12T22:21:28Z",
+   "lastSeen": "2026-12-12T22:21:28Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-12T22:21:28Z",
+     "source": "chat",
+     "project": "AIメトロ",
+     "context": "2.2 ファジィ論理",
+     "url": "https://doi.org/10.1016/s0019-9958(65)90241-x"
+    }
+   ],
+   "title": "Fuzzy Sets",
+   "authors": [
+    "L. Zadeh"
+   ],
+   "year": 1965,
+   "venue": "Information and Control",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 6676,
+   "pdf": "https://doi.org/10.1016/s0019-9958(65)90241-x",
+   "url": "https://www.semanticscholar.org/paper/6171f0bb7587a8d7b11be65f3379bce46ff7658b",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "6171f0bb7587a8d7b11be65f3379bce46ff7658b",
+    "doi": "10.1016/s0019-9958(65)90241-x"
+   },
+   "key": "doi:10.1016/s0019-9958(65)90241-x",
+   "verified": true,
+   "firstSeen": "2026-12-12T22:21:28Z",
+   "lastSeen": "2026-12-12T22:21:28Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-12T22:21:28Z",
+     "source": "chat",
+     "project": "AIメトロ",
+     "context": "2.2 知識グラフの定義",
+     "url": "https://doi.org/10.1145/3447772"
+    }
+   ],
+   "title": "Knowledge Graphs",
+   "authors": [
+    "Aidan Hogan",
+    "E. Blomqvist",
+    "Michael Cochez",
+    "C. d'Amato",
+    "Gerard de Melo",
+    "Claudio Gutiérrez",
+    "J. E. L. Gayo",
+    "S. Kirrane",
+    "Sebastian Neumaier",
+    "A. Polleres",
+    "Roberto Navigli",
+    "Axel-Cyrille Ngonga Ngomo",
+    "S. M. Rashid",
+    "Anisa Rula",
+    "Lukas Schmelzeisen",
+    "Juan Sequeda",
+    "Steffen Staab",
+    "Antoine Zimmermann"
+   ],
+   "year": 2020,
+   "venue": "ACM Computing Surveys",
+   "abstract": "In this article, we provide a comprehensive introduction to knowledge graphs, which have recently garnered significant attention from both industry and academia in scenarios that require exploiting diverse, dynamic, large-scale collections of data. After some opening remarks, we motivate and contrast various graph-based data models, as well as languages used to query and validate knowledge graphs. We explain how knowledge can be represented and extracted using a combination of deductive and inductive techniques. We conclude with high-level future research directions for knowledge graphs.",
+   "tldr": "This article provides a comprehensive introduction to knowledge graphs, which have recently garnered significant attention from both industry and academia in scenarios that require exploiting diverse, dynamic, large-scale collections of data.",
+   "citationCount": 3390,
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3447772",
+   "url": "https://www.semanticscholar.org/paper/4f00435f66a3dee7d5965fe8696c56f67021f1cc",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "4f00435f66a3dee7d5965fe8696c56f67021f1cc",
+    "arxiv": "2003.02320",
+    "doi": "10.1145/3447772"
+   },
+   "key": "arxiv:2003.02320",
+   "verified": true,
+   "firstSeen": "2026-12-12T22:21:28Z",
+   "lastSeen": "2026-12-12T22:21:28Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-12T22:21:28Z",
+     "source": "chat",
+     "project": "AIメトロ",
+     "context": "2.2 第五世代コンピュータ",
+     "url": "https://doi.org/10.1145/153520.153541"
+    }
+   ],
+   "title": "Launching the new era",
+   "authors": [
+    "K. Fuchi",
+    "R. Kowalski",
+    "K. Furukawa",
+    "K. Ueda",
+    "K. Kahn",
+    "T. Chikayama",
+    "E. Tick"
+   ],
+   "year": 1993,
+   "venue": "CACM",
+   "abstract": null,
+   "tldr": "This special section describes the inner workings of the Fifth Generation project and describes the research carried out by the group and their interaction with colleagues at ICOT and at the Weizmann Institute.",
+   "citationCount": 19,
+   "pdf": "https://doi.org/10.1145/153520.153541",
+   "url": "https://www.semanticscholar.org/paper/2fbe4067cb402e85685b064f3e7b4196cde79df2",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "2fbe4067cb402e85685b064f3e7b4196cde79df2",
+    "doi": "10.1145/153520.153541"
+   },
+   "key": "doi:10.1145/153520.153541",
+   "verified": true,
+   "firstSeen": "2026-12-12T22:21:28Z",
+   "lastSeen": "2026-12-12T22:21:28Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-12T22:21:28Z",
+     "source": "chat",
+     "project": "AIメトロ",
+     "context": "2.3 機械学習の定義",
+     "url": "https://doi.org/10.1126/science.aaa8415"
+    }
+   ],
+   "title": "Machine learning: Trends, perspectives, and prospects",
+   "authors": [
+    "Michael I. Jordan",
+    "T. Mitchell"
+   ],
+   "year": 2015,
+   "venue": "Science",
+   "abstract": null,
+   "tldr": "The adoption of data-intensive machine-learning methods can be found throughout science, technology and commerce, leading to more evidence-based decision-making across many walks of life, including health care, manufacturing, education, financial modeling, policing, and marketing.",
+   "citationCount": 9203,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/d422df8bff4e677a3077635db116679d25142bfc",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "d422df8bff4e677a3077635db116679d25142bfc",
+    "doi": "10.1126/science.aaa8415"
+   },
+   "key": "doi:10.1126/science.aaa8415",
+   "verified": true,
+   "firstSeen": "2026-12-12T22:21:28Z",
+   "lastSeen": "2026-12-12T22:21:28Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-12T22:21:28Z",
+     "source": "chat",
+     "project": "AIメトロ",
+     "context": "2.3 表現学習",
+     "url": "https://doi.org/10.1109/tpami.2013.50"
+    }
+   ],
+   "title": "Representation Learning: A Review and New Perspectives",
+   "authors": [
+    "Yoshua Bengio",
+    "Aaron C. Courville",
+    "P. Vincent"
+   ],
+   "year": 2012,
+   "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+   "abstract": "The success of machine learning algorithms generally depends on data representation, and we hypothesize that this is because different representations can entangle and hide more or less the different explanatory factors of variation behind the data. Although specific domain knowledge can be used to help design representations, learning with generic priors can also be used, and the quest for AI is motivating the design of more powerful representation-learning algorithms implementing such priors. This paper reviews recent work in the area of unsupervised feature learning and deep learning, covering advances in probabilistic models, autoencoders, manifold learning, and deep networks. This motivates longer term unanswered questions about the appropriate objectives for learning good representations, for computing representations (i.e., inference), and the geometrical connections between representation learning, density estimation, and manifold learning.",
+   "tldr": "Recent work in the area of unsupervised feature learning and deep learning is reviewed, covering advances in probabilistic models, autoencoders, manifold learning, and deep networks.",
+   "citationCount": 15060,
+   "pdf": "https://arxiv.org/pdf/1206.5538",
+   "url": "https://www.semanticscholar.org/paper/184ac0766262312ba76bbdece4e7ffad0aa8180b",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "184ac0766262312ba76bbdece4e7ffad0aa8180b",
+    "arxiv": "1206.5538",
+    "doi": "10.1109/tpami.2013.50"
+   },
+   "key": "arxiv:1206.5538",
+   "verified": true,
+   "firstSeen": "2026-12-12T22:21:28Z",
+   "lastSeen": "2026-12-12T22:21:28Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-12T22:21:28Z",
+     "source": "chat",
+     "project": "AIメトロ",
+     "context": "2.3 転移学習",
+     "url": "https://doi.org/10.1109/tkde.2009.191"
+    }
+   ],
+   "title": "A Survey on Transfer Learning",
+   "authors": [
+    "Sinno Jialin Pan",
+    "Qiang Yang"
+   ],
+   "year": 2010,
+   "venue": "IEEE Transactions on Knowledge and Data Engineering",
+   "abstract": "A major assumption in many machine learning and data mining algorithms is that the training and future data must be in the same feature space and have the same distribution. However, in many real-world applications, this assumption may not hold. For example, we sometimes have a classification task in one domain of interest, but we only have sufficient training data in another domain of interest, where the latter data may be in a different feature space or follow a different data distribution. In such cases, knowledge transfer, if done successfully, would greatly improve the performance of learning by avoiding much expensive data-labeling efforts. In recent years, transfer learning has emerged as a new learning framework to address this problem. This survey focuses on categorizing and reviewing the current progress on transfer learning for classification, regression, and clustering problems. In this survey, we discuss the relationship between transfer learning and other related machine learning techniques such as domain adaptation, multitask learning and sample selection bias, as well as covariate shift. We also explore some potential future issues in transfer learning research.",
+   "tldr": null,
+   "citationCount": 25076,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/a25fbcbbae1e8f79c4360d26aa11a3abf1a11972",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "a25fbcbbae1e8f79c4360d26aa11a3abf1a11972",
+    "doi": "10.1109/tkde.2009.191"
+   },
+   "key": "doi:10.1109/tkde.2009.191",
+   "verified": true,
+   "firstSeen": "2026-12-12T22:21:28Z",
+   "lastSeen": "2026-12-12T22:21:28Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-12T22:21:28Z",
+     "source": "chat",
+     "project": "AIメトロ",
+     "context": "2.4 誤差逆伝播法の歴史",
+     "url": "https://doi.org/10.1016/j.neunet.2014.09.003"
+    }
+   ],
+   "title": "Deep learning in neural networks: An overview",
+   "authors": [
+    "J. Schmidhuber"
+   ],
+   "year": 2014,
+   "venue": "Neural Networks",
+   "abstract": "In recent years, deep artificial neural networks (including recurrent ones) have won numerous contests in pattern recognition and machine learning. This historical survey compactly summarizes relevant work, much of it from the previous millennium. Shallow and Deep Learners are distinguished by the depth of their credit assignment paths, which are chains of possibly learnable, causal links between actions and effects. I review deep supervised learning (also recapitulating the history of backpropagation), unsupervised learning, reinforcement learning & evolutionary computation, and indirect search for short programs encoding deep and large networks.",
+   "tldr": "This historical survey compactly summarizes relevant work, much of it from the previous millennium, review deep supervised learning, unsupervised learning, reinforcement learning & evolutionary computation, and indirect search for short programs encoding deep and large networks.",
+   "citationCount": 18218,
+   "pdf": "https://arxiv.org/pdf/1404.7828",
+   "url": "https://www.semanticscholar.org/paper/13d03f6d7085e60352d474e6b0a61dc29c2d0e48",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "13d03f6d7085e60352d474e6b0a61dc29c2d0e48",
+    "arxiv": "1404.7828",
+    "doi": "10.1016/j.neunet.2014.09.003"
+   },
+   "key": "arxiv:1404.7828",
+   "verified": true,
+   "firstSeen": "2026-12-12T22:21:28Z",
+   "lastSeen": "2026-12-12T22:21:28Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-12T22:21:28Z",
+     "source": "chat",
+     "project": "AIメトロ",
+     "context": "2.4 パーセプトロン論争",
+     "url": "https://doi.org/10.1177/030631296026003005"
+    }
+   ],
+   "title": "A Sociological Study of the Official History of the Perceptrons Controversy",
+   "authors": [
+    "Mikel Olazaran"
+   ],
+   "year": 1996,
+   "venue": null,
+   "abstract": null,
+   "tldr": "This paper analyzes the controversy within Artificial Intelligence which surrounded the `perceptron' project (and neural nets in general) in the late 1950s and early 1960s and maintains that this official interpretation of the debate was a result of the emergence, institutionalization and legitimation of the symbolic AI approach.",
+   "citationCount": 122,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/f3b6e5ef511b471ff508959f660c94036b434277",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "f3b6e5ef511b471ff508959f660c94036b434277",
+    "doi": "10.1177/030631296026003005"
+   },
+   "key": "doi:10.1177/030631296026003005",
+   "verified": true,
+   "firstSeen": "2026-12-12T22:21:28Z",
+   "lastSeen": "2026-12-12T22:21:28Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-12T22:21:28Z",
+     "source": "chat",
+     "project": "AIメトロ",
+     "context": "2.4 自動微分の逆モード",
+     "url": "https://doi.org/10.1007/bf01931367"
+    }
+   ],
+   "title": "Taylor expansion of the accumulated rounding error",
+   "authors": [
+    "S. Linnainmaa"
+   ],
+   "year": 1976,
+   "venue": null,
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 333,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/f49101078fb25f714a9813259ece149581017782",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "f49101078fb25f714a9813259ece149581017782",
+    "doi": "10.1007/bf01931367"
+   },
+   "key": "doi:10.1007/bf01931367",
+   "verified": true,
+   "firstSeen": "2026-12-12T22:21:28Z",
+   "lastSeen": "2026-12-12T22:21:28Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-12T22:21:28Z",
+     "source": "chat",
+     "project": "AIメトロ",
+     "context": "2.4 ホップフィールドネットワーク",
+     "url": "https://doi.org/10.1073/pnas.79.8.2554"
+    }
+   ],
+   "title": "Neural networks and physical systems with emergent collective computational abilities.",
+   "authors": [
+    "J. Hopfield"
+   ],
+   "year": 1982,
+   "venue": "Proceedings of the National Academy of Sciences of the United States of America",
+   "abstract": null,
+   "tldr": "A model of a system having a large number of simple equivalent components, based on aspects of neurobiology but readily adapted to integrated circuits, produces a content-addressable memory which correctly yields an entire memory from any subpart of sufficient size.",
+   "citationCount": 20675,
+   "pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC346238/",
+   "url": "https://www.semanticscholar.org/paper/98b4d4e24aab57ab4e1124ff8106909050645cfa",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "98b4d4e24aab57ab4e1124ff8106909050645cfa",
+    "doi": "10.1073/pnas.79.8.2554"
+   },
+   "key": "doi:10.1073/pnas.79.8.2554",
+   "verified": true,
+   "firstSeen": "2026-12-12T22:21:28Z",
+   "lastSeen": "2026-12-12T22:21:28Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-12T22:21:28Z",
+     "source": "chat",
+     "project": "AIメトロ",
+     "context": "2.4 スケーリング則",
+     "url": "https://arxiv.org/abs/2203.15556"
+    }
+   ],
+   "title": "Training Compute-Optimal Large Language Models",
+   "authors": [
+    "Sebastian Borgeaud",
+    "Elena Buchatskaya",
+    "Trevor Cai",
+    "Aidan Clark",
+    "Bogdan Damoc",
+    "D. de Las Casas",
+    "Erich Elsen",
+    "Aurelia Guy",
+    "Lisa Anne Hendricks",
+    "Tom Hennigan",
+    "Jordan Hoffmann",
+    "A. Mensch",
+    "K. Millican",
+    "Eric Noland",
+    "S. Osindero",
+    "Jack W. Rae",
+    "Eliza Rutherford",
+    "L. Sifre",
+    "K. Simonyan",
+    "George A. Van Den Driessche",
+    "O. Vinyals",
+    "Johannes Welbl"
+   ],
+   "year": 2022,
+   "venue": "Advances in Neural Information Processing Systems 35",
+   "abstract": "We investigate the optimal model size and number of tokens for training a transformer language model under a given compute budget. We find that current large language models are significantly undertrained, a consequence of the recent focus on scaling language models whilst keeping the amount of training data constant. By training over 400 language models ranging from 70 million to over 16 billion parameters on 5 to 500 billion tokens, we find that for compute-optimal training, the model size and the number of training tokens should be scaled equally: for every doubling of model size the number of training tokens should also be doubled. We test this hypothesis by training a predicted compute-optimal model, Chinchilla, that uses the same compute budget as Gopher but with 70B parameters and 4$\\times$ more more data. Chinchilla uniformly and significantly outperforms Gopher (280B), GPT-3 (175B), Jurassic-1 (178B), and Megatron-Turing NLG (530B) on a large range of downstream evaluation tasks. This also means that Chinchilla uses substantially less compute for fine-tuning and inference, greatly facilitating downstream usage. As a highlight, Chinchilla reaches a state-of-the-art average accuracy of 67.5% on the MMLU benchmark, greater than a 7% improvement over Gopher.",
+   "tldr": "This work trains a predicted compute-optimal model, Chinchilla, that uses the same compute budget as Gopher but with 70B parameters and 4$\\times$ more more data, and reaches a state-of-the-art average accuracy, greater than a 7% improvement over Gopher.",
+   "citationCount": 4270,
+   "pdf": "https://doi.org/10.52202/068431-2176",
+   "url": "https://www.semanticscholar.org/paper/8342b592fe238f3d230e4959b06fd10153c45db1",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "8342b592fe238f3d230e4959b06fd10153c45db1",
+    "arxiv": "2203.15556",
+    "doi": "10.52202/068431-2176"
+   },
+   "key": "arxiv:2203.15556",
+   "verified": true,
+   "firstSeen": "2026-12-12T22:21:28Z",
+   "lastSeen": "2026-12-12T22:21:28Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-12T22:21:28Z",
+     "source": "chat",
+     "project": "AIメトロ",
+     "context": "2.4 AIエージェントの例",
+     "url": "https://arxiv.org/abs/2210.03629"
+    }
+   ],
+   "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+   "authors": [
+    "Shunyu Yao",
+    "Jeffrey Zhao",
+    "Dian Yu",
+    "Nan Du",
+    "Izhak Shafran",
+    "Karthik Narasimhan",
+    "Yuan Cao"
+   ],
+   "year": 2022,
+   "venue": "arXiv",
+   "abstract": "While large language models (LLMs) have demonstrated impressive capabilities across tasks in language understanding and interactive decision making, their abilities for reasoning (e.g. chain-of-thought prompting) and acting (e.g. action plan generation) have primarily been studied as separate topics. In this paper, we explore the use of LLMs to generate both reasoning traces and task-specific actions in an interleaved manner, allowing for greater synergy between the two: reasoning traces help the model induce, track, and update action plans as well as handle exceptions, while actions allow it to interface with external sources, such as knowledge bases or environments, to gather additional information. We apply our approach, named ReAct, to a diverse set of language and decision making tasks and demonstrate its effectiveness over state-of-the-art baselines, as well as improved human interpretability and trustworthiness over methods without reasoning or acting components. Concretely, on question answering (HotpotQA) and fact verification (Fever), ReAct overcomes issues of hallucination and error propagation prevalent in chain-of-thought reasoning by interacting with a simple Wikipedia API, and generates human-like task-solving trajectories that are more interpretable than baselines without reasoning traces. On two interactive decision making benchmarks (ALFWorld and WebShop), ReAct outperforms imitation and reinforcement learning methods by an absolute success rate of 34% and 10% respectively, while being prompted with only one or two in-context examples. Project site with code: https://react-lm.github.io",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2210.03629",
+   "url": "https://arxiv.org/abs/2210.03629",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2210.03629"
+   },
+   "key": "arxiv:2210.03629",
+   "verified": true,
+   "firstSeen": "2026-12-12T22:21:28Z",
+   "lastSeen": "2026-12-12T22:21:28Z"
+  },
   {
    "refs": [
     {
