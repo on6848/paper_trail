@@ -1,6 +1,371 @@
 {
- "updated": "2026-12-12T22:49:22+00:00",
+ "updated": "2026-12-12T23:28:31+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-12T23:26:56Z",
+     "source": "chat",
+     "project": null,
+     "context": "2.1 Logic Theoristの証明探索の図と38/52定理の根拠",
+     "url": "https://doi.org/10.1037/h0048495"
+    }
+   ],
+   "title": "Elements of a theory of human problem solving.",
+   "authors": [
+    "A. Newell",
+    "J. Shaw",
+    "H. Simon"
+   ],
+   "year": 1958,
+   "venue": null,
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 1313,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/0060344c7de6d7294c6c4bc8ed56a0f5da47596e",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "0060344c7de6d7294c6c4bc8ed56a0f5da47596e",
+    "doi": "10.1037/h0048495"
+   },
+   "key": "doi:10.1037/h0048495",
+   "verified": true,
+   "firstSeen": "2026-12-12T23:26:56Z",
+   "lastSeen": "2026-12-12T23:26:56Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-12T23:26:56Z",
+     "source": "chat",
+     "project": null,
+     "context": "2.2 知識が必要な理由（知識の原理）",
+     "url": "https://doi.org/10.1016/0004-3702(91)90055-o"
+    }
+   ],
+   "title": "On the thresholds of knowledge",
+   "authors": [
+    "Douglas B. Lenat",
+    "Edward A. Feigenbaum"
+   ],
+   "year": 1991,
+   "venue": "Artificial Intelligence",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 131,
+   "pdf": null,
+   "url": "https://doi.org/10.1016/0004-3702(91)90055-o",
+   "metaSource": "crossref",
+   "ids": {
+    "doi": "10.1016/0004-3702(91)90055-o"
+   },
+   "key": "doi:10.1016/0004-3702(91)90055-o",
+   "verified": true,
+   "firstSeen": "2026-12-12T23:26:56Z",
+   "lastSeen": "2026-12-12T23:26:56Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-12T23:26:56Z",
+     "source": "chat",
+     "project": null,
+     "context": "2.2 インタビューシステムの例（TEIRESIAS）",
+     "url": "https://doi.org/10.1016/0004-3702(79)90014-6"
+    }
+   ],
+   "title": "Interactive Transfer of Expertise: Acquisition of New Inference Rules",
+   "authors": [
+    "Randall Davis"
+   ],
+   "year": 1979,
+   "venue": "Artificial Intelligence",
+   "abstract": null,
+   "tldr": "The concept of meta-level knowledge is described and illustrations given of its utility in knowledge acquisition and its contribution to the more general issues of creating an intelligent program.",
+   "citationCount": 22,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/ad8fe5fab05e6ca214c7760746f824c403b0b9c1",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "ad8fe5fab05e6ca214c7760746f824c403b0b9c1",
+    "doi": "10.1016/0004-3702(79)90014-6"
+   },
+   "key": "doi:10.1016/0004-3702(79)90014-6",
+   "verified": true,
+   "firstSeen": "2026-12-12T23:26:56Z",
+   "lastSeen": "2026-12-12T23:26:56Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-12T23:26:56Z",
+     "source": "chat",
+     "project": null,
+     "context": "2.2 インタビューシステムの例（ETS）",
+     "url": "https://doi.org/10.1016/s0020-7373(85)80055-9"
+    }
+   ],
+   "title": "A Knowledge Acquisition Program for Expert Systems Based on Personal Construct Psychology",
+   "authors": [
+    "J. Boose"
+   ],
+   "year": 1985,
+   "venue": "Int. J. Man Mach. Stud.",
+   "abstract": null,
+   "tldr": "Methods from George Kelly's personal construct psychology have been incorporated into a computer program, the Expertise Transfer System, which interviews experts, and helps them construct, analyse, test and refine knowledge bases.",
+   "citationCount": 223,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/903c9bcea6229c5994f0ad321a4be0ce27387115",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "903c9bcea6229c5994f0ad321a4be0ce27387115",
+    "doi": "10.1016/s0020-7373(85)80055-9"
+   },
+   "key": "doi:10.1016/s0020-7373(85)80055-9",
+   "verified": true,
+   "firstSeen": "2026-12-12T23:26:56Z",
+   "lastSeen": "2026-12-12T23:26:56Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-12T23:26:56Z",
+     "source": "chat",
+     "project": null,
+     "context": "2.3 データへの依存",
+     "url": "https://doi.org/10.1145/2347736.2347755"
+    }
+   ],
+   "title": "A few useful things to know about machine learning",
+   "authors": [
+    "P. Domingos"
+   ],
+   "year": 2012,
+   "venue": "Communications of the ACM",
+   "abstract": null,
+   "tldr": "Tapping into the \"folk knowledge\" needed to advance machine learning applications is a natural next step in the development of artificial intelligence systems.",
+   "citationCount": 3460,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/1696cbf7da0ee845c50591843993e6605adec177",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "1696cbf7da0ee845c50591843993e6605adec177",
+    "doi": "10.1145/2347736.2347755"
+   },
+   "key": "doi:10.1145/2347736.2347755",
+   "verified": true,
+   "firstSeen": "2026-12-12T23:26:56Z",
+   "lastSeen": "2026-12-12T23:26:56Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-12T23:26:56Z",
+     "source": "chat",
+     "project": null,
+     "context": "2.3 計算機性能の向上（ムーアの法則）",
+     "url": "https://doi.org/10.1109/jproc.1998.658762"
+    }
+   ],
+   "title": "Cramming More Components Onto Integrated Circuits",
+   "authors": [
+    "G. Moore"
+   ],
+   "year": 1998,
+   "venue": "Proceedings of the IEEE",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 12200,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/9634af346c2356a8d40cbb939c49a7a7a9ba62fc",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "9634af346c2356a8d40cbb939c49a7a7a9ba62fc",
+    "doi": "10.1109/jproc.1998.658762"
+   },
+   "key": "doi:10.1109/jproc.1998.658762",
+   "verified": true,
+   "firstSeen": "2026-12-12T23:26:56Z",
+   "lastSeen": "2026-12-12T23:26:56Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-12T23:26:56Z",
+     "source": "chat",
+     "project": null,
+     "context": "2.3 ムーアの1975年の修正",
+     "url": "https://doi.org/10.1109/n-ssc.2006.4804410"
+    }
+   ],
+   "title": "Progress in digital integrated electronics [Technical literaiture, Copyright 1975 IEEE. Reprinted, with permission. Technical Digest. International Electron Devices Meeting, IEEE, 1975, pp. 11-13.]",
+   "authors": [
+    "G. Moore"
+   ],
+   "year": 2006,
+   "venue": "IEEE Solid-State Circuits Society Newsletter",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 80,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/33e8f8c345b43ecd817a461878f95be28d9c26ff",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "33e8f8c345b43ecd817a461878f95be28d9c26ff",
+    "doi": "10.1109/n-ssc.2006.4804410"
+   },
+   "key": "doi:10.1109/n-ssc.2006.4804410",
+   "verified": true,
+   "firstSeen": "2026-12-12T23:26:56Z",
+   "lastSeen": "2026-12-12T23:26:56Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-12T23:26:56Z",
+     "source": "chat",
+     "project": null,
+     "context": "2.3 スパースコーディング（発展）",
+     "url": "https://doi.org/10.1038/381607a0"
+    }
+   ],
+   "title": "Emergence of simple-cell receptive field properties by learning a sparse code for natural images",
+   "authors": [
+    "B. Olshausen",
+    "D. Field"
+   ],
+   "year": 1996,
+   "venue": "Nature",
+   "abstract": null,
+   "tldr": "It is shown that a learning algorithm that attempts to find sparse linear codes for natural scenes will develop a complete family of localized, oriented, bandpass receptive fields, similar to those found in the primary visual cortex.",
+   "citationCount": 6650,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/8012c4a1e2ca663f1a04e80cbb19631a00cbab27",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "8012c4a1e2ca663f1a04e80cbb19631a00cbab27",
+    "doi": "10.1038/381607a0"
+   },
+   "key": "doi:10.1038/381607a0",
+   "verified": true,
+   "firstSeen": "2026-12-12T23:26:56Z",
+   "lastSeen": "2026-12-12T23:26:56Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-12T23:26:56Z",
+     "source": "chat",
+     "project": null,
+     "context": "2.4 活性化関数の改良（ReLU）",
+     "url": null
+    }
+   ],
+   "title": "Deep Sparse Rectifier Neural Networks",
+   "authors": [
+    "X. Glorot",
+    "Antoine Bordes",
+    "Yoshua Bengio"
+   ],
+   "year": 2011,
+   "venue": "International Conference on Artificial Intelligence and Statistics",
+   "abstract": null,
+   "tldr": "This paper shows that rectifying neurons are an even better model of biological neurons and yield equal or better performance than hyperbolic tangent networks in spite of the hard non-linearity and non-dierentiabil ity.",
+   "citationCount": 9145,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/67107f78a84bdb2411053cb54e94fa226eea6d8e",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "67107f78a84bdb2411053cb54e94fa226eea6d8e"
+   },
+   "key": "s2:67107f78a84bdb2411053cb54e94fa226eea6d8e",
+   "verified": true,
+   "firstSeen": "2026-12-12T23:26:56Z",
+   "lastSeen": "2026-12-12T23:26:56Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-12T23:26:56Z",
+     "source": "chat",
+     "project": null,
+     "context": "2.4 DQN",
+     "url": "https://doi.org/10.1038/nature14236"
+    }
+   ],
+   "title": "Human-level control through deep reinforcement learning",
+   "authors": [
+    "Volodymyr Mnih",
+    "K. Kavukcuoglu",
+    "D. Silver",
+    "A. Rusu",
+    "J. Veness",
+    "M. Bellemare",
+    "A. Graves",
+    "Martin A. Riedmiller",
+    "A. Fidjeland",
+    "G. Ostrovski",
+    "S. Petersen",
+    "Charlie Beattie",
+    "A. Sadik",
+    "I. Antonoglou",
+    "Helen King",
+    "D. Kumaran",
+    "D. Wierstra",
+    "S. Legg",
+    "D. Hassabis"
+   ],
+   "year": 2015,
+   "venue": "Nature",
+   "abstract": null,
+   "tldr": "This work bridges the divide between high-dimensional sensory inputs and actions, resulting in the first artificial agent that is capable of learning to excel at a diverse array of challenging tasks.",
+   "citationCount": 34990,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/340f48901f72278f6bf78a04ee5b01df208cc508",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "340f48901f72278f6bf78a04ee5b01df208cc508",
+    "doi": "10.1038/nature14236"
+   },
+   "key": "doi:10.1038/nature14236",
+   "verified": true,
+   "firstSeen": "2026-12-12T23:26:56Z",
+   "lastSeen": "2026-12-12T23:26:56Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-12T23:26:56Z",
+     "source": "chat",
+     "project": null,
+     "context": "2.4 説明可能性",
+     "url": "https://doi.org/10.1609/aimag.v40i2.2850"
+    }
+   ],
+   "title": "DARPA's Explainable Artificial Intelligence (XAI) Program",
+   "authors": [
+    "D. Gunning",
+    "D. Aha"
+   ],
+   "year": 2019,
+   "venue": "The AI Magazine",
+   "abstract": "Dramatic success in machine learning has led to a new wave of AI applications (for example, transportation, security, medicine, finance, defense) that offer tremendous benefits but cannot explain their decisions and actions to human users. DARPA’s explainable artificial intelligence (XAI) program endeavors to create AI systems whose learned models and decisions can be understood and appropriately trusted by end users. Realizing this goal requires methods for learning more explainable models, designing effective explanation interfaces, and understanding the psychologic requirements for effective explanations. The XAI developer teams are addressing the first two challenges by creating ML techniques and developing principles, strategies, and human-computer interaction techniques for generating effective explanations. Another XAI team is addressing the third challenge by summarizing, extending, and applying psychologic theories of explanation to help the XAI evaluator define a suitable evaluation framework, which the developer teams will use to test their systems. The XAI teams completed the first of this 4-year program in May 2018. In a series of ongoing evaluations, the developer teams are assessing how well their XAM systems’ explanations improve user understanding, user trust, and user task performance.",
+   "tldr": "In a series of ongoing evaluations, the developer teams are assessing how well their XAM systems’ explanations improve user understanding, user trust, and user task performance.",
+   "citationCount": 1910,
+   "pdf": "https://ojs.aaai.org/index.php/aimagazine/article/download/2850/3419",
+   "url": "https://www.semanticscholar.org/paper/06645d735b59b14479ae1d0392136bbf44227d0f",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "06645d735b59b14479ae1d0392136bbf44227d0f",
+    "doi": "10.1609/aimag.v40i2.2850"
+   },
+   "key": "doi:10.1609/aimag.v40i2.2850",
+   "verified": true,
+   "firstSeen": "2026-12-12T23:26:56Z",
+   "lastSeen": "2026-12-12T23:26:56Z"
+  },
   {
    "refs": [
     {
