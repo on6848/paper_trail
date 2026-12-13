@@ -1,0 +1,123 @@
+[
+ {
+  "url": "10.1007/978-3-319-10590-1_53",
+  "title": "Visualizing and understanding convolutional networks",
+  "context": "4.1 階層的な特徴表現の根拠",
+  "project": "",
+  "tags": [
+   "深層学習"
+  ],
+  "source": "chat",
+  "at": "2026-12-13T06:35:55Z"
+ },
+ {
+  "url": "10.1109/ICCV.2017.97",
+  "title": "Revisiting unreasonable effectiveness of data in deep learning era",
+  "context": "4.1 データ量と性能（発展）",
+  "project": "",
+  "tags": [
+   "深層学習"
+  ],
+  "source": "chat",
+  "at": "2026-12-13T06:35:55Z"
+ },
+ {
+  "url": "10.1109/TNNLS.2013.2292894",
+  "title": "Classification in the presence of label noise: A survey",
+  "context": "4.1 データの品質",
+  "project": "",
+  "tags": [
+   "機械学習"
+  ],
+  "source": "chat",
+  "at": "2026-12-13T06:35:55Z"
+ },
+ {
+  "url": "2207.08815",
+  "title": "Why do tree-based models still outperform deep learning on tabular data?",
+  "context": "4.1 表形式データでの注意",
+  "project": "",
+  "tags": [
+   "深層学習"
+  ],
+  "source": "chat",
+  "at": "2026-12-13T06:35:55Z"
+ },
+ {
+  "url": "1711.05101",
+  "title": "Decoupled weight decay regularization",
+  "context": "4.6 AdamWとL2正則化の違い",
+  "project": "",
+  "tags": [
+   "深層学習"
+  ],
+  "source": "chat",
+  "at": "2026-12-13T06:35:55Z"
+ },
+ {
+  "url": "1608.03983",
+  "title": "SGDR: Stochastic gradient descent with warm restarts",
+  "context": "4.6 コサイン減衰の式",
+  "project": "",
+  "tags": [
+   "深層学習"
+  ],
+  "source": "chat",
+  "at": "2026-12-13T06:35:55Z"
+ },
+ {
+  "url": "1706.02677",
+  "title": "Accurate, large minibatch SGD: Training ImageNet in 1 hour",
+  "context": "4.6 ウォームアップ",
+  "project": "",
+  "tags": [
+   "深層学習"
+  ],
+  "source": "chat",
+  "at": "2026-12-13T06:35:55Z"
+ },
+ {
+  "url": "",
+  "title": "Rectifier nonlinearities improve neural network acoustic models",
+  "context": "4.2 Dying ReLUとLeaky ReLU",
+  "project": "",
+  "tags": [
+   "深層学習"
+  ],
+  "source": "chat",
+  "at": "2026-12-13T06:35:55Z"
+ },
+ {
+  "url": "1606.08415",
+  "title": "Gaussian error linear units (GELUs)",
+  "context": "4.2 GELU",
+  "project": "",
+  "tags": [
+   "深層学習"
+  ],
+  "source": "chat",
+  "at": "2026-12-13T06:35:55Z"
+ },
+ {
+  "url": "10.1111/j.1467-9868.2005.00503.x",
+  "title": "Regularization and variable selection via the elastic net",
+  "context": "4.4 エラスティックネット",
+  "project": "",
+  "tags": [
+   "機械学習"
+  ],
+  "source": "chat",
+  "at": "2026-12-13T06:35:55Z"
+ },
+ {
+  "url": "10.3115/v1/D14-1179",
+  "title": "Learning phrase representations using RNN encoder-decoder for statistical machine translation",
+  "context": "4.5 GRUへの参照",
+  "project": "",
+  "tags": [
+   "深層学習"
+  ],
+  "source": "chat",
+  "at": "2026-12-13T06:35:55Z"
+ }
+]
