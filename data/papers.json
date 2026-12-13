@@ -1,6 +1,372 @@
 {
- "updated": "2026-12-12T23:52:21+00:00",
+ "updated": "2026-12-13T06:37:25+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-13T06:35:55Z",
+     "source": "chat",
+     "project": null,
+     "context": "4.1 階層的な特徴表現の根拠",
+     "url": "https://doi.org/10.1007/978-3-319-10590-1_53"
+    }
+   ],
+   "title": "Visualizing and Understanding Convolutional Networks",
+   "authors": [
+    "M. Zeiler",
+    "R. Fergus"
+   ],
+   "year": 2013,
+   "venue": "European Conference on Computer Vision",
+   "abstract": "Large Convolutional Network models have recently demonstrated impressive classification performance on the ImageNet benchmark Krizhevsky et al. [18]. However there is no clear understanding of why they perform so well, or how they might be improved. In this paper we explore both issues. We introduce a novel visualization technique that gives insight into the function of intermediate feature layers and the operation of the classifier. Used in a diagnostic role, these visualizations allow us to find model architectures that outperform Krizhevsky et al on the ImageNet classification benchmark. We also perform an ablation study to discover the performance contribution from different model layers. We show our ImageNet model generalizes well to other datasets: when the softmax classifier is retrained, it convincingly beats the current state-of-the-art results on Caltech-101 and Caltech-256 datasets.",
+   "tldr": "A novel visualization technique is introduced that gives insight into the function of intermediate feature layers and the operation of the classifier in large Convolutional Network models, used in a diagnostic role to find model architectures that outperform Krizhevsky et al on the ImageNet classification benchmark.",
+   "citationCount": 18002,
+   "pdf": "https://link.springer.com/content/pdf/10.1007/978-3-319-10590-1_53.pdf",
+   "url": "https://www.semanticscholar.org/paper/1a2a770d23b4a171fa81de62a78a3deb0588f238",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "1a2a770d23b4a171fa81de62a78a3deb0588f238",
+    "arxiv": "1311.2901",
+    "doi": "10.1007/978-3-319-10590-1_53"
+   },
+   "key": "arxiv:1311.2901",
+   "verified": true,
+   "firstSeen": "2026-12-13T06:35:55Z",
+   "lastSeen": "2026-12-13T06:35:55Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-13T06:35:55Z",
+     "source": "chat",
+     "project": null,
+     "context": "4.1 データ量と性能（発展）",
+     "url": "https://doi.org/10.1109/iccv.2017.97"
+    }
+   ],
+   "title": "Revisiting Unreasonable Effectiveness of Data in Deep Learning Era",
+   "authors": [
+    "Chen Sun",
+    "Abhinav Shrivastava",
+    "Saurabh Singh",
+    "A. Gupta"
+   ],
+   "year": 2017,
+   "venue": "IEEE International Conference on Computer Vision",
+   "abstract": "The success of deep learning in vision can be attributed to: (a) models with high capacity; (b) increased computational power; and (c) availability of large-scale labeled data. Since 2012, there have been significant advances in representation capabilities of the models and computational capabilities of GPUs. But the size of the biggest dataset has surprisingly remained constant. What will happen if we increase the dataset size by 10 × or 100 × ? This paper takes a step towards clearing the clouds of mystery surrounding the relationship between ‘enormous data’ and visual deep learning. By exploiting the JFT-300M dataset which has more than 375M noisy labels for 300M images, we investigate how the performance of current vision tasks would change if this data was used for representation learning. Our paper delivers some surprising (and some expected) findings. First, we find that the performance on vision tasks increases logarithmically based on volume of training data size. Second, we show that representation learning (or pre-training) still holds a lot of promise. One can improve performance on many vision tasks by just training a better base model. Finally, as expected, we present new state-of-the-art results for different vision tasks including image classification, object detection, semantic segmentation and human pose estimation. Our sincere hope is that this inspires vision community to not undervalue the data and develop collective efforts in building larger datasets.",
+   "tldr": "It is found that the performance on vision tasks increases logarithmically based on volume of training data size, and it is shown that representation learning (or pre-training) still holds a lot of promise.",
+   "citationCount": 2861,
+   "pdf": "https://arxiv.org/pdf/1707.02968",
+   "url": "https://www.semanticscholar.org/paper/8760bc7631c0cb04e7138254e9fd6451b7def8ca",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "8760bc7631c0cb04e7138254e9fd6451b7def8ca",
+    "arxiv": "1707.02968",
+    "doi": "10.1109/iccv.2017.97"
+   },
+   "key": "arxiv:1707.02968",
+   "verified": true,
+   "firstSeen": "2026-12-13T06:35:55Z",
+   "lastSeen": "2026-12-13T06:35:55Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-13T06:35:55Z",
+     "source": "chat",
+     "project": null,
+     "context": "4.1 データの品質",
+     "url": "https://doi.org/10.1109/tnnls.2013.2292894"
+    }
+   ],
+   "title": "Classification in the Presence of Label Noise: A Survey",
+   "authors": [
+    "B. Frénay",
+    "M. Verleysen"
+   ],
+   "year": 2014,
+   "venue": "IEEE Transactions on Neural Networks and Learning Systems",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 1964,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/d4414fb2e91836a82799d94251e27ed12f46d879",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "d4414fb2e91836a82799d94251e27ed12f46d879",
+    "doi": "10.1109/tnnls.2013.2292894"
+   },
+   "key": "doi:10.1109/tnnls.2013.2292894",
+   "verified": true,
+   "firstSeen": "2026-12-13T06:35:55Z",
+   "lastSeen": "2026-12-13T06:35:55Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-13T06:35:55Z",
+     "source": "chat",
+     "project": null,
+     "context": "4.1 表形式データでの注意",
+     "url": "https://arxiv.org/abs/2207.08815"
+    }
+   ],
+   "title": "Why do tree-based models still outperform deep learning on tabular data?",
+   "authors": [
+    "Léo Grinsztajn",
+    "Edouard Oyallon",
+    "Gaël Varoquaux"
+   ],
+   "year": 2022,
+   "venue": "arXiv",
+   "abstract": "While deep learning has enabled tremendous progress on text and image datasets, its superiority on tabular data is not clear. We contribute extensive benchmarks of standard and novel deep learning methods as well as tree-based models such as XGBoost and Random Forests, across a large number of datasets and hyperparameter combinations. We define a standard set of 45 datasets from varied domains with clear characteristics of tabular data and a benchmarking methodology accounting for both fitting models and finding good hyperparameters. Results show that tree-based models remain state-of-the-art on medium-sized data ($\\sim$10K samples) even without accounting for their superior speed. To understand this gap, we conduct an empirical investigation into the differing inductive biases of tree-based models and Neural Networks (NNs). This leads to a series of challenges which should guide researchers aiming to build tabular-specific NNs: 1. be robust to uninformative features, 2. preserve the orientation of the data, and 3. be able to easily learn irregular functions. To stimulate research on tabular architectures, we contribute a standard benchmark and raw data for baselines: every point of a 20 000 compute hours hyperparameter search for each learner.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2207.08815",
+   "url": "https://arxiv.org/abs/2207.08815",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2207.08815"
+   },
+   "key": "arxiv:2207.08815",
+   "verified": true,
+   "firstSeen": "2026-12-13T06:35:55Z",
+   "lastSeen": "2026-12-13T06:35:55Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-13T06:35:55Z",
+     "source": "chat",
+     "project": null,
+     "context": "4.6 AdamWとL2正則化の違い",
+     "url": "https://arxiv.org/abs/1711.05101"
+    }
+   ],
+   "title": "Decoupled Weight Decay Regularization",
+   "authors": [
+    "Ilya Loshchilov",
+    "Frank Hutter"
+   ],
+   "year": 2017,
+   "venue": "arXiv",
+   "abstract": "L$_2$ regularization and weight decay regularization are equivalent for standard stochastic gradient descent (when rescaled by the learning rate), but as we demonstrate this is \\emph{not} the case for adaptive gradient algorithms, such as Adam. While common implementations of these algorithms employ L$_2$ regularization (often calling it \"weight decay\" in what may be misleading due to the inequivalence we expose), we propose a simple modification to recover the original formulation of weight decay regularization by \\emph{decoupling} the weight decay from the optimization steps taken w.r.t. the loss function. We provide empirical evidence that our proposed modification (i) decouples the optimal choice of weight decay factor from the setting of the learning rate for both standard SGD and Adam and (ii) substantially improves Adam's generalization performance, allowing it to compete with SGD with momentum on image classification datasets (on which it was previously typically outperformed by the latter). Our proposed decoupled weight decay has already been adopted by many researchers, and the community has implemented it in TensorFlow and PyTorch; the complete source code for our experiments is available at https://github.com/loshchil/AdamW-and-SGDW",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/1711.05101",
+   "url": "https://arxiv.org/abs/1711.05101",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "1711.05101"
+   },
+   "key": "arxiv:1711.05101",
+   "verified": true,
+   "firstSeen": "2026-12-13T06:35:55Z",
+   "lastSeen": "2026-12-13T06:35:55Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-13T06:35:55Z",
+     "source": "chat",
+     "project": null,
+     "context": "4.6 コサイン減衰の式",
+     "url": "https://arxiv.org/abs/1608.03983"
+    }
+   ],
+   "title": "SGDR: Stochastic Gradient Descent with Warm Restarts",
+   "authors": [
+    "Ilya Loshchilov",
+    "Frank Hutter"
+   ],
+   "year": 2016,
+   "venue": "arXiv",
+   "abstract": "Restart techniques are common in gradient-free optimization to deal with multimodal functions. Partial warm restarts are also gaining popularity in gradient-based optimization to improve the rate of convergence in accelerated gradient schemes to deal with ill-conditioned functions. In this paper, we propose a simple warm restart technique for stochastic gradient descent to improve its anytime performance when training deep neural networks. We empirically study its performance on the CIFAR-10 and CIFAR-100 datasets, where we demonstrate new state-of-the-art results at 3.14% and 16.21%, respectively. We also demonstrate its advantages on a dataset of EEG recordings and on a downsampled version of the ImageNet dataset. Our source code is available at https://github.com/loshchil/SGDR",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/1608.03983",
+   "url": "https://arxiv.org/abs/1608.03983",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "1608.03983"
+   },
+   "key": "arxiv:1608.03983",
+   "verified": true,
+   "firstSeen": "2026-12-13T06:35:55Z",
+   "lastSeen": "2026-12-13T06:35:55Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-13T06:35:55Z",
+     "source": "chat",
+     "project": null,
+     "context": "4.6 ウォームアップ",
+     "url": "https://arxiv.org/abs/1706.02677"
+    }
+   ],
+   "title": "Accurate, Large Minibatch SGD: Training ImageNet in 1 Hour",
+   "authors": [
+    "Priya Goyal",
+    "Piotr Dollár",
+    "Ross B. Girshick",
+    "P. Noordhuis",
+    "L. Wesolowski",
+    "Aapo Kyrola",
+    "A. Tulloch",
+    "Yang-Qing Jia",
+    "Kaiming He"
+   ],
+   "year": 2017,
+   "venue": "arXiv.org",
+   "abstract": "Deep learning thrives with large neural networks and large datasets. However, larger networks and larger datasets result in longer training times that impede research and development progress. Distributed synchronous SGD offers a potential solution to this problem by dividing SGD minibatches over a pool of parallel workers. Yet to make this scheme efficient, the per-worker workload must be large, which implies nontrivial growth in the SGD minibatch size. In this paper, we empirically show that on the ImageNet dataset large minibatches cause optimization difficulties, but when these are addressed the trained networks exhibit good generalization. Specifically, we show no loss of accuracy when training with large minibatch sizes up to 8192 images. To achieve this result, we adopt a hyper-parameter-free linear scaling rule for adjusting learning rates as a function of minibatch size and develop a new warmup scheme that overcomes optimization challenges early in training. With these simple techniques, our Caffe2-based system trains ResNet-50 with a minibatch size of 8192 on 256 GPUs in one hour, while matching small minibatch accuracy. Using commodity hardware, our implementation achieves ~90% scaling efficiency when moving from 8 to 256 GPUs. Our findings enable training visual recognition models on internet-scale data with high efficiency.",
+   "tldr": "This paper empirically show that on the ImageNet dataset large minibatches cause optimization difficulties, but when these are addressed the trained networks exhibit good generalization and enable training visual recognition models on internet-scale data with high efficiency.",
+   "citationCount": 4317,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/683953c9c0e301e5b4ae93ff9f278aee521f6e17",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "683953c9c0e301e5b4ae93ff9f278aee521f6e17",
+    "arxiv": "1706.02677",
+    "doi": "10.48550/arxiv.1706.02677"
+   },
+   "key": "arxiv:1706.02677",
+   "verified": true,
+   "firstSeen": "2026-12-13T06:35:55Z",
+   "lastSeen": "2026-12-13T06:35:55Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-13T06:35:55Z",
+     "source": "chat",
+     "project": null,
+     "context": "4.2 Dying ReLUとLeaky ReLU",
+     "url": null
+    }
+   ],
+   "title": "Rectifier Nonlinearities Improve Neural Network Acoustic Models",
+   "authors": [
+    "Andrew L. Maas"
+   ],
+   "year": 2013,
+   "venue": null,
+   "abstract": null,
+   "tldr": "This work explores the use of deep rectiﬁer networks as acoustic models for the 300 hour Switchboard conversational speech recognition task, and analyzes hidden layer representations to quantify diﬀerences in how ReL units encode inputs as compared to sigmoidal units.",
+   "citationCount": 7945,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/367f2c63a6f6a10b3b64b8729d601e69337ee3cc",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "367f2c63a6f6a10b3b64b8729d601e69337ee3cc"
+   },
+   "key": "s2:367f2c63a6f6a10b3b64b8729d601e69337ee3cc",
+   "verified": true,
+   "firstSeen": "2026-12-13T06:35:55Z",
+   "lastSeen": "2026-12-13T06:35:55Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-13T06:35:55Z",
+     "source": "chat",
+     "project": null,
+     "context": "4.2 GELU",
+     "url": "https://arxiv.org/abs/1606.08415"
+    }
+   ],
+   "title": "Gaussian Error Linear Units (GELUs)",
+   "authors": [
+    "Dan Hendrycks",
+    "Kevin Gimpel"
+   ],
+   "year": 2016,
+   "venue": "arXiv",
+   "abstract": "We propose the Gaussian Error Linear Unit (GELU), a high-performing neural network activation function. The GELU activation function is $xΦ(x)$, where $Φ(x)$ the standard Gaussian cumulative distribution function. The GELU nonlinearity weights inputs by their value, rather than gates inputs by their sign as in ReLUs ($x\\mathbf{1}_{x>0}$). We perform an empirical evaluation of the GELU nonlinearity against the ReLU and ELU activations and find performance improvements across all considered computer vision, natural language processing, and speech tasks.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/1606.08415",
+   "url": "https://arxiv.org/abs/1606.08415",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "1606.08415"
+   },
+   "key": "arxiv:1606.08415",
+   "verified": true,
+   "firstSeen": "2026-12-13T06:35:55Z",
+   "lastSeen": "2026-12-13T06:35:55Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-13T06:35:55Z",
+     "source": "chat",
+     "project": null,
+     "context": "4.4 エラスティックネット",
+     "url": "https://doi.org/10.1111/j.1467-9868.2005.00503.x"
+    }
+   ],
+   "title": "Regularization and Variable Selection Via the Elastic Net",
+   "authors": [
+    "Hui Zou",
+    "Trevor Hastie"
+   ],
+   "year": 2005,
+   "venue": "Journal of the Royal Statistical Society Series B: Statistical Methodology",
+   "abstract": "Summary We propose the elastic net, a new regularization and variable selection method. Real world data and a simulation study show that the elastic net often outperforms the lasso, while enjoying a similar sparsity of representation. In addition, the elastic net encourages a grouping effect, where strongly correlated predictors tend to be in or out of the model together. The elastic net is particularly useful when the number of predictors (p) is much bigger than the number of observations (n). By contrast, the lasso is not a very satisfactory variable selection method in the p≫n case. An algorithm called LARS-EN is proposed for computing elastic net regularization paths efficiently, much like algorithm LARS does for the lasso.",
+   "tldr": null,
+   "citationCount": 18240,
+   "pdf": null,
+   "url": "https://doi.org/10.1111/j.1467-9868.2005.00503.x",
+   "metaSource": "crossref",
+   "ids": {
+    "doi": "10.1111/j.1467-9868.2005.00503.x"
+   },
+   "key": "doi:10.1111/j.1467-9868.2005.00503.x",
+   "verified": true,
+   "firstSeen": "2026-12-13T06:35:55Z",
+   "lastSeen": "2026-12-13T06:35:55Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-13T06:35:55Z",
+     "source": "chat",
+     "project": null,
+     "context": "4.5 GRUへの参照",
+     "url": "https://doi.org/10.3115/v1/d14-1179"
+    }
+   ],
+   "title": "Learning Phrase Representations using RNN Encoder–Decoder for Statistical Machine Translation",
+   "authors": [
+    "Kyunghyun Cho",
+    "B. van Merriënboer",
+    "Çaglar Gülçehre",
+    "D. Bahdanau",
+    "F. Bougares",
+    "Holger Schwenk",
+    "Yoshua Bengio"
+   ],
+   "year": 2014,
+   "venue": "Conference on Empirical Methods in Natural Language Processing",
+   "abstract": "In this paper, we propose a novel neural network model called RNN Encoder‐ Decoder that consists of two recurrent neural networks (RNN). One RNN encodes a sequence of symbols into a fixedlength vector representation, and the other decodes the representation into another sequence of symbols. The encoder and decoder of the proposed model are jointly trained to maximize the conditional probability of a target sequence given a source sequence. The performance of a statistical machine translation system is empirically found to improve by using the conditional probabilities of phrase pairs computed by the RNN Encoder‐Decoder as an additional feature in the existing log-linear model. Qualitatively, we show that the proposed model learns a semantically and syntactically meaningful representation of linguistic phrases.",
+   "tldr": "Qualitatively, the proposed RNN Encoder‐Decoder model learns a semantically and syntactically meaningful representation of linguistic phrases.",
+   "citationCount": 29246,
+   "pdf": "https://aclanthology.org/D14-1179.pdf",
+   "url": "https://www.semanticscholar.org/paper/0b544dfe355a5070b60986319a3f51fb45d1348e",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "0b544dfe355a5070b60986319a3f51fb45d1348e",
+    "arxiv": "1406.1078",
+    "doi": "10.3115/v1/d14-1179",
+    "acl": "D14-1179"
+   },
+   "key": "arxiv:1406.1078",
+   "verified": true,
+   "firstSeen": "2026-12-13T06:35:55Z",
+   "lastSeen": "2026-12-13T06:35:55Z"
+  },
   {
    "refs": [
     {
