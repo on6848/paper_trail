@@ -1,6 +1,142 @@
 {
- "updated": "2026-12-14T07:34:46+00:00",
+ "updated": "2026-12-14T14:18:34+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T21:07:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Ogawa & Ma 2010。storyline可視化を最初に論文化した研究",
+     "url": null
+    },
+    {
+     "at": "2026-09-29T21:12:24Z",
+     "source": "chat",
+     "project": null,
+     "context": "要約:開発履歴から開発者の協力関係を時系列で表示。新規性:xkcd型storylineを初めて自動生成し論文化",
+     "url": null
+    },
+    {
+     "at": "2026-12-01T15:59:25Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（最初期の自動生成）",
+     "url": "https://doi.org/10.1145/1879211.1879219"
+    },
+    {
+     "at": "2026-12-03T08:00:50Z",
+     "source": "chat",
+     "project": null,
+     "context": "StoryFlowが下敷きにした初期のストーリーライン手法",
+     "url": null
+    },
+    {
+     "at": "2026-12-11T06:50:02Z",
+     "source": "chat",
+     "project": null,
+     "context": "第1章の既存研究：自動配置の初期の例",
+     "url": null
+    },
+    {
+     "at": "2026-12-11T08:50:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "線を隣接させ群を離す最初の規則（総説経由）",
+     "url": "https://doi.org/10.1145/1879211.1879219"
+    },
+    {
+     "at": "2026-12-11T10:11:01Z",
+     "source": "chat",
+     "project": null,
+     "context": "修論1.4既存研究：原典で概要・手法・課題を確認",
+     "url": "https://doi.org/10.1145/1879211.1879219"
+    },
+    {
+     "at": "2026-12-14T14:17:51Z",
+     "source": "chat",
+     "project": null,
+     "context": "相関図で「拡張した」の向きを確認（Movie narrative charts を拡張）",
+     "url": null
+    }
+   ],
+   "title": "Software evolution storylines",
+   "authors": [
+    "Michael Ogawa",
+    "K. Ma"
+   ],
+   "year": 2010,
+   "venue": "Software Visualization",
+   "abstract": null,
+   "tldr": "The software evolution storylines technique draws inspiration from XKCD's \"Movie Narrative Charts\" and the aesthetic design of metro maps to produce a visualization that shows more detail than animated software histories, but keeps the same focus on aesthetics and presentation.",
+   "citationCount": 151,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/93b20637a8fb4ef3db785e8bc618bfe051c779eb",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "93b20637a8fb4ef3db785e8bc618bfe051c779eb",
+    "doi": "10.1145/1879211.1879219"
+   },
+   "key": "doi:10.1145/1879211.1879219",
+   "verified": true,
+   "firstSeen": "2026-09-29T21:07:13Z",
+   "lastSeen": "2026-12-14T14:17:51Z"
+  },
+  {
+   "key": "title:plotweaver — xkcd/657 creation tool",
+   "title": "PlotWeaver — XKCD/657 CREATION TOOL",
+   "authors": [],
+   "year": null,
+   "venue": null,
+   "abstract": null,
+   "tldr": null,
+   "citationCount": null,
+   "pdf": null,
+   "url": null,
+   "ids": {
+    "title": "plotweaver — xkcd/657 creation tool"
+   },
+   "verified": false,
+   "refs": [
+    {
+     "at": "2026-12-14T14:17:51Z",
+     "source": "chat",
+     "project": null,
+     "context": "相関図で「拡張した」の向きを確認（Movie narrative charts を拡張）",
+     "url": null
+    }
+   ],
+   "firstSeen": "2026-12-14T14:17:51Z",
+   "lastSeen": "2026-12-14T14:17:51Z"
+  },
+  {
+   "key": "title:movie narrative charts",
+   "title": "Movie narrative charts",
+   "authors": [],
+   "year": null,
+   "venue": null,
+   "abstract": null,
+   "tldr": null,
+   "citationCount": null,
+   "pdf": null,
+   "url": null,
+   "ids": {
+    "title": "movie narrative charts"
+   },
+   "verified": false,
+   "refs": [
+    {
+     "at": "2026-12-14T14:17:51Z",
+     "source": "chat",
+     "project": null,
+     "context": "相関図で「拡張した」の先（元の作品）として保存されている",
+     "url": null
+    }
+   ],
+   "firstSeen": "2026-12-14T14:17:51Z",
+   "lastSeen": "2026-12-14T14:17:51Z"
+  },
   {
    "refs": [
     {
@@ -4136,81 +4272,6 @@
    "firstSeen": "2026-09-29T21:07:13Z",
    "lastSeen": "2026-12-11T10:11:01Z",
    "matchedByTitle": true
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-09-29T21:07:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Ogawa & Ma 2010。storyline可視化を最初に論文化した研究",
-     "url": null
-    },
-    {
-     "at": "2026-09-29T21:12:24Z",
-     "source": "chat",
-     "project": null,
-     "context": "要約:開発履歴から開発者の協力関係を時系列で表示。新規性:xkcd型storylineを初めて自動生成し論文化",
-     "url": null
-    },
-    {
-     "at": "2026-12-01T15:59:25Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（最初期の自動生成）",
-     "url": "https://doi.org/10.1145/1879211.1879219"
-    },
-    {
-     "at": "2026-12-03T08:00:50Z",
-     "source": "chat",
-     "project": null,
-     "context": "StoryFlowが下敷きにした初期のストーリーライン手法",
-     "url": null
-    },
-    {
-     "at": "2026-12-11T06:50:02Z",
-     "source": "chat",
-     "project": null,
-     "context": "第1章の既存研究：自動配置の初期の例",
-     "url": null
-    },
-    {
-     "at": "2026-12-11T08:50:52Z",
-     "source": "chat",
-     "project": null,
-     "context": "線を隣接させ群を離す最初の規則（総説経由）",
-     "url": "https://doi.org/10.1145/1879211.1879219"
-    },
-    {
-     "at": "2026-12-11T10:11:01Z",
-     "source": "chat",
-     "project": null,
-     "context": "修論1.4既存研究：原典で概要・手法・課題を確認",
-     "url": "https://doi.org/10.1145/1879211.1879219"
-    }
-   ],
-   "title": "Software evolution storylines",
-   "authors": [
-    "Michael Ogawa",
-    "K. Ma"
-   ],
-   "year": 2010,
-   "venue": "Software Visualization",
-   "abstract": null,
-   "tldr": "The software evolution storylines technique draws inspiration from XKCD's \"Movie Narrative Charts\" and the aesthetic design of metro maps to produce a visualization that shows more detail than animated software histories, but keeps the same focus on aesthetics and presentation.",
-   "citationCount": 151,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/93b20637a8fb4ef3db785e8bc618bfe051c779eb",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "93b20637a8fb4ef3db785e8bc618bfe051c779eb",
-    "doi": "10.1145/1879211.1879219"
-   },
-   "key": "doi:10.1145/1879211.1879219",
-   "verified": true,
-   "firstSeen": "2026-09-29T21:07:13Z",
-   "lastSeen": "2026-12-11T10:11:01Z"
   },
   {
    "refs": [
