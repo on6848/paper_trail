@@ -1,0 +1,26 @@
+[
+ {
+  "url": "10.1109/TVCG.2012.212",
+  "title": "Design Considerations for Optimizing Storyline Visualizations",
+  "context": "Star Wars データでの再現・比較の対象",
+  "project": "",
+  "tags": [
+   "storyline",
+   "レイアウト手法"
+  ],
+  "source": "chat",
+  "at": "2026-12-15T20:29:21Z"
+ },
+ {
+  "url": "",
+  "title": "Software Evolution Storylines",
+  "context": "Tanahashi 論文の文献[25]。ラベル規則と配置ヒューリスティックの再現対象",
+  "project": "",
+  "tags": [
+   "storyline",
+   "レイアウト手法"
+  ],
+  "source": "chat",
+  "at": "2026-12-15T20:29:21Z"
+ }
+]
