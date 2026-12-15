@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T13:47:19+00:00",
+ "updated": "2026-12-15T20:29:45+00:00",
  "papers": [
   {
    "refs": [
@@ -135,6 +135,13 @@
      "project": "修士論文",
      "context": "修論計画の付録F：遺伝的アルゴリズムによるStoryline配置の例",
      "url": "https://doi.org/10.1109/tvcg.2012.212"
+    },
+    {
+     "at": "2026-12-15T20:29:21Z",
+     "source": "chat",
+     "project": null,
+     "context": "Star Wars データでの再現・比較の対象",
+     "url": "https://doi.org/10.1109/tvcg.2012.212"
     }
    ],
    "title": "Design Considerations for Optimizing Storyline Visualizations",
@@ -158,7 +165,96 @@
    "key": "doi:10.1109/tvcg.2012.212",
    "verified": true,
    "firstSeen": "2026-09-29T20:50:20Z",
-   "lastSeen": "2026-12-14T17:09:33Z"
+   "lastSeen": "2026-12-15T20:29:21Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T21:07:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Ogawa & Ma 2010。storyline可視化を最初に論文化した研究",
+     "url": null
+    },
+    {
+     "at": "2026-09-29T21:12:24Z",
+     "source": "chat",
+     "project": null,
+     "context": "要約:開発履歴から開発者の協力関係を時系列で表示。新規性:xkcd型storylineを初めて自動生成し論文化",
+     "url": null
+    },
+    {
+     "at": "2026-12-01T15:59:25Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（最初期の自動生成）",
+     "url": "https://doi.org/10.1145/1879211.1879219"
+    },
+    {
+     "at": "2026-12-03T08:00:50Z",
+     "source": "chat",
+     "project": null,
+     "context": "StoryFlowが下敷きにした初期のストーリーライン手法",
+     "url": null
+    },
+    {
+     "at": "2026-12-11T06:50:02Z",
+     "source": "chat",
+     "project": null,
+     "context": "第1章の既存研究：自動配置の初期の例",
+     "url": null
+    },
+    {
+     "at": "2026-12-11T08:50:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "線を隣接させ群を離す最初の規則（総説経由）",
+     "url": "https://doi.org/10.1145/1879211.1879219"
+    },
+    {
+     "at": "2026-12-11T10:11:01Z",
+     "source": "chat",
+     "project": null,
+     "context": "修論1.4既存研究：原典で概要・手法・課題を確認",
+     "url": "https://doi.org/10.1145/1879211.1879219"
+    },
+    {
+     "at": "2026-12-14T14:17:51Z",
+     "source": "chat",
+     "project": null,
+     "context": "相関図で「拡張した」の向きを確認（Movie narrative charts を拡張）",
+     "url": null
+    },
+    {
+     "at": "2026-12-15T20:29:21Z",
+     "source": "chat",
+     "project": null,
+     "context": "Tanahashi 論文の文献[25]。ラベル規則と配置ヒューリスティックの再現対象",
+     "url": null
+    }
+   ],
+   "title": "Software evolution storylines",
+   "authors": [
+    "Michael Ogawa",
+    "K. Ma"
+   ],
+   "year": 2010,
+   "venue": "Software Visualization",
+   "abstract": null,
+   "tldr": "The software evolution storylines technique draws inspiration from XKCD's \"Movie Narrative Charts\" and the aesthetic design of metro maps to produce a visualization that shows more detail than animated software histories, but keeps the same focus on aesthetics and presentation.",
+   "citationCount": 151,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/93b20637a8fb4ef3db785e8bc618bfe051c779eb",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "93b20637a8fb4ef3db785e8bc618bfe051c779eb",
+    "doi": "10.1145/1879211.1879219"
+   },
+   "key": "doi:10.1145/1879211.1879219",
+   "verified": true,
+   "firstSeen": "2026-09-29T21:07:13Z",
+   "lastSeen": "2026-12-15T20:29:21Z"
   },
   {
    "refs": [
@@ -222,88 +318,6 @@
    "verified": true,
    "firstSeen": "2026-12-14T17:09:33Z",
    "lastSeen": "2026-12-14T17:09:33Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-09-29T21:07:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Ogawa & Ma 2010。storyline可視化を最初に論文化した研究",
-     "url": null
-    },
-    {
-     "at": "2026-09-29T21:12:24Z",
-     "source": "chat",
-     "project": null,
-     "context": "要約:開発履歴から開発者の協力関係を時系列で表示。新規性:xkcd型storylineを初めて自動生成し論文化",
-     "url": null
-    },
-    {
-     "at": "2026-12-01T15:59:25Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（最初期の自動生成）",
-     "url": "https://doi.org/10.1145/1879211.1879219"
-    },
-    {
-     "at": "2026-12-03T08:00:50Z",
-     "source": "chat",
-     "project": null,
-     "context": "StoryFlowが下敷きにした初期のストーリーライン手法",
-     "url": null
-    },
-    {
-     "at": "2026-12-11T06:50:02Z",
-     "source": "chat",
-     "project": null,
-     "context": "第1章の既存研究：自動配置の初期の例",
-     "url": null
-    },
-    {
-     "at": "2026-12-11T08:50:52Z",
-     "source": "chat",
-     "project": null,
-     "context": "線を隣接させ群を離す最初の規則（総説経由）",
-     "url": "https://doi.org/10.1145/1879211.1879219"
-    },
-    {
-     "at": "2026-12-11T10:11:01Z",
-     "source": "chat",
-     "project": null,
-     "context": "修論1.4既存研究：原典で概要・手法・課題を確認",
-     "url": "https://doi.org/10.1145/1879211.1879219"
-    },
-    {
-     "at": "2026-12-14T14:17:51Z",
-     "source": "chat",
-     "project": null,
-     "context": "相関図で「拡張した」の向きを確認（Movie narrative charts を拡張）",
-     "url": null
-    }
-   ],
-   "title": "Software evolution storylines",
-   "authors": [
-    "Michael Ogawa",
-    "K. Ma"
-   ],
-   "year": 2010,
-   "venue": "Software Visualization",
-   "abstract": null,
-   "tldr": "The software evolution storylines technique draws inspiration from XKCD's \"Movie Narrative Charts\" and the aesthetic design of metro maps to produce a visualization that shows more detail than animated software histories, but keeps the same focus on aesthetics and presentation.",
-   "citationCount": 151,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/93b20637a8fb4ef3db785e8bc618bfe051c779eb",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "93b20637a8fb4ef3db785e8bc618bfe051c779eb",
-    "doi": "10.1145/1879211.1879219"
-   },
-   "key": "doi:10.1145/1879211.1879219",
-   "verified": true,
-   "firstSeen": "2026-09-29T21:07:13Z",
-   "lastSeen": "2026-12-14T14:17:51Z"
   },
   {
    "key": "title:plotweaver — xkcd/657 creation tool",
