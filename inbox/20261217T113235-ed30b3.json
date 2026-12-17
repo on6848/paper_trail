@@ -1,0 +1,26 @@
+[
+ {
+  "url": "10.1109/CW.2016.43",
+  "title": "StoryCake: A Hierarchical Plot Visualization Method for Storytelling in Polar Coordinates",
+  "context": "階層を極座標で示す Storyline。場所の階層かは未確認",
+  "project": "",
+  "tags": [
+   "Storyline",
+   "レイアウト"
+  ],
+  "source": "chat",
+  "at": "2026-12-17T11:32:22Z"
+ },
+ {
+  "url": "10.1007/s00371-017-1409-2",
+  "title": "Storytelling by the StoryCake visualization",
+  "context": "StoryCake の続編。階層の扱いの確認が要る",
+  "project": "",
+  "tags": [
+   "Storyline",
+   "レイアウト"
+  ],
+  "source": "chat",
+  "at": "2026-12-17T11:32:22Z"
+ }
+]
