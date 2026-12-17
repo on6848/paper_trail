@@ -1,0 +1,60 @@
+[
+ {
+  "url": "10.1109/VAST.2017.8585487",
+  "title": "The \"y\" of it Matters, Even for Storyline Visualization",
+  "context": "場所の高さを一定にする Storyline の先行研究（利用者実験あり）",
+  "project": "",
+  "tags": [
+   "Storyline",
+   "レイアウト"
+  ],
+  "source": "chat",
+  "at": "2026-12-17T11:13:52Z"
+ },
+ {
+  "url": "10.1016/j.cag.2025.104166",
+  "title": "Stratiline: A visualization system based on stratified storyline",
+  "context": "場所を固定した行に置く Storyline の先行研究",
+  "project": "",
+  "tags": [
+   "Storyline",
+   "レイアウト"
+  ],
+  "source": "chat",
+  "at": "2026-12-17T11:13:52Z"
+ },
+ {
+  "url": "10.1111/cgf.70499",
+  "title": "The Story(line) So Far: A Survey on Storyline Visualization",
+  "context": "Storyline のサーベイ。場所の符号化の分類を確かめた",
+  "project": "",
+  "tags": [
+   "Storyline",
+   "サーベイ"
+  ],
+  "source": "chat",
+  "at": "2026-12-17T11:13:52Z"
+ },
+ {
+  "url": "2508.06772",
+  "title": "Story Ribbons: Reimagining Storyline Visualizations with Large Language Models",
+  "context": "y 軸に場所を選べる Storyline",
+  "project": "",
+  "tags": [
+   "Storyline"
+  ],
+  "source": "chat",
+  "at": "2026-12-17T11:13:52Z"
+ },
+ {
+  "url": "",
+  "title": "Geo-Storylines: Integrating Maps into Storyline Visualizations",
+  "context": "地図を組み込む Storyline。場所の扱いの関連研究",
+  "project": "",
+  "tags": [
+   "Storyline"
+  ],
+  "source": "chat",
+  "at": "2026-12-17T11:13:52Z"
+ }
+]
