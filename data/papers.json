@@ -1,6 +1,147 @@
 {
- "updated": "2026-12-17T11:23:59+00:00",
+ "updated": "2026-12-17T11:26:40+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T21:11:08Z",
+     "source": "chat",
+     "project": null,
+     "context": "storylineの応用例。SNSのコミュニティ構造の時間変化",
+     "url": null
+    },
+    {
+     "at": "2026-09-29T21:17:08Z",
+     "source": "chat",
+     "project": null,
+     "context": "要約:SNSのコミュニティ変化を人物の線と集団の帯で表示。新規性:コミュニティ検出結果をstoryline型で描き米下院に適用",
+     "url": "https://www.semanticscholar.org/paper/f7d3b47f21b19faa1da7aad282a7c326a91f1520"
+    },
+    {
+     "at": "2026-12-01T15:59:25Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（コミュニティの変化）",
+     "url": "https://doi.org/10.1111/j.1467-8659.2011.01955.x"
+    },
+    {
+     "at": "2026-12-17T11:26:10Z",
+     "source": "chat",
+     "project": null,
+     "context": "y 軸を層に分けて一定に保つ先行例として Arendt 2017 が引用",
+     "url": "https://doi.org/10.1111/j.1467-8659.2011.01955.x"
+    }
+   ],
+   "title": "Visualizing the Evolution of Community Structures in Dynamic Social Networks",
+   "authors": [
+    "K. Reda",
+    "C. Tantipathananandh",
+    "Andrew E. Johnson",
+    "J. Leigh",
+    "T. Berger-Wolf"
+   ],
+   "year": 2011,
+   "venue": "Computer graphics forum (Print)",
+   "abstract": null,
+   "tldr": "This paper presents an interactive visualization methodology for dynamic social networks that focuses on revealing the community structure implied by the evolving interaction patterns between individuals, and applies this technique to analyze thecommunity structure in the US House of Representatives.",
+   "citationCount": 106,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/f7d3b47f21b19faa1da7aad282a7c326a91f1520",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "f7d3b47f21b19faa1da7aad282a7c326a91f1520",
+    "doi": "10.1111/j.1467-8659.2011.01955.x"
+   },
+   "key": "doi:10.1111/j.1467-8659.2011.01955.x",
+   "verified": true,
+   "firstSeen": "2026-09-29T21:11:08Z",
+   "lastSeen": "2026-12-17T11:26:10Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-17T11:26:10Z",
+     "source": "chat",
+     "project": null,
+     "context": "ネットワークの階層を y 軸に符号化する例として Arendt 2017 が引用",
+     "url": null
+    }
+   ],
+   "title": "Visually guided flow tracking in software-defined networking",
+   "authors": [
+    "Tobias Post",
+    "T. Wischgoll",
+    "Adam R. Bryant",
+    "B. Hamann",
+    "Paul Muller",
+    "H. Hagen"
+   ],
+   "year": 2016,
+   "venue": "Visualization for Computer Security",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 2,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/002b5988e408347a7a15a31e214175fee7dd3600",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "002b5988e408347a7a15a31e214175fee7dd3600",
+    "doi": "10.1109/vizsec.2016.7739586"
+   },
+   "key": "doi:10.1109/vizsec.2016.7739586",
+   "verified": true,
+   "firstSeen": "2026-12-17T11:26:10Z",
+   "lastSeen": "2026-12-17T11:26:10Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:57:57Z",
+     "source": "chat",
+     "project": null,
+     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
+     "url": "https://doi.org/10.1109/IV51561.2020.00046"
+    },
+    {
+     "at": "2026-12-03T12:15:09Z",
+     "source": "chat",
+     "project": null,
+     "context": "起案者のPDFで本文確認。線は場所(緯度経度)で人物でない。交差のみmedian法。人の評価なし",
+     "url": "https://doi.org/10.1109/IV51561.2020.00046"
+    },
+    {
+     "at": "2026-12-17T11:23:15Z",
+     "source": "chat",
+     "project": null,
+     "context": "場所の縦の位置を一定にする図。階層と粒度は扱わないと本文で確認",
+     "url": null
+    }
+   ],
+   "title": "Integrated Spatio-temporal Storyline Visualization with Low Crossover",
+   "authors": [
+    "Xi He",
+    "Ying Zhu"
+   ],
+   "year": 2020,
+   "venue": "International Conference on Information Visualisation",
+   "abstract": "A story is a chain of events. Each event has multiple dimensions, including time, location, characters, actions, and context. Storyline visualizations attempt to visually present the many dimensions of a story’s events and their relationships. Integrating the temporal and spatial dimension in a single visualization view is often desirable but highly challenging. One of the main reasons is that spatial data is inherently 2D while temporal data is inherently 1D. We propose a storyline visualization technique that integrate both time and location information in a single view. We have developed a timeline-based visualization method that maintains regular ordering of temporal and spatial dimensions. We also developed a heuristic method to reduce excessive line crossovers for large data sets. Through case studies, we show that this visualization method provide a good balance in integrating temporal and spatial dimensions.",
+   "tldr": null,
+   "citationCount": 2,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/f5e9ad095163be37d5c6550e255c4b9835da72d7",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "f5e9ad095163be37d5c6550e255c4b9835da72d7",
+    "doi": "10.1109/iv51561.2020.00046"
+   },
+   "key": "doi:10.1109/iv51561.2020.00046",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:57:57Z",
+   "lastSeen": "2026-12-17T11:23:15Z",
+   "matchedByTitle": true
+  },
   {
    "refs": [
     {
@@ -14499,45 +14640,6 @@
      "source": "chat",
      "project": null,
      "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
-     "url": "https://doi.org/10.1109/IV51561.2020.00046"
-    },
-    {
-     "at": "2026-12-03T12:15:09Z",
-     "source": "chat",
-     "project": null,
-     "context": "起案者のPDFで本文確認。線は場所(緯度経度)で人物でない。交差のみmedian法。人の評価なし",
-     "url": "https://doi.org/10.1109/IV51561.2020.00046"
-    }
-   ],
-   "title": "Integrated Spatio-temporal Storyline Visualization with Low Crossover",
-   "authors": [
-    "Xi He",
-    "Ying Zhu"
-   ],
-   "year": 2020,
-   "venue": "International Conference on Information Visualisation",
-   "abstract": "A story is a chain of events. Each event has multiple dimensions, including time, location, characters, actions, and context. Storyline visualizations attempt to visually present the many dimensions of a story’s events and their relationships. Integrating the temporal and spatial dimension in a single visualization view is often desirable but highly challenging. One of the main reasons is that spatial data is inherently 2D while temporal data is inherently 1D. We propose a storyline visualization technique that integrate both time and location information in a single view. We have developed a timeline-based visualization method that maintains regular ordering of temporal and spatial dimensions. We also developed a heuristic method to reduce excessive line crossovers for large data sets. Through case studies, we show that this visualization method provide a good balance in integrating temporal and spatial dimensions.",
-   "tldr": null,
-   "citationCount": 2,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/f5e9ad095163be37d5c6550e255c4b9835da72d7",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "f5e9ad095163be37d5c6550e255c4b9835da72d7",
-    "doi": "10.1109/iv51561.2020.00046"
-   },
-   "key": "doi:10.1109/iv51561.2020.00046",
-   "verified": true,
-   "firstSeen": "2026-12-03T11:57:57Z",
-   "lastSeen": "2026-12-03T12:15:09Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-03T11:57:57Z",
-     "source": "chat",
-     "project": null,
-     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
      "url": "https://doi.org/10.1145/3638380.3638384"
     },
     {
@@ -24044,56 +24146,6 @@
    "verified": true,
    "firstSeen": "2026-12-01T15:59:33Z",
    "lastSeen": "2026-12-01T15:59:33Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-09-29T21:11:08Z",
-     "source": "chat",
-     "project": null,
-     "context": "storylineの応用例。SNSのコミュニティ構造の時間変化",
-     "url": null
-    },
-    {
-     "at": "2026-09-29T21:17:08Z",
-     "source": "chat",
-     "project": null,
-     "context": "要約:SNSのコミュニティ変化を人物の線と集団の帯で表示。新規性:コミュニティ検出結果をstoryline型で描き米下院に適用",
-     "url": "https://www.semanticscholar.org/paper/f7d3b47f21b19faa1da7aad282a7c326a91f1520"
-    },
-    {
-     "at": "2026-12-01T15:59:25Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（コミュニティの変化）",
-     "url": "https://doi.org/10.1111/j.1467-8659.2011.01955.x"
-    }
-   ],
-   "title": "Visualizing the Evolution of Community Structures in Dynamic Social Networks",
-   "authors": [
-    "K. Reda",
-    "C. Tantipathananandh",
-    "Andrew E. Johnson",
-    "J. Leigh",
-    "T. Berger-Wolf"
-   ],
-   "year": 2011,
-   "venue": "Computer graphics forum (Print)",
-   "abstract": null,
-   "tldr": "This paper presents an interactive visualization methodology for dynamic social networks that focuses on revealing the community structure implied by the evolving interaction patterns between individuals, and applies this technique to analyze thecommunity structure in the US House of Representatives.",
-   "citationCount": 106,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/f7d3b47f21b19faa1da7aad282a7c326a91f1520",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "f7d3b47f21b19faa1da7aad282a7c326a91f1520",
-    "doi": "10.1111/j.1467-8659.2011.01955.x"
-   },
-   "key": "doi:10.1111/j.1467-8659.2011.01955.x",
-   "verified": true,
-   "firstSeen": "2026-09-29T21:11:08Z",
-   "lastSeen": "2026-12-01T15:59:25Z"
   },
   {
    "refs": [
