@@ -1,6 +1,496 @@
 {
- "updated": "2026-12-17T06:32:20+00:00",
+ "updated": "2026-12-17T11:14:22+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T20:50:20Z",
+     "source": "chat",
+     "project": null,
+     "context": "ストーリーライン可視化の最新サーベイ（CGF 2026）として紹介",
+     "url": null
+    },
+    {
+     "at": "2026-09-29T21:07:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の最新サーベイ（2026）。文献全体の地図として",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-01T15:59:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査の土台（EuroVis 2026 STAR、53本を分類）",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-02T10:10:42Z",
+     "source": "chat",
+     "project": "Storyline可視化",
+     "context": "セッション用語・階層・粒度の整理に使ったサーベイ",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-02T14:27:42Z",
+     "source": "chat",
+     "project": "Storyline研究",
+     "context": "Storylineサーベイ。Stratilineを安定性の例として紹介",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-03T08:15:55Z",
+     "source": "chat",
+     "project": null,
+     "context": "起案者から受け取った総説PDF。手法の分類の元",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-03T11:13:51Z",
+     "source": "chat",
+     "project": null,
+     "context": "近さが social な関係も表すと書く。Spacing と Proximity の目的の区別",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-03T12:23:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "序論の下書きで、交差最小化の前提が未検証である根拠に引用",
+     "url": null
+    },
+    {
+     "at": "2026-12-04T03:44:16Z",
+     "source": "chat",
+     "project": null,
+     "context": "storylineの最適化手法の整理（サーベイ）",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-05T15:39:08Z",
+     "source": "chat",
+     "project": null,
+     "context": "Codex紹介：近接とコンテナ・イベント表現を別符号化として整理したサーベイ",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-05T19:34:47Z",
+     "source": "chat",
+     "project": null,
+     "context": "既存研究ボード：storyline描画の3段の手順",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-05T21:17:38Z",
+     "source": "chat",
+     "project": null,
+     "context": "EuroVis 2026 の Storyline の論文はこの総説のみ",
+     "url": null
+    },
+    {
+     "at": "2026-12-06T04:53:40Z",
+     "source": "chat",
+     "project": "Storyline AI",
+     "context": "間隔を目的にした研究は2件のみ、近接の原理",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-09T07:13:31Z",
+     "source": "chat",
+     "project": null,
+     "context": "修論の課題案で関連研究サーベイとして引用",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-09T07:24:58Z",
+     "source": "chat",
+     "project": "修士論文",
+     "context": "差分表[1]：最適化の目的の分類に粒度間の一貫性がないことを本文で確認",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-11T06:50:02Z",
+     "source": "chat",
+     "project": null,
+     "context": "第1章：読みやすさの前提が未検証と書く総説",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-11T07:09:57Z",
+     "source": "chat",
+     "project": null,
+     "context": "第1章：総説の正式な題名（S. Di Bartolomeo ほか、CGF 2026）",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-11T08:50:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "修論の文献事例一覧（時間軸の横幅・近接の設計）の元の総説",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-11T10:11:01Z",
+     "source": "chat",
+     "project": null,
+     "context": "修論1.4既存研究の紹介順の根拠としたサーベイ",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-17T11:13:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline のサーベイ。場所の符号化の分類を確かめた",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    }
+   ],
+   "title": "The\n Story(line)\n So Far: A Survey on Storyline Visualization",
+   "authors": [
+    "S. Di Bartolomeo",
+    "A. Dobler",
+    "V. Filipov",
+    "M. Nöllenburg",
+    "H. Ehlers"
+   ],
+   "year": 2026,
+   "venue": "Computer graphics forum (Print)",
+   "abstract": "\n Storyline visualizations model narratives as temporal networks, using x‐monotone lines to represent entities and their interactions over time. This technique offers an intuitive way to reveal structural patterns over time, such as character co‐occurrence and narrative flow. Storylines represent a visualization approach with growing interest from the visualization community and applications in diverse contexts. Researchers have developed various layout algorithms and formalized a set of optimization objectives with the goal of automating their generation and balancing their readability, graph aesthetics, and efficiency. These methods vary in their algorithmic formulations and implementations as well as the visual elements they support, such as labels, grouping, or continuity preservation across time. This state‐of‐the‐art report maps the current landscape of storyline visualization approaches, with a specific focus on the visual structures, optimization objectives, and the characteristic of the layout algorithms that generate these.",
+   "tldr": "This state‐of‐the‐art report maps the current landscape of storyline visualization approaches, with a specific focus on the visual structures, optimization objectives, and the characteristic of the layout algorithms that generate these.",
+   "citationCount": 1,
+   "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/cgf.70499",
+   "url": "https://www.semanticscholar.org/paper/584c01df65dc14b6a7f9f3ecfd72e5d9417e89db",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "584c01df65dc14b6a7f9f3ecfd72e5d9417e89db",
+    "doi": "10.1111/cgf.70499"
+   },
+   "key": "doi:10.1111/cgf.70499",
+   "verified": true,
+   "firstSeen": "2026-09-29T20:50:20Z",
+   "lastSeen": "2026-12-17T11:13:52Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T21:07:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Arendt & Pirrung 2017。縦位置の意味づけに関する研究",
+     "url": null
+    },
+    {
+     "at": "2026-12-01T15:59:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（縦軸の意味づけ）",
+     "url": "https://doi.org/10.1109/vast.2017.8585487"
+    },
+    {
+     "at": "2026-12-03T08:01:56Z",
+     "source": "chat",
+     "project": null,
+     "context": "SVEN（Arendt & Pirrung 2017）。無料で動く基準の候補",
+     "url": "https://doi.org/10.1109/vast.2017.8585487"
+    },
+    {
+     "at": "2026-12-03T08:20:28Z",
+     "source": "chat",
+     "project": null,
+     "context": "SVENの論文。起案者からPDF。線の間隔などは未記載",
+     "url": "https://doi.org/10.1109/vast.2017.8585487"
+    },
+    {
+     "at": "2026-12-03T10:37:06Z",
+     "source": "chat",
+     "project": null,
+     "context": "SVENを論文5.1節どおりに作り直し、1段目144本で動かした",
+     "url": "https://doi.org/10.1109/vast.2017.8585487"
+    },
+    {
+     "at": "2026-12-03T12:23:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "序論の下書きで、縦位置の影響とSVENの出典として引用",
+     "url": "https://doi.org/10.1109/vast.2017.8585487"
+    },
+    {
+     "at": "2026-12-11T08:50:59Z",
+     "source": "chat",
+     "project": null,
+     "context": "総説 Table 2 の Limit Whitespace の行の文献",
+     "url": "https://doi.org/10.1109/vast.2017.8585487"
+    },
+    {
+     "at": "2026-12-17T11:13:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "場所の高さを一定にする Storyline の先行研究（利用者実験あり）",
+     "url": "https://doi.org/10.1109/vast.2017.8585487"
+    }
+   ],
+   "title": "The “y” of it Matters, Even for Storyline Visualization",
+   "authors": [
+    "Dustin Arendt",
+    "M. Pirrung"
+   ],
+   "year": 2017,
+   "venue": "IEEE Conference on Visual Analytics Science and Technology",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 25,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/b25f098e7c1411d99797f0e558cb1c906c0bdd59",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "b25f098e7c1411d99797f0e558cb1c906c0bdd59",
+    "doi": "10.1109/vast.2017.8585487"
+   },
+   "key": "doi:10.1109/vast.2017.8585487",
+   "verified": true,
+   "firstSeen": "2026-09-29T21:07:13Z",
+   "lastSeen": "2026-12-17T11:13:52Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-01T15:59:25Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（安定性を目的に含む階層型）",
+     "url": "https://doi.org/10.1016/j.cag.2025.104166"
+    },
+    {
+     "at": "2026-12-02T14:27:42Z",
+     "source": "chat",
+     "project": "Storyline研究",
+     "context": "原典確認：卒研の配置一貫性（anchor）との違いを比べた",
+     "url": "https://doi.org/10.1016/j.cag.2025.104166"
+    },
+    {
+     "at": "2026-12-11T08:50:53Z",
+     "source": "chat",
+     "project": null,
+     "context": "場所の並びを類似度で決める事例（総説経由）",
+     "url": "https://doi.org/10.1016/j.cag.2025.104166"
+    },
+    {
+     "at": "2026-12-17T11:13:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "場所を固定した行に置く Storyline の先行研究",
+     "url": "https://doi.org/10.1016/j.cag.2025.104166"
+    }
+   ],
+   "title": "Stratiline: A visualization system based on stratified storyline",
+   "authors": [
+    "Mingdong Zhang",
+    "Li Chen",
+    "Junhai Yong"
+   ],
+   "year": 2025,
+   "venue": "Computers & graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 3,
+   "pdf": "https://doi.org/10.2139/ssrn.4835629",
+   "url": "https://www.semanticscholar.org/paper/b267a69dd8fc5e3e534560808af6c3dc357d22d0",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "b267a69dd8fc5e3e534560808af6c3dc357d22d0",
+    "doi": "10.1016/j.cag.2025.104166"
+   },
+   "key": "doi:10.1016/j.cag.2025.104166",
+   "verified": true,
+   "firstSeen": "2026-12-01T15:59:25Z",
+   "lastSeen": "2026-12-17T11:13:52Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T21:07:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "2025。LLMで小説から人物・テーマの軌跡を抽出",
+     "url": "https://arxiv.org/abs/2508.06772"
+    },
+    {
+     "at": "2026-09-29T21:17:08Z",
+     "source": "chat",
+     "project": null,
+     "context": "要約:LLMで小説や脚本から人物・テーマを抽出。新規性:抽出結果を複数の粒度で探れる対話型システム",
+     "url": "https://www.semanticscholar.org/paper/154026c491fe603984ff66200970b7a1b713247e"
+    },
+    {
+     "at": "2026-12-01T15:59:25Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（LLMで小説から抽出、VIS 2025）",
+     "url": "https://arxiv.org/abs/2508.06772"
+    },
+    {
+     "at": "2026-12-02T10:10:42Z",
+     "source": "chat",
+     "project": "Storyline可視化",
+     "context": "LLMで場面分割、縦軸と色に別基準を割当てる例",
+     "url": "https://arxiv.org/abs/2508.06772"
+    },
+    {
+     "at": "2026-12-02T11:56:16Z",
+     "source": "chat",
+     "project": null,
+     "context": "LLM抽出の評価方法の参考（文章から、図からではない）",
+     "url": "https://arxiv.org/abs/2508.06772"
+    },
+    {
+     "at": "2026-12-03T11:24:26Z",
+     "source": "chat",
+     "project": null,
+     "context": "LLMにscene定義を決めさせ、正解なしと認めた。近さで関係を表すのはやめた先行例",
+     "url": "https://arxiv.org/abs/2508.06772"
+    },
+    {
+     "at": "2026-12-05T15:20:33Z",
+     "source": "chat",
+     "project": null,
+     "context": "途切れが不在を表すとだけ書く。戻る線の描き方の先行例",
+     "url": "https://arxiv.org/abs/2508.06772"
+    },
+    {
+     "at": "2026-12-05T17:59:29Z",
+     "source": "chat",
+     "project": null,
+     "context": "人物が多いと利用者6/16人が負荷過多。凡例で強調・非表示、グループ色",
+     "url": "https://arxiv.org/abs/2508.06772"
+    },
+    {
+     "at": "2026-12-05T19:34:47Z",
+     "source": "chat",
+     "project": null,
+     "context": "既存研究ボード：ベジエ曲線のSVGリボン、縦軸は場所",
+     "url": "https://arxiv.org/abs/2508.06772"
+    },
+    {
+     "at": "2026-12-05T21:06:57Z",
+     "source": "chat",
+     "project": null,
+     "context": "線の不透明度で場面を強調する方法として背景帯と比べる（PROBE-BAND）",
+     "url": "https://arxiv.org/abs/2508.06772"
+    },
+    {
+     "at": "2026-12-09T07:24:58Z",
+     "source": "chat",
+     "project": "修士論文",
+     "context": "差分表[13]：章と場面の2粒度。縦軸固定で交差を最適化しない",
+     "url": "https://arxiv.org/abs/2508.06772"
+    },
+    {
+     "at": "2026-12-17T11:13:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "y 軸に場所を選べる Storyline",
+     "url": "https://arxiv.org/abs/2508.06772"
+    }
+   ],
+   "title": "Story Ribbons: Reimagining Storyline Visualizations with Large Language Models",
+   "authors": [
+    "Catherine Yeh",
+    "Tara Menon",
+    "Robin Singh Arya",
+    "He He",
+    "M. Weigel",
+    "F. Viégas",
+    "M. Wattenberg"
+   ],
+   "year": 2025,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": "Analyzing literature involves tracking interactions between characters, locations, and themes. Visualization has the potential to facilitate the mapping and analysis of these complex relationships, but capturing structured information from unstructured story data remains a challenge. As large language models (LLMs) continue to advance, we see an opportunity to use their text processing and analysis capabilities to augment and reimagine existing storyline visualization techniques. Toward this goal, we introduce an LLM-driven data parsing pipeline that automatically extracts relevant narrative information from novels and scripts. We then apply this pipeline to create Story Ribbons, an interactive visualization system that helps novice and expert literary analysts explore detailed character and theme trajectories at multiple narrative levels. Through pipeline evaluations and user studies with Story Ribbons on 36 literary works, we demonstrate the potential of LLMs to streamline narrative visualization creation and reveal new insights about familiar stories. We also describe current limitations of AI-based systems, and interaction motifs designed to address these issues.",
+   "tldr": "An LLM-driven data parsing pipeline is introduced that automatically extracts relevant narrative information from novels and scripts and is applied to create Story Ribbons, an interactive visualization system that helps novice and expert literary analysts explore detailed character and theme trajectories at multiple narrative levels.",
+   "citationCount": 8,
+   "pdf": "https://arxiv.org/pdf/2508.06772",
+   "url": "https://www.semanticscholar.org/paper/154026c491fe603984ff66200970b7a1b713247e",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "arxiv": "2508.06772",
+    "s2": "154026c491fe603984ff66200970b7a1b713247e",
+    "doi": "10.1109/tvcg.2025.3634265"
+   },
+   "key": "arxiv:2508.06772",
+   "verified": true,
+   "firstSeen": "2026-09-29T21:07:13Z",
+   "lastSeen": "2026-12-17T11:13:52Z",
+   "matchedByTitle": true
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T21:07:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "TVCG 2022。地図とstorylineの統合",
+     "url": null
+    },
+    {
+     "at": "2026-09-29T21:12:24Z",
+     "source": "chat",
+     "project": null,
+     "context": "要約:storylineに地図情報を統合。新規性:時間と場所を1つのビューで扱う設計の選択肢を整理し提示",
+     "url": null
+    },
+    {
+     "at": "2026-09-30T03:52:35Z",
+     "source": "chat",
+     "project": null,
+     "context": "たぐり×storyline。劇場の位置と地域の粒度を扱う案の先行研究",
+     "url": "https://doi.org/10.1109/tvcg.2022.3209480"
+    },
+    {
+     "at": "2026-12-01T15:59:25Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（地図との統合）",
+     "url": "https://doi.org/10.1109/tvcg.2022.3209480"
+    },
+    {
+     "at": "2026-12-09T07:24:58Z",
+     "source": "chat",
+     "project": "修士論文",
+     "context": "差分表[14]：地理を扱うが地理の粒度は扱わない",
+     "url": "https://doi.org/10.1109/tvcg.2022.3209480"
+    },
+    {
+     "at": "2026-12-17T11:13:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "地図を組み込む Storyline。場所の扱いの関連研究",
+     "url": null
+    }
+   ],
+   "title": "Geo-Storylines: Integrating Maps into Storyline Visualizations",
+   "authors": [
+    "G. Hulstein",
+    "Vanessa Peña-Araya",
+    "A. Bezerianos"
+   ],
+   "year": 2022,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": "Storyline visualizations are a powerful way to compactly visualize how the relationships between people evolve over time. Real-world relationships often also involve space, for example the cities that two political rivals visited together or alone over the years. By default, Storyline visualizations only show implicitly geospatial co-occurrence between people (drawn as lines), by bringing their lines together. Even the few designs that do explicitly show geographic locations only do so in abstract ways (e.g., annotations) and do not communicate geospatial information, such as the direction or extent of their political campains. We introduce Geo-Storylines, a collection of visualisation designs that integrate geospatial context into Storyline visualizations, using different strategies for compositing time and space. Our contribution is twofold. First, we present the results of a sketching workshop with 11 participants, that we used to derive a design space for integrating maps into Storylines. Second, by analyzing the strengths and weaknesses of the potential designs of the design space in terms of legibility and ability to scale to multiple relationships, we extract the three most promising: Time Glyphs, Coordinated Views, and Map Glyphs. We compare these three techniques first in a controlled study with 18 participants, under five different geospatial tasks and two maps of different complexity. We additionally collected informal feedback about their usefulness from domain experts in data journalism. Our results indicate that, as expected, detailed performance depends on the task. Nevertheless, Coordinated Views remain a highly effective and preferred technique across the board.",
+   "tldr": null,
+   "citationCount": 22,
+   "pdf": "https://inria.hal.science/hal-03752409v1/document",
+   "url": "https://www.semanticscholar.org/paper/11e484c15e81f9ec16fb025ea180afefd7d06e1d",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "11e484c15e81f9ec16fb025ea180afefd7d06e1d",
+    "doi": "10.1109/tvcg.2022.3209480"
+   },
+   "key": "doi:10.1109/tvcg.2022.3209480",
+   "verified": true,
+   "firstSeen": "2026-09-29T21:07:13Z",
+   "lastSeen": "2026-12-17T11:13:52Z"
+  },
   {
    "refs": [
     {
@@ -3872,168 +4362,6 @@
   {
    "refs": [
     {
-     "at": "2026-09-29T20:50:20Z",
-     "source": "chat",
-     "project": null,
-     "context": "ストーリーライン可視化の最新サーベイ（CGF 2026）として紹介",
-     "url": null
-    },
-    {
-     "at": "2026-09-29T21:07:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の最新サーベイ（2026）。文献全体の地図として",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-01T15:59:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査の土台（EuroVis 2026 STAR、53本を分類）",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-02T10:10:42Z",
-     "source": "chat",
-     "project": "Storyline可視化",
-     "context": "セッション用語・階層・粒度の整理に使ったサーベイ",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-02T14:27:42Z",
-     "source": "chat",
-     "project": "Storyline研究",
-     "context": "Storylineサーベイ。Stratilineを安定性の例として紹介",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-03T08:15:55Z",
-     "source": "chat",
-     "project": null,
-     "context": "起案者から受け取った総説PDF。手法の分類の元",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-03T11:13:51Z",
-     "source": "chat",
-     "project": null,
-     "context": "近さが social な関係も表すと書く。Spacing と Proximity の目的の区別",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-03T12:23:52Z",
-     "source": "chat",
-     "project": null,
-     "context": "序論の下書きで、交差最小化の前提が未検証である根拠に引用",
-     "url": null
-    },
-    {
-     "at": "2026-12-04T03:44:16Z",
-     "source": "chat",
-     "project": null,
-     "context": "storylineの最適化手法の整理（サーベイ）",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-05T15:39:08Z",
-     "source": "chat",
-     "project": null,
-     "context": "Codex紹介：近接とコンテナ・イベント表現を別符号化として整理したサーベイ",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-05T19:34:47Z",
-     "source": "chat",
-     "project": null,
-     "context": "既存研究ボード：storyline描画の3段の手順",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-05T21:17:38Z",
-     "source": "chat",
-     "project": null,
-     "context": "EuroVis 2026 の Storyline の論文はこの総説のみ",
-     "url": null
-    },
-    {
-     "at": "2026-12-06T04:53:40Z",
-     "source": "chat",
-     "project": "Storyline AI",
-     "context": "間隔を目的にした研究は2件のみ、近接の原理",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-09T07:13:31Z",
-     "source": "chat",
-     "project": null,
-     "context": "修論の課題案で関連研究サーベイとして引用",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-09T07:24:58Z",
-     "source": "chat",
-     "project": "修士論文",
-     "context": "差分表[1]：最適化の目的の分類に粒度間の一貫性がないことを本文で確認",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-11T06:50:02Z",
-     "source": "chat",
-     "project": null,
-     "context": "第1章：読みやすさの前提が未検証と書く総説",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-11T07:09:57Z",
-     "source": "chat",
-     "project": null,
-     "context": "第1章：総説の正式な題名（S. Di Bartolomeo ほか、CGF 2026）",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-11T08:50:52Z",
-     "source": "chat",
-     "project": null,
-     "context": "修論の文献事例一覧（時間軸の横幅・近接の設計）の元の総説",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-11T10:11:01Z",
-     "source": "chat",
-     "project": null,
-     "context": "修論1.4既存研究の紹介順の根拠としたサーベイ",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    }
-   ],
-   "title": "The\n Story(line)\n So Far: A Survey on Storyline Visualization",
-   "authors": [
-    "S. Di Bartolomeo",
-    "A. Dobler",
-    "V. Filipov",
-    "M. Nöllenburg",
-    "H. Ehlers"
-   ],
-   "year": 2026,
-   "venue": "Computer graphics forum (Print)",
-   "abstract": "\n Storyline visualizations model narratives as temporal networks, using x‐monotone lines to represent entities and their interactions over time. This technique offers an intuitive way to reveal structural patterns over time, such as character co‐occurrence and narrative flow. Storylines represent a visualization approach with growing interest from the visualization community and applications in diverse contexts. Researchers have developed various layout algorithms and formalized a set of optimization objectives with the goal of automating their generation and balancing their readability, graph aesthetics, and efficiency. These methods vary in their algorithmic formulations and implementations as well as the visual elements they support, such as labels, grouping, or continuity preservation across time. This state‐of‐the‐art report maps the current landscape of storyline visualization approaches, with a specific focus on the visual structures, optimization objectives, and the characteristic of the layout algorithms that generate these.",
-   "tldr": "This state‐of‐the‐art report maps the current landscape of storyline visualization approaches, with a specific focus on the visual structures, optimization objectives, and the characteristic of the layout algorithms that generate these.",
-   "citationCount": 1,
-   "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/cgf.70499",
-   "url": "https://www.semanticscholar.org/paper/584c01df65dc14b6a7f9f3ecfd72e5d9417e89db",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "584c01df65dc14b6a7f9f3ecfd72e5d9417e89db",
-    "doi": "10.1111/cgf.70499"
-   },
-   "key": "doi:10.1111/cgf.70499",
-   "verified": true,
-   "firstSeen": "2026-09-29T20:50:20Z",
-   "lastSeen": "2026-12-11T10:11:01Z"
-  },
-  {
-   "refs": [
-    {
      "at": "2026-09-29T20:21:38+00:00",
      "source": "manual",
      "project": null,
@@ -5623,81 +5951,6 @@
   {
    "refs": [
     {
-     "at": "2026-09-29T21:07:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Arendt & Pirrung 2017。縦位置の意味づけに関する研究",
-     "url": null
-    },
-    {
-     "at": "2026-12-01T15:59:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（縦軸の意味づけ）",
-     "url": "https://doi.org/10.1109/vast.2017.8585487"
-    },
-    {
-     "at": "2026-12-03T08:01:56Z",
-     "source": "chat",
-     "project": null,
-     "context": "SVEN（Arendt & Pirrung 2017）。無料で動く基準の候補",
-     "url": "https://doi.org/10.1109/vast.2017.8585487"
-    },
-    {
-     "at": "2026-12-03T08:20:28Z",
-     "source": "chat",
-     "project": null,
-     "context": "SVENの論文。起案者からPDF。線の間隔などは未記載",
-     "url": "https://doi.org/10.1109/vast.2017.8585487"
-    },
-    {
-     "at": "2026-12-03T10:37:06Z",
-     "source": "chat",
-     "project": null,
-     "context": "SVENを論文5.1節どおりに作り直し、1段目144本で動かした",
-     "url": "https://doi.org/10.1109/vast.2017.8585487"
-    },
-    {
-     "at": "2026-12-03T12:23:52Z",
-     "source": "chat",
-     "project": null,
-     "context": "序論の下書きで、縦位置の影響とSVENの出典として引用",
-     "url": "https://doi.org/10.1109/vast.2017.8585487"
-    },
-    {
-     "at": "2026-12-11T08:50:59Z",
-     "source": "chat",
-     "project": null,
-     "context": "総説 Table 2 の Limit Whitespace の行の文献",
-     "url": "https://doi.org/10.1109/vast.2017.8585487"
-    }
-   ],
-   "title": "The “y” of it Matters, Even for Storyline Visualization",
-   "authors": [
-    "Dustin Arendt",
-    "M. Pirrung"
-   ],
-   "year": 2017,
-   "venue": "IEEE Conference on Visual Analytics Science and Technology",
-   "abstract": null,
-   "tldr": null,
-   "citationCount": 25,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/b25f098e7c1411d99797f0e558cb1c906c0bdd59",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "b25f098e7c1411d99797f0e558cb1c906c0bdd59",
-    "doi": "10.1109/vast.2017.8585487"
-   },
-   "key": "doi:10.1109/vast.2017.8585487",
-   "verified": true,
-   "firstSeen": "2026-09-29T21:07:13Z",
-   "lastSeen": "2026-12-11T08:50:59Z"
-  },
-  {
-   "refs": [
-    {
      "at": "2026-09-29T21:11:08Z",
      "source": "chat",
      "project": null,
@@ -6244,53 +6497,6 @@
     "s2": "7b6d3a55ec6b2098ba2f8811e3fa41994a14e80a"
    },
    "key": "s2:7b6d3a55ec6b2098ba2f8811e3fa41994a14e80a",
-   "verified": true,
-   "firstSeen": "2026-12-01T15:59:25Z",
-   "lastSeen": "2026-12-11T08:50:53Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-01T15:59:25Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（安定性を目的に含む階層型）",
-     "url": "https://doi.org/10.1016/j.cag.2025.104166"
-    },
-    {
-     "at": "2026-12-02T14:27:42Z",
-     "source": "chat",
-     "project": "Storyline研究",
-     "context": "原典確認：卒研の配置一貫性（anchor）との違いを比べた",
-     "url": "https://doi.org/10.1016/j.cag.2025.104166"
-    },
-    {
-     "at": "2026-12-11T08:50:53Z",
-     "source": "chat",
-     "project": null,
-     "context": "場所の並びを類似度で決める事例（総説経由）",
-     "url": "https://doi.org/10.1016/j.cag.2025.104166"
-    }
-   ],
-   "title": "Stratiline: A visualization system based on stratified storyline",
-   "authors": [
-    "Mingdong Zhang",
-    "Li Chen",
-    "Junhai Yong"
-   ],
-   "year": 2025,
-   "venue": "Computers & graphics",
-   "abstract": null,
-   "tldr": null,
-   "citationCount": 3,
-   "pdf": "https://doi.org/10.2139/ssrn.4835629",
-   "url": "https://www.semanticscholar.org/paper/b267a69dd8fc5e3e534560808af6c3dc357d22d0",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "b267a69dd8fc5e3e534560808af6c3dc357d22d0",
-    "doi": "10.1016/j.cag.2025.104166"
-   },
-   "key": "doi:10.1016/j.cag.2025.104166",
    "verified": true,
    "firstSeen": "2026-12-01T15:59:25Z",
    "lastSeen": "2026-12-11T08:50:53Z"
@@ -10093,115 +10299,6 @@
   {
    "refs": [
     {
-     "at": "2026-09-29T21:07:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "2025。LLMで小説から人物・テーマの軌跡を抽出",
-     "url": "https://arxiv.org/abs/2508.06772"
-    },
-    {
-     "at": "2026-09-29T21:17:08Z",
-     "source": "chat",
-     "project": null,
-     "context": "要約:LLMで小説や脚本から人物・テーマを抽出。新規性:抽出結果を複数の粒度で探れる対話型システム",
-     "url": "https://www.semanticscholar.org/paper/154026c491fe603984ff66200970b7a1b713247e"
-    },
-    {
-     "at": "2026-12-01T15:59:25Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（LLMで小説から抽出、VIS 2025）",
-     "url": "https://arxiv.org/abs/2508.06772"
-    },
-    {
-     "at": "2026-12-02T10:10:42Z",
-     "source": "chat",
-     "project": "Storyline可視化",
-     "context": "LLMで場面分割、縦軸と色に別基準を割当てる例",
-     "url": "https://arxiv.org/abs/2508.06772"
-    },
-    {
-     "at": "2026-12-02T11:56:16Z",
-     "source": "chat",
-     "project": null,
-     "context": "LLM抽出の評価方法の参考（文章から、図からではない）",
-     "url": "https://arxiv.org/abs/2508.06772"
-    },
-    {
-     "at": "2026-12-03T11:24:26Z",
-     "source": "chat",
-     "project": null,
-     "context": "LLMにscene定義を決めさせ、正解なしと認めた。近さで関係を表すのはやめた先行例",
-     "url": "https://arxiv.org/abs/2508.06772"
-    },
-    {
-     "at": "2026-12-05T15:20:33Z",
-     "source": "chat",
-     "project": null,
-     "context": "途切れが不在を表すとだけ書く。戻る線の描き方の先行例",
-     "url": "https://arxiv.org/abs/2508.06772"
-    },
-    {
-     "at": "2026-12-05T17:59:29Z",
-     "source": "chat",
-     "project": null,
-     "context": "人物が多いと利用者6/16人が負荷過多。凡例で強調・非表示、グループ色",
-     "url": "https://arxiv.org/abs/2508.06772"
-    },
-    {
-     "at": "2026-12-05T19:34:47Z",
-     "source": "chat",
-     "project": null,
-     "context": "既存研究ボード：ベジエ曲線のSVGリボン、縦軸は場所",
-     "url": "https://arxiv.org/abs/2508.06772"
-    },
-    {
-     "at": "2026-12-05T21:06:57Z",
-     "source": "chat",
-     "project": null,
-     "context": "線の不透明度で場面を強調する方法として背景帯と比べる（PROBE-BAND）",
-     "url": "https://arxiv.org/abs/2508.06772"
-    },
-    {
-     "at": "2026-12-09T07:24:58Z",
-     "source": "chat",
-     "project": "修士論文",
-     "context": "差分表[13]：章と場面の2粒度。縦軸固定で交差を最適化しない",
-     "url": "https://arxiv.org/abs/2508.06772"
-    }
-   ],
-   "title": "Story Ribbons: Reimagining Storyline Visualizations with Large Language Models",
-   "authors": [
-    "Catherine Yeh",
-    "Tara Menon",
-    "Robin Singh Arya",
-    "He He",
-    "M. Weigel",
-    "F. Viégas",
-    "M. Wattenberg"
-   ],
-   "year": 2025,
-   "venue": "IEEE Transactions on Visualization and Computer Graphics",
-   "abstract": "Analyzing literature involves tracking interactions between characters, locations, and themes. Visualization has the potential to facilitate the mapping and analysis of these complex relationships, but capturing structured information from unstructured story data remains a challenge. As large language models (LLMs) continue to advance, we see an opportunity to use their text processing and analysis capabilities to augment and reimagine existing storyline visualization techniques. Toward this goal, we introduce an LLM-driven data parsing pipeline that automatically extracts relevant narrative information from novels and scripts. We then apply this pipeline to create Story Ribbons, an interactive visualization system that helps novice and expert literary analysts explore detailed character and theme trajectories at multiple narrative levels. Through pipeline evaluations and user studies with Story Ribbons on 36 literary works, we demonstrate the potential of LLMs to streamline narrative visualization creation and reveal new insights about familiar stories. We also describe current limitations of AI-based systems, and interaction motifs designed to address these issues.",
-   "tldr": "An LLM-driven data parsing pipeline is introduced that automatically extracts relevant narrative information from novels and scripts and is applied to create Story Ribbons, an interactive visualization system that helps novice and expert literary analysts explore detailed character and theme trajectories at multiple narrative levels.",
-   "citationCount": 7,
-   "pdf": "https://arxiv.org/pdf/2508.06772",
-   "url": "https://www.semanticscholar.org/paper/154026c491fe603984ff66200970b7a1b713247e",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "arxiv": "2508.06772",
-    "s2": "154026c491fe603984ff66200970b7a1b713247e",
-    "doi": "10.1109/tvcg.2025.3634265"
-   },
-   "key": "arxiv:2508.06772",
-   "verified": true,
-   "firstSeen": "2026-09-29T21:07:13Z",
-   "lastSeen": "2026-12-09T07:24:58Z",
-   "matchedByTitle": true
-  },
-  {
-   "refs": [
-    {
      "at": "2026-12-03T11:58:15Z",
      "source": "chat",
      "project": null,
@@ -10314,68 +10411,6 @@
    "key": "doi:10.1007/978-3-642-36763-2_42",
    "verified": true,
    "firstSeen": "2026-12-03T11:54:39Z",
-   "lastSeen": "2026-12-09T07:24:58Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-09-29T21:07:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "TVCG 2022。地図とstorylineの統合",
-     "url": null
-    },
-    {
-     "at": "2026-09-29T21:12:24Z",
-     "source": "chat",
-     "project": null,
-     "context": "要約:storylineに地図情報を統合。新規性:時間と場所を1つのビューで扱う設計の選択肢を整理し提示",
-     "url": null
-    },
-    {
-     "at": "2026-09-30T03:52:35Z",
-     "source": "chat",
-     "project": null,
-     "context": "たぐり×storyline。劇場の位置と地域の粒度を扱う案の先行研究",
-     "url": "https://doi.org/10.1109/tvcg.2022.3209480"
-    },
-    {
-     "at": "2026-12-01T15:59:25Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（地図との統合）",
-     "url": "https://doi.org/10.1109/tvcg.2022.3209480"
-    },
-    {
-     "at": "2026-12-09T07:24:58Z",
-     "source": "chat",
-     "project": "修士論文",
-     "context": "差分表[14]：地理を扱うが地理の粒度は扱わない",
-     "url": "https://doi.org/10.1109/tvcg.2022.3209480"
-    }
-   ],
-   "title": "Geo-Storylines: Integrating Maps into Storyline Visualizations",
-   "authors": [
-    "G. Hulstein",
-    "Vanessa Peña-Araya",
-    "A. Bezerianos"
-   ],
-   "year": 2022,
-   "venue": "IEEE Transactions on Visualization and Computer Graphics",
-   "abstract": "Storyline visualizations are a powerful way to compactly visualize how the relationships between people evolve over time. Real-world relationships often also involve space, for example the cities that two political rivals visited together or alone over the years. By default, Storyline visualizations only show implicitly geospatial co-occurrence between people (drawn as lines), by bringing their lines together. Even the few designs that do explicitly show geographic locations only do so in abstract ways (e.g., annotations) and do not communicate geospatial information, such as the direction or extent of their political campains. We introduce Geo-Storylines, a collection of visualisation designs that integrate geospatial context into Storyline visualizations, using different strategies for compositing time and space. Our contribution is twofold. First, we present the results of a sketching workshop with 11 participants, that we used to derive a design space for integrating maps into Storylines. Second, by analyzing the strengths and weaknesses of the potential designs of the design space in terms of legibility and ability to scale to multiple relationships, we extract the three most promising: Time Glyphs, Coordinated Views, and Map Glyphs. We compare these three techniques first in a controlled study with 18 participants, under five different geospatial tasks and two maps of different complexity. We additionally collected informal feedback about their usefulness from domain experts in data journalism. Our results indicate that, as expected, detailed performance depends on the task. Nevertheless, Coordinated Views remain a highly effective and preferred technique across the board.",
-   "tldr": null,
-   "citationCount": 22,
-   "pdf": "https://inria.hal.science/hal-03752409v1/document",
-   "url": "https://www.semanticscholar.org/paper/11e484c15e81f9ec16fb025ea180afefd7d06e1d",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "11e484c15e81f9ec16fb025ea180afefd7d06e1d",
-    "doi": "10.1109/tvcg.2022.3209480"
-   },
-   "key": "doi:10.1109/tvcg.2022.3209480",
-   "verified": true,
-   "firstSeen": "2026-09-29T21:07:13Z",
    "lastSeen": "2026-12-09T07:24:58Z"
   },
   {
