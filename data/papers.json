@@ -1,6 +1,79 @@
 {
- "updated": "2026-12-16T23:54:06+00:00",
+ "updated": "2026-12-17T04:59:37+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:53:27Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（注意）: preattentive processing",
+     "url": "https://doi.org/10.1145/230562.230563"
+    },
+    {
+     "at": "2026-12-17T04:59:12Z",
+     "source": "chat",
+     "project": null,
+     "context": "前注意特性の定義（色・傾き・大きさを並列に処理）の確認",
+     "url": "https://healey.csc.ncsu.edu/publications/15840.pdf"
+    }
+   ],
+   "title": "High-speed visual estimation using preattentive processing",
+   "authors": [
+    "Christopher G. Healey",
+    "K. Booth",
+    "J. Enns"
+   ],
+   "year": 1996,
+   "venue": "ACM Trans. Comput. Hum. Interact.",
+   "abstract": null,
+   "tldr": "It is believed that studies from preattentive vision should be used to assist in the design of visualization tools, especially those for which high-speed target detection, boundary identification, and region detection are important.",
+   "citationCount": 283,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/6e705e04cfc7f88839bec2a375538a45c81833f0",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "6e705e04cfc7f88839bec2a375538a45c81833f0",
+    "doi": "10.1145/230562.230563"
+   },
+   "key": "doi:10.1145/230562.230563",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:53:27Z",
+   "lastSeen": "2026-12-17T04:59:12Z",
+   "matchedByTitle": true
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-17T04:59:12Z",
+     "source": "chat",
+     "project": null,
+     "context": "ESの前注意特性の説明を確かめるため（200〜250msの基準）",
+     "url": "https://www.csc2.ncsu.edu/faculty/healey/download/tvcg.12a.pdf"
+    }
+   ],
+   "title": "Ieee Transactions on Visualization and Computer Graphics Attention and Visual Memory in Visualization and Computer Graphics",
+   "authors": [
+    "Christopher G. Healey",
+    "J. Enns"
+   ],
+   "year": null,
+   "venue": null,
+   "abstract": null,
+   "tldr": "This article surveys research on attention and visual perception, with a focus on results that have direct relevance to visualization and visual analytics.",
+   "citationCount": 401,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/0617ac9492ce74f201c4ade33c5b58e30e235ec3",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "0617ac9492ce74f201c4ade33c5b58e30e235ec3"
+   },
+   "key": "s2:0617ac9492ce74f201c4ade33c5b58e30e235ec3",
+   "verified": true,
+   "firstSeen": "2026-12-17T04:59:12Z",
+   "lastSeen": "2026-12-17T04:59:12Z"
+  },
   {
    "refs": [
     {
@@ -19179,39 +19252,6 @@
     "doi": "10.1109/tvcg.2011.127"
    },
    "key": "doi:10.1109/tvcg.2011.127",
-   "verified": true,
-   "firstSeen": "2026-12-03T11:53:27Z",
-   "lastSeen": "2026-12-03T11:53:27Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-03T11:53:27Z",
-     "source": "chat",
-     "project": null,
-     "context": "知覚の文献集め（注意）: preattentive processing",
-     "url": "https://doi.org/10.1145/230562.230563"
-    }
-   ],
-   "title": "High-speed visual estimation using preattentive processing",
-   "authors": [
-    "Christopher G. Healey",
-    "K. Booth",
-    "J. Enns"
-   ],
-   "year": 1996,
-   "venue": "ACM Trans. Comput. Hum. Interact.",
-   "abstract": null,
-   "tldr": "It is believed that studies from preattentive vision should be used to assist in the design of visualization tools, especially those for which high-speed target detection, boundary identification, and region detection are important.",
-   "citationCount": 285,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/6e705e04cfc7f88839bec2a375538a45c81833f0",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "6e705e04cfc7f88839bec2a375538a45c81833f0",
-    "doi": "10.1145/230562.230563"
-   },
-   "key": "doi:10.1145/230562.230563",
    "verified": true,
    "firstSeen": "2026-12-03T11:53:27Z",
    "lastSeen": "2026-12-03T11:53:27Z"
