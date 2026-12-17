@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-17T11:26:40+00:00",
+ "updated": "2026-12-17T11:32:49+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T21:11:08Z",
+     "source": "chat",
+     "project": null,
+     "context": "storylineの応用例。階層的な物語構造を表現",
+     "url": null
+    },
+    {
+     "at": "2026-09-29T21:17:08Z",
+     "source": "chat",
+     "project": null,
+     "context": "要約:物語の階層構造を極座標の扇形で表示。新規性:storylineを極座標化し階層的な筋の関係を追いやすくした",
+     "url": "https://www.semanticscholar.org/paper/b16147d467777cb59732932a168e6d63ef2ec7e0"
+    },
+    {
+     "at": "2026-12-01T15:59:25Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（StoryCakeの雑誌版）",
+     "url": "https://doi.org/10.1007/s00371-017-1409-2"
+    },
+    {
+     "at": "2026-12-11T08:50:59Z",
+     "source": "chat",
+     "project": null,
+     "context": "総説 Table 2 の Limit Whitespace の行の文献",
+     "url": "https://doi.org/10.1007/s00371-017-1409-2"
+    },
+    {
+     "at": "2026-12-17T11:32:22Z",
+     "source": "chat",
+     "project": null,
+     "context": "StoryCake の続編。階層の扱いの確認が要る",
+     "url": "https://doi.org/10.1007/s00371-017-1409-2"
+    }
+   ],
+   "title": "Storytelling by the StoryCake visualization",
+   "authors": [
+    "Qiang Lu",
+    "Bing-Jie Chai",
+    "Hai-Bo Zhang"
+   ],
+   "year": 2017,
+   "venue": "The Visual Computer",
+   "abstract": null,
+   "tldr": "Experimental results show that the proposed hierarchical plot visualization method in polar coordinates can reveal discontinuous events and nonlinear stories and the algorithm presents the narrative structure and development of the story.",
+   "citationCount": 5,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/4a56a00706305c98ce0c36e86f714d01ee3836c3",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "4a56a00706305c98ce0c36e86f714d01ee3836c3",
+    "doi": "10.1007/s00371-017-1409-2"
+   },
+   "key": "doi:10.1007/s00371-017-1409-2",
+   "verified": true,
+   "firstSeen": "2026-09-29T21:11:08Z",
+   "lastSeen": "2026-12-17T11:32:22Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-01T15:59:25Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（極座標化）",
+     "url": "https://doi.org/10.1109/cw.2016.43"
+    },
+    {
+     "at": "2026-12-11T08:50:59Z",
+     "source": "chat",
+     "project": null,
+     "context": "総説 Table 2 の Limit Whitespace の行の文献",
+     "url": "https://doi.org/10.1109/cw.2016.43"
+    },
+    {
+     "at": "2026-12-17T11:32:22Z",
+     "source": "chat",
+     "project": null,
+     "context": "階層を極座標で示す Storyline。場所の階層かは未確認",
+     "url": "https://doi.org/10.1109/cw.2016.43"
+    }
+   ],
+   "title": "StoryCake: A Hierarchical Plot Visualization Method for Storytelling in Polar Coordinates",
+   "authors": [
+    "Qiang Lu",
+    "Bing-Jie Chai"
+   ],
+   "year": 2016,
+   "venue": "International Conference on Cyberworlds",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 9,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/683f1ab12dc9c4099d6d02080aba851b44fa55d9",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "683f1ab12dc9c4099d6d02080aba851b44fa55d9",
+    "doi": "10.1109/cw.2016.43"
+   },
+   "key": "doi:10.1109/cw.2016.43",
+   "verified": true,
+   "firstSeen": "2026-12-01T15:59:25Z",
+   "lastSeen": "2026-12-17T11:32:22Z"
+  },
   {
    "refs": [
     {
@@ -6143,100 +6251,6 @@
    "key": "doi:10.1109/cscwd.2014.6846815",
    "verified": true,
    "firstSeen": "2026-09-29T21:11:08Z",
-   "lastSeen": "2026-12-11T08:50:59Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-09-29T21:11:08Z",
-     "source": "chat",
-     "project": null,
-     "context": "storylineの応用例。階層的な物語構造を表現",
-     "url": null
-    },
-    {
-     "at": "2026-09-29T21:17:08Z",
-     "source": "chat",
-     "project": null,
-     "context": "要約:物語の階層構造を極座標の扇形で表示。新規性:storylineを極座標化し階層的な筋の関係を追いやすくした",
-     "url": "https://www.semanticscholar.org/paper/b16147d467777cb59732932a168e6d63ef2ec7e0"
-    },
-    {
-     "at": "2026-12-01T15:59:25Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（StoryCakeの雑誌版）",
-     "url": "https://doi.org/10.1007/s00371-017-1409-2"
-    },
-    {
-     "at": "2026-12-11T08:50:59Z",
-     "source": "chat",
-     "project": null,
-     "context": "総説 Table 2 の Limit Whitespace の行の文献",
-     "url": "https://doi.org/10.1007/s00371-017-1409-2"
-    }
-   ],
-   "title": "Storytelling by the StoryCake visualization",
-   "authors": [
-    "Qiang Lu",
-    "Bing-Jie Chai",
-    "Hai-Bo Zhang"
-   ],
-   "year": 2017,
-   "venue": "The Visual Computer",
-   "abstract": null,
-   "tldr": "Experimental results show that the proposed hierarchical plot visualization method in polar coordinates can reveal discontinuous events and nonlinear stories and the algorithm presents the narrative structure and development of the story.",
-   "citationCount": 5,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/4a56a00706305c98ce0c36e86f714d01ee3836c3",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "4a56a00706305c98ce0c36e86f714d01ee3836c3",
-    "doi": "10.1007/s00371-017-1409-2"
-   },
-   "key": "doi:10.1007/s00371-017-1409-2",
-   "verified": true,
-   "firstSeen": "2026-09-29T21:11:08Z",
-   "lastSeen": "2026-12-11T08:50:59Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-01T15:59:25Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（極座標化）",
-     "url": "https://doi.org/10.1109/cw.2016.43"
-    },
-    {
-     "at": "2026-12-11T08:50:59Z",
-     "source": "chat",
-     "project": null,
-     "context": "総説 Table 2 の Limit Whitespace の行の文献",
-     "url": "https://doi.org/10.1109/cw.2016.43"
-    }
-   ],
-   "title": "StoryCake: A Hierarchical Plot Visualization Method for Storytelling in Polar Coordinates",
-   "authors": [
-    "Qiang Lu",
-    "Bing-Jie Chai"
-   ],
-   "year": 2016,
-   "venue": "International Conference on Cyberworlds",
-   "abstract": null,
-   "tldr": null,
-   "citationCount": 9,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/683f1ab12dc9c4099d6d02080aba851b44fa55d9",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "683f1ab12dc9c4099d6d02080aba851b44fa55d9",
-    "doi": "10.1109/cw.2016.43"
-   },
-   "key": "doi:10.1109/cw.2016.43",
-   "verified": true,
-   "firstSeen": "2026-12-01T15:59:25Z",
    "lastSeen": "2026-12-11T08:50:59Z"
   },
   {
