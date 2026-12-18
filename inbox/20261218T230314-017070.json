@@ -1,0 +1,239 @@
+[
+ {
+  "url": "2612.16722",
+  "title": "Mitigating Numerical Hallucinations in LVLMs via Counting-Sensitive Visual Enhancement",
+  "context": "文献担当の定期調査（12-15）の候補",
+  "project": "storyline-vlm",
+  "tags": [
+   "VLM",
+   "知覚"
+  ],
+  "source": "chat",
+  "at": "2026-12-18T23:02:51Z"
+ },
+ {
+  "url": "2612.02690",
+  "title": "MultiChartNet: Task-Aware Data Generation for Multi-Panel Chart Understanding",
+  "context": "文献担当の定期調査（12-15）の候補",
+  "project": "storyline-vlm",
+  "tags": [
+   "VLM",
+   "データセット",
+   "チャート読解"
+  ],
+  "source": "chat",
+  "at": "2026-12-18T23:02:51Z"
+ },
+ {
+  "url": "2610.08365",
+  "title": "A Stevens's Power Law Check-up of GPT-5.5's Implicit Reading of Visual Encoding",
+  "context": "文献担当の定期調査（12-15）の候補",
+  "project": "storyline-vlm",
+  "tags": [
+   "VLM",
+   "知覚",
+   "心理物理学"
+  ],
+  "source": "chat",
+  "at": "2026-12-18T23:02:51Z"
+ },
+ {
+  "url": "2609.38781",
+  "title": "ChartDensity-Bench: Benchmarking MLLMs for Numerical Data Reconstruction under Visual Density",
+  "context": "文献担当の定期調査（12-15）の候補",
+  "project": "storyline-vlm",
+  "tags": [
+   "VLM",
+   "ベンチマーク",
+   "チャート読解"
+  ],
+  "source": "chat",
+  "at": "2026-12-18T23:02:51Z"
+ },
+ {
+  "url": "https://doi.org/10.1109/TVCG.2020.3030442",
+  "title": "Sequence Braiding: Visual Overviews of Temporal Event Sequences and Attributes",
+  "context": "文献担当の定期調査（12-15）の候補",
+  "project": "storyline-vlm",
+  "tags": [
+   "storyline周辺",
+   "可視化",
+   "イベント系列"
+  ],
+  "source": "chat",
+  "at": "2026-12-18T23:02:51Z"
+ },
+ {
+  "url": "2611.06272",
+  "title": "Evaluating Human-LLM Alignment on Visualization Preference",
+  "context": "文献担当の定期調査（12-16）の候補",
+  "project": "storyline-vlm",
+  "tags": [
+   "VLM",
+   "可視化の評価",
+   "可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-18T23:02:51Z"
+ },
+ {
+  "url": "2611.03023",
+  "title": "VizDAGuide: Misleading Chart Question Answering in Compact Vision Language Models via DAG-Structured Guidance",
+  "context": "文献担当の定期調査（12-16）の候補",
+  "project": "storyline-vlm",
+  "tags": [
+   "VLM",
+   "チャート読解"
+  ],
+  "source": "chat",
+  "at": "2026-12-18T23:02:51Z"
+ },
+ {
+  "url": "2605.27311",
+  "title": "Chartographer: Counterfactual Chart Generation for Evaluating Vision-Language Models",
+  "context": "文献担当の定期調査（12-16）の候補",
+  "project": "storyline-vlm",
+  "tags": [
+   "VLM",
+   "VLM評価",
+   "チャート読解"
+  ],
+  "source": "chat",
+  "at": "2026-12-18T23:02:51Z"
+ },
+ {
+  "url": "2506.02022",
+  "title": "Do You See Me: A Multidimensional Benchmark for Evaluating Visual Perception in Multimodal LLMs",
+  "context": "文献担当の定期調査（12-16）の候補",
+  "project": "storyline-vlm",
+  "tags": [
+   "VLM",
+   "ベンチマーク",
+   "知覚"
+  ],
+  "source": "chat",
+  "at": "2026-12-18T23:02:51Z"
+ },
+ {
+  "url": "https://doi.org/10.1109/TVCG.2011.186",
+  "title": "Design Study of LineSets, a Novel Set Visualization Technique",
+  "context": "文献担当の定期調査（12-16）の候補",
+  "project": "storyline-vlm",
+  "tags": [
+   "storyline周辺",
+   "可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-18T23:02:51Z"
+ },
+ {
+  "url": "2612.24802",
+  "title": "From Task Taxonomies to Questions with Ground Truth",
+  "context": "文献担当の定期調査（12-17）の候補",
+  "project": "storyline-vlm",
+  "tags": [
+   "可視化の評価",
+   "可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-18T23:02:51Z"
+ },
+ {
+  "url": "2612.00233",
+  "title": "Visualizing distributions of vehicle trajectories through naturalistic environments",
+  "context": "文献担当の定期調査（12-17）の候補",
+  "project": "storyline-vlm",
+  "tags": [
+   "可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-18T23:02:51Z"
+ },
+ {
+  "url": "2601.05688",
+  "title": "SketchVL: Policy Optimization via Fine-Grained Credit Assignment for Chart Understanding and More",
+  "context": "文献担当の定期調査（12-17）の候補",
+  "project": "storyline-vlm",
+  "tags": [
+   "VLM",
+   "チャート読解"
+  ],
+  "source": "chat",
+  "at": "2026-12-18T23:02:51Z"
+ },
+ {
+  "url": "2602.22416",
+  "title": "Seeing Graphs Like Humans: Benchmarking Computational Measures and MLLMs for Similarity Assessment",
+  "context": "文献担当の定期調査（12-17）の候補",
+  "project": "storyline-vlm",
+  "tags": [
+   "VLM",
+   "ベンチマーク",
+   "ネットワーク可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-18T23:02:51Z"
+ },
+ {
+  "url": "https://doi.org/10.1177/14738716211045007",
+  "title": "HyperStorylines: Interactively untangling dynamic hypergraphs",
+  "context": "文献担当の定期調査（12-17）の候補",
+  "project": "storyline-vlm",
+  "tags": [
+   "storyline",
+   "可視化",
+   "対話的操作"
+  ],
+  "source": "chat",
+  "at": "2026-12-18T23:02:51Z"
+ },
+ {
+  "url": "2612.26203",
+  "title": "Modality-Depth Routing for Visual Reasoning in VLM Post-Training",
+  "context": "文献担当の定期調査（12-18）の候補",
+  "project": "storyline-vlm",
+  "tags": [
+   "VLM",
+   "推論と知覚"
+  ],
+  "source": "chat",
+  "at": "2026-12-18T23:02:51Z"
+ },
+ {
+  "url": "2611.31345",
+  "title": "Beyond Static Charts: Benchmarking Interactive Chart-to-Code Generation for MLLMs",
+  "context": "文献担当の定期調査（12-18）の候補",
+  "project": "storyline-vlm",
+  "tags": [
+   "VLM",
+   "ベンチマーク",
+   "チャート読解"
+  ],
+  "source": "chat",
+  "at": "2026-12-18T23:02:51Z"
+ },
+ {
+  "url": "2510.04514",
+  "title": "ChartAgent: A Multimodal Agent for Visually Grounded Reasoning in Complex Chart Question Answering",
+  "context": "文献担当の定期調査（12-18）の候補",
+  "project": "storyline-vlm",
+  "tags": [
+   "VLM",
+   "チャート読解"
+  ],
+  "source": "chat",
+  "at": "2026-12-18T23:02:51Z"
+ },
+ {
+  "url": "2512.07186",
+  "title": "START: Spatial and Textual Learning for Chart Understanding",
+  "context": "文献担当の定期調査（12-18）の候補",
+  "project": "storyline-vlm",
+  "tags": [
+   "VLM",
+   "チャート読解"
+  ],
+  "source": "chat",
+  "at": "2026-12-18T23:02:51Z"
+ }
+]
