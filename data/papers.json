@@ -1,6 +1,711 @@
 {
- "updated": "2026-12-18T23:06:57+00:00",
+ "updated": "2026-12-18T23:10:30+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-05T21:26:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "PacificVis 2026。MLLM と人のネットワーク図の類似の判断",
+     "url": "https://arxiv.org/abs/2602.22416"
+    },
+    {
+     "at": "2026-12-18T23:02:51Z",
+     "source": "chat",
+     "project": "storyline-vlm",
+     "context": "文献担当の定期調査（12-17）の候補",
+     "url": "https://arxiv.org/abs/2602.22416"
+    }
+   ],
+   "title": "Seeing graphs like humans: Benchmarking computational measures and MLLMs for similarity assessment",
+   "authors": [
+    "Seok-Ji Jung",
+    "Jeongmin Rhee",
+    "Seoyoung Doh",
+    "Hyeon Jeon",
+    "Ghulam Jilani Quadri",
+    "Jinwook Seo"
+   ],
+   "year": 2026,
+   "venue": "Information Visualization",
+   "abstract": "Comparing graphs to identify similarities is a fundamental task in visual analytics of graph data. To support this, visual analytics systems frequently employ quantitative computational measures to provide automated guidance. However, it remains unclear how well these measures align with subjective human visual perception, thereby offering recommendations that conflict with analysts’ intuitive judgments, potentially leading to confusion rather than reducing cognitive load. Multimodal Large Language Models (MLLMs), capable of visually interpreting graphs and explaining their reasoning in natural language, have emerged as a potential alternative to address this challenge. This paper bridges the gap between human and machine assessment of graph similarity through 3 interconnected experiments using a dataset of 1881 node-link diagrams. Experiment 1 collects relative similarity judgments and rationales from 32 human participants, revealing consensus on graph similarity while prioritizing global shapes and edge densities over exact topological details. Experiment 2 benchmarks 16 computational measures against these human judgments, identifying Portrait divergence as the best-performing metric, though with only moderate alignment. Experiment 3 evaluates the potential of 3 state-of-the-art MLLMs (GPT-5, Gemini 2.5 Pro, Claude Sonnet 4.5) as perceptual proxies. The results demonstrate that MLLMs, particularly GPT-5, significantly outperform traditional measures in aligning with human graph similarity perception and provide interpretable rationales for their decisions, whereas Claude Sonnet 4.5 shows the best computational efficiency. Our findings suggest that MLLMs hold significant promise not only as effective, explainable proxies for human perception but also as intelligent guides that can uncover subtle nuances that might be overlooked by human analysts in visual analytics systems.",
+   "tldr": "The results demonstrate that MLLMs, particularly GPT-5, significantly outperform traditional measures in aligning with human graph similarity perception and provide interpretable rationales for their decisions, whereas Claude Sonnet 4.5 shows the best computational efficiency.",
+   "citationCount": 2,
+   "pdf": "https://arxiv.org/pdf/2602.22416",
+   "url": "https://www.semanticscholar.org/paper/91a98cecc05aebc92055caa81f61fca823570dcc",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "arxiv": "2602.22416",
+    "s2": "91a98cecc05aebc92055caa81f61fca823570dcc",
+    "doi": "10.1177/14738716261434961"
+   },
+   "key": "arxiv:2602.22416",
+   "verified": true,
+   "firstSeen": "2026-12-05T21:26:52Z",
+   "lastSeen": "2026-12-18T23:02:51Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:58:11Z",
+     "source": "chat",
+     "project": null,
+     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
+     "url": "https://doi.org/10.1109/TVCG.2020.3030442"
+    },
+    {
+     "at": "2026-12-18T23:02:51Z",
+     "source": "chat",
+     "project": "storyline-vlm",
+     "context": "文献担当の定期調査（12-15）の候補",
+     "url": "https://doi.org/10.1109/TVCG.2020.3030442"
+    }
+   ],
+   "title": "Sequence Braiding: Visual Overviews of Temporal Event Sequences and Attributes",
+   "authors": [
+    "Sara Di Bartolomeo",
+    "Yixuan Zhang",
+    "Fangfang Sheng",
+    "Cody Dunne"
+   ],
+   "year": 2020,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": "Temporal event sequence alignment has been used in many domains to visualize nuanced changes and interactions over time. Existing approaches align one or two sentinel events. Overview tasks require examining all alignments of interest using interaction and time or juxtaposition of many visualizations. Furthermore, any event attribute overviews are not closely tied to sequence visualizations. We present S<sc>equence</sc> B<sc>raiding,</sc> a novel overview visualization for temporal event sequences and attributes using a layered directed acyclic network. S<sc>equence</sc> B<sc>raiding</sc> visually aligns many temporal events and attribute groups simultaneously and supports arbitrary ordering, absence, and duplication of events. In a controlled experiment we compare S<sc>equence</sc> B<sc>raiding</sc> and IDMVis on user task completion time, correctness, error, and confidence. Our results provide good evidence that users of S<sc>equence</sc> B<sc>raiding</sc> can understand high-level patterns and trends faster and with similar error. A full version of this paper with all appendices; the evaluation stimuli, data, and analysis code; and source code are available at <inline-formula><tex-math notation=\"LaTeX\">$\\text{osf.io}/\\mathrm{mq}2\\mathrm{wt}$</tex-math><alternatives><graphic position=\"float\" orientation=\"portrait\" xlink:href=\"27tvcg02-bartolomeo-3030442-eqinline-1-small.tif\"/></alternatives></inline-formula>.",
+   "tldr": "The results provide good evidence that users of S<sc>equence</sc> B<sc></sc>raiding can understand high-level patterns and trends faster and with similar error.",
+   "citationCount": 34,
+   "pdf": "https://doi.org/10.31219/osf.io/mq2wt_v1",
+   "url": "https://www.semanticscholar.org/paper/acd025e59a91ba8fd1f29a3ee060d255f936ed46",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "acd025e59a91ba8fd1f29a3ee060d255f936ed46",
+    "doi": "10.1109/tvcg.2020.3030442"
+   },
+   "key": "doi:10.1109/tvcg.2020.3030442",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:58:11Z",
+   "lastSeen": "2026-12-18T23:02:51Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T21:11:08Z",
+     "source": "chat",
+     "project": null,
+     "context": "storylineの応用例。動的ハイパーグラフ（多人数の関係）を展開",
+     "url": null
+    },
+    {
+     "at": "2026-09-29T21:17:08Z",
+     "source": "chat",
+     "project": null,
+     "context": "要約:多人数が同時に関わる関係の時間変化を線で展開。新規性:動的ハイパーグラフにstorylineを適用しPAOHVisより良好",
+     "url": "https://www.semanticscholar.org/paper/de68b032dab743d5f0236aa043990e037c477d0e"
+    },
+    {
+     "at": "2026-09-30T03:52:35Z",
+     "source": "chat",
+     "project": null,
+     "context": "たぐり×storyline。多人数の関係（官公演の制作陣）を扱う先行例",
+     "url": "https://doi.org/10.1177/14738716211045007"
+    },
+    {
+     "at": "2026-12-01T15:59:25Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（ハイパーグラフへの拡張）",
+     "url": "https://doi.org/10.1177/14738716211045007"
+    },
+    {
+     "at": "2026-12-03T08:15:55Z",
+     "source": "chat",
+     "project": null,
+     "context": "起案者から受け取ったPDF。動的ハイパーグラフのストーリーライン",
+     "url": "https://doi.org/10.1177/14738716211045007"
+    },
+    {
+     "at": "2026-12-18T23:02:51Z",
+     "source": "chat",
+     "project": "storyline-vlm",
+     "context": "文献担当の定期調査（12-17）の候補",
+     "url": "https://doi.org/10.1177/14738716211045007"
+    }
+   ],
+   "title": "HyperStorylines: Interactively untangling dynamic hypergraphs",
+   "authors": [
+    "Vanessa Peña-Araya",
+    "Tong Xue",
+    "E. Pietriga",
+    "L. Amsaleg",
+    "A. Bezerianos"
+   ],
+   "year": 2021,
+   "venue": "Information Visualization",
+   "abstract": "We present the design and evaluation of HyperStorylines, a technique that generalizes Storylines to visualize the evolution of relationships involving multiple types of entities such as, for example, people, locations, and companies. Datasets which describe such multi-entity relationships are often modeled as hypergraphs, that can be difficult to visualize, especially when these relationships evolve over time. HyperStorylines builds upon Storylines, enabling the aggregation and nesting of these dynamic, multi-entity relationships. We report on the design process of HyperStorylines, which was informed by discussions and workshops with data journalists; and on the results of a comparative study in which participants had to answer questions inspired by the tasks that journalists typically perform with such data. We observe that although HyperStorylines takes some practice to master, it performs better for identifying and characterizing relationships than the selected baseline visualization (PAOHVis) and was preferred overall.",
+   "tldr": "It is observed that although HyperStorylines takes some practice to master, it performs better for identifying and characterizing relationships than the selected baseline visualization (PAOHVis) and was preferred overall.",
+   "citationCount": 24,
+   "pdf": "https://inria.hal.science/hal-03352276v1/file/main.pdf",
+   "url": "https://www.semanticscholar.org/paper/de68b032dab743d5f0236aa043990e037c477d0e",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "de68b032dab743d5f0236aa043990e037c477d0e",
+    "doi": "10.1177/14738716211045007"
+   },
+   "key": "doi:10.1177/14738716211045007",
+   "verified": true,
+   "firstSeen": "2026-09-29T21:11:08Z",
+   "lastSeen": "2026-12-18T23:02:51Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-18T23:02:51Z",
+     "source": "chat",
+     "project": "storyline-vlm",
+     "context": "文献担当の定期調査（12-15）の候補",
+     "url": "https://arxiv.org/abs/2612.16722"
+    }
+   ],
+   "title": "Mitigating Numerical Hallucinations in LVLMs via Counting-Sensitive Visual Enhancement",
+   "authors": [
+    "Yaying Chen",
+    "Kelu Yao",
+    "Zhenxin Qin",
+    "Junxiao Xue",
+    "Chenghui Lv",
+    "Yekai Huang",
+    "Xiangyang Miao",
+    "Shanji Liu",
+    "Wen Shen",
+    "Chao Li"
+   ],
+   "year": 2026,
+   "venue": "arXiv",
+   "abstract": "Large Vision-Language Models (LVLMs) rely on visual counting across many vision-language tasks, such as chart understanding, geometric reasoning, and multi-step visual reasoning. However, LVLMs still suffer from numerical hallucinations, generating quantities that are inconsistent with the visual input. Existing studies have primarily focused on mitigating object hallucinations, but they cannot effectively address the more complex numerical hallucinations that require quantity aggregation beyond object recognition. In this work, our attention analysis suggests that visual counting is not reducible to object recognition, but requires quantity aggregation from count-relevant visual evidence in middle-to-late layers. Motivated by this finding, we propose a training-free framework that identifies count-relevant image regions and enhances the LVLM's attention toward them. Specifically, we define the Counting-Relevant Sensitive (CRS) score with SAM-derived instance masks to identify attention heads most sensitive to counting cues, thereby localizing key counting evidence. We further introduce Counting-Sensitive Visual Enhancement (CSVE) to enhance the LVLM's attention to these regions during inference. Experiments across counting benchmarks and LVLM architectures show that CSVE can improve counting accuracy without additional training.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2612.16722",
+   "url": "https://arxiv.org/abs/2612.16722",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2612.16722"
+   },
+   "key": "arxiv:2612.16722",
+   "verified": true,
+   "firstSeen": "2026-12-18T23:02:51Z",
+   "lastSeen": "2026-12-18T23:02:51Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-18T23:02:51Z",
+     "source": "chat",
+     "project": "storyline-vlm",
+     "context": "文献担当の定期調査（12-15）の候補",
+     "url": "https://arxiv.org/abs/2612.02690"
+    }
+   ],
+   "title": "MultiChartNet: Task-Aware Data Generation for Multi-Panel Chart Understanding",
+   "authors": [
+    "Pengyuan Li",
+    "Alexander Skula",
+    "Isaac Sanchez",
+    "Dhiraj Joshi",
+    "Jovana Kondic",
+    "Aude Oliva",
+    "Rogerio Feris"
+   ],
+   "year": 2026,
+   "venue": "arXiv",
+   "abstract": "Understanding multi-panel charts requires vision-language models (VLMs) to integrate information across related views and perform complex reasoning beyond individual chart interpretation. However, large-scale, grounded supervision aligned with cross-panel reasoning tasks remains limited. We introduce MultiChartNet, a large-scale dataset for multi-panel chart understanding, constructed from real-world tables through task-aware semantic view planning. Rather than generating charts independently, our planner selects and organizes source-table information into complementary views according to learning objectives. These views are rendered into coordinated multi-panel charts using executable plotting code, while inter-view semantic relationships and rationales guide QA generation, and source-cell references enable answer computation and verification. This framework supports scalable, verifiable supervision across five task families: reconstruction, summarization, comparison, compositional reasoning, and verification. MultiChartNet contains 2.4 million training examples derived from 292,341 real-world tables, with automated checks for numerical consistency and visual quality. Experiments across three VLM families demonstrate that both task-specific and joint training improve chart understanding, particularly cross-panel compositional reasoning. Compact models trained on MultiChartNet outperform substantially larger open-weight models on our test set and show promising transfer to public chart benchmarks. The dataset will be publicly available to the research community at: https://huggingface.co/datasets/ibm-granite/ChartNet/viewer/multichart.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2612.02690",
+   "url": "https://arxiv.org/abs/2612.02690",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2612.02690"
+   },
+   "key": "arxiv:2612.02690",
+   "verified": true,
+   "firstSeen": "2026-12-18T23:02:51Z",
+   "lastSeen": "2026-12-18T23:02:51Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-18T23:02:51Z",
+     "source": "chat",
+     "project": "storyline-vlm",
+     "context": "文献担当の定期調査（12-15）の候補",
+     "url": "https://arxiv.org/abs/2610.08365"
+    }
+   ],
+   "title": "A Stevens's Power Law Check-up of GPT-5.5's Implicit Reading of Visual Encoding",
+   "authors": [
+    "Kai-Chun Yang",
+    "Jian Chen"
+   ],
+   "year": 2026,
+   "venue": "arXiv.org",
+   "abstract": "We adapt Stevens's power law to measure the implicit ability of AI models to read visualizations, which can reveal the built-in perceptual mechanisms of algorithmic models. In our pilot study, AIs see no legend. In the color conditions, no colormap name is provided either. GPT-5.5 first views a reference visual representation and estimates its magnitude, then estimates the magnitude of each subsequent image of the same representation relative to that reference. Our evaluation of twelve visual variables makes how algorithmic models read visual encodings measurable, comparable with human perception, and more transparent to humans.",
+   "tldr": null,
+   "citationCount": 0,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/32d3c95cb66cdfc11f755eb7c45b8cc5d1dcd80b",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "32d3c95cb66cdfc11f755eb7c45b8cc5d1dcd80b",
+    "arxiv": "2610.08365",
+    "doi": "10.48550/arxiv.2610.08365"
+   },
+   "key": "arxiv:2610.08365",
+   "verified": true,
+   "firstSeen": "2026-12-18T23:02:51Z",
+   "lastSeen": "2026-12-18T23:02:51Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-18T23:02:51Z",
+     "source": "chat",
+     "project": "storyline-vlm",
+     "context": "文献担当の定期調査（12-15）の候補",
+     "url": "https://arxiv.org/abs/2609.38781"
+    }
+   ],
+   "title": "ChartDensity-Bench: Benchmarking MLLMs for Numerical Data Reconstruction under Visual Density",
+   "authors": [
+    "Xinhe Wu",
+    "Yadong Jin"
+   ],
+   "year": 2026,
+   "venue": "arXiv",
+   "abstract": "Multimodal large language models (MLLMs) offer a promising approach for recovering numerical data from scientific charts, but their ability to reconstruct chart data from visually dense figures remains poorly understood. Existing chart understanding benchmarks primarily evaluate question answering or chart-level reasoning and provide limited support for evaluating structured numerical reconstruction from scientific figures. We introduce \\textbf{ChartDensity-Bench}, a benchmark for evaluating MLLMs on structured numerical data reconstruction from compound chart figures under controlled visual density. Built from charts paired with source-level ground-truth data, ChartDensity-Bench systematically varies the number of simultaneously presented charts ($k\\in{1,3,6,9}$), enabling controlled evaluation of density-induced degradation. We further propose a multi-dimensional evaluation framework covering structural reliability, reconstruction completeness, parseability, and numerical fidelity. Experiments on five recent MLLMs show that numerical reconstruction generally degrades as visual density increases, while the magnitude of degradation varies substantially across models. Chart-level paired comparisons further show that the same source chart can incur higher reconstruction error when embedded in denser visual contexts. These findings highlight visual density as an important and previously underexplored factor in MLLM chart data reconstruction and provide a systematic benchmark for evaluating model robustness in this setting.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2609.38781",
+   "url": "https://arxiv.org/abs/2609.38781",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2609.38781"
+   },
+   "key": "arxiv:2609.38781",
+   "verified": true,
+   "firstSeen": "2026-12-18T23:02:51Z",
+   "lastSeen": "2026-12-18T23:02:51Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-18T23:02:51Z",
+     "source": "chat",
+     "project": "storyline-vlm",
+     "context": "文献担当の定期調査（12-16）の候補",
+     "url": "https://arxiv.org/abs/2611.06272"
+    }
+   ],
+   "title": "Evaluating Human-LLM Alignment on Visualization Preference",
+   "authors": [
+    "Tanmay Bakshi",
+    "Chenglong Wang",
+    "Simra Shahid"
+   ],
+   "year": 2026,
+   "venue": "arXiv",
+   "abstract": "There are often multiple valid visualizations, spanning different chart types, visual encodings, and aesthetic choices, that can all support a user's goal of analyzing a dataset. Determining which of these candidate visualizations is most appropriate, however, remains challenging. Prior work has leveraged expert-curated taxonomies to guide visualization design and subsequent quality evaluation, a practical evaluation model must also account for human-centric factors. Latest visualization tools integrate Large Language Models (LLMs) to generate and refine visualizations, using LLM-as-a-judge to provide design feedback. Without a deeper understanding of whether, and in what ways, human and LLM perceptions of visualizations align, there is a real risk of deploying low-quality agents that do not reflect human judgment. We study this question through a pilot experiment - we formulate the problem as a preference task over curated chart pairs and compare the judgments of state-of-the-art vision models with those of a panel of human annotators. We establish a cautionary tale: such judges risk filtering out informative, compelling displays. We find that frontier models collapse human subjectivity, a rich signal that reveals contrasting design choices, into near-deterministic verdicts.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2611.06272",
+   "url": "https://arxiv.org/abs/2611.06272",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2611.06272"
+   },
+   "key": "arxiv:2611.06272",
+   "verified": true,
+   "firstSeen": "2026-12-18T23:02:51Z",
+   "lastSeen": "2026-12-18T23:02:51Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-18T23:02:51Z",
+     "source": "chat",
+     "project": "storyline-vlm",
+     "context": "文献担当の定期調査（12-16）の候補",
+     "url": "https://arxiv.org/abs/2611.03023"
+    }
+   ],
+   "title": "VizDAGuide: Misleading Chart Question Answering in Compact Vision Language Models via DAG-Structured Supervision",
+   "authors": [
+    "Haiyang Zhang",
+    "Sicheng Song",
+    "Zixin Chen",
+    "Jie Gu",
+    "Huiya Ou",
+    "Chenhui Li",
+    "Changbo Wang"
+   ],
+   "year": 2026,
+   "venue": "arXiv",
+   "abstract": "Misleading charts can lead vision-language models to conclusions that conflict with underlying data. Existing work focuses on inference-time strategies, while training-time supervision remains less explored. We present VizDAGuide, a DAG-structured supervision method for misleading-chart question answering. The method represents intermediate reasoning states and their dependencies as a directed acyclic graph, assigns supervision weights according to their roles, and serializes the graph into a unified training target for open-ended and multiple-choice QA with single-pass inference. Experiments on two benchmarks across Qwen3-VL and InternVL3.5 models show improvements over a content- and weight-matched Linear CoT-SFT baseline on both answer formats. Process-level evaluation shows gains in grounding and operation execution, while ablations indicate that dependency structure and weighted supervision are most effective when combined. These results support DAG-structured weighted supervision for misleading-chart question answering.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2611.03023",
+   "url": "https://arxiv.org/abs/2611.03023",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2611.03023"
+   },
+   "key": "arxiv:2611.03023",
+   "verified": true,
+   "firstSeen": "2026-12-18T23:02:51Z",
+   "lastSeen": "2026-12-18T23:02:51Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-18T23:02:51Z",
+     "source": "chat",
+     "project": "storyline-vlm",
+     "context": "文献担当の定期調査（12-16）の候補",
+     "url": "https://arxiv.org/abs/2605.27311"
+    }
+   ],
+   "title": "Chartographer: Counterfactual Chart Generation for Evaluating Vision-Language Models",
+   "authors": [
+    "Yifan Jiang",
+    "Dae Yon Hwang",
+    "Jesse C. Cresswell",
+    "Freda Shi"
+   ],
+   "year": 2026,
+   "venue": "Conference on Empirical Methods in Natural Language Processing",
+   "abstract": "Chart question-answering (QA) benchmarks aim to pose questions that require visual reasoning to correctly answer, but vision-language models (VLMs) can often reach solutions through shortcuts or prior familiarity with a chart or question. To strictly evaluate visual reasoning, we propose counterfactual charts where the chart-question task remains fixed, but the underlying data and the corresponding answer are varied. We introduce Chartographer, a framework to reverse engineer charts into executable code, validate reconstruction fidelity, generate counterfactual variants, and derive new answers from executable QA logic. We apply this framework to existing chart QA datasets and evaluate proprietary and open-source VLMs, measuring variant sensitivity and generalizability. Counterfactual charts reveal failures hidden by single-chart performance: VLMs often fail to generalize after answering the original chart correctly. We find that failures are most prevalent when updated charts require novel visual reasoning pathways.",
+   "tldr": "This work introduces Chartographer, a framework to reverse engineer charts into executable code, validate reconstruction fidelity, generate counterfactual variants, and derive new answers from executable QA logic, and evaluates proprietary and open-source VLMs, measuring variant sensitivity and generalizability.",
+   "citationCount": 1,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/63dda73df00eee28280e91c9c3c9d86f4b4b33d1",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "63dda73df00eee28280e91c9c3c9d86f4b4b33d1",
+    "arxiv": "2605.27311",
+    "doi": "10.48550/arxiv.2605.27311"
+   },
+   "key": "arxiv:2605.27311",
+   "verified": true,
+   "firstSeen": "2026-12-18T23:02:51Z",
+   "lastSeen": "2026-12-18T23:02:51Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-18T23:02:51Z",
+     "source": "chat",
+     "project": "storyline-vlm",
+     "context": "文献担当の定期調査（12-16）の候補",
+     "url": "https://arxiv.org/abs/2506.02022"
+    }
+   ],
+   "title": "Do You See Me : A Multidimensional Benchmark for Evaluating Visual Perception in Multimodal LLMs",
+   "authors": [
+    "Aditya Kanade",
+    "Tanuja Ganu"
+   ],
+   "year": 2025,
+   "venue": "arXiv",
+   "abstract": "Multimodal Large Language Models (MLLMs) show reasoning promise, yet their visual perception is a critical bottleneck. Strikingly, MLLMs can produce correct answers even while misinterpreting crucial visual elements, masking these underlying failures. Our preliminary study on a joint perception-reasoning dataset revealed that for one leading MLLM, 29% of its correct answers to reasoning questions still exhibited visual perception errors. To systematically address this, we introduce \"Do You See Me\", a scalable benchmark with 1,758 images and 2,612 questions. It spans seven human-psychology inspired subtasks in 2D and 3D, featuring controllable complexity to rigorously evaluate MLLM visual skills. Our findings on 3 leading closed-source and 5 major open-source models reveal a stark deficit: humans achieve 96.49% accuracy, while top MLLMs average below 50%. This performance gap widens rapidly with increased task complexity (e.g., from 12% to 45% in the visual form constancy subtask). Further analysis into the root causes suggests that failures stem from challenges like misallocated visual attention and the instability of internal representations for fine-grained details, especially at or below encoder patch resolution. This underscores an urgent need for MLLMs with truly robust visual perception. The benchmark dataset, source code and evaluation scripts are available at https://github.com/microsoft/Do-You-See-Me.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2506.02022",
+   "url": "https://arxiv.org/abs/2506.02022",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2506.02022"
+   },
+   "key": "arxiv:2506.02022",
+   "verified": true,
+   "firstSeen": "2026-12-18T23:02:51Z",
+   "lastSeen": "2026-12-18T23:02:51Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-18T23:02:51Z",
+     "source": "chat",
+     "project": "storyline-vlm",
+     "context": "文献担当の定期調査（12-16）の候補",
+     "url": "https://doi.org/10.1109/TVCG.2011.186"
+    }
+   ],
+   "title": "Design Study of LineSets, a Novel Set Visualization Technique",
+   "authors": [
+    "Basak Alper",
+    "N. Riche",
+    "Gonzalo Ramos",
+    "M. Czerwinski"
+   ],
+   "year": 2011,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 210,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/46964f6ad55a0fd09d23460ed6455cc1606e3118",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "46964f6ad55a0fd09d23460ed6455cc1606e3118",
+    "doi": "10.1109/tvcg.2011.186"
+   },
+   "key": "doi:10.1109/tvcg.2011.186",
+   "verified": true,
+   "firstSeen": "2026-12-18T23:02:51Z",
+   "lastSeen": "2026-12-18T23:02:51Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-18T23:02:51Z",
+     "source": "chat",
+     "project": "storyline-vlm",
+     "context": "文献担当の定期調査（12-17）の候補",
+     "url": "https://arxiv.org/abs/2612.24802"
+    }
+   ],
+   "title": "From Task Taxonomies to Questions with Ground Truth",
+   "authors": [
+    "Roxana Bujack",
+    "Huyen N. Nguyen",
+    "Li-Ta Lo",
+    "Pascal Grosset",
+    "Aayush Shresta",
+    "Yash Garg",
+    "Sarosij Bose",
+    "Christian Heine"
+   ],
+   "year": 2026,
+   "venue": "arXiv",
+   "abstract": "How can we tell whether an automatically generated visualization shows what we need to understand? One approach is to ask a person or vision model to solve tasks from the image and check the answers against the data. To make this approach scalable, we need to automate the generation of the questions, their stimuli, parameters, and correct answers together. To this end, we have collected task families from visualization taxonomies and identified a recurring structure. Many tasks can be written as a combination of four stages: operation, selection, aggregation, and action. We formalize these stages as mathematically precisely defined operators and combine them when their inputs and outputs fit. The individual operators are tied to executable functions that allow deterministic computation of the ground truth answer for any combination. As a proof of concept, we build Scalar Task Studio for two-dimensional scalar colormapping. It supports 462 compatible stage combinations and exports images, prompts, parameters, and computed reference answers. For twelve inputs and thirteen colormaps, the nominal parameter space contains up to $9.13\\times10^{18}$ fully discrete settings and additional families with continuous thresholds.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2612.24802",
+   "url": "https://arxiv.org/abs/2612.24802",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2612.24802"
+   },
+   "key": "arxiv:2612.24802",
+   "verified": true,
+   "firstSeen": "2026-12-18T23:02:51Z",
+   "lastSeen": "2026-12-18T23:02:51Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-18T23:02:51Z",
+     "source": "chat",
+     "project": "storyline-vlm",
+     "context": "文献担当の定期調査（12-17）の候補",
+     "url": "https://arxiv.org/abs/2612.00233"
+    }
+   ],
+   "title": "Visualizing distributions of vehicle trajectories through naturalistic environments",
+   "authors": [
+    "Benjamin T. Files",
+    "Laura R. Marusich",
+    "Mark S. Dennison"
+   ],
+   "year": 2026,
+   "venue": "arXiv",
+   "abstract": "Distributions of vehicle trajectories through mixed urban/rural environments are challenging to visualize for a number of reasons. To assess which candidate visualizations of trajectories might support better task performance across the course of practice, we conducted two online experiments with human participants. In each experiment, participants completed a trajectory interception task in one of five possible visualization conditions. In the first experiment (N=256), after substantial improvements in task performance due to practice, the spaghetti plot and density contour plot slightly out-performed two visualizations that showed a single most likely trajectory, with all four far out-performing a visualization that showed only the start- and end-points for each trajectory. Experiment 2 (N=250) used a more complex version of the task, with results indicating that the spaghetti and density contour visualizations substantially out-performed the others. Taken together, these findings illustrate the advantages of visualizations that explicitly represent the distribution of trajectories, rather than showing only a single most likely trajectory. The surprisingly similar performance of the spaghetti and density contour visualizations following practice suggest that performance differences among distributional displays might be short-lived when participants have the opportunity to learn from iterated task performance with feedback.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2612.00233",
+   "url": "https://arxiv.org/abs/2612.00233",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2612.00233"
+   },
+   "key": "arxiv:2612.00233",
+   "verified": true,
+   "firstSeen": "2026-12-18T23:02:51Z",
+   "lastSeen": "2026-12-18T23:02:51Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-18T23:02:51Z",
+     "source": "chat",
+     "project": "storyline-vlm",
+     "context": "文献担当の定期調査（12-17）の候補",
+     "url": "https://arxiv.org/abs/2601.05688"
+    }
+   ],
+   "title": "SketchVL: Policy Optimization via Fine-Grained Credit Assignment for Chart Understanding and More",
+   "authors": [
+    "Muye Huang",
+    "Lingling Zhang",
+    "Yifei Li",
+    "Yaqiang Wu",
+    "Jun Liu"
+   ],
+   "year": 2026,
+   "venue": "arXiv",
+   "abstract": "Charts are high-density visual carriers of complex data and medium for information extraction and analysis. Due to the need for precise and complex visual reasoning, automated chart understanding poses a significant challenge to existing Multimodal Large Language Models (MLLMs). Many MLLMs trained with reinforcement learning (RL) face the challenge of credit assignment. Their advantage estimation, typically performed at the trajectory level, cannot distinguish between correct and incorrect reasoning steps within a single generated response. To address this limitation, we introduce SketchVL, a novel MLLM that optimized with FinePO, a new RL algorithm designed for fine-grained credit assignment within each trajectory. SketchVL's methodology involves drawing its intermediate reasoning steps as markers on the image and feeding the annotated image back to itself, creating a robust, multi-step reasoning process. During training, the FinePO algorithm leverages a Fine-grained Process Reward Model (FinePRM) to score each drawing action within a trajectory, thereby precisely assigning credit for each step. This mechanism allows FinePO to more strongly reward correct tokens when a trajectory is globally successful, and more heavily penalize incorrect tokens when the trajectory is globally suboptimal, thus achieving fine-grained reinforcement signals. Experiments show that SketchVL learns to align its step-level behavior with the FinePRM, achieving an average performance gain of 7.23\\% over its base model across chart datasets, natural image datasets, and mathematics, providing a promising new direction for training powerful reasoning models.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2601.05688",
+   "url": "https://arxiv.org/abs/2601.05688",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2601.05688"
+   },
+   "key": "arxiv:2601.05688",
+   "verified": true,
+   "firstSeen": "2026-12-18T23:02:51Z",
+   "lastSeen": "2026-12-18T23:02:51Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-18T23:02:51Z",
+     "source": "chat",
+     "project": "storyline-vlm",
+     "context": "文献担当の定期調査（12-18）の候補",
+     "url": "https://arxiv.org/abs/2612.26203"
+    }
+   ],
+   "title": "Modality-Depth Routing for Visual Reasoning in VLM Post-Training",
+   "authors": [
+    "Yiming Ren",
+    "Yiran Xu",
+    "Chufan Shi",
+    "Yu Qiao",
+    "Junjie Wang",
+    "Yujiu Yang"
+   ],
+   "year": 2026,
+   "venue": "arXiv",
+   "abstract": "The prevailing route to stronger visual reasoning in vision-language models (VLMs) builds costly Chain-of-Thought corpora or curated step-by-step rationales, concentrating progress in well-resourced industry labs. We ask whether the reasoning signal already present in generic visual instruction data can instead be unlocked through a structural change to the post-training interface itself. At fixed data and capacity, standard supervised fine-tuning (SFT) on a generic instruction mixture partially improves reasoning but homogenizes the modality-depth pathways through which reasoning and perception inputs flow. We isolate two coupled patterns. First, visual and textual representations couple at the deepest layer: cross-modal Centered Kernel Alignment (CKA) rises by roughly 12% over the frozen baseline. Second, perception and reasoning inputs are routed through similar late-depth profiles, leaving no mechanism for per-input depth allocation. We propose Modality-Depth Attention (MDA), a lightweight side pathway that adds modality-specific query projections and a sigmoid-gated learnable depth residual. Under a matched protocol on Qwen3-VL-2B, MDA improves the reasoning average over SFT by +3.9 and keeps perception almost intact, at 0.05% extra parameters. Multiple mechanistic probes converge on the same routing account. The gains extend to Qwen3-VL-8B and transfer to LLaVA-OneVision-7B, suggesting that modality-depth routing may be a general lever for unlocking reasoning from generic instruction data without compromising perception.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2612.26203",
+   "url": "https://arxiv.org/abs/2612.26203",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2612.26203"
+   },
+   "key": "arxiv:2612.26203",
+   "verified": true,
+   "firstSeen": "2026-12-18T23:02:51Z",
+   "lastSeen": "2026-12-18T23:02:51Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-18T23:02:51Z",
+     "source": "chat",
+     "project": "storyline-vlm",
+     "context": "文献担当の定期調査（12-18）の候補",
+     "url": "https://arxiv.org/abs/2611.31345"
+    }
+   ],
+   "title": "Beyond Static Charts: Benchmarking Interactive Chart-to-Code Generation for MLLMs",
+   "authors": [
+    "Yuhan Bian",
+    "Haoyu Liu",
+    "Siyu Li",
+    "Hanpei Guo",
+    "Jingrong Gao",
+    "Zhixu Li"
+   ],
+   "year": 2026,
+   "venue": "arXiv",
+   "abstract": "In recent years, multimodal large language models (MLLMs) have achieved significant progress in chart-to-code generation. However, existing benchmarks mainly focus on static charts, overlooking interactive charts that enable richer and more expressive data exploration. Unlike static chart-to-code generation, which emphasizes visual consistency, interactive chart-to-code evaluation targets behavioral consistency, requiring chart states to evolve correctly under sequences of user interactions, thereby rendering traditional one-step evaluation paradigms ineffective. To address this gap, we introduce ChartInt, the first benchmark specifically designed for interactive chart-to-code generation. ChartInt consists of 2,779 carefully annotated examples covering common interaction patterns such as hover, highlight, and tooltips. Additionally, ChartInt incorporates editing tasks such as data updates, style adjustments, and cross-chart style transfer to expand real-world application scenarios. To enable reliable evaluation of interaction behavior, we propose a preset state snapshot protocol that predefines target interaction states and deterministically triggers interaction events, transforming dynamic behaviors into reproducible evaluation targets. Based on this protocol, we design a multi-dimensional evaluation framework measuring semantic and stylistic consistency. Experiments show that while current MLLMs perform well on static charts, their performance drops significantly on interactive tasks, highlighting the need for interaction-aware benchmarks.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2611.31345",
+   "url": "https://arxiv.org/abs/2611.31345",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2611.31345"
+   },
+   "key": "arxiv:2611.31345",
+   "verified": true,
+   "firstSeen": "2026-12-18T23:02:51Z",
+   "lastSeen": "2026-12-18T23:02:51Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-18T23:02:51Z",
+     "source": "chat",
+     "project": "storyline-vlm",
+     "context": "文献担当の定期調査（12-18）の候補",
+     "url": "https://arxiv.org/abs/2510.04514"
+    }
+   ],
+   "title": "ChartAgent: A Multimodal Agent for Visually Grounded Reasoning in Complex Chart Question Answering",
+   "authors": [
+    "Rachneet Kaur",
+    "Nishan Srishankar",
+    "Zhen Zeng",
+    "Sumitra Ganesh",
+    "Manuela Veloso"
+   ],
+   "year": 2025,
+   "venue": "arXiv",
+   "abstract": "Recent multimodal LLMs have shown promise in chart-based visual question answering, but their performance declines sharply on unannotated charts-those requiring precise visual interpretation rather than relying on textual shortcuts. To address this, we introduce ChartAgent, a novel agentic framework that explicitly performs visual reasoning directly within the chart's spatial domain. Unlike textual chain-of-thought reasoning, ChartAgent iteratively decomposes queries into visual subtasks and actively manipulates and interacts with chart images through specialized actions such as drawing annotations, cropping regions (e.g., segmenting pie slices, isolating bars), and localizing axes, using a library of chart-specific vision tools to fulfill each subtask. This iterative reasoning process closely mirrors human cognitive strategies for chart comprehension. ChartAgent achieves state-of-the-art accuracy on the ChartBench and ChartX benchmarks, surpassing prior methods by up to 16.07% absolute gain overall and 17.31% on unannotated, numerically intensive queries. Furthermore, our analyses show that ChartAgent is (a) effective across diverse chart types, (b) achieves the highest scores across varying visual and reasoning complexity levels, and (c) serves as a plug-and-play framework that boosts performance across diverse underlying LLMs. Our work is among the first to demonstrate visually grounded reasoning for chart understanding using tool-augmented multimodal agents.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2510.04514",
+   "url": "https://arxiv.org/abs/2510.04514",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2510.04514"
+   },
+   "key": "arxiv:2510.04514",
+   "verified": true,
+   "firstSeen": "2026-12-18T23:02:51Z",
+   "lastSeen": "2026-12-18T23:02:51Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-18T23:02:51Z",
+     "source": "chat",
+     "project": "storyline-vlm",
+     "context": "文献担当の定期調査（12-18）の候補",
+     "url": "https://arxiv.org/abs/2512.07186"
+    }
+   ],
+   "title": "START: Spatial and Textual Learning for Chart Understanding",
+   "authors": [
+    "Zhuoming Liu",
+    "Xiaofeng Gao",
+    "Feiyang Niu",
+    "Qiaozi Gao",
+    "Liu Liu",
+    "Robinson Piramuthu"
+   ],
+   "year": 2025,
+   "venue": "arXiv",
+   "abstract": "Chart understanding is crucial for deploying multimodal large language models (MLLMs) in real-world scenarios such as analyzing scientific papers and technical reports. Unlike natural images, charts pair a structured visual layout (spatial property) with an underlying data representation (textual property) -- grasping both is essential for precise, fine-grained chart reasoning. Motivated by this observation, we propose START, the Spatial and Textual learning for chART understanding. Specifically, we introduce (i) chart-element grounding and (ii) chart-to-code generation to strengthen an MLLM's understanding of both chart visual layout and data details. To facilitate spatial and textual learning, we propose the START-Dataset generated with a novel data-generation pipeline that first leverages an MLLM to translate real chart images into executable chart code, recovering the underlying data representation while preserving the visual distribution of real-world charts. We then evolve the code with a Large Language Model (LLM) to ascertain the positions of chart elements that capture the chart's visual structure, addressing challenges that existing methods cannot handle. To evaluate a model's ability to understand chart spatial structures, we propose the Chart Spatial understanding Benchmark (CS-Bench), filling a critical gap in comprehensive chart understanding evaluation. Leveraging spatial and textual learning, START delivers consistent gains across model sizes and benchmarks over the base models and surpasses prior state-of-the-art by a clear margin. Code, data and models will be publicly available.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2512.07186",
+   "url": "https://arxiv.org/abs/2512.07186",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2512.07186"
+   },
+   "key": "arxiv:2512.07186",
+   "verified": true,
+   "firstSeen": "2026-12-18T23:02:51Z",
+   "lastSeen": "2026-12-18T23:02:51Z"
+  },
   {
    "refs": [
     {
@@ -13121,41 +13826,6 @@
      "at": "2026-12-05T21:26:52Z",
      "source": "chat",
      "project": null,
-     "context": "PacificVis 2026。MLLM と人のネットワーク図の類似の判断",
-     "url": "https://arxiv.org/abs/2602.22416"
-    }
-   ],
-   "title": "Seeing Graphs Like Humans: Benchmarking Computational Measures and MLLMs for Similarity Assessment",
-   "authors": [
-    "Seokweon Jung",
-    "Jeongmin Rhee",
-    "Seoyoung Doh",
-    "Hyeon Jeon",
-    "Ghulam Jilani Quadri",
-    "Jinwook Seo"
-   ],
-   "year": 2026,
-   "venue": "arXiv",
-   "abstract": "Comparing graphs to identify similarities is a fundamental task in visual analytics of graph data. To support this, visual analytics systems frequently employ quantitative computational measures to provide automated guidance. However, it remains unclear how well these measures align with subjective human visual perception, thereby offering recommendations that conflict with analysts' intuitive judgments, potentially leading to confusion rather than reducing cognitive load. Multimodal Large Language Models (MLLMs), capable of visually interpreting graphs and explaining their reasoning in natural language, have emerged as a potential alternative to address this challenge. This paper bridges the gap between human and machine assessment of graph similarity through three interconnected experiments using a dataset of 1,881 node-link diagrams. Experiment 1 collects relative similarity judgments and rationales from 32 human participants, revealing consensus on graph similarity while prioritizing global shapes and edge densities over exact topological details. Experiment 2 benchmarks 16 computational measures against these human judgments, identifying Portrait divergence as the best-performing metric, though with only moderate alignment. Experiment 3 evaluates the potential of three state-of-the-art MLLMs (GPT-5, Gemini 2.5 Pro, Claude Sonnet 4.5) as perceptual proxies. The results demonstrate that MLLMs, particularly GPT-5, significantly outperform traditional measures in aligning with human graph similarity perception and provide interpretable rationales for their decisions, whereas Claude Sonnet 4.5 shows the best computational efficiency. Our findings suggest that MLLMs hold significant promise not only as effective, explainable proxies for human perception but also as intelligent guides that can uncover subtle nuances that might be overlooked by human analysts in visual analytics systems.",
-   "tldr": null,
-   "citationCount": null,
-   "pdf": "https://arxiv.org/pdf/2602.22416",
-   "url": "https://arxiv.org/abs/2602.22416",
-   "metaSource": "arxiv",
-   "ids": {
-    "arxiv": "2602.22416"
-   },
-   "key": "arxiv:2602.22416",
-   "verified": true,
-   "firstSeen": "2026-12-05T21:26:52Z",
-   "lastSeen": "2026-12-05T21:26:52Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-05T21:26:52Z",
-     "source": "chat",
-     "project": null,
      "context": "PacificVis 2026。LLM の一般的なグラフの読み",
      "url": null
     }
@@ -15855,40 +16525,6 @@
     "doi": "10.2312/eurovisshort.20141149"
    },
    "key": "doi:10.2312/eurovisshort.20141149",
-   "verified": true,
-   "firstSeen": "2026-12-03T11:58:11Z",
-   "lastSeen": "2026-12-03T11:58:11Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-03T11:58:11Z",
-     "source": "chat",
-     "project": null,
-     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
-     "url": "https://doi.org/10.1109/TVCG.2020.3030442"
-    }
-   ],
-   "title": "Sequence Braiding: Visual Overviews of Temporal Event Sequences and Attributes",
-   "authors": [
-    "Sara Di Bartolomeo",
-    "Yixuan Zhang",
-    "Fangfang Sheng",
-    "Cody Dunne"
-   ],
-   "year": 2020,
-   "venue": "IEEE Transactions on Visualization and Computer Graphics",
-   "abstract": "Temporal event sequence alignment has been used in many domains to visualize nuanced changes and interactions over time. Existing approaches align one or two sentinel events. Overview tasks require examining all alignments of interest using interaction and time or juxtaposition of many visualizations. Furthermore, any event attribute overviews are not closely tied to sequence visualizations. We present S<sc>equence</sc> B<sc>raiding,</sc> a novel overview visualization for temporal event sequences and attributes using a layered directed acyclic network. S<sc>equence</sc> B<sc>raiding</sc> visually aligns many temporal events and attribute groups simultaneously and supports arbitrary ordering, absence, and duplication of events. In a controlled experiment we compare S<sc>equence</sc> B<sc>raiding</sc> and IDMVis on user task completion time, correctness, error, and confidence. Our results provide good evidence that users of S<sc>equence</sc> B<sc>raiding</sc> can understand high-level patterns and trends faster and with similar error. A full version of this paper with all appendices; the evaluation stimuli, data, and analysis code; and source code are available at <inline-formula><tex-math notation=\"LaTeX\">$\\text{osf.io}/\\mathrm{mq}2\\mathrm{wt}$</tex-math><alternatives><graphic position=\"float\" orientation=\"portrait\" xlink:href=\"27tvcg02-bartolomeo-3030442-eqinline-1-small.tif\"/></alternatives></inline-formula>.",
-   "tldr": "The results provide good evidence that users of S<sc>equence</sc> B<sc></sc>raiding can understand high-level patterns and trends faster and with similar error.",
-   "citationCount": 34,
-   "pdf": "https://doi.org/10.31219/osf.io/mq2wt_v1",
-   "url": "https://www.semanticscholar.org/paper/acd025e59a91ba8fd1f29a3ee060d255f936ed46",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "acd025e59a91ba8fd1f29a3ee060d255f936ed46",
-    "doi": "10.1109/tvcg.2020.3030442"
-   },
-   "key": "doi:10.1109/tvcg.2020.3030442",
    "verified": true,
    "firstSeen": "2026-12-03T11:58:11Z",
    "lastSeen": "2026-12-03T11:58:11Z"
@@ -20843,70 +21479,6 @@
    "verified": true,
    "firstSeen": "2026-12-03T08:00:50Z",
    "lastSeen": "2026-12-03T08:29:03Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-09-29T21:11:08Z",
-     "source": "chat",
-     "project": null,
-     "context": "storylineの応用例。動的ハイパーグラフ（多人数の関係）を展開",
-     "url": null
-    },
-    {
-     "at": "2026-09-29T21:17:08Z",
-     "source": "chat",
-     "project": null,
-     "context": "要約:多人数が同時に関わる関係の時間変化を線で展開。新規性:動的ハイパーグラフにstorylineを適用しPAOHVisより良好",
-     "url": "https://www.semanticscholar.org/paper/de68b032dab743d5f0236aa043990e037c477d0e"
-    },
-    {
-     "at": "2026-09-30T03:52:35Z",
-     "source": "chat",
-     "project": null,
-     "context": "たぐり×storyline。多人数の関係（官公演の制作陣）を扱う先行例",
-     "url": "https://doi.org/10.1177/14738716211045007"
-    },
-    {
-     "at": "2026-12-01T15:59:25Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（ハイパーグラフへの拡張）",
-     "url": "https://doi.org/10.1177/14738716211045007"
-    },
-    {
-     "at": "2026-12-03T08:15:55Z",
-     "source": "chat",
-     "project": null,
-     "context": "起案者から受け取ったPDF。動的ハイパーグラフのストーリーライン",
-     "url": "https://doi.org/10.1177/14738716211045007"
-    }
-   ],
-   "title": "HyperStorylines: Interactively untangling dynamic hypergraphs",
-   "authors": [
-    "Vanessa Peña-Araya",
-    "Tong Xue",
-    "E. Pietriga",
-    "L. Amsaleg",
-    "A. Bezerianos"
-   ],
-   "year": 2021,
-   "venue": "Information Visualization",
-   "abstract": "We present the design and evaluation of HyperStorylines, a technique that generalizes Storylines to visualize the evolution of relationships involving multiple types of entities such as, for example, people, locations, and companies. Datasets which describe such multi-entity relationships are often modeled as hypergraphs, that can be difficult to visualize, especially when these relationships evolve over time. HyperStorylines builds upon Storylines, enabling the aggregation and nesting of these dynamic, multi-entity relationships. We report on the design process of HyperStorylines, which was informed by discussions and workshops with data journalists; and on the results of a comparative study in which participants had to answer questions inspired by the tasks that journalists typically perform with such data. We observe that although HyperStorylines takes some practice to master, it performs better for identifying and characterizing relationships than the selected baseline visualization (PAOHVis) and was preferred overall.",
-   "tldr": "It is observed that although HyperStorylines takes some practice to master, it performs better for identifying and characterizing relationships than the selected baseline visualization (PAOHVis) and was preferred overall.",
-   "citationCount": 24,
-   "pdf": "https://inria.hal.science/hal-03352276",
-   "url": "https://www.semanticscholar.org/paper/de68b032dab743d5f0236aa043990e037c477d0e",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "de68b032dab743d5f0236aa043990e037c477d0e",
-    "doi": "10.1177/14738716211045007"
-   },
-   "key": "doi:10.1177/14738716211045007",
-   "verified": true,
-   "firstSeen": "2026-09-29T21:11:08Z",
-   "lastSeen": "2026-12-03T08:15:55Z"
   },
   {
    "refs": [
