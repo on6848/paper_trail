@@ -1,6 +1,177 @@
 {
- "updated": "2026-12-18T23:10:30+00:00",
+ "updated": "2026-12-19T00:06:59+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-19T00:05:35Z",
+     "source": "chat",
+     "project": "storyline-vlm",
+     "context": "文献担当の定期調査（2026-12-19）の候補",
+     "url": "https://arxiv.org/abs/2609.24210"
+    }
+   ],
+   "title": "ChartJudgeBench: Evaluating LMM Judges for Chart-to-Code Generation",
+   "authors": [
+    "Li-Jian Wu",
+    "Henry Hengyuan Zhao",
+    "Zi-Jian Zhang",
+    "Jia-Hao Tang",
+    "Jia-Jun Wu",
+    "A. Wang"
+   ],
+   "year": 2026,
+   "venue": "arXiv.org",
+   "abstract": "Building strong chart-to-code systems increasingly relies on reinforcement learning, whose effectiveness depends critically on the quality of the reward signal. Large Multimodal Models (LMMs) play a natural critical role in jointly assessing chart visual appearance and task requirements. They are therefore increasingly used as visual critics and reward models, yet their reliability as judges remains largely unexplored. To this end, we introduce ChartJudgeBench, a diagnostic vision-language benchmark for assessing LMM judges in chart-to-code workflows. It includes 1,003 Chart Perception Alignment (CPA) instances for pairwise chart comparison and 650 Chart Reasoning Judgment (CRJ) instances for binary Accept/Reject verification in Chart Reproduction and Chart Editing. Together, these tasks emulate the core judging decisions required in agentic refinement and RL-based chart optimization. Our evaluation of strong LMMs reveals four systematic limitations: (i) positional bias in pairwise comparison, (ii) a strong tendency to overpredict Accept, (iii) difficulty in matching visual styles and aesthetics, and (iv) an unexpected leniency bias in RL-trained models. These findings show that current LMM judges require explicit reliability validation before being used as critics or reward models in chart-to-code optimization. The code and data are available on ChartJudgeBench.",
+   "tldr": "ChartJudgeBench is introduced, a diagnostic vision-language benchmark for assessing LMM judges in chart-to-code workflows and shows that current LMM judges require explicit reliability validation before being used as critics or reward models in chart-to-code optimization.",
+   "citationCount": 0,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/759298e79a50fdb202ff7d7c729b210b6838af9d",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "759298e79a50fdb202ff7d7c729b210b6838af9d",
+    "arxiv": "2609.24210",
+    "doi": "10.48550/arxiv.2609.24210"
+   },
+   "key": "arxiv:2609.24210",
+   "verified": true,
+   "firstSeen": "2026-12-19T00:05:35Z",
+   "lastSeen": "2026-12-19T00:05:35Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-19T00:05:35Z",
+     "source": "chat",
+     "project": "storyline-vlm",
+     "context": "文献担当の定期調査（2026-12-19）の候補",
+     "url": "https://arxiv.org/abs/2606.15136"
+    }
+   ],
+   "title": "LLMs have Visualization Literacy: Now What? Experiments Exploring LLM Visualization Evaluation Capabilities",
+   "authors": [
+    "Christian Seto",
+    "Jacqueline Nguyen",
+    "Jiayi Hong",
+    "Ross Maciejewski"
+   ],
+   "year": 2026,
+   "venue": "arXiv",
+   "abstract": "As Large Language Models (LLMs) become more popular within the visualization community, researchers increasingly leverage them for diverse visualization tasks such as design guideline suggestions and visualization evaluation. However, in order for LLMs to act as trustworthy and fair evaluators, we argue that LLMs would need to possess visualization literacy, be capable of following user instructions and uphold graphical integrity. We test the latest versions of the most prominent LLMs, specifically Anthropic's Claude (Opus 4.5), OpenAI's Generative Pretrained Transformers (GPT 5.2 Pro), and Google's Gemini (Gemini 3 Flash) on these features and find that while these models now possess visualization literacy, they still struggle with other features necessary for instruction following and graphical integrity. Using a modified Visualization Literacy Assessment Test (VLAT), our findings show that these recent LLMs have achieved greater than human-levels of visualization literacy in contrast to prior research. In order to test the models' abilities to follow instructions, we used few-shot and chain-of-thought prompting as proxies for instruction following tasks on evaluating visualization literacy and find that these specialized prompting techniques are becoming obsolete with respect to improving visualization literacy. Additionally, we experiment with the inherent ability of LLMs to evaluate misleading visualizations to test the models' abilities for upholding graphical integrity and find that without specialized or leading prompting techniques, the models struggle with being able to accurately identify whether a visualization is misleading or not. Our results further break down the performance of each model on these tasks, but the culmination of our findings force us to reconsider the current effectiveness of LLMs as visualization evaluators.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2606.15136",
+   "url": "https://arxiv.org/abs/2606.15136",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2606.15136"
+   },
+   "key": "arxiv:2606.15136",
+   "verified": true,
+   "firstSeen": "2026-12-19T00:05:35Z",
+   "lastSeen": "2026-12-19T00:05:35Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-19T00:05:35Z",
+     "source": "chat",
+     "project": "storyline-vlm",
+     "context": "文献担当の定期調査（2026-12-19）の候補",
+     "url": "https://arxiv.org/abs/2606.10095"
+    }
+   ],
+   "title": "LLM-Based Visualization Evaluation: How Well Do Literacy-Stratified Personas Approximate Human Judgments?",
+   "authors": [
+    "Swaroop Panda"
+   ],
+   "year": 2026,
+   "venue": "arXiv.org",
+   "abstract": "Evaluating data visualizations across diverse user populations continues to pose a significant methodological challenge within visualization research. We propose a theorized evaluation framework, Literacy-Stratified LLM Evaluation (LSLE), which formalizes a two-stage process. The first stage involves constructing visualization literacy personas grounded in established frameworks such as VLAT. The second stage directs large language models to adopt these personas as simulated evaluators of visualization artifacts. We ground the framework in an epistemic analysis that characterizes the conditions under which LLM persona simulation may produce plausible proxies for literacy-dependent perception - and, critically, the conditions under which it does not - engaging directly with emerging critiques of LLM-as-participant paradigms from the VIS and HCI literature. To empirically test LSLE's boundaries, we benchmark its outputs against openly available human response data from the validation studies of two established instruments: VLAT and BeauVIS. Using the same stimuli and assessment items as the original human studies, we compare LSLE persona responses across literacy strata against published human distributions and against default (non-persona) LLM baselines. Our analysis reveals where literacy-stratified personas converge with and diverge from human response patterns - identifying task types and evaluation dimensions where persona simulation approximates human variability and where it systematically fails. We discuss implications for the responsible use of LLM-assisted evaluation as a complement to empirical methods, and propose boundary conditions for when LSLE may be most appropriate: early-stage design exploration and rapid comparative screening rather than summative evaluation.",
+   "tldr": "A theorized evaluation framework, Literacy-Stratified LLM Evaluation (LSLE), which formalizes a two-stage process and reveals where literacy-stratified personas converge with and diverge from human response patterns - identifying task types and evaluation dimensions where persona simulation approximates human variability and where it systematically fails.",
+   "citationCount": 0,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/5ce3aeec899b18875b35baf56fb3c09105ee0ac0",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "5ce3aeec899b18875b35baf56fb3c09105ee0ac0",
+    "arxiv": "2606.10095",
+    "doi": "10.48550/arxiv.2606.10095"
+   },
+   "key": "arxiv:2606.10095",
+   "verified": true,
+   "firstSeen": "2026-12-19T00:05:35Z",
+   "lastSeen": "2026-12-19T00:05:35Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-19T00:05:35Z",
+     "source": "chat",
+     "project": "storyline-vlm",
+     "context": "文献担当の定期調査（2026-12-19）の候補",
+     "url": "https://arxiv.org/abs/2604.17768"
+    }
+   ],
+   "title": "When Vision-Language Models Judge Without Seeing: Exposing Informativeness Bias",
+   "authors": [
+    "Xiaohan Zou",
+    "Roshan Sridhar",
+    "Mohammadtaher Safarzadeh",
+    "Dan Roth"
+   ],
+   "year": 2026,
+   "venue": "Annual Meeting of the Association for Computational Linguistics",
+   "abstract": "The reliability of VLM-as-a-Judge is critical for the automatic evaluation of vision-language models (VLMs). Despite recent progress, our analysis reveals that VLM-as-a-Judge often pays limited attention to the image when making decisions. Instead, they often blindly favor the more informative answer, even when they can recognize it conflicts with the image content. We call this problem informativeness bias, which significantly undermines judge reliability. To address it, we propose BIRCH (Balanced Informativeness and CoRrectness with a Truthful AnCHor), a judging paradigm that first corrects inconsistencies with the image content in candidate answers, and then compares the answers against this corrected version. This shifts the judge's focus from informativeness to image-grounded correctness. Experiments on multiple models and benchmarks show that BIRCH reduces informativeness bias by up to 17%, resulting in performance gains of up to 9.8%. Our work reveals an overlooked but fundamental flaw in current VLM-as-a-Judge systems and highlights the need for more principled designs.",
+   "tldr": "BIRCH (Balanced Informativeness and CoRrectness with a Truthful AnCHor), a judging paradigm that first corrects inconsistencies with the image content in candidate answers, and then compares the answers against this corrected version, shifts the judge's focus from informativeness to image-grounded correctness.",
+   "citationCount": 7,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/1c93c2dcc293289899a592876a72599ea3955021",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "1c93c2dcc293289899a592876a72599ea3955021",
+    "arxiv": "2604.17768",
+    "doi": "10.48550/arxiv.2604.17768"
+   },
+   "key": "arxiv:2604.17768",
+   "verified": true,
+   "firstSeen": "2026-12-19T00:05:35Z",
+   "lastSeen": "2026-12-19T00:05:35Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-19T00:05:35Z",
+     "source": "chat",
+     "project": "storyline-vlm",
+     "context": "文献担当の定期調査（2026-12-19）の候補",
+     "url": "https://arxiv.org/abs/2604.25235"
+    }
+   ],
+   "title": "VLM Judges Can Rank but Cannot Score: Task-Dependent Uncertainty in Multimodal Evaluation",
+   "authors": [
+    "Divake Kumar",
+    "Sina Tayebati",
+    "Devashri Naik",
+    "Ranganath Krishnan",
+    "Amit Ranjan Trivedi"
+   ],
+   "year": 2026,
+   "venue": "arXiv",
+   "abstract": "Vision-language models (VLMs) are increasingly used as automated judges for multimodal systems, yet their scores provide no indication of reliability. We study this problem through conformal prediction, a distribution-free framework that converts a judge's point score into a calibrated prediction interval using only score-token log-probabilities, with no retraining. We present the first systematic analysis of conformal prediction for VLM-as-a-Judge across 3 judges and 14 visual task categories. Our results show that evaluation uncertainty is strongly task-dependent: intervals cover ~40% of the score range for aesthetics and natural images but expand to ~70% for chart and mathematical reasoning, yielding a quantitative reliability map for multimodal evaluation. We further identify a failure mode not captured by standard evaluation metrics, ranking-scoring decoupling, where judges achieve high ranking correlation while producing wide, uninformative intervals, correctly ordering responses but failing to assign reliable absolute scores. Finally, we show that interval width is driven primarily by task difficulty and annotation quality, i.e., the same judge and method yield 4.5x narrower intervals on a clean, multi-annotator captioning benchmark. Code: https://github.com/divake/VLM-Judge-Uncertainty",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2604.25235",
+   "url": "https://arxiv.org/abs/2604.25235",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2604.25235"
+   },
+   "key": "arxiv:2604.25235",
+   "verified": true,
+   "firstSeen": "2026-12-19T00:05:35Z",
+   "lastSeen": "2026-12-19T00:05:35Z"
+  },
   {
    "refs": [
     {
