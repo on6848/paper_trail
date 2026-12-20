@@ -1,6 +1,255 @@
 {
- "updated": "2026-12-19T22:55:44+00:00",
+ "updated": "2026-12-20T00:11:49+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-01T15:59:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（多目的最適化と公平性。αの重み付けに近い）",
+     "url": "https://doi.org/10.1109/tvcg.2025.3634228"
+    },
+    {
+     "at": "2026-12-02T10:10:42Z",
+     "source": "chat",
+     "project": "Storyline可視化",
+     "context": "陣営(faction)を最適化に組み込む例。複数基準の比較",
+     "url": "https://doi.org/10.1109/tvcg.2025.3634228"
+    },
+    {
+     "at": "2026-12-03T08:01:56Z",
+     "source": "chat",
+     "project": null,
+     "context": "交差を厳密に最小化するILP。無料解法で基準にできるか",
+     "url": "https://doi.org/10.1109/tvcg.2025.3634228"
+    },
+    {
+     "at": "2026-12-03T10:37:06Z",
+     "source": "chat",
+     "project": null,
+     "context": "交差最小モードで線の高さをどう決めるか本文を読みたい（PDF依頼中）",
+     "url": "https://doi.org/10.1109/tvcg.2025.3634228"
+    },
+    {
+     "at": "2026-12-03T12:23:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "序論の下書きで、基準手法の1つとして引用",
+     "url": "https://doi.org/10.1109/tvcg.2025.3634228"
+    },
+    {
+     "at": "2026-12-04T03:44:16Z",
+     "source": "chat",
+     "project": null,
+     "context": "storylineの最適化手法の整理（多目的最適化）",
+     "url": "https://doi.org/10.1109/tvcg.2025.3634228"
+    },
+    {
+     "at": "2026-12-09T07:13:31Z",
+     "source": "chat",
+     "project": null,
+     "context": "修論の課題案で多目的最適化の関連研究として引用",
+     "url": "https://doi.org/10.1109/tvcg.2025.3634228"
+    },
+    {
+     "at": "2026-12-09T07:24:58Z",
+     "source": "chat",
+     "project": "修士論文",
+     "context": "差分表[10]：目的を切り替える多目的最適化。粒度間の項はない",
+     "url": "https://doi.org/10.1109/tvcg.2025.3634228"
+    },
+    {
+     "at": "2026-12-11T08:50:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "縦に隣り合う人物を等間隔とする事例（総説経由）",
+     "url": "https://doi.org/10.1109/tvcg.2025.3634228"
+    },
+    {
+     "at": "2026-12-20T00:10:28Z",
+     "source": "chat",
+     "project": "storyline-vlm",
+     "context": "文献担当の定期調査（2026-12-20）の候補",
+     "url": "https://doi.org/10.1109/TVCG.2025.3634228"
+    }
+   ],
+   "title": "F2Stories: A Modular Framework for Multi-Objective Optimization of Storylines with a Focus on Fairness",
+   "authors": [
+    "Tommaso Piselli",
+    "G. Liotta",
+    "F. Montecchiani",
+    "M. Nöllenburg",
+    "Sara Di Bartolomeo"
+   ],
+   "year": 2025,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": "Storyline visualizations represent character interactions over time. When these characters belong to different groups, a new research question emerges: how can we balance optimization of readability across the groups while preserving the overall narrative structure of the story? Traditional algorithms that optimize global readability metrics (like minimizing crossings) can introduce quality biases between the different groups based on their cardinality and other aspects of the data. Visual consequences of these biases are: making characters of minority groups disproportionately harder to follow, and visually deprioritizing important characters when their curves become entangled with numerous secondary characters. We present F2Stories, a modular framework that addresses these challenges in storylines by offering three complementary optimization modes: (1) fairnessMode ensures that no group bears a disproportionate burden of visualization complexity regardless of their representation in the story; (2) focusMode allows prioritizing a group of characters while maintaining good readability for secondary characters; and (3) standardMode globally optimizes classical aesthetic metrics. Our approach is based on Mixed Integer Linear Programming (MILP), offering optimality guarantees, precise balancing of competing metrics through weighted objectives, and the flexibility to incorporate complex fairness concepts as additional constraints without the need to redesign the entire algorithm. We conducted an extensive experimental analysis to demonstrate how F2Stories enables more fair or focus group-prioritized storyline visualizations while maintaining adherence to established layout constraints. Our evaluation includes comprehensive results from a detailed case study that shows the effectiveness of our approach in real-world narrative contexts. An open access copy of this paper and all supplemental materials are available at osf.io/e2qvy.",
+   "tldr": "F2Stories is presented, a modular framework that addresses challenges in storylines by offering three complementary optimization modes: fairnessMode ensures that no group bears a disproportionate burden of visualization complexity regardless of their representation in the story; focusMode allows prioritizing a group of characters while maintaining good readability for secondary characters; and standardMode globally optimizes classical aesthetic metrics.",
+   "citationCount": 2,
+   "pdf": "https://ieeexplore.ieee.org/ielx8/2945/11373125/11262781.pdf?arnumber=11262781",
+   "url": "https://www.semanticscholar.org/paper/f46788476ecc0b299626af86fe25464fb3c9ff34",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "f46788476ecc0b299626af86fe25464fb3c9ff34",
+    "doi": "10.1109/tvcg.2025.3634228"
+   },
+   "key": "doi:10.1109/tvcg.2025.3634228",
+   "verified": true,
+   "firstSeen": "2026-12-01T15:59:13Z",
+   "lastSeen": "2026-12-20T00:10:28Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-20T00:10:28Z",
+     "source": "chat",
+     "project": "storyline-vlm",
+     "context": "文献担当の定期調査（2026-12-20）の候補",
+     "url": "https://arxiv.org/abs/2612.16726"
+    }
+   ],
+   "title": "When Reasoning Overrides Seeing: Diagnosing Conflicts Between Visual Evidence and Reasoning Chains in Multimodal Judges",
+   "authors": [
+    "Ya-Ying Chen",
+    "Ke-Lu Yao",
+    "Jun-Xiao Xue",
+    "Ze-Nan Chen",
+    "Shan-Ji Liu",
+    "Ye-Hua Huang",
+    "Cheng-Hui Lv",
+    "Xian-Yang Miao",
+    "Wen Shen",
+    "Chao Li"
+   ],
+   "year": 2026,
+   "venue": null,
+   "abstract": "Recent evaluation work provides vision-language model (VLM) judges with both an evaluated model's final answer and its accompanying reasoning chain, aiming to help judges detect errors that are hard to identify from the answer alone. However, when the reasoning appears plausible but is incorrect, it remains unclear whether a VLM judge will detect the conflict with visual evidence and make the correct decision, or be misled into an incorrect judgment. To investigate this question, we construct a controlled benchmark comprising natural model-error reasoning chains and paired-image reasoning chains. We evaluate diverse VLM judges by fixing the image, question, and incorrect generated answer while varying whether an erroneous reasoning chain is provided. The results show that erroneous reasoning chains can mislead a VLM judge into accepting an incorrect generated answer that it correctly rejects under answer-only judging. To further investigate the source of the misleading effect, we decompose reasoning chains into two stages: visual observation and subsequent inference. We then extend this benchmark with stage-controlled reasoning chains that introduce an error at a designated stage. We find that observation errors exert a stronger misleading effect than subsequent inference errors across all judges, indicating that observation errors are the primary source of the effect. Our benchmark and stage-level diagnostics support evaluating and improving VLM judges'reliability in verifying visual observations against the image and checking whether subsequent inference follows from them, rather than relying on reasoning-chain fluency.",
+   "tldr": "A controlled benchmark and stage-level diagnostics support evaluating and improving VLM judges'liability in verifying visual observations against the image and checking whether subsequent inference follows from them, rather than relying on reasoning-chain fluency.",
+   "citationCount": 0,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/08ceb5d2a563597f95aaa67a6a8a0a3562b9fd67",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "08ceb5d2a563597f95aaa67a6a8a0a3562b9fd67",
+    "arxiv": "2612.16726"
+   },
+   "key": "arxiv:2612.16726",
+   "verified": true,
+   "firstSeen": "2026-12-20T00:10:28Z",
+   "lastSeen": "2026-12-20T00:10:28Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-20T00:10:28Z",
+     "source": "chat",
+     "project": "storyline-vlm",
+     "context": "文献担当の定期調査（2026-12-20）の候補",
+     "url": "https://arxiv.org/abs/2611.13596"
+    }
+   ],
+   "title": "Towards Reliable VLM Judges: State-Conditional Invariance and Presentation-Aware Diagnostics",
+   "authors": [
+    "Qinan Zhang",
+    "Xinyu Wang",
+    "Qihang Jin",
+    "Tianyuan Wang",
+    "Hongbing Luo",
+    "Pengfei Li",
+    "Wenjun Lv",
+    "Yu Kang",
+    "Jian Di"
+   ],
+   "year": 2026,
+   "venue": "arXiv",
+   "abstract": "Vision-language models (VLMs) are increasingly used as automated judges for multimodal and embodied tasks, yet aggregate accuracy or consistency alone does not reveal whether a judge changes its verdict for the right reason. We propose State-Conditional Invariance (SCI), a reliability principle requiring a judge to remain stable under semantics-preserving changes in presentation while responding to causal interventions that change the task outcome. We instantiate SCI in GridWM-Judge, a simulator-grounded diagnostic benchmark built from deterministic MiniGrid trajectories with aligned Full, evidence-removal, and counterfactual variants, plus presentation and representation probes. Across five diagnostic tasks, GridWM-Judge tests local perception, action-conditioned transitions, presentation stability, representation exchangeability, and Full-CF causal discrimination. Our diagnostic evaluations reveal heterogeneous failure modes, including sensitivity to evidence presentation and encoding, low activation on successful trajectories, and weak paired counterfactual discrimination. Perception-controlled analyses further indicate that visual grounding and objective recovery are substantial, model-dependent bottlenecks. These results motivate jointly reporting correctness, presentation stability, and causal sensitivity instead of relying on a single score.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2611.13596",
+   "url": "https://arxiv.org/abs/2611.13596",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2611.13596"
+   },
+   "key": "arxiv:2611.13596",
+   "verified": true,
+   "firstSeen": "2026-12-20T00:10:28Z",
+   "lastSeen": "2026-12-20T00:10:28Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-20T00:10:28Z",
+     "source": "chat",
+     "project": "storyline-vlm",
+     "context": "文献担当の定期調査（2026-12-20）の候補",
+     "url": "https://arxiv.org/abs/2604.18164"
+    }
+   ],
+   "title": "MM-JudgeBias: A Benchmark for Evaluating Compositional Biases in MLLM-as-a-Judge",
+   "authors": [
+    "Sua Lee",
+    "Sanghee Park",
+    "Jinbae Im"
+   ],
+   "year": 2026,
+   "venue": "arXiv",
+   "abstract": "Multimodal Large Language Models (MLLMs) have been increasingly used as automatic evaluators-a paradigm known as MLLM-as-a-Judge. However, their reliability and vulnerabilities to biases remain underexplored. We find that many MLLM judges fail to reliably integrate key visual or textual cues, yielding unreliable evaluations when evidence is missing or mismatched, and exhibiting instability under semantically irrelevant perturbations. To address this, we systematically define Compositional Bias in MLLM-as-a-Judge systems and introduce MM-JudgeBias, a benchmark for evaluating it. MM-JudgeBias introduces controlled perturbations across Query, Image, and Response, and evaluates model behavior via two complementary metrics: Bias-Deviation (BD) for sensitivity and Bias-Conformity (BC) for stability. Our dataset of over 1,800 curated and refined multimodal samples, drawn from 29 source benchmarks, enables a fine-grained diagnosis of nine bias types across diverse tasks and domains. Experiments on 26 state-of-the-art MLLMs reveal systematic modality neglect and asymmetric evaluation tendencies, underscoring the need for more reliable judges.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2604.18164",
+   "url": "https://arxiv.org/abs/2604.18164",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2604.18164"
+   },
+   "key": "arxiv:2604.18164",
+   "verified": true,
+   "firstSeen": "2026-12-20T00:10:28Z",
+   "lastSeen": "2026-12-20T00:10:28Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-20T00:10:28Z",
+     "source": "chat",
+     "project": "storyline-vlm",
+     "context": "文献担当の定期調査（2026-12-20）の候補",
+     "url": "https://arxiv.org/abs/2505.08468"
+    }
+   ],
+   "title": "Judging the Judges: Can Large Vision-Language Models Fairly Evaluate Chart Comprehension and Reasoning?",
+   "authors": [
+    "Md Tahmid Rahman Laskar",
+    "Mohammed Saidul Islam",
+    "Ridwan Mahbub",
+    "Ahmed Masry",
+    "Mizanur Rahman",
+    "Amran Bhuiyan",
+    "Mir Tafseer Nayeem",
+    "Shafiq R. Joty",
+    "Enamul Hoque",
+    "J. Huang"
+   ],
+   "year": 2025,
+   "venue": "Annual Meeting of the Association for Computational Linguistics",
+   "abstract": "Charts are ubiquitous as they help people understand and reason with data. Recently, various downstream tasks, such as chart question answering, chart2text, and fact-checking, have emerged. Large Vision-Language Models (LVLMs) show promise in tackling these tasks, but their evaluation is costly and time-consuming, limiting real-world deployment. While using LVLMs as judges to assess the chart comprehension capabilities of other LVLMs could streamline evaluation processes, challenges like proprietary datasets, restricted access to powerful models, and evaluation costs hinder their adoption in industrial settings. To this end, we present a comprehensive evaluation of 13 open-source LVLMs as judges for diverse chart comprehension and reasoning tasks. We design both pairwise and pointwise evaluation tasks covering criteria like factual correctness, informativeness, and relevancy. Additionally, we analyze LVLM judges based on format adherence, positional consistency, length bias, and instruction-following. We focus on cost-effective LVLMs (<10B parameters) suitable for both research and commercial use, following a standardized evaluation protocol and rubric to measure the LVLM judge's accuracy. Experimental results reveal notable variability: while some open LVLM judges achieve GPT-4-level evaluation performance (about 80% agreement with GPT-4 judgments), others struggle (below ~10% agreement). Our findings highlight that state-of-the-art open-source LVLMs can serve as cost-effective automatic evaluators for chart-related tasks, though biases such as positional preference and length bias persist.",
+   "tldr": "It is highlighted that state-of-the-art open-source LVLMs can serve as cost-effective automatic evaluators for chart-related tasks, though biases such as positional preference and length bias persist.",
+   "citationCount": 18,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/7fe8d5f9a8a707e53c6088a06f6bdbe426e8dec9",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "7fe8d5f9a8a707e53c6088a06f6bdbe426e8dec9",
+    "arxiv": "2505.08468",
+    "doi": "10.48550/arxiv.2505.08468"
+   },
+   "key": "arxiv:2505.08468",
+   "verified": true,
+   "firstSeen": "2026-12-20T00:10:28Z",
+   "lastSeen": "2026-12-20T00:10:28Z"
+  },
   {
    "refs": [
     {
@@ -8608,97 +8857,6 @@
    ],
    "firstSeen": "2026-12-11T08:50:53Z",
    "lastSeen": "2026-12-11T08:50:53Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-01T15:59:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（多目的最適化と公平性。αの重み付けに近い）",
-     "url": "https://doi.org/10.1109/tvcg.2025.3634228"
-    },
-    {
-     "at": "2026-12-02T10:10:42Z",
-     "source": "chat",
-     "project": "Storyline可視化",
-     "context": "陣営(faction)を最適化に組み込む例。複数基準の比較",
-     "url": "https://doi.org/10.1109/tvcg.2025.3634228"
-    },
-    {
-     "at": "2026-12-03T08:01:56Z",
-     "source": "chat",
-     "project": null,
-     "context": "交差を厳密に最小化するILP。無料解法で基準にできるか",
-     "url": "https://doi.org/10.1109/tvcg.2025.3634228"
-    },
-    {
-     "at": "2026-12-03T10:37:06Z",
-     "source": "chat",
-     "project": null,
-     "context": "交差最小モードで線の高さをどう決めるか本文を読みたい（PDF依頼中）",
-     "url": "https://doi.org/10.1109/tvcg.2025.3634228"
-    },
-    {
-     "at": "2026-12-03T12:23:52Z",
-     "source": "chat",
-     "project": null,
-     "context": "序論の下書きで、基準手法の1つとして引用",
-     "url": "https://doi.org/10.1109/tvcg.2025.3634228"
-    },
-    {
-     "at": "2026-12-04T03:44:16Z",
-     "source": "chat",
-     "project": null,
-     "context": "storylineの最適化手法の整理（多目的最適化）",
-     "url": "https://doi.org/10.1109/tvcg.2025.3634228"
-    },
-    {
-     "at": "2026-12-09T07:13:31Z",
-     "source": "chat",
-     "project": null,
-     "context": "修論の課題案で多目的最適化の関連研究として引用",
-     "url": "https://doi.org/10.1109/tvcg.2025.3634228"
-    },
-    {
-     "at": "2026-12-09T07:24:58Z",
-     "source": "chat",
-     "project": "修士論文",
-     "context": "差分表[10]：目的を切り替える多目的最適化。粒度間の項はない",
-     "url": "https://doi.org/10.1109/tvcg.2025.3634228"
-    },
-    {
-     "at": "2026-12-11T08:50:52Z",
-     "source": "chat",
-     "project": null,
-     "context": "縦に隣り合う人物を等間隔とする事例（総説経由）",
-     "url": "https://doi.org/10.1109/tvcg.2025.3634228"
-    }
-   ],
-   "title": "F2Stories: A Modular Framework for Multi-Objective Optimization of Storylines with a Focus on Fairness",
-   "authors": [
-    "Tommaso Piselli",
-    "G. Liotta",
-    "F. Montecchiani",
-    "M. Nöllenburg",
-    "Sara Di Bartolomeo"
-   ],
-   "year": 2025,
-   "venue": "IEEE Transactions on Visualization and Computer Graphics",
-   "abstract": "Storyline visualizations represent character interactions over time. When these characters belong to different groups, a new research question emerges: how can we balance optimization of readability across the groups while preserving the overall narrative structure of the story? Traditional algorithms that optimize global readability metrics (like minimizing crossings) can introduce quality biases between the different groups based on their cardinality and other aspects of the data. Visual consequences of these biases are: making characters of minority groups disproportionately harder to follow, and visually deprioritizing important characters when their curves become entangled with numerous secondary characters. We present F2Stories, a modular framework that addresses these challenges in storylines by offering three complementary optimization modes: (1) fairnessMode ensures that no group bears a disproportionate burden of visualization complexity regardless of their representation in the story; (2) focusMode allows prioritizing a group of characters while maintaining good readability for secondary characters; and (3) standardMode globally optimizes classical aesthetic metrics. Our approach is based on Mixed Integer Linear Programming (MILP), offering optimality guarantees, precise balancing of competing metrics through weighted objectives, and the flexibility to incorporate complex fairness concepts as additional constraints without the need to redesign the entire algorithm. We conducted an extensive experimental analysis to demonstrate how F2Stories enables more fair or focus group-prioritized storyline visualizations while maintaining adherence to established layout constraints. Our evaluation includes comprehensive results from a detailed case study that shows the effectiveness of our approach in real-world narrative contexts. An open access copy of this paper and all supplemental materials are available at osf.io/e2qvy.",
-   "tldr": "F2Stories is presented, a modular framework that addresses challenges in storylines by offering three complementary optimization modes: fairnessMode ensures that no group bears a disproportionate burden of visualization complexity regardless of their representation in the story; focusMode allows prioritizing a group of characters while maintaining good readability for secondary characters; and standardMode globally optimizes classical aesthetic metrics.",
-   "citationCount": 2,
-   "pdf": "https://ieeexplore.ieee.org/ielx8/2945/11373125/11262781.pdf?arnumber=11262781",
-   "url": "https://www.semanticscholar.org/paper/f46788476ecc0b299626af86fe25464fb3c9ff34",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "f46788476ecc0b299626af86fe25464fb3c9ff34",
-    "doi": "10.1109/tvcg.2025.3634228"
-   },
-   "key": "doi:10.1109/tvcg.2025.3634228",
-   "verified": true,
-   "firstSeen": "2026-12-01T15:59:13Z",
-   "lastSeen": "2026-12-11T08:50:52Z"
   },
   {
    "refs": [
