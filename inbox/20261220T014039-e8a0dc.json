@@ -1,0 +1,35 @@
+[
+ {
+  "url": "https://doi.org/10.4230/lipics.gd.2025.39",
+  "title": "Optimizing Wiggle in Storylines",
+  "context": "人の行を固定する案の新規性の点検で、最も近い先行研究として出た",
+  "project": "storyline",
+  "tags": [
+   "storyline"
+  ],
+  "source": "chat",
+  "at": "2026-12-20T01:40:27Z"
+ },
+ {
+  "url": "https://doi.org/10.1109/tvcg.2022.3209480",
+  "title": "Geo-Storylines: Integrating Maps Into Storyline Visualizations",
+  "context": "複数粒度の場所を扱う案の新規性の点検で出た",
+  "project": "storyline",
+  "tags": [
+   "storyline"
+  ],
+  "source": "chat",
+  "at": "2026-12-20T01:40:27Z"
+ },
+ {
+  "url": "https://doi.org/10.1109/tvcg.2019.2933196",
+  "title": "Analyzing Dynamic Hypergraphs with Parallel Aggregated Ordered Hypergraph Visualization",
+  "context": "頂点を固定の水平バーで表す先例として点検で出た",
+  "project": "storyline",
+  "tags": [
+   "storyline"
+  ],
+  "source": "chat",
+  "at": "2026-12-20T01:40:27Z"
+ }
+]
