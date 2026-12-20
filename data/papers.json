@@ -1,6 +1,170 @@
 {
- "updated": "2026-12-20T00:11:49+00:00",
+ "updated": "2026-12-20T00:29:57+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:26Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（メンタルマップ）: animation vs small multiples",
+     "url": "https://doi.org/10.1109/tvcg.2010.78"
+    },
+    {
+     "at": "2026-12-11T07:59:37Z",
+     "source": "chat",
+     "project": null,
+     "context": "動的グラフのメンタルマップ保持の実験（SVEN経由、二次確認）",
+     "url": null
+    },
+    {
+     "at": "2026-12-20T00:29:26Z",
+     "source": "chat",
+     "project": null,
+     "context": "見方（アニメーションと横並び）で配置の要件を分ける先行例",
+     "url": null
+    }
+   ],
+   "title": "Animation, Small Multiples, and the Effect of Mental Map Preservation in Dynamic Graphs",
+   "authors": [
+    "D. Archambault",
+    "H. Purchase",
+    "Bruno Pinaud"
+   ],
+   "year": 2011,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 299,
+   "pdf": "https://hal.inria.fr/inria-00472423/file/smallMultAnim.pdf",
+   "url": "https://www.semanticscholar.org/paper/7fa0d8b0090289c00887ef4e66983ba6cfd3d2be",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "7fa0d8b0090289c00887ef4e66983ba6cfd3d2be",
+    "doi": "10.1109/tvcg.2010.78"
+   },
+   "key": "doi:10.1109/tvcg.2010.78",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:26Z",
+   "lastSeen": "2026-12-20T00:29:26Z",
+   "matchedByTitle": true
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:42:18Z",
+     "source": "chat",
+     "project": null,
+     "context": "課題の大小を段で整理。上の段の誤りは下で直せない→助言の新規性の根拠",
+     "url": "https://doi.org/10.1109/tvcg.2009.111"
+    },
+    {
+     "at": "2026-12-05T19:34:47Z",
+     "source": "chat",
+     "project": null,
+     "context": "既存研究ボード：設計の4段",
+     "url": null
+    },
+    {
+     "at": "2026-12-20T00:29:26Z",
+     "source": "chat",
+     "project": null,
+     "context": "タスクから要件を導く可視化論文の書き方の根拠",
+     "url": null
+    }
+   ],
+   "title": "A Nested Model for Visualization Design and Validation",
+   "authors": [
+    "T. Munzner"
+   ],
+   "year": 2009,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 1045,
+   "pdf": "http://www.cs.ubc.ca/labs/imager/tr/2009/NestedModel/NestedModel.pdf",
+   "url": "https://www.semanticscholar.org/paper/e8cfef98279aabd43f65d465b304345aec15d9bb",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "e8cfef98279aabd43f65d465b304345aec15d9bb",
+    "doi": "10.1109/tvcg.2009.111"
+   },
+   "key": "doi:10.1109/tvcg.2009.111",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:42:18Z",
+   "lastSeen": "2026-12-20T00:29:26Z",
+   "matchedByTitle": true
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-20T00:29:26Z",
+     "source": "chat",
+     "project": null,
+     "context": "並置・重ね合わせなど比較の見方の分類",
+     "url": null
+    }
+   ],
+   "title": "Visual comparison for information visualization",
+   "authors": [
+    "Michael Gleicher",
+    "D. Albers",
+    "R. Walker",
+    "Ilir Jusufi",
+    "C. Hansen",
+    "Jonathan C. Roberts"
+   ],
+   "year": 2011,
+   "venue": "Information Visualization",
+   "abstract": null,
+   "tldr": "This paper proposes a general taxonomy of visual designs for comparison that groups designs into three basic categories, which can be combined, and provides a survey of work in information visualization related to comparison.",
+   "citationCount": 688,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/a5e3cf9f7bfdbc227673a6d8f4d59112f1b5bb3a",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "a5e3cf9f7bfdbc227673a6d8f4d59112f1b5bb3a",
+    "doi": "10.1177/1473871611416549"
+   },
+   "key": "doi:10.1177/1473871611416549",
+   "verified": true,
+   "firstSeen": "2026-12-20T00:29:26Z",
+   "lastSeen": "2026-12-20T00:29:26Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-20T00:29:26Z",
+     "source": "chat",
+     "project": null,
+     "context": "タスクの抽象化の分類",
+     "url": null
+    }
+   ],
+   "title": "A Multi-Level Typology of Abstract Visualization Tasks",
+   "authors": [
+    "M. Brehmer",
+    "T. Munzner"
+   ],
+   "year": 2013,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 896,
+   "pdf": "http://www.cs.ubc.ca/labs/imager/tr/2013/MultiLevelTaskTypology/brehmer_infovis13.pdf",
+   "url": "https://www.semanticscholar.org/paper/3ae8c3c0f79aa27ed491a486a16cd28cd006aed6",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "3ae8c3c0f79aa27ed491a486a16cd28cd006aed6",
+    "doi": "10.1109/tvcg.2013.124"
+   },
+   "key": "doi:10.1109/tvcg.2013.124",
+   "verified": true,
+   "firstSeen": "2026-12-20T00:29:26Z",
+   "lastSeen": "2026-12-20T00:29:26Z"
+  },
   {
    "refs": [
     {
@@ -10531,47 +10695,6 @@
    "matchedByTitle": true
   },
   {
-   "refs": [
-    {
-     "at": "2026-12-03T11:54:26Z",
-     "source": "chat",
-     "project": null,
-     "context": "知覚の文献集め（メンタルマップ）: animation vs small multiples",
-     "url": "https://doi.org/10.1109/tvcg.2010.78"
-    },
-    {
-     "at": "2026-12-11T07:59:37Z",
-     "source": "chat",
-     "project": null,
-     "context": "動的グラフのメンタルマップ保持の実験（SVEN経由、二次確認）",
-     "url": null
-    }
-   ],
-   "title": "Animation, Small Multiples, and the Effect of Mental Map Preservation in Dynamic Graphs",
-   "authors": [
-    "D. Archambault",
-    "H. Purchase",
-    "Bruno Pinaud"
-   ],
-   "year": 2011,
-   "venue": "IEEE Transactions on Visualization and Computer Graphics",
-   "abstract": null,
-   "tldr": null,
-   "citationCount": 299,
-   "pdf": "https://hal.inria.fr/inria-00472423/file/smallMultAnim.pdf",
-   "url": "https://www.semanticscholar.org/paper/7fa0d8b0090289c00887ef4e66983ba6cfd3d2be",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "7fa0d8b0090289c00887ef4e66983ba6cfd3d2be",
-    "doi": "10.1109/tvcg.2010.78"
-   },
-   "key": "doi:10.1109/tvcg.2010.78",
-   "verified": true,
-   "firstSeen": "2026-12-03T11:54:26Z",
-   "lastSeen": "2026-12-11T07:59:37Z",
-   "matchedByTitle": true
-  },
-  {
    "key": "title:movie narrative charts (xkcd 657)",
    "title": "Movie narrative charts (xkcd 657)",
    "authors": [],
@@ -14684,45 +14807,6 @@
    "verified": true,
    "firstSeen": "2026-12-03T11:50:58Z",
    "lastSeen": "2026-12-05T19:34:47Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-03T11:42:18Z",
-     "source": "chat",
-     "project": null,
-     "context": "課題の大小を段で整理。上の段の誤りは下で直せない→助言の新規性の根拠",
-     "url": "https://doi.org/10.1109/tvcg.2009.111"
-    },
-    {
-     "at": "2026-12-05T19:34:47Z",
-     "source": "chat",
-     "project": null,
-     "context": "既存研究ボード：設計の4段",
-     "url": null
-    }
-   ],
-   "title": "A Nested Model for Visualization Design and Validation",
-   "authors": [
-    "T. Munzner"
-   ],
-   "year": 2009,
-   "venue": "IEEE Transactions on Visualization and Computer Graphics",
-   "abstract": null,
-   "tldr": null,
-   "citationCount": 1042,
-   "pdf": "http://www.cs.ubc.ca/labs/imager/tr/2009/NestedModel/NestedModel.pdf",
-   "url": "https://www.semanticscholar.org/paper/e8cfef98279aabd43f65d465b304345aec15d9bb",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "e8cfef98279aabd43f65d465b304345aec15d9bb",
-    "doi": "10.1109/tvcg.2009.111"
-   },
-   "key": "doi:10.1109/tvcg.2009.111",
-   "verified": true,
-   "firstSeen": "2026-12-03T11:42:18Z",
-   "lastSeen": "2026-12-05T19:34:47Z",
-   "matchedByTitle": true
   },
   {
    "refs": [
