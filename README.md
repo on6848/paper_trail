@@ -19,6 +19,28 @@ Claude との作業中に参照した論文を自動で集め、論文データ�
 
 ## 使った技術
 
+```mermaid
+flowchart TB
+  subgraph pc["手元の PC"]
+    hook["Claude Code のフック<br>Python"]
+  end
+  chat["claude.ai"]
+  subgraph cf["Cloudflare Workers"]
+    mcp["MCP コネクタ<br>JavaScript"]
+  end
+  subgraph gh["GitHub"]
+    act["GitHub Actions<br>Python"] --> json[("data/*.json")] --> pages["GitHub Pages"]
+  end
+  api["Semantic Scholar<br>arXiv・Crossref の API"]
+  br["ブラウザ<br>一覧サイト（JavaScript）"]
+  hook -- "repository_dispatch" --> act
+  chat <-- "MCP" --> mcp
+  mcp -- "repository_dispatch" --> act
+  mcp <-- "検索・要約・タグ" --> json
+  act <-- "存在確認と補完" --> api
+  pages --> br
+```
+
 | 技術 | 使い道 |
 |---|---|
 | Python（標準ライブラリ） | inbox の処理とメタデータの補完、Claude Code のフック、エクスポートからの回収 |
