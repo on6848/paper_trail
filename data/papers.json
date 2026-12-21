@@ -1,6 +1,163 @@
 {
- "updated": "2026-12-21T20:40:10+00:00",
+ "updated": "2026-12-21T22:21:07+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T20:50:20Z",
+     "source": "chat",
+     "project": null,
+     "context": "ストーリーラインを時刻ごとの順列の列として定式化する根拠",
+     "url": null
+    },
+    {
+     "at": "2026-09-29T21:07:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Di Giacomo et al. GD 2020。常に登場する人物の扱い",
+     "url": null
+    },
+    {
+     "at": "2026-09-30T03:52:35Z",
+     "source": "chat",
+     "project": null,
+     "context": "たぐり×storyline。同時期に複数公演へ出る作り手の描き方の参考",
+     "url": "https://arxiv.org/abs/2008.04125"
+    },
+    {
+     "at": "2026-12-01T15:59:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（同時に複数グループに属す人物）",
+     "url": "https://arxiv.org/abs/2008.04125"
+    },
+    {
+     "at": "2026-12-02T10:10:42Z",
+     "source": "chat",
+     "project": "Storyline可視化",
+     "context": "同時刻に複数グループへ所属（複数基準）の比較",
+     "url": "https://arxiv.org/abs/2008.04125"
+    },
+    {
+     "at": "2026-12-02T11:56:16Z",
+     "source": "chat",
+     "project": null,
+     "context": "1人1時刻1セッションの前提＝採点を分割比較にできる根拠",
+     "url": "https://arxiv.org/abs/2008.04125"
+    },
+    {
+     "at": "2026-12-11T08:50:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "隣接・分離の3原則と1年単位の時刻の事例",
+     "url": "https://arxiv.org/abs/2008.04125"
+    },
+    {
+     "at": "2026-12-21T22:20:18Z",
+     "source": "chat",
+     "project": "storyline-vlm",
+     "context": "1人が同時に複数の集まりに属する Storyline。招集と所属の二重性の先行研究",
+     "url": "https://arxiv.org/abs/2008.04125"
+    }
+   ],
+   "title": "Storyline Visualizations with Ubiquitous Actors",
+   "authors": [
+    "Emilio di Giacomo",
+    "W. Didimo",
+    "G. Liotta",
+    "F. Montecchiani",
+    "Alessandra Tappini"
+   ],
+   "year": 2020,
+   "venue": "International Symposium Graph Drawing and Network Visualization",
+   "abstract": "Storyline visualizations depict the temporal dynamics of social interactions, as they describe how groups of actors (individuals or organizations) change over time. A common constraint in storyline visualizations is that an actor cannot belong to two different groups at the same time instant. However, this constraint may be too severe in some application scenarios, thus we generalize the model by allowing an actor to simultaneously belong to distinct groups at any point in time. We call this model Storyline with Ubiquitous Actors (SUA). Essential to our model is that an actor is represented as a tree rather than a single line. We describe an algorithmic pipeline to compute storyline visualizations in the SUA model and discuss case studies on publication data.",
+   "tldr": "This work generalizes the model Storyline with Ubiquitous Actors by allowing an actor to simultaneously belong to distinct groups at any point in time, and describes an algorithmic pipeline to compute storyline visualizations in the SUA model.",
+   "citationCount": 20,
+   "pdf": "http://arxiv.org/pdf/2008.04125",
+   "url": "https://www.semanticscholar.org/paper/65472aceaeb5843ab3a135aaef72497931e3eda9",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "65472aceaeb5843ab3a135aaef72497931e3eda9",
+    "arxiv": "2008.04125",
+    "doi": "10.48550/arxiv.2008.04125"
+   },
+   "key": "arxiv:2008.04125",
+   "verified": true,
+   "firstSeen": "2026-09-29T20:50:20Z",
+   "lastSeen": "2026-12-21T22:20:18Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-21T22:20:18Z",
+     "source": "chat",
+     "project": "storyline-vlm",
+     "context": "サッカー選手の移籍と代表チームの成績の可視化。題材が最も近い",
+     "url": "https://doi.org/10.1016/j.visinf.2021.09.002"
+    }
+   ],
+   "title": "MIG-Viewer: Visual analytics of soccer player migration",
+   "authors": [
+    "Anqi Cao",
+    "Xiao Xie",
+    "Ji Lan",
+    "Huihua Lu",
+    "Xinli Hou",
+    "Jiachen Wang",
+    "Hui Zhang",
+    "Dong-Yu Liu",
+    "Ying-Cai Wu"
+   ],
+   "year": 2021,
+   "venue": "Visual Informatics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 11,
+   "pdf": "https://www.sciencedirect.com/science/article/pii/S2468502X21000383/pdf",
+   "url": "https://www.semanticscholar.org/paper/eb5cf800ced41d14e9d5524f84eb45f4eb7b658e",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "eb5cf800ced41d14e9d5524f84eb45f4eb7b658e",
+    "doi": "10.1016/j.visinf.2021.09.002"
+   },
+   "key": "doi:10.1016/j.visinf.2021.09.002",
+   "verified": true,
+   "firstSeen": "2026-12-21T22:20:18Z",
+   "lastSeen": "2026-12-21T22:20:18Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-21T22:20:18Z",
+     "source": "chat",
+     "project": "storyline-vlm",
+     "context": "時間変化する重複集合を分岐・合流する帯で描く先行研究",
+     "url": "https://doi.org/10.1111/cgf.13988"
+    }
+   ],
+   "title": "Set Streams: Visual Exploration of Dynamic Overlapping Sets",
+   "authors": [
+    "Shivam Agarwal",
+    "Fabian Beck"
+   ],
+   "year": 2020,
+   "venue": "Computer graphics forum (Print)",
+   "abstract": "In many applications, membership of set elements changes over time. Since each element can be present in multiple sets, the sets also overlap. As a result, it becomes challenging to visualize the temporal change in set membership of elements across several timesteps while showing individual set intersections. We propose Set Streams, a visualization technique that represents changing set structures on a timeline as branching and merging streams. The streams encode the changing membership of elements with set intersections. A query‐based selection mechanism supports a flexible comparison of selected groups of elements across the temporal evolution. The main timeline view is complemented with additional panels to provide details about the elements. While the proposed visualization is an application‐independent visualization technique for dynamic sets, we demonstrate its effectiveness and applicability through three diverse application examples and expert feedback.",
+   "tldr": "This work proposes Set Streams, a visualization technique that represents changing set structures on a timeline as branching and merging streams that encode the changing membership of elements with set intersections.",
+   "citationCount": 28,
+   "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/cgf.13988",
+   "url": "https://www.semanticscholar.org/paper/d00d41d206325b394ef6ce73c72e425d47aac375",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "d00d41d206325b394ef6ce73c72e425d47aac375",
+    "doi": "10.1111/cgf.13988"
+   },
+   "key": "doi:10.1111/cgf.13988",
+   "verified": true,
+   "firstSeen": "2026-12-21T22:20:18Z",
+   "lastSeen": "2026-12-21T22:20:18Z"
+  },
   {
    "refs": [
     {
@@ -9588,85 +9745,6 @@
    "firstSeen": "2026-09-29T21:07:13Z",
    "lastSeen": "2026-12-11T08:50:52Z",
    "matchedByTitle": true
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-09-29T20:50:20Z",
-     "source": "chat",
-     "project": null,
-     "context": "ストーリーラインを時刻ごとの順列の列として定式化する根拠",
-     "url": null
-    },
-    {
-     "at": "2026-09-29T21:07:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Di Giacomo et al. GD 2020。常に登場する人物の扱い",
-     "url": null
-    },
-    {
-     "at": "2026-09-30T03:52:35Z",
-     "source": "chat",
-     "project": null,
-     "context": "たぐり×storyline。同時期に複数公演へ出る作り手の描き方の参考",
-     "url": "https://arxiv.org/abs/2008.04125"
-    },
-    {
-     "at": "2026-12-01T15:59:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（同時に複数グループに属す人物）",
-     "url": "https://arxiv.org/abs/2008.04125"
-    },
-    {
-     "at": "2026-12-02T10:10:42Z",
-     "source": "chat",
-     "project": "Storyline可視化",
-     "context": "同時刻に複数グループへ所属（複数基準）の比較",
-     "url": "https://arxiv.org/abs/2008.04125"
-    },
-    {
-     "at": "2026-12-02T11:56:16Z",
-     "source": "chat",
-     "project": null,
-     "context": "1人1時刻1セッションの前提＝採点を分割比較にできる根拠",
-     "url": "https://arxiv.org/abs/2008.04125"
-    },
-    {
-     "at": "2026-12-11T08:50:52Z",
-     "source": "chat",
-     "project": null,
-     "context": "隣接・分離の3原則と1年単位の時刻の事例",
-     "url": "https://arxiv.org/abs/2008.04125"
-    }
-   ],
-   "title": "Storyline Visualizations with Ubiquitous Actors",
-   "authors": [
-    "Emilio di Giacomo",
-    "W. Didimo",
-    "G. Liotta",
-    "F. Montecchiani",
-    "Alessandra Tappini"
-   ],
-   "year": 2020,
-   "venue": "International Symposium Graph Drawing and Network Visualization",
-   "abstract": "Storyline visualizations depict the temporal dynamics of social interactions, as they describe how groups of actors (individuals or organizations) change over time. A common constraint in storyline visualizations is that an actor cannot belong to two different groups at the same time instant. However, this constraint may be too severe in some application scenarios, thus we generalize the model by allowing an actor to simultaneously belong to distinct groups at any point in time. We call this model Storyline with Ubiquitous Actors (SUA). Essential to our model is that an actor is represented as a tree rather than a single line. We describe an algorithmic pipeline to compute storyline visualizations in the SUA model and discuss case studies on publication data.",
-   "tldr": "This work generalizes the model Storyline with Ubiquitous Actors by allowing an actor to simultaneously belong to distinct groups at any point in time, and describes an algorithmic pipeline to compute storyline visualizations in the SUA model.",
-   "citationCount": 20,
-   "pdf": "http://arxiv.org/pdf/2008.04125",
-   "url": "https://www.semanticscholar.org/paper/65472aceaeb5843ab3a135aaef72497931e3eda9",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "65472aceaeb5843ab3a135aaef72497931e3eda9",
-    "arxiv": "2008.04125",
-    "doi": "10.48550/arxiv.2008.04125"
-   },
-   "key": "arxiv:2008.04125",
-   "verified": true,
-   "firstSeen": "2026-09-29T20:50:20Z",
-   "lastSeen": "2026-12-11T08:50:52Z"
   },
   {
    "refs": [
