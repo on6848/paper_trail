@@ -1,6 +1,8 @@
 # 論文の足あと
 
-![画面](site/og.png)
+論文の足あとは、Claude との作業中に参照した論文を自動で集め、論文データベースで存在を確認してから GitHub Pages で一覧にする個人用サイトである。
+
+![サイトの画面：参照した日ごとの本数、検索、経路とタグでの絞り込み、論文の一覧](site/og.png)
 
 ## リンク
 
@@ -8,17 +10,21 @@
 - サイト：[https://on6848.github.io/paper_trail/](https://on6848.github.io/paper_trail/)
 <!-- readme-links:end -->
 
-Claude との作業中に参照した論文を自動で集め、GitHub Pages で一覧できる個人用サイト。
-
 ## しくみ
 
-```
-Claude Code のフック ─┐
-チャット用コネクタ    ─┼─▶ repository_dispatch ─▶ inbox/ に1件ずつ保存
-手動（Actions / CLI） ─┘                              │
-                         Semantic Scholar / arXiv / Crossref で存在確認・補完
-                                                      ▼
-                         data/papers.json 更新 ─▶ GitHub Pages に公開
+```mermaid
+flowchart LR
+  H[Claude Code のフック] --> D[repository_dispatch]
+  C[チャット用コネクタ<br>add_papers] --> D
+  M[手動<br>Actions・add_paper.sh] --> D
+  E[データエクスポート<br>import_export.py] -->|git push| I
+  D --> I[inbox/<br>1 件 1 ファイル]
+  I --> P[process_inbox.py<br>Semantic Scholar・arXiv・Crossref<br>で存在確認と補完]
+  P --> J[data/papers.json]
+  P -->|API の失敗| I
+  N[data/notes.json<br>タグ・メモ] --> S
+  Y[data/summaries.json<br>日本語の概要] --> S
+  J --> S[GitHub Pages]
 ```
 
 - 論文データベースで見つからないものは「未確認」として点線で表示（Claude の記憶違い対策）
@@ -43,7 +49,7 @@ Claude Code のフック ─┐
 | Claude がページを開いた（WebFetch） | arXiv や DOI のページ | Claude がそのページで調べたかった内容 |
 | コマンドで取得した（Bash） | `curl` で arXiv を取得 | コマンドで取得 |
 | arXiv ID 名の PDF を読んだ（Read） | `2106.15928.pdf` | PDF を読み込み |
-| 回答の中でリンクや ID を挙げた（Stop） | `arXiv:2106.15928`、`doi:10.1145/...` | 回答の中で言及 |
+| 回答の中でリンクや ID を挙げた（Stop・SubagentStop） | `arXiv:2106.15928`、`doi:10.1145/...` | 回答の中で言及 |
 
 プロジェクト名は作業フォルダの Git リポジトリ名が入る。検索結果に出ただけの論文（WebSearch）は、読んだとは言えないので拾わない。
 **リンクも ID もなくタイトルだけで挙げた論文は拾えない**（誤検出を避けるため）。
@@ -87,11 +93,14 @@ claude.ai に自作のコネクタを追加し、Claude が論文に触れたと
 | `list_tags` | 使われているタグの一覧と、タグのない論文を取り出す |
 | `tag_papers` | 論文にタグを付ける・外す（`data/notes.json` に保存） |
 
-チャットで「足あとの未要約の論文を要約して」と頼むと、Claude が上の2つを使って要約を書き、サイトに反映される。要約はアブストラクトが材料。アブストラクトがなく Claude の知識で書いたものには、サイト上で「本文で確認」の注記が付く。
+チャットで「足あとの未要約の論文を要約して」と頼むと、Claude が `list_unsummarized` と `save_summaries` を使って要約を書き、サイトに反映される。要約はアブストラクトが材料。アブストラクトがなく Claude の知識で書いたものには、サイト上で「本文で確認」の注記が付く。
 
 ### デプロイ（Cloudflare Workers の無料枠）
 
-Node.js と Cloudflare アカウントが必要。
+方法は 2 つある。どちらも Cloudflare のアカウントが必要である。
+
+1. GitHub Actions で配置する（手元の PC は不要）：リポジトリのシークレットに `CLOUDFLARE_API_TOKEN`・`CLOUDFLARE_ACCOUNT_ID`・`CONNECTOR_GITHUB_TOKEN`・`MCP_SECRET` を登録し、Actions の connector を実行する。`connector/` を変えて push したときも自動で配置される。登録用の URL は実行結果の Summary に出る。
+2. 手元から配置する（Node.js が必要）：
 
 ```bash
 cd connector
@@ -181,3 +190,4 @@ python3 -m http.server -d _site 8000
 | `scripts/import_export.py` | データエクスポートからの回収 |
 | `site/index.html` | サイト本体 |
 | `.github/workflows/papers.yml` | 受信、処理、公開 |
+| `.github/workflows/connector.yml` | コネクタの配置 |
