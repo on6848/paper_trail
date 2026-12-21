@@ -2,6 +2,12 @@
 
 ![画面](site/og.png)
 
+## リンク
+
+<!-- readme-links:start -->
+- サイト：[https://on6848.github.io/paper_trail/](https://on6848.github.io/paper_trail/)
+<!-- readme-links:end -->
+
 Claude との作業中に参照した論文を自動で集め、GitHub Pages で一覧できる個人用サイト。
 
 ## しくみ
