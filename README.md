@@ -5,7 +5,7 @@ Claude との作業中に参照した論文を自動で集め、論文データ�
 **公開ページとリンク**
 
 <!-- readme-links:start -->
-- サイト：[https://on6848.github.io/paper_trail/](https://on6848.github.io/paper_trail/)
+- サイト：[論文の足あと](https://on6848.github.io/paper_trail/)
 <!-- readme-links:end -->
 
 ![サイトの画面：参照した日ごとの本数、検索、経路とタグでの絞り込み、論文の一覧](site/og.png)
