@@ -2,6 +2,12 @@
 
 Claude との作業中に参照した論文を自動で集め、論文データベースで実在を確かめて公開する一覧サイトである。
 
+**公開ページとリンク**
+
+<!-- readme-links:start -->
+- サイト：[https://on6848.github.io/paper_trail/](https://on6848.github.io/paper_trail/)
+<!-- readme-links:end -->
+
 ![サイトの画面：参照した日ごとの本数、検索、経路とタグでの絞り込み、論文の一覧](site/og.png)
 
 ## 概要
@@ -21,12 +27,6 @@ Claude との作業中に参照した論文を自動で集め、論文データ�
 | MCP（Cloudflare Workers・JavaScript） | claude.ai から論文の記録・検索・要約・タグ付けをするコネクタ |
 | GitHub Actions（repository_dispatch・cron） | 受信、毎日の再試行、サイトとコネクタの配置 |
 | GitHub Pages・HTML・JavaScript | 一覧サイト（ライブラリなし） |
-
-## リンク
-
-<!-- readme-links:start -->
-- サイト：[https://on6848.github.io/paper_trail/](https://on6848.github.io/paper_trail/)
-<!-- readme-links:end -->
 
 ## しくみ
 
