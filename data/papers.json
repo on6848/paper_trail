@@ -1,6 +1,179 @@
 {
- "updated": "2026-12-20T21:20:54+00:00",
+ "updated": "2026-12-21T00:07:16+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-21T00:05:49Z",
+     "source": "chat",
+     "project": "storyline-vlm",
+     "context": "文献担当の定期調査（2026-12-21）の候補",
+     "url": "https://arxiv.org/abs/2511.12738"
+    }
+   ],
+   "title": "Direct Visual Grounding by Directing Attention of Visual Tokens",
+   "authors": [
+    "Parsa Esmaeilkhani",
+    "Longin Jan Latecki"
+   ],
+   "year": 2025,
+   "venue": "arXiv",
+   "abstract": "Vision Language Models (VLMs) mix visual tokens and text tokens. A puzzling issue is the fact that visual tokens most related to the query receive little to no attention in the final layers of the LLM module of VLMs from the answer tokens, where all tokens are treated equally, in particular, visual and language tokens in the LLM attention layers. This fact may result in wrong answers to visual questions, as our experimental results confirm. It appears that the standard next-token prediction (NTP) loss provides an insufficient signal for directing attention to visual tokens. We hypothesize that a more direct supervision of the attention of visual tokens to corresponding language tokens in the LLM module of VLMs will lead to improved performance on visual tasks. To demonstrate that this is indeed the case, we propose a novel loss function that directly supervises the attention of visual tokens. It directly grounds the answer language tokens in images by directing their attention to the relevant visual tokens. This is achieved by aligning the attention distribution of visual tokens to ground truth attention maps with KL divergence. The ground truth attention maps are obtained from task geometry in synthetic cases or from standard grounding annotations (e.g., bounding boxes or point annotations) in real images, and are used inside the LLM for attention supervision without requiring new labels. The obtained KL attention loss (KLAL) when combined with NTP encourages VLMs to attend to relevant visual tokens while generating answer tokens. This results in notable improvements across geometric tasks, pointing, and referring expression comprehension on both synthetic and real-world data, as demonstrated by our experiments. We also introduce a new dataset to evaluate the line tracing abilities of VLMs. Surprisingly, even commercial VLMs do not perform well on this task.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2511.12738",
+   "url": "https://arxiv.org/abs/2511.12738",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2511.12738"
+   },
+   "key": "arxiv:2511.12738",
+   "verified": true,
+   "firstSeen": "2026-12-21T00:05:49Z",
+   "lastSeen": "2026-12-21T00:05:49Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-21T00:05:49Z",
+     "source": "chat",
+     "project": "storyline-vlm",
+     "context": "文献担当の定期調査（2026-12-21）の候補",
+     "url": "https://arxiv.org/abs/2510.22373"
+    }
+   ],
+   "title": "VisJudge-Bench: Aesthetics and Quality Assessment of Visualizations",
+   "authors": [
+    "Yupeng Xie",
+    "Zhiyang Zhang",
+    "Yifan Wu",
+    "Sirong Lu",
+    "Jiayi Zhang",
+    "Zhaoyang Yu",
+    "Jinlin Wang",
+    "Sirui Hong",
+    "Bang Liu",
+    "Chenglin Wu",
+    "Yuyu Luo"
+   ],
+   "year": 2025,
+   "venue": "arXiv",
+   "abstract": "Visualization, a domain-specific yet widely used form of imagery, is an effective way to turn complex datasets into intuitive insights, and its value depends on whether data are faithfully represented, clearly communicated, and aesthetically designed. However, evaluating visualization quality is challenging: unlike natural images, it requires simultaneous judgment across data encoding accuracy, information expressiveness, and visual aesthetics. Although multimodal large language models (MLLMs) have shown promising performance in aesthetic assessment of natural images, no systematic benchmark exists for measuring their capabilities in evaluating visualizations. To address this, we propose VisJudge-Bench, the first comprehensive benchmark for evaluating MLLMs' performance in assessing visualization aesthetics and quality. It contains 3,090 expert-annotated samples from real-world scenarios, covering single visualizations, multiple visualizations, and dashboards across 32 chart types. Systematic testing on this benchmark reveals that even the most advanced MLLMs (such as GPT-5) still exhibit significant gaps compared to human experts in judgment, with a Mean Absolute Error (MAE) of 0.553 and a correlation with human ratings of only 0.428. To address this issue, we propose VisJudge, a model specifically designed for visualization aesthetics and quality assessment. Experimental results demonstrate that VisJudge significantly narrows the gap with human judgment, reducing the MAE to 0.421 (a 23.9% reduction) and increasing the consistency with human experts to 0.687 (a 60.5% improvement) compared to GPT-5. The benchmark is available at https://github.com/HKUSTDial/VisJudgeBench.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2510.22373",
+   "url": "https://arxiv.org/abs/2510.22373",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2510.22373"
+   },
+   "key": "arxiv:2510.22373",
+   "verified": true,
+   "firstSeen": "2026-12-21T00:05:49Z",
+   "lastSeen": "2026-12-21T00:05:49Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-21T00:05:49Z",
+     "source": "chat",
+     "project": "storyline-vlm",
+     "context": "文献担当の定期調査（2026-12-21）の候補",
+     "url": "https://arxiv.org/abs/2609.26210"
+    }
+   ],
+   "title": "Same Chart, Different Story: Bias in Vision-Language Chart Interpretation",
+   "authors": [
+    "Mizanur Rahman",
+    "Huan Wu",
+    "Arash Asgari",
+    "E. Prince",
+    "L. Seyyed-Kalantari"
+   ],
+   "year": 2026,
+   "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+   "abstract": "Vision-language models (VLMs) are increasingly used to interpret charts and generate natural-language explanations for socially consequential data. However, they may produce different narratives for the same chart when only the referenced social group changes, reinforcing stereotypes and misleading decisions. Despite these risks, no benchmark exists for systematically evaluating bias in chart interpretation across social dimensions. We introduce ChartBias, the first benchmark for auditing bias in VLM-based chart interpretation. ChartBias contains 820 manually curated real-world charts spanning six attributes: race, income, age, religion, immigration status, and gender, yielding 4,319 valid chart, attribute instances and 8,638 paired generations where the chart is fixed and only the group term is swapped. Across 12 proprietary and open-source VLMs, totaling 155,484 model responses, we find three widespread failure modes: narrative shift (same chart, different narratives), group hallucination (assigning a chart to a group without evidence), and preference polarity (favourable trends often linked to one group). We further propose a multi-agent mitigation framework that serves as a strong baseline by separating chart-grounded evidence extraction from group-conditioned generation and using a counterfactual judge to verify that group-driven differences are supported by the chart. The framework substantially reduces narrative shift while preserving chart-grounded reasoning. Our findings show that evaluating chart understanding requires measuring not only accuracy, but also fairness and consistency across social groups. We release ChartBias at https://github.com/vis-nlp/ChartBiasBench.",
+   "tldr": "The findings show that evaluating chart understanding requires measuring not only accuracy, but also fairness and consistency across social groups, and introduce ChartBias, the first benchmark for auditing bias in VLM-based chart interpretation.",
+   "citationCount": 0,
+   "pdf": "https://doi.org/10.18653/2026.emnlp-main.1041",
+   "url": "https://www.semanticscholar.org/paper/e5ccc95bb84e22c718759f33e75056cab3b3d21f",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "e5ccc95bb84e22c718759f33e75056cab3b3d21f",
+    "arxiv": "2609.26210",
+    "doi": "10.18653/2026.emnlp-main.1041"
+   },
+   "key": "arxiv:2609.26210",
+   "verified": true,
+   "firstSeen": "2026-12-21T00:05:49Z",
+   "lastSeen": "2026-12-21T00:05:49Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-21T00:05:49Z",
+     "source": "chat",
+     "project": "storyline-vlm",
+     "context": "文献担当の定期調査（2026-12-21）の候補",
+     "url": "https://arxiv.org/abs/2510.11927"
+    }
+   ],
+   "title": "Visual Stenography: Feature Recreation and Preservation in Sketches of Noisy Line Charts",
+   "authors": [
+    "Rifat Ara Proma",
+    "Michael Correll",
+    "Ghulam Jilani Quadri",
+    "Paul Rosen"
+   ],
+   "year": 2025,
+   "venue": "arXiv",
+   "abstract": "Line charts surface many features in time series data, from trends to periodicity to peaks and valleys. However, not every potentially important feature in the data may correspond to a visual feature which readers can detect or prioritize. In this study, we conducted a visual stenography task, where participants re-drew line charts to solicit information about the visual features they believed to be important. We systematically varied noise levels (SNR ~5-30 dB) across line charts to observe how visual clutter influences which features people prioritize in their sketches. We identified three key strategies that correlated with the noise present in the stimuli: the Replicator attempted to retain all major features of the line chart including noise; the Trend Keeper prioritized trends disregarding periodicity and peaks; and the De-noiser filtered out noise while preserving other features. Further, we found that participants tended to faithfully retain trends and peaks and valleys when these features were present, while periodicity and noise were represented in more qualitative or gestural ways: semantically rather than accurately. These results suggest a need to consider more flexible and human-centric ways of presenting, summarizing, pre-processing, or clustering time series data.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2510.11927",
+   "url": "https://arxiv.org/abs/2510.11927",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2510.11927"
+   },
+   "key": "arxiv:2510.11927",
+   "verified": true,
+   "firstSeen": "2026-12-21T00:05:49Z",
+   "lastSeen": "2026-12-21T00:05:49Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-21T00:05:49Z",
+     "source": "chat",
+     "project": "storyline-vlm",
+     "context": "文献担当の定期調査（2026-12-21）の候補",
+     "url": "https://arxiv.org/abs/2509.08777"
+    }
+   ],
+   "title": "Calibrating MLLM-as-a-judge via Multimodal Bayesian Prompt Ensembles",
+   "authors": [
+    "Eric Slyman",
+    "Mehrab Tanjim",
+    "Kushal Kafle",
+    "Stefan Lee"
+   ],
+   "year": 2025,
+   "venue": "arXiv",
+   "abstract": "Multimodal large language models (MLLMs) are increasingly used to evaluate text-to-image (TTI) generation systems, providing automated judgments based on visual and textual context. However, these \"judge\" models often suffer from biases, overconfidence, and inconsistent performance across diverse image domains. While prompt ensembling has shown promise for mitigating these issues in unimodal, text-only settings, our experiments reveal that standard ensembling methods fail to generalize effectively for TTI tasks. To address these limitations, we propose a new multimodal-aware method called Multimodal Mixture-of-Bayesian Prompt Ensembles (MMB). Our method uses a Bayesian prompt ensemble approach augmented by image clustering, allowing the judge to dynamically assign prompt weights based on the visual characteristics of each sample. We show that MMB improves accuracy in pairwise preference judgments and greatly enhances calibration, making it easier to gauge the judge's true uncertainty. In evaluations on two TTI benchmarks, HPSv2 and MJBench, MMB outperforms existing baselines in alignment with human annotations and calibration across varied image content. Our findings highlight the importance of multimodal-specific strategies for judge calibration and suggest a promising path forward for reliable large-scale TTI evaluation.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2509.08777",
+   "url": "https://arxiv.org/abs/2509.08777",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2509.08777"
+   },
+   "key": "arxiv:2509.08777",
+   "verified": true,
+   "firstSeen": "2026-12-21T00:05:49Z",
+   "lastSeen": "2026-12-21T00:05:49Z"
+  },
   {
    "refs": [
     {
