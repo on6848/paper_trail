@@ -1,0 +1,29 @@
+[
+ {
+  "url": "2008.04125",
+  "title": "Storyline Visualizations with Ubiquitous Actors",
+  "context": "1人が同時に複数の集まりに属する Storyline。招集と所属の二重性の先行研究",
+  "project": "storyline-vlm",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-21T22:20:18Z"
+ },
+ {
+  "url": "https://doi.org/10.1016/j.visinf.2021.09.002",
+  "title": "MIG-Viewer: Visual analytics of soccer player migration",
+  "context": "サッカー選手の移籍と代表チームの成績の可視化。題材が最も近い",
+  "project": "storyline-vlm",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-21T22:20:18Z"
+ },
+ {
+  "url": "https://doi.org/10.1111/cgf.13988",
+  "title": "Set Streams: Visual Exploration of Dynamic Overlapping Sets",
+  "context": "時間変化する重複集合を分岐・合流する帯で描く先行研究",
+  "project": "storyline-vlm",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-21T22:20:18Z"
+ }
+]
