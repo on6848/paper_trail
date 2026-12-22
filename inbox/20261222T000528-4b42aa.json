@@ -1,0 +1,35 @@
+[
+ {
+  "url": "2612.28565",
+  "title": "SightLine: What a Vision–Language Model Reads From an Image Is Not What It Answers From",
+  "context": "文献担当の定期調査（2026-12-22）の候補",
+  "project": "storyline-vlm",
+  "tags": [
+   "文献担当の定期調査"
+  ],
+  "source": "chat",
+  "at": "2026-12-22T00:05:13Z"
+ },
+ {
+  "url": "2612.03224",
+  "title": "Seen but Overruled: Why Multimodal LLM Judges Miss Visual Errors and What Repairs Them",
+  "context": "文献担当の定期調査（2026-12-22）の候補",
+  "project": "storyline-vlm",
+  "tags": [
+   "文献担当の定期調査"
+  ],
+  "source": "chat",
+  "at": "2026-12-22T00:05:13Z"
+ },
+ {
+  "url": "https://doi.org/10.1109/VAST.2017.8585487](https://doi.org/10.1109/VAST.2017.8585487",
+  "title": "The “y” of it Matters, Even for Storyline Visualization",
+  "context": "文献担当の定期調査（2026-12-22）の候補",
+  "project": "storyline-vlm",
+  "tags": [
+   "文献担当の定期調査"
+  ],
+  "source": "chat",
+  "at": "2026-12-22T00:05:13Z"
+ }
+]
