@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T04:01:49+00:00",
+ "updated": "2026-12-23T04:22:46+00:00",
  "papers": [
   {
    "refs": [
@@ -177,6 +177,13 @@
      "project": null,
      "context": "藤田先生への相談スライド：比較の基準",
      "url": "https://doi.org/10.1109/TVCG.2013.196"
+    },
+    {
+     "at": "2026-12-23T04:21:40Z",
+     "source": "chat",
+     "project": null,
+     "context": "相談スライド：卒論時の誤った実装と本当の実装の差を比較",
+     "url": "https://doi.org/10.1109/TVCG.2013.196"
     }
    ],
    "title": "StoryFlow: Tracking the Evolution of Stories",
@@ -202,8 +209,151 @@
    "key": "doi:10.1109/tvcg.2013.196",
    "verified": true,
    "firstSeen": "2026-09-29T20:21:38+00:00",
-   "lastSeen": "2026-12-23T03:58:55Z",
+   "lastSeen": "2026-12-23T04:21:40Z",
    "matchedByTitle": true
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-23T03:58:55Z",
+     "source": "chat",
+     "project": null,
+     "context": "新規性の確認：粗い図と細かい図の並びの一致を測る最も近い先行研究",
+     "url": "https://arxiv.org/abs/2612.07283"
+    },
+    {
+     "at": "2026-12-23T04:21:40Z",
+     "source": "chat",
+     "project": null,
+     "context": "新規性の審査で「新規」とされた粒度間の指標に近い研究",
+     "url": "https://arxiv.org/abs/2612.07283"
+    }
+   ],
+   "title": "Quality Metrics for Lattice Drawings and Their Consistency Across Scaled Views",
+   "authors": [
+    "Marcel Nöhre",
+    "Anurag Sharma",
+    "G. Stumme"
+   ],
+   "year": 2026,
+   "venue": "arXiv",
+   "abstract": "Concept lattices are a powerful tool for data analysis in Formal Concept Analysis. Drawing readable line diagrams of concept lattices requires balancing competing criteria, making the search for good layouts challenging. Yet existing graph-drawing metrics do not account for the structural constraints of lattices. We introduce 14 lattice-specific quality metrics in four families, covering edge crossings, layering, slopes, and visual clearance, and use them to benchmark eight drawing algorithms. Building on this, we address a follow-up problem: real-world data often yield concept lattices too large for a readable line diagram. Scale-measures address this by providing coarser views whose formal concepts are also concepts of the full lattice. When moving from coarser to finer views, readers keep the relative positions of shared concepts as a reference. Preserving their left-to-right order across views helps readers recognize familiar concepts in the finer views. To measure how well drawing algorithms preserve this order, we introduce order consistency and evaluate it against a permutation-based null model. DimDraw performs best overall on the 14 lattice-specific quality metrics, closely followed by DimFlux, which improves visual clearance at the cost of less consistent slopes. On the scaled views, DimDraw again performs best overall, while DimFlux ranks first on order consistency, though not significantly ahead of DimDraw and Sugiyama.",
+   "tldr": "This work introduces 14 lattice-specific quality metrics in four families, covering edge crossings, layering, slopes, and visual clearance, and uses them to benchmark eight drawing algorithms to measure how well drawing algorithms preserve order consistency against a permutation-based null model.",
+   "citationCount": 0,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/a974bf775d1ab22c548b1035fa53ca134cc9a6d4",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "a974bf775d1ab22c548b1035fa53ca134cc9a6d4",
+    "arxiv": "2612.07283"
+   },
+   "key": "arxiv:2612.07283",
+   "verified": true,
+   "firstSeen": "2026-12-23T03:58:55Z",
+   "lastSeen": "2026-12-23T04:21:40Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T21:07:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Arendt & Pirrung 2017。縦位置の意味づけに関する研究",
+     "url": null
+    },
+    {
+     "at": "2026-12-01T15:59:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（縦軸の意味づけ）",
+     "url": "https://doi.org/10.1109/vast.2017.8585487"
+    },
+    {
+     "at": "2026-12-03T08:01:56Z",
+     "source": "chat",
+     "project": null,
+     "context": "SVEN（Arendt & Pirrung 2017）。無料で動く基準の候補",
+     "url": "https://doi.org/10.1109/vast.2017.8585487"
+    },
+    {
+     "at": "2026-12-03T08:20:28Z",
+     "source": "chat",
+     "project": null,
+     "context": "SVENの論文。起案者からPDF。線の間隔などは未記載",
+     "url": "https://doi.org/10.1109/vast.2017.8585487"
+    },
+    {
+     "at": "2026-12-03T10:37:06Z",
+     "source": "chat",
+     "project": null,
+     "context": "SVENを論文5.1節どおりに作り直し、1段目144本で動かした",
+     "url": "https://doi.org/10.1109/vast.2017.8585487"
+    },
+    {
+     "at": "2026-12-03T12:23:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "序論の下書きで、縦位置の影響とSVENの出典として引用",
+     "url": "https://doi.org/10.1109/vast.2017.8585487"
+    },
+    {
+     "at": "2026-12-11T08:50:59Z",
+     "source": "chat",
+     "project": null,
+     "context": "総説 Table 2 の Limit Whitespace の行の文献",
+     "url": "https://doi.org/10.1109/vast.2017.8585487"
+    },
+    {
+     "at": "2026-12-17T11:13:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "場所の高さを一定にする Storyline の先行研究（利用者実験あり）",
+     "url": "https://doi.org/10.1109/vast.2017.8585487"
+    },
+    {
+     "at": "2026-12-19T12:18:51Z",
+     "source": "chat",
+     "project": null,
+     "context": "著者のコードで配置を再現し、提案手法と比較",
+     "url": "https://doi.org/10.1109/vast.2017.8585487"
+    },
+    {
+     "at": "2026-12-22T00:05:13Z",
+     "source": "chat",
+     "project": "storyline-vlm",
+     "context": "文献担当の定期調査（2026-12-22）の候補",
+     "url": "https://doi.org/10.1109/VAST.2017.8585487](https://doi.org/10.1109/VAST.2017.8585487"
+    },
+    {
+     "at": "2026-12-23T04:21:40Z",
+     "source": "chat",
+     "project": null,
+     "context": "藤田先生への相談スライド：縦の位置を固定する先行研究として追加",
+     "url": "https://doi.org/10.1109/vast.2017.8585487"
+    }
+   ],
+   "title": "The “y” of it Matters, Even for Storyline Visualization",
+   "authors": [
+    "Dustin Arendt",
+    "M. Pirrung"
+   ],
+   "year": 2017,
+   "venue": "IEEE Conference on Visual Analytics Science and Technology",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 25,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/b25f098e7c1411d99797f0e558cb1c906c0bdd59",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "b25f098e7c1411d99797f0e558cb1c906c0bdd59",
+    "doi": "10.1109/vast.2017.8585487"
+   },
+   "key": "doi:10.1109/vast.2017.8585487",
+   "verified": true,
+   "firstSeen": "2026-09-29T21:07:13Z",
+   "lastSeen": "2026-12-23T04:21:40Z"
   },
   {
    "refs": [
@@ -789,39 +939,6 @@
   {
    "refs": [
     {
-     "at": "2026-12-23T03:58:55Z",
-     "source": "chat",
-     "project": null,
-     "context": "新規性の確認：粗い図と細かい図の並びの一致を測る最も近い先行研究",
-     "url": "https://arxiv.org/abs/2612.07283"
-    }
-   ],
-   "title": "Quality Metrics for Lattice Drawings and Their Consistency Across Scaled Views",
-   "authors": [
-    "Marcel Nöhre",
-    "Anurag Sharma",
-    "G. Stumme"
-   ],
-   "year": 2026,
-   "venue": null,
-   "abstract": "Concept lattices are a powerful tool for data analysis in Formal Concept Analysis. Drawing readable line diagrams of concept lattices requires balancing competing criteria, making the search for good layouts challenging. Yet existing graph-drawing metrics do not account for the structural constraints of lattices. We introduce 14 lattice-specific quality metrics in four families, covering edge crossings, layering, slopes, and visual clearance, and use them to benchmark eight drawing algorithms. Building on this, we address a follow-up problem: real-world data often yield concept lattices too large for a readable line diagram. Scale-measures address this by providing coarser views whose formal concepts are also concepts of the full lattice. When moving from coarser to finer views, readers keep the relative positions of shared concepts as a reference. Preserving their left-to-right order across views helps readers recognize familiar concepts in the finer views. To measure how well drawing algorithms preserve this order, we introduce order consistency and evaluate it against a permutation-based null model. DimDraw performs best overall on the 14 lattice-specific quality metrics, closely followed by DimFlux, which improves visual clearance at the cost of less consistent slopes. On the scaled views, DimDraw again performs best overall, while DimFlux ranks first on order consistency, though not significantly ahead of DimDraw and Sugiyama.",
-   "tldr": "This work introduces 14 lattice-specific quality metrics in four families, covering edge crossings, layering, slopes, and visual clearance, and uses them to benchmark eight drawing algorithms to measure how well drawing algorithms preserve order consistency against a permutation-based null model.",
-   "citationCount": 0,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/a974bf775d1ab22c548b1035fa53ca134cc9a6d4",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "a974bf775d1ab22c548b1035fa53ca134cc9a6d4",
-    "arxiv": "2612.07283"
-   },
-   "key": "arxiv:2612.07283",
-   "verified": true,
-   "firstSeen": "2026-12-23T03:58:55Z",
-   "lastSeen": "2026-12-23T03:58:55Z"
-  },
-  {
-   "refs": [
-    {
      "at": "2026-12-22T00:05:13Z",
      "source": "chat",
      "project": "storyline-vlm",
@@ -851,102 +968,6 @@
    "key": "arxiv:2612.03224",
    "verified": true,
    "firstSeen": "2026-12-22T00:05:13Z",
-   "lastSeen": "2026-12-22T00:05:13Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-09-29T21:07:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Arendt & Pirrung 2017。縦位置の意味づけに関する研究",
-     "url": null
-    },
-    {
-     "at": "2026-12-01T15:59:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（縦軸の意味づけ）",
-     "url": "https://doi.org/10.1109/vast.2017.8585487"
-    },
-    {
-     "at": "2026-12-03T08:01:56Z",
-     "source": "chat",
-     "project": null,
-     "context": "SVEN（Arendt & Pirrung 2017）。無料で動く基準の候補",
-     "url": "https://doi.org/10.1109/vast.2017.8585487"
-    },
-    {
-     "at": "2026-12-03T08:20:28Z",
-     "source": "chat",
-     "project": null,
-     "context": "SVENの論文。起案者からPDF。線の間隔などは未記載",
-     "url": "https://doi.org/10.1109/vast.2017.8585487"
-    },
-    {
-     "at": "2026-12-03T10:37:06Z",
-     "source": "chat",
-     "project": null,
-     "context": "SVENを論文5.1節どおりに作り直し、1段目144本で動かした",
-     "url": "https://doi.org/10.1109/vast.2017.8585487"
-    },
-    {
-     "at": "2026-12-03T12:23:52Z",
-     "source": "chat",
-     "project": null,
-     "context": "序論の下書きで、縦位置の影響とSVENの出典として引用",
-     "url": "https://doi.org/10.1109/vast.2017.8585487"
-    },
-    {
-     "at": "2026-12-11T08:50:59Z",
-     "source": "chat",
-     "project": null,
-     "context": "総説 Table 2 の Limit Whitespace の行の文献",
-     "url": "https://doi.org/10.1109/vast.2017.8585487"
-    },
-    {
-     "at": "2026-12-17T11:13:52Z",
-     "source": "chat",
-     "project": null,
-     "context": "場所の高さを一定にする Storyline の先行研究（利用者実験あり）",
-     "url": "https://doi.org/10.1109/vast.2017.8585487"
-    },
-    {
-     "at": "2026-12-19T12:18:51Z",
-     "source": "chat",
-     "project": null,
-     "context": "著者のコードで配置を再現し、提案手法と比較",
-     "url": "https://doi.org/10.1109/vast.2017.8585487"
-    },
-    {
-     "at": "2026-12-22T00:05:13Z",
-     "source": "chat",
-     "project": "storyline-vlm",
-     "context": "文献担当の定期調査（2026-12-22）の候補",
-     "url": "https://doi.org/10.1109/VAST.2017.8585487](https://doi.org/10.1109/VAST.2017.8585487"
-    }
-   ],
-   "title": "The “y” of it Matters, Even for Storyline Visualization",
-   "authors": [
-    "Dustin Arendt",
-    "M. Pirrung"
-   ],
-   "year": 2017,
-   "venue": "IEEE Conference on Visual Analytics Science and Technology",
-   "abstract": null,
-   "tldr": null,
-   "citationCount": 25,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/b25f098e7c1411d99797f0e558cb1c906c0bdd59",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "b25f098e7c1411d99797f0e558cb1c906c0bdd59",
-    "doi": "10.1109/vast.2017.8585487"
-   },
-   "key": "doi:10.1109/vast.2017.8585487",
-   "verified": true,
-   "firstSeen": "2026-09-29T21:07:13Z",
    "lastSeen": "2026-12-22T00:05:13Z"
   },
   {
