@@ -1,6 +1,83 @@
 {
- "updated": "2026-12-23T17:18:57+00:00",
+ "updated": "2026-12-23T22:08:38+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:39Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（メンタルマップ）: mental map",
+     "url": "https://doi.org/10.1007/978-3-642-36763-2_42"
+    },
+    {
+     "at": "2026-12-09T07:24:58Z",
+     "source": "chat",
+     "project": "修士論文",
+     "context": "差分表[18]：配置をそろえると読み取りが助かる実験的根拠",
+     "url": "https://doi.org/10.1007/978-3-642-36763-2_42"
+    },
+    {
+     "at": "2026-12-23T22:06:40Z",
+     "source": "chat",
+     "project": null,
+     "context": "メンタルマップ保存の効果が出た実験",
+     "url": null
+    }
+   ],
+   "title": "Mental Map Preservation Helps User Orientation in Dynamic Graphs",
+   "authors": [
+    "D. Archambault",
+    "H. Purchase"
+   ],
+   "year": 2012,
+   "venue": "International Symposium Graph Drawing and Network Visualization",
+   "abstract": null,
+   "tldr": "It is found that preserving the mental map for the tasks tested is significantly faster and produces fewer errors as the number of targets increase, and this result holds.",
+   "citationCount": 82,
+   "pdf": "https://link.springer.com/content/pdf/10.1007%2F978-3-642-36763-2_42.pdf",
+   "url": "https://www.semanticscholar.org/paper/1f2d508b51fce0868eef3dcd95aa1a4e3f880244",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "1f2d508b51fce0868eef3dcd95aa1a4e3f880244",
+    "doi": "10.1007/978-3-642-36763-2_42"
+   },
+   "key": "doi:10.1007/978-3-642-36763-2_42",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:39Z",
+   "lastSeen": "2026-12-23T22:06:40Z",
+   "matchedByTitle": true
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-23T22:06:40Z",
+     "source": "chat",
+     "project": null,
+     "context": "ノードを探す課題では交差の影響が小さい",
+     "url": "https://arxiv.org/abs/0810.4431"
+    }
+   ],
+   "title": "An Eye Tracking Study into the Effects of Graph Layout",
+   "authors": [
+    "Weidong Huang"
+   ],
+   "year": 2008,
+   "venue": "arXiv",
+   "abstract": "Graphs are typically visualized as node-link diagrams. Although there is a fair amount of research focusing on crossing minimization to improve readability, little attention has been paid on how to handle crossings when they are an essential part of the final visualizations. This requires us to understand how people read graphs and how crossings affect reading performance. As an initial step to this end, a preliminary eye tracking experiment was conducted. The specific purpose of this experiment was to test the effects of crossing angles and geometric-path tendency on eye movements and performance. Sixteen subjects performed both path search and node locating tasks with six drawings. The results showed that small angles can slow down and trigger extra eye movements, causing delays for path search tasks, whereas crossings have little impact on node locating tasks. Geometric-path tendency indicates that a path between two nodes can become harder to follow when many branches of the path go toward the target node. The insights obtained are discussed with a view to further confirmation in future work.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/0810.4431",
+   "url": "https://arxiv.org/abs/0810.4431",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "0810.4431"
+   },
+   "key": "arxiv:0810.4431",
+   "verified": true,
+   "firstSeen": "2026-12-23T22:06:40Z",
+   "lastSeen": "2026-12-23T22:06:40Z"
+  },
   {
    "refs": [
     {
@@ -12815,45 +12892,6 @@
    "key": "doi:10.1109/tvcg.2018.2865265",
    "verified": true,
    "firstSeen": "2026-12-03T11:58:11Z",
-   "lastSeen": "2026-12-09T07:24:58Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-03T11:54:39Z",
-     "source": "chat",
-     "project": null,
-     "context": "知覚の文献集め（メンタルマップ）: mental map",
-     "url": "https://doi.org/10.1007/978-3-642-36763-2_42"
-    },
-    {
-     "at": "2026-12-09T07:24:58Z",
-     "source": "chat",
-     "project": "修士論文",
-     "context": "差分表[18]：配置をそろえると読み取りが助かる実験的根拠",
-     "url": "https://doi.org/10.1007/978-3-642-36763-2_42"
-    }
-   ],
-   "title": "Mental Map Preservation Helps User Orientation in Dynamic Graphs",
-   "authors": [
-    "D. Archambault",
-    "H. Purchase"
-   ],
-   "year": 2012,
-   "venue": "International Symposium Graph Drawing and Network Visualization",
-   "abstract": null,
-   "tldr": "It is found that preserving the mental map for the tasks tested is significantly faster and produces fewer errors as the number of targets increase, and this result holds.",
-   "citationCount": 82,
-   "pdf": "https://link.springer.com/content/pdf/10.1007%2F978-3-642-36763-2_42.pdf",
-   "url": "https://www.semanticscholar.org/paper/1f2d508b51fce0868eef3dcd95aa1a4e3f880244",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "1f2d508b51fce0868eef3dcd95aa1a4e3f880244",
-    "doi": "10.1007/978-3-642-36763-2_42"
-   },
-   "key": "doi:10.1007/978-3-642-36763-2_42",
-   "verified": true,
-   "firstSeen": "2026-12-03T11:54:39Z",
    "lastSeen": "2026-12-09T07:24:58Z"
   },
   {
