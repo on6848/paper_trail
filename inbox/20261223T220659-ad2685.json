@@ -1,0 +1,65 @@
+[
+ {
+  "url": "",
+  "title": "The Story(line) So Far: A Survey on Storyline Visualization",
+  "context": "交差・wiggle の少なさの効果は未検証と明記",
+  "project": "",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-23T22:06:40Z"
+ },
+ {
+  "url": "",
+  "title": "Which aesthetic has the greatest effect on human understanding?",
+  "context": "ノードリンク図で交差が理解を最も妨げる",
+  "project": "",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-23T22:06:40Z"
+ },
+ {
+  "url": "",
+  "title": "Cognitive measurements of graph aesthetics",
+  "context": "経路の上の交差と連続性が効く",
+  "project": "",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-23T22:06:40Z"
+ },
+ {
+  "url": "0810.4431",
+  "title": "An Eye Tracking Study into the Effects of Graph Layout",
+  "context": "ノードを探す課題では交差の影響が小さい",
+  "project": "",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-23T22:06:40Z"
+ },
+ {
+  "url": "",
+  "title": "To See or Not to See: The Need for Attention to Perceive Changes in Scenes",
+  "context": "変化の見落とし。順序をそろえる仮説の根拠",
+  "project": "",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-23T22:06:40Z"
+ },
+ {
+  "url": "",
+  "title": "Mental Map Preservation Helps User Orientation in Dynamic Graphs",
+  "context": "メンタルマップ保存の効果が出た実験",
+  "project": "",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-23T22:06:40Z"
+ },
+ {
+  "url": "",
+  "title": "Animation, Small Multiples, and the Effect of Mental Map Preservation in Dynamic Graphs",
+  "context": "メンタルマップ保存の効果が小さかった実験",
+  "project": "",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-23T22:06:40Z"
+ }
+]
