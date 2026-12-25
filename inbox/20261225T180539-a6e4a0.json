@@ -1,0 +1,37 @@
+[
+ {
+  "url": "10.1007/978-3-642-19032-2_7",
+  "title": "Extracting and Rendering Representative Sequences",
+  "context": "2009年KDIR論文の拡張版。本文・要旨とも未入手（出版社と著者所属の保存先が取得不可）",
+  "project": "master-thesis",
+  "tags": [
+   "storyline周辺",
+   "可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T18:05:14Z"
+ },
+ {
+  "url": "",
+  "title": "Visualizing Sequences in the Social Sciences: Relative Frequency Sequence Plots",
+  "context": "TraMineR現行版のseqrfの出典。並べた系列を等サイズのk群に分け各群のメドイドを描く。説明書の記述のみ",
+  "project": "master-thesis",
+  "tags": [
+   "storyline周辺",
+   "可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T18:05:14Z"
+ },
+ {
+  "url": "10.1177/0049124115591013",
+  "title": "Joint Sequence Analysis: Association and Clustering",
+  "context": "TraMineR現行版が引用。複数領域の系列の連関。人物間の関係ではない。説明書の記述のみ",
+  "project": "master-thesis",
+  "tags": [
+   "storyline周辺"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T18:05:14Z"
+ }
+]
