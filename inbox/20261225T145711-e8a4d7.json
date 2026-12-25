@@ -1,0 +1,26 @@
+[
+ {
+  "url": "10.1109/tvcg.2013.196",
+  "title": "StoryFlow: Tracking the Evolution of Stories",
+  "context": "論文 B の図 2 と配置一貫度の比較対象（0.39）。そろえる版の再計算の基準",
+  "project": "storyline-interval-repair",
+  "tags": [
+   "storyline",
+   "レイアウト手法"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T14:57:01Z"
+ },
+ {
+  "url": "10.1109/vast.2017.8585487",
+  "title": "The “y” of it Matters, even for Storyline Visualization",
+  "context": "論文 B の図 2 (b) と配置一貫度の比較対象（0.67）",
+  "project": "storyline-interval-repair",
+  "tags": [
+   "storyline",
+   "レイアウト手法"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T14:57:01Z"
+ }
+]
