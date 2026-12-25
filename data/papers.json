@@ -1,6 +1,771 @@
 {
- "updated": "2026-12-25T15:00:37+00:00",
+ "updated": "2026-12-25T15:22:25+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:39Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（メンタルマップ）: mental map",
+     "url": "https://doi.org/10.1007/978-3-642-36763-2_42"
+    },
+    {
+     "at": "2026-12-09T07:24:58Z",
+     "source": "chat",
+     "project": "修士論文",
+     "context": "差分表[18]：配置をそろえると読み取りが助かる実験的根拠",
+     "url": "https://doi.org/10.1007/978-3-642-36763-2_42"
+    },
+    {
+     "at": "2026-12-23T22:06:40Z",
+     "source": "chat",
+     "project": null,
+     "context": "メンタルマップ保存の効果が出た実験",
+     "url": null
+    },
+    {
+     "at": "2026-12-25T15:20:32Z",
+     "source": "chat",
+     "project": "storyline-interval-repair",
+     "context": "論文 B の 2.2 節。本文確認。28 人、保持で速く誤りも少ない",
+     "url": null
+    }
+   ],
+   "title": "Mental Map Preservation Helps User Orientation in Dynamic Graphs",
+   "authors": [
+    "D. Archambault",
+    "H. Purchase"
+   ],
+   "year": 2012,
+   "venue": "International Symposium Graph Drawing and Network Visualization",
+   "abstract": null,
+   "tldr": "It is found that preserving the mental map for the tasks tested is significantly faster and produces fewer errors as the number of targets increase, and this result holds.",
+   "citationCount": 82,
+   "pdf": "https://link.springer.com/content/pdf/10.1007%2F978-3-642-36763-2_42.pdf",
+   "url": "https://www.semanticscholar.org/paper/1f2d508b51fce0868eef3dcd95aa1a4e3f880244",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "1f2d508b51fce0868eef3dcd95aa1a4e3f880244",
+    "doi": "10.1007/978-3-642-36763-2_42"
+   },
+   "key": "doi:10.1007/978-3-642-36763-2_42",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:39Z",
+   "lastSeen": "2026-12-25T15:20:32Z",
+   "matchedByTitle": true
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:26Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（メンタルマップ）: animation vs small multiples",
+     "url": "https://doi.org/10.1109/tvcg.2010.78"
+    },
+    {
+     "at": "2026-12-11T07:59:37Z",
+     "source": "chat",
+     "project": null,
+     "context": "動的グラフのメンタルマップ保持の実験（SVEN経由、二次確認）",
+     "url": null
+    },
+    {
+     "at": "2026-12-20T00:29:26Z",
+     "source": "chat",
+     "project": null,
+     "context": "見方（アニメーションと横並び）で配置の要件を分ける先行例",
+     "url": null
+    },
+    {
+     "at": "2026-12-23T22:06:40Z",
+     "source": "chat",
+     "project": null,
+     "context": "メンタルマップ保存の効果が小さかった実験",
+     "url": null
+    },
+    {
+     "at": "2026-12-25T15:20:32Z",
+     "source": "chat",
+     "project": "storyline-interval-repair",
+     "context": "論文 B の 2.2 節。要旨のみ。保持の効果はほとんどなし。本文未入手",
+     "url": "https://doi.org/10.1109/tvcg.2010.78"
+    }
+   ],
+   "title": "Animation, Small Multiples, and the Effect of Mental Map Preservation in Dynamic Graphs",
+   "authors": [
+    "D. Archambault",
+    "H. Purchase",
+    "Bruno Pinaud"
+   ],
+   "year": 2011,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 301,
+   "pdf": "https://hal.inria.fr/inria-00472423/file/smallMultAnim.pdf",
+   "url": "https://www.semanticscholar.org/paper/7fa0d8b0090289c00887ef4e66983ba6cfd3d2be",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "7fa0d8b0090289c00887ef4e66983ba6cfd3d2be",
+    "doi": "10.1109/tvcg.2010.78"
+   },
+   "key": "doi:10.1109/tvcg.2010.78",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:26Z",
+   "lastSeen": "2026-12-25T15:20:32Z",
+   "matchedByTitle": true
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-23T17:18:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "藤田先生への相談スライド[9]：時間変化するツリーマップの安定性の指標",
+     "url": "https://arxiv.org/abs/1906.06014"
+    },
+    {
+     "at": "2026-12-25T15:20:32Z",
+     "source": "chat",
+     "project": "storyline-interval-repair",
+     "context": "論文 B の 2.2 節。14 手法を品質と安定性で比較。草稿の説明の修正案あり",
+     "url": "https://arxiv.org/abs/1906.06014"
+    }
+   ],
+   "title": "Quantitative Comparison of Time-Dependent Treemaps",
+   "authors": [
+    "Eduardo Vernier",
+    "Max Sondag",
+    "Joao Comba",
+    "Bettina Speckmann",
+    "Alexandru Telea",
+    "Kevin Verbeek"
+   ],
+   "year": 2019,
+   "venue": "arXiv",
+   "abstract": "Rectangular treemaps are often the method of choice to visualize large hierarchical datasets. Nowadays such datasets are available over time, hence there is a need for (a) treemaps that can handle time-dependent data, and (b) corresponding quality criteria that cover both a treemap's visual quality and its stability over time. In recent years a wide variety of (stable) treemapping algorithms has been proposed, with various advantages and limitations. We aim to provide insights to researchers and practitioners to allow them to make an informed choice when selecting a treemapping algorithm for specific applications and data. To this end, we perform an extensive quantitative evaluation of rectangular treemaps for time-dependent data. As part of this evaluation we propose a novel classification scheme for time-dependent datasets. Specifically, we observe that the performance of treemapping algorithms depends on the characteristics of the datasets used. We identify four potential representative features that characterize time-dependent hierarchical datasets and classify all datasets used in our experiments accordingly. We experimentally test the validity of this classification on more than 2000 datasets, and analyze the relative performance of 14 state-of-the-art rectangular treemapping algorithms across varying features. Finally, we visually summarize our results with respect to both visual quality and stability to aid users in making an informed choice among treemapping algorithms. All datasets, metrics, and algorithms are openly available to facilitate reuse and further comparative studies.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/1906.06014",
+   "url": "https://arxiv.org/abs/1906.06014",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "1906.06014"
+   },
+   "key": "arxiv:1906.06014",
+   "verified": true,
+   "firstSeen": "2026-12-23T17:18:13Z",
+   "lastSeen": "2026-12-25T15:20:32Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-20T00:29:26Z",
+     "source": "chat",
+     "project": null,
+     "context": "並置・重ね合わせなど比較の見方の分類",
+     "url": null
+    },
+    {
+     "at": "2026-12-25T15:20:32Z",
+     "source": "chat",
+     "project": "storyline-interval-repair",
+     "context": "論文 B の 2.2 節。プレプリントで確認、一部支持（規範は述べない）",
+     "url": null
+    }
+   ],
+   "title": "Visual comparison for information visualization",
+   "authors": [
+    "Michael Gleicher",
+    "D. Albers",
+    "R. Walker",
+    "Ilir Jusufi",
+    "C. Hansen",
+    "Jonathan C. Roberts"
+   ],
+   "year": 2011,
+   "venue": "Information Visualization",
+   "abstract": null,
+   "tldr": "This paper proposes a general taxonomy of visual designs for comparison that groups designs into three basic categories, which can be combined, and provides a survey of work in information visualization related to comparison.",
+   "citationCount": 688,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/a5e3cf9f7bfdbc227673a6d8f4d59112f1b5bb3a",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "a5e3cf9f7bfdbc227673a6d8f4d59112f1b5bb3a",
+    "doi": "10.1177/1473871611416549"
+   },
+   "key": "doi:10.1177/1473871611416549",
+   "verified": true,
+   "firstSeen": "2026-12-20T00:29:26Z",
+   "lastSeen": "2026-12-25T15:20:32Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:26Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（メンタルマップ）: mental map",
+     "url": "https://doi.org/10.1006/jvlc.1995.1010"
+    },
+    {
+     "at": "2026-12-09T07:24:58Z",
+     "source": "chat",
+     "project": "修士論文",
+     "context": "差分表[17]：前後の図をそろえる考え方の出典",
+     "url": "https://doi.org/10.1006/jvlc.1995.1010"
+    },
+    {
+     "at": "2026-12-11T07:59:37Z",
+     "source": "chat",
+     "project": null,
+     "context": "メンタルマップの定義（Misueほか1995、二次確認）",
+     "url": null
+    },
+    {
+     "at": "2026-12-25T15:20:32Z",
+     "source": "chat",
+     "project": "storyline-interval-repair",
+     "context": "論文 B の 2.2 節。本文未入手",
+     "url": "https://doi.org/10.1006/jvlc.1995.1010"
+    }
+   ],
+   "title": "Layout Adjustment and the Mental Map",
+   "authors": [
+    "K. Misue",
+    "P. Eades",
+    "W. Lai",
+    "K. Sugiyama"
+   ],
+   "year": 1995,
+   "venue": "Journal of Visual Languages and Computing",
+   "abstract": null,
+   "tldr": "This paper discusses some layout adjustment methods and the preservation of the 'mental map' of the diagram, and two kinds of layout adjustments are described, an algorithm for rearranging a diagram to avoid overlapping nodes and a method aimed at changing the focus of interest of the user without destroying the mental map.",
+   "citationCount": 683,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/8f3ea4c4374a59f2625a68e9498da03195f2efc0",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "8f3ea4c4374a59f2625a68e9498da03195f2efc0",
+    "doi": "10.1006/jvlc.1995.1010"
+   },
+   "key": "doi:10.1006/jvlc.1995.1010",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:26Z",
+   "lastSeen": "2026-12-25T15:20:32Z",
+   "matchedByTitle": true
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:58:15Z",
+     "source": "chat",
+     "project": null,
+     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
+     "url": "https://doi.org/10.1371/journal.pone.0008694"
+    },
+    {
+     "at": "2026-12-25T15:20:32Z",
+     "source": "chat",
+     "project": "storyline-interval-repair",
+     "context": "論文 B の 2.1 節。出版社版で本文確認、支持",
+     "url": "https://doi.org/10.1371/journal.pone.0008694"
+    }
+   ],
+   "title": "Mapping Change in Large Networks",
+   "authors": [
+    "M. Rosvall",
+    "Carl T. Bergstrom"
+   ],
+   "year": 2008,
+   "venue": "PLoS ONE",
+   "abstract": "Change is a fundamental ingredient of interaction patterns in biology, technology, the economy, and science itself: Interactions within and between organisms change; transportation patterns by air, land, and sea all change; the global financial flow changes; and the frontiers of scientific research change. Networks and clustering methods have become important tools to comprehend instances of these large-scale structures, but without methods to distinguish between real trends and noisy data, these approaches are not useful for studying how networks change. Only if we can assign significance to the partitioning of single networks can we distinguish meaningful structural changes from random fluctuations. Here we show that bootstrap resampling accompanied by significance clustering provides a solution to this problem. To connect changing structures with the changing function of networks, we highlight and summarize the significant structural changes with alluvial diagrams and realize de Solla Price's vision of mapping change in science: studying the citation pattern between about 7000 scientific journals over the past decade, we find that neuroscience has transformed from an interdisciplinary specialty to a mature and stand-alone discipline.",
+   "tldr": "It is shown that bootstrap resampling accompanied by significance clustering provides a solution to the problem of distinguishing meaningful structural changes from random fluctuations and is realized de Solla Price's vision of mapping change in science.",
+   "citationCount": 674,
+   "pdf": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0008694&type=printable",
+   "url": "https://www.semanticscholar.org/paper/3514b60bdde2bbde93f80f193fbc41893b289262",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "3514b60bdde2bbde93f80f193fbc41893b289262",
+    "arxiv": "0812.1242",
+    "doi": "10.1371/journal.pone.0008694"
+   },
+   "key": "arxiv:0812.1242",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:58:15Z",
+   "lastSeen": "2026-12-25T15:20:32Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-10-26T15:52:54Z",
+     "source": "chat",
+     "project": null,
+     "context": "研究紹介画像の素材。インタラクションで見やすくなる例の根拠（Overview→Zoom/Filter→Details）",
+     "url": null
+    },
+    {
+     "at": "2026-12-03T09:52:09Z",
+     "source": "chat",
+     "project": null,
+     "context": "可視化の経験則ルール5（全体→絞り込み→詳細）の出典",
+     "url": "https://doi.org/10.1109/vl.1996.545307"
+    },
+    {
+     "at": "2026-12-03T11:54:39Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（対話）: overview first, zoom and filter, details on demand",
+     "url": "https://doi.org/10.1109/vl.1996.545307"
+    },
+    {
+     "at": "2026-12-25T15:20:32Z",
+     "source": "chat",
+     "project": "storyline-interval-repair",
+     "context": "論文 B の 2.1 節。本文確認、支持",
+     "url": null
+    }
+   ],
+   "title": "The eyes have it: a task by data type taxonomy for information visualizations",
+   "authors": [
+    "B. Shneiderman"
+   ],
+   "year": 1996,
+   "venue": "Proceedings 1996 IEEE Symposium on Visual Languages",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 6485,
+   "pdf": "https://drum.lib.umd.edu/bitstreams/5f7e640d-1669-496a-90a5-85737df97e88/download",
+   "url": "https://www.semanticscholar.org/paper/1ca641a3ec2cb3445fd62a4350a73401485603fb",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "1ca641a3ec2cb3445fd62a4350a73401485603fb",
+    "doi": "10.1109/vl.1996.545307"
+   },
+   "key": "doi:10.1109/vl.1996.545307",
+   "verified": true,
+   "firstSeen": "2026-10-26T15:52:54Z",
+   "lastSeen": "2026-12-25T15:20:32Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-25T15:20:32Z",
+     "source": "chat",
+     "project": "storyline-interval-repair",
+     "context": "論文 B の 2.1 節。著者最終稿で本文確認、支持",
+     "url": null
+    }
+   ],
+   "title": "A Descriptive Framework for Temporal Data Visualizations Based on Generalized Space‐Time Cubes",
+   "authors": [
+    "Benjamin Bach",
+    "Pierre Dragicevic",
+    "D. Archambault",
+    "C. Hurter",
+    "S. Carpendale"
+   ],
+   "year": 2017,
+   "venue": "Computer graphics forum (Print)",
+   "abstract": "We present the generalized space‐time cube, a descriptive model for visualizations of temporal data. Visualizations are described as operations on the cube, which transform the cube's 3D shape into readable 2D visualizations. Operations include extracting subparts of the cube, flattening it across space or time or transforming the cubes geometry and content. We introduce a taxonomy of elementary space‐time cube operations and explain how these operations can be combined and parameterized. The generalized space‐time cube has two properties: (1) it is purely conceptual without the need to be implemented, and (2) it applies to all datasets that can be represented in two dimensions plus time (e.g. geo‐spatial, videos, networks, multivariate data). The proper choice of space‐time cube operations depends on many factors, for example, density or sparsity of a cube. Hence, we propose a characterization of structures within space‐time cubes, which allows us to discuss strengths and limitations of operations. We finally review interactive systems that support multiple operations, allowing a user to customize his view on the data. With this framework, we hope to facilitate the description, criticism and comparison of temporal data visualizations, as well as encourage the exploration of new techniques and systems. This paper is an extension of Bach et al.'s (2014) work.",
+   "tldr": "A characterization of structures within space‐time cubes is proposed, which allows for the description, criticism and comparison of temporal data visualizations, and to encourage the exploration of new techniques and systems.",
+   "citationCount": 181,
+   "pdf": "https://enac.hal.science/hal-01303506v1/file/Bach2016spacetimecubes.pdf",
+   "url": "https://www.semanticscholar.org/paper/9d13d4c7e7d37d4e635385f136d29b3b43bd4f76",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "9d13d4c7e7d37d4e635385f136d29b3b43bd4f76",
+    "doi": "10.1111/cgf.12804"
+   },
+   "key": "doi:10.1111/cgf.12804",
+   "verified": true,
+   "firstSeen": "2026-12-25T15:20:32Z",
+   "lastSeen": "2026-12-25T15:20:32Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-25T15:20:32Z",
+     "source": "chat",
+     "project": "storyline-interval-repair",
+     "context": "論文 B の 2.1 節。著者公開版で本文確認、支持",
+     "url": "https://doi.org/10.1109/tvcg.2008.166"
+    }
+   ],
+   "title": "Stacked Graphs – Geometry & Aesthetics",
+   "authors": [
+    "L. Byron",
+    "M. Wattenberg"
+   ],
+   "year": 2008,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 433,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/29a1b10bae922ccb6a2d3f40958bcc1b70c5fbc1",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "29a1b10bae922ccb6a2d3f40958bcc1b70c5fbc1",
+    "doi": "10.1109/tvcg.2008.166"
+   },
+   "key": "doi:10.1109/tvcg.2008.166",
+   "verified": true,
+   "firstSeen": "2026-12-25T15:20:32Z",
+   "lastSeen": "2026-12-25T15:20:32Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-25T15:20:32Z",
+     "source": "chat",
+     "project": "storyline-interval-repair",
+     "context": "論文 B の 2.1 節。本文確認、支持。著者の順序に食い違い",
+     "url": "https://doi.org/10.1109/tvcg.2011.239"
+    }
+   ],
+   "title": "TextFlow: Towards Better Understanding of Evolving Topics in Text",
+   "authors": [
+    "Weiwei Cui",
+    "Shi-Xia Liu",
+    "Li Tan",
+    "Cong-Lei Shi",
+    "Yang-Qiu Song",
+    "Zekai J. Gao",
+    "Xin Tong",
+    "Hua-Min Qu"
+   ],
+   "year": 2011,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 433,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/219313411422c9bb2e7cd02ccf5046e5732d9272",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "219313411422c9bb2e7cd02ccf5046e5732d9272",
+    "doi": "10.1109/tvcg.2011.239"
+   },
+   "key": "doi:10.1109/tvcg.2011.239",
+   "verified": true,
+   "firstSeen": "2026-12-25T15:20:32Z",
+   "lastSeen": "2026-12-25T15:20:32Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-25T15:20:32Z",
+     "source": "chat",
+     "project": "storyline-interval-repair",
+     "context": "論文 B の 2.1 節。著者公開版で本文確認、支持",
+     "url": null
+    }
+   ],
+   "title": "A review of overview+detail, zooming, and focus+context interfaces",
+   "authors": [
+    "A. Cockburn",
+    "Amy K. Karlson",
+    "B. Bederson"
+   ],
+   "year": 2009,
+   "venue": "CSUR",
+   "abstract": null,
+   "tldr": "The aim is to provide a succinct summary of the state-of-the-art interface schemes, to illuminate both successful and unsuccessful interface strategies, and to identify potentially fruitful areas for further work.",
+   "citationCount": 819,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/7446295df4e90a427edbfc8cbd789e27478fbc7e",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "7446295df4e90a427edbfc8cbd789e27478fbc7e",
+    "doi": "10.1145/1456650.1456652"
+   },
+   "key": "doi:10.1145/1456650.1456652",
+   "verified": true,
+   "firstSeen": "2026-12-25T15:20:32Z",
+   "lastSeen": "2026-12-25T15:20:32Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-25T15:20:32Z",
+     "source": "chat",
+     "project": "storyline-interval-repair",
+     "context": "論文 B の 2.1 節。本文確認、一部支持（基本的なのは概観）",
+     "url": null
+    }
+   ],
+   "title": "Hierarchical Aggregation for Information Visualization: Overview, Techniques, and Design Guidelines",
+   "authors": [
+    "N. Elmqvist",
+    "Jean-Daniel Fekete"
+   ],
+   "year": 2010,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 474,
+   "pdf": "https://inria.hal.science/hal-00696751v1/file/hieragg.pdf",
+   "url": "https://www.semanticscholar.org/paper/6a0879b7be55f163728bd780fd64d9471796d66e",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "6a0879b7be55f163728bd780fd64d9471796d66e",
+    "doi": "10.1109/tvcg.2009.84"
+   },
+   "key": "doi:10.1109/tvcg.2009.84",
+   "verified": true,
+   "firstSeen": "2026-12-25T15:20:32Z",
+   "lastSeen": "2026-12-25T15:20:32Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-25T15:20:32Z",
+     "source": "chat",
+     "project": "storyline-interval-repair",
+     "context": "論文 B の 2.2 節。本文確認、支持。安定性と品質は両立しない",
+     "url": null
+    }
+   ],
+   "title": "Graphs, They Are Changing",
+   "authors": [
+    "S. Diehl",
+    "Carsten Görg"
+   ],
+   "year": 2002,
+   "venue": "International Symposium Graph Drawing and Network Visualization",
+   "abstract": null,
+   "tldr": "A generic algorithm for drawing sequences of graphs that considers all graphs in the sequence (offline) instead of just the previous ones (online) when computing the layout for each graph of the sequence.",
+   "citationCount": 191,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/24e8c261006ed0ee83595b3e9fa0d5619b54a3c3",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "24e8c261006ed0ee83595b3e9fa0d5619b54a3c3",
+    "doi": "10.1007/3-540-36151-0_3"
+   },
+   "key": "doi:10.1007/3-540-36151-0_3",
+   "verified": true,
+   "firstSeen": "2026-12-25T15:20:32Z",
+   "lastSeen": "2026-12-25T15:20:32Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-25T15:20:32Z",
+     "source": "chat",
+     "project": "storyline-interval-repair",
+     "context": "論文 B の 2.2 節。本文確認、支持。品質と安定性の釣り合いの計算実験",
+     "url": null
+    }
+   ],
+   "title": "A Quantitative Comparison of Stress-Minimization Approaches for Offline Dynamic Graph Drawing",
+   "authors": [
+    "U. Brandes",
+    "M. Mader"
+   ],
+   "year": 2011,
+   "venue": "International Symposium Graph Drawing and Network Visualization",
+   "abstract": null,
+   "tldr": "A quantitative study comparing the three prototypical extensions of drawing algorithms for static graphs to the dynamic case via their adaptation for the stress-minimization framework finds the linking approach connecting consecutive instances of the same vertex is found to be the overall method of choice.",
+   "citationCount": 73,
+   "pdf": "https://link.springer.com/content/pdf/10.1007%2F978-3-642-25878-7_11.pdf",
+   "url": "https://www.semanticscholar.org/paper/c8da0de5b3ea2334254ad06c9f1b4be724aed163",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "c8da0de5b3ea2334254ad06c9f1b4be724aed163",
+    "doi": "10.1007/978-3-642-25878-7_11"
+   },
+   "key": "doi:10.1007/978-3-642-25878-7_11",
+   "verified": true,
+   "firstSeen": "2026-12-25T15:20:32Z",
+   "lastSeen": "2026-12-25T15:20:32Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-25T15:20:32Z",
+     "source": "chat",
+     "project": "storyline-interval-repair",
+     "context": "論文 B の 2.2 節。著者最終稿で本文確認、支持",
+     "url": null
+    }
+   ],
+   "title": "Stable Treemaps via Local Moves",
+   "authors": [
+    "M. Sondag",
+    "B. Speckmann",
+    "K. Verbeek"
+   ],
+   "year": 2018,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 49,
+   "pdf": "https://pure.tue.nl/ws/files/90606317/StableTreemapCorrected.pdf",
+   "url": "https://www.semanticscholar.org/paper/3760e134130acc601a2a279a903e7f5e98711971",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "3760e134130acc601a2a279a903e7f5e98711971",
+    "doi": "10.1109/tvcg.2017.2745140"
+   },
+   "key": "doi:10.1109/tvcg.2017.2745140",
+   "verified": true,
+   "firstSeen": "2026-12-25T15:20:32Z",
+   "lastSeen": "2026-12-25T15:20:32Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-25T15:20:32Z",
+     "source": "chat",
+     "project": "storyline-interval-repair",
+     "context": "論文 B の 2.2 節。本文確認、支持（同じ項目は同じ符号化）",
+     "url": null
+    }
+   ],
+   "title": "Keeping Multiple Views Consistent: Constraints, Validations, and Exceptions in Visualization Authoring",
+   "authors": [
+    "Zening Qu",
+    "Jessica Hullman"
+   ],
+   "year": 2019,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": "Visualizations often appear in multiples, either in a single display (e.g., small multiples, dashboard) or across time or space (e.g., slideshow, set of dashboards). However, existing visualization design guidelines typically focus on single rather than multiple views. Solely following these guidelines can lead to effective yet inconsistent views (e.g., the same field has different axes domains across charts), making interpretation slow and error-prone. Moreover, little is known how consistency balances with other design considerations, making it difficult to incorporate consistency mechanisms in visualization authoring software. We present a wizard-of-oz study in which we observed how Tableau users achieve and sacrifice consistency in an exploration-to-presentation visualization design scenario. We extend (from our prior work) a set of encoding-specific constraints defining consistency across multiple views. Using the constraints as a checklist in our study, we observed cases where participants spontaneously maintained consistent encodings and warned cases where consistency was overlooked. In response to the warnings, participants either revised views for consistency or stated why they thought consistency should be overwritten. We categorize participants' actions and responses as constraint validations and exceptions, depicting the relative importance of consistency and other design considerations under various circumstances (e.g., data cardinality, available encoding resources, chart layout). We discuss automatic consistency checking as a constraint-satisfaction problem and provide design implications for communicating inconsistencies to users.",
+   "tldr": "A wizard-of-oz study in which it is observed how Tableau users achieve and sacrifice consistency in an exploration-to-presentation visualization design scenario, and extends a set of encoding-specific constraints defining consistency across multiple views.",
+   "citationCount": 123,
+   "pdf": "https://doi.org/10.31219/osf.io/zm4ub",
+   "url": "https://www.semanticscholar.org/paper/5cd41d1c31395310c349923869792a5705502d9c",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "5cd41d1c31395310c349923869792a5705502d9c",
+    "doi": "10.1109/tvcg.2017.2744198"
+   },
+   "key": "doi:10.1109/tvcg.2017.2744198",
+   "verified": true,
+   "firstSeen": "2026-12-25T15:20:32Z",
+   "lastSeen": "2026-12-25T15:20:32Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-25T15:20:32Z",
+     "source": "chat",
+     "project": "storyline-interval-repair",
+     "context": "論文 B の 2.2 節。著者公開版で確認、支持",
+     "url": null
+    }
+   ],
+   "title": "On Simultaneous Planar Graph Embeddings",
+   "authors": [
+    "P. Brass",
+    "E. Cenek",
+    "C. Duncan",
+    "A. Efrat",
+    "C. Erten",
+    "D. Ismailescu",
+    "S. Kobourov",
+    "A. Lubiw",
+    "Joseph S. B. Mitchell"
+   ],
+   "year": 2003,
+   "venue": "Workshop on Algorithms and Data Structures",
+   "abstract": null,
+   "tldr": "It is shown how to embed two paths on an n ×n grid, and two caterpillar graphs on a 3n ×3ngrid, and it is shown that it is not always possible to simultaneously embed three paths.",
+   "citationCount": 137,
+   "pdf": "https://doi.org/10.1016/j.comgeo.2006.05.006",
+   "url": "https://www.semanticscholar.org/paper/039d6b671971432e21632d367e44790441db2459",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "039d6b671971432e21632d367e44790441db2459",
+    "doi": "10.1007/978-3-540-45078-8_22"
+   },
+   "key": "doi:10.1007/978-3-540-45078-8_22",
+   "verified": true,
+   "firstSeen": "2026-12-25T15:20:32Z",
+   "lastSeen": "2026-12-25T15:20:32Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-25T15:20:32Z",
+     "source": "chat",
+     "project": "storyline-interval-repair",
+     "context": "論文 B の 2.2 節。出版社版で確認、一部支持（同じ位置は 1 手法のみ）",
+     "url": null
+    }
+   ],
+   "title": "Journal of Graph Algorithms and Applications Simultaneous Graph Drawing: Layout Algorithms and Visualization Schemes",
+   "authors": [
+    "C. Erten",
+    "S. Kobourov",
+    "V. Le",
+    "A. Navabi"
+   ],
+   "year": null,
+   "venue": null,
+   "abstract": null,
+   "tldr": "Three algorithms for simultaneous graph drawing and three visualization schemes are presented based on a modification of the force-directed algorithm that allows us to take into account node weights and edge weights in order to achieve mental map preservation while obtaining individually readable drawings.",
+   "citationCount": 88,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/a35dae660ea962400ba626d44516e5709273b5d0",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "a35dae660ea962400ba626d44516e5709273b5d0"
+   },
+   "key": "s2:a35dae660ea962400ba626d44516e5709273b5d0",
+   "verified": true,
+   "firstSeen": "2026-12-25T15:20:32Z",
+   "lastSeen": "2026-12-25T15:20:32Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-25T15:20:32Z",
+     "source": "chat",
+     "project": "storyline-interval-repair",
+     "context": "論文 B の 2.1 節。雑誌版は未入手、会議版の本文で確認",
+     "url": "https://doi.org/10.1109/2945.981848"
+    }
+   ],
+   "title": "ThemeRiver: Visualizing Thematic Changes in Large Document Collections",
+   "authors": [
+    "S. Havre",
+    "E. Hetzler",
+    "P. Whitney",
+    "L. Nowell"
+   ],
+   "year": 2002,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": null,
+   "tldr": "The ThemeRiver visualization depicts thematic variations over time within a large collection of documents and uses a river metaphor to convey several key notions, allowing a user to discern patterns that suggest relationships or trends.",
+   "citationCount": 823,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/5730dd763625e15a5ab703283bb305f48660f374",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "5730dd763625e15a5ab703283bb305f48660f374",
+    "doi": "10.1109/2945.981848"
+   },
+   "key": "doi:10.1109/2945.981848",
+   "verified": true,
+   "firstSeen": "2026-12-25T15:20:32Z",
+   "lastSeen": "2026-12-25T15:20:32Z"
+  },
   {
    "refs": [
     {
@@ -540,53 +1305,6 @@
   {
    "refs": [
     {
-     "at": "2026-12-03T11:54:39Z",
-     "source": "chat",
-     "project": null,
-     "context": "知覚の文献集め（メンタルマップ）: mental map",
-     "url": "https://doi.org/10.1007/978-3-642-36763-2_42"
-    },
-    {
-     "at": "2026-12-09T07:24:58Z",
-     "source": "chat",
-     "project": "修士論文",
-     "context": "差分表[18]：配置をそろえると読み取りが助かる実験的根拠",
-     "url": "https://doi.org/10.1007/978-3-642-36763-2_42"
-    },
-    {
-     "at": "2026-12-23T22:06:40Z",
-     "source": "chat",
-     "project": null,
-     "context": "メンタルマップ保存の効果が出た実験",
-     "url": null
-    }
-   ],
-   "title": "Mental Map Preservation Helps User Orientation in Dynamic Graphs",
-   "authors": [
-    "D. Archambault",
-    "H. Purchase"
-   ],
-   "year": 2012,
-   "venue": "International Symposium Graph Drawing and Network Visualization",
-   "abstract": null,
-   "tldr": "It is found that preserving the mental map for the tasks tested is significantly faster and produces fewer errors as the number of targets increase, and this result holds.",
-   "citationCount": 82,
-   "pdf": "https://link.springer.com/content/pdf/10.1007%2F978-3-642-36763-2_42.pdf",
-   "url": "https://www.semanticscholar.org/paper/1f2d508b51fce0868eef3dcd95aa1a4e3f880244",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "1f2d508b51fce0868eef3dcd95aa1a4e3f880244",
-    "doi": "10.1007/978-3-642-36763-2_42"
-   },
-   "key": "doi:10.1007/978-3-642-36763-2_42",
-   "verified": true,
-   "firstSeen": "2026-12-03T11:54:39Z",
-   "lastSeen": "2026-12-23T22:06:40Z",
-   "matchedByTitle": true
-  },
-  {
-   "refs": [
-    {
      "at": "2026-12-23T22:06:40Z",
      "source": "chat",
      "project": null,
@@ -807,61 +1525,6 @@
   {
    "refs": [
     {
-     "at": "2026-12-03T11:54:26Z",
-     "source": "chat",
-     "project": null,
-     "context": "知覚の文献集め（メンタルマップ）: animation vs small multiples",
-     "url": "https://doi.org/10.1109/tvcg.2010.78"
-    },
-    {
-     "at": "2026-12-11T07:59:37Z",
-     "source": "chat",
-     "project": null,
-     "context": "動的グラフのメンタルマップ保持の実験（SVEN経由、二次確認）",
-     "url": null
-    },
-    {
-     "at": "2026-12-20T00:29:26Z",
-     "source": "chat",
-     "project": null,
-     "context": "見方（アニメーションと横並び）で配置の要件を分ける先行例",
-     "url": null
-    },
-    {
-     "at": "2026-12-23T22:06:40Z",
-     "source": "chat",
-     "project": null,
-     "context": "メンタルマップ保存の効果が小さかった実験",
-     "url": null
-    }
-   ],
-   "title": "Animation, Small Multiples, and the Effect of Mental Map Preservation in Dynamic Graphs",
-   "authors": [
-    "D. Archambault",
-    "H. Purchase",
-    "Bruno Pinaud"
-   ],
-   "year": 2011,
-   "venue": "IEEE Transactions on Visualization and Computer Graphics",
-   "abstract": null,
-   "tldr": null,
-   "citationCount": 301,
-   "pdf": "https://hal.inria.fr/inria-00472423/file/smallMultAnim.pdf",
-   "url": "https://www.semanticscholar.org/paper/7fa0d8b0090289c00887ef4e66983ba6cfd3d2be",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "7fa0d8b0090289c00887ef4e66983ba6cfd3d2be",
-    "doi": "10.1109/tvcg.2010.78"
-   },
-   "key": "doi:10.1109/tvcg.2010.78",
-   "verified": true,
-   "firstSeen": "2026-12-03T11:54:26Z",
-   "lastSeen": "2026-12-23T22:06:40Z",
-   "matchedByTitle": true
-  },
-  {
-   "refs": [
-    {
      "at": "2026-12-03T08:00:50Z",
      "source": "chat",
      "project": null,
@@ -981,41 +1644,6 @@
    "verified": true,
    "firstSeen": "2026-12-23T22:06:40Z",
    "lastSeen": "2026-12-23T22:06:40Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-23T17:18:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "藤田先生への相談スライド[9]：時間変化するツリーマップの安定性の指標",
-     "url": "https://arxiv.org/abs/1906.06014"
-    }
-   ],
-   "title": "Quantitative Comparison of Time-Dependent Treemaps",
-   "authors": [
-    "Eduardo Vernier",
-    "Max Sondag",
-    "Joao Comba",
-    "Bettina Speckmann",
-    "Alexandru Telea",
-    "Kevin Verbeek"
-   ],
-   "year": 2019,
-   "venue": "arXiv",
-   "abstract": "Rectangular treemaps are often the method of choice to visualize large hierarchical datasets. Nowadays such datasets are available over time, hence there is a need for (a) treemaps that can handle time-dependent data, and (b) corresponding quality criteria that cover both a treemap's visual quality and its stability over time. In recent years a wide variety of (stable) treemapping algorithms has been proposed, with various advantages and limitations. We aim to provide insights to researchers and practitioners to allow them to make an informed choice when selecting a treemapping algorithm for specific applications and data. To this end, we perform an extensive quantitative evaluation of rectangular treemaps for time-dependent data. As part of this evaluation we propose a novel classification scheme for time-dependent datasets. Specifically, we observe that the performance of treemapping algorithms depends on the characteristics of the datasets used. We identify four potential representative features that characterize time-dependent hierarchical datasets and classify all datasets used in our experiments accordingly. We experimentally test the validity of this classification on more than 2000 datasets, and analyze the relative performance of 14 state-of-the-art rectangular treemapping algorithms across varying features. Finally, we visually summarize our results with respect to both visual quality and stability to aid users in making an informed choice among treemapping algorithms. All datasets, metrics, and algorithms are openly available to facilitate reuse and further comparative studies.",
-   "tldr": null,
-   "citationCount": null,
-   "pdf": "https://arxiv.org/pdf/1906.06014",
-   "url": "https://arxiv.org/abs/1906.06014",
-   "metaSource": "arxiv",
-   "ids": {
-    "arxiv": "1906.06014"
-   },
-   "key": "arxiv:1906.06014",
-   "verified": true,
-   "firstSeen": "2026-12-23T17:18:13Z",
-   "lastSeen": "2026-12-23T17:18:13Z"
   },
   {
    "refs": [
@@ -2053,43 +2681,6 @@
    "firstSeen": "2026-12-03T11:42:18Z",
    "lastSeen": "2026-12-20T00:29:26Z",
    "matchedByTitle": true
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-20T00:29:26Z",
-     "source": "chat",
-     "project": null,
-     "context": "並置・重ね合わせなど比較の見方の分類",
-     "url": null
-    }
-   ],
-   "title": "Visual comparison for information visualization",
-   "authors": [
-    "Michael Gleicher",
-    "D. Albers",
-    "R. Walker",
-    "Ilir Jusufi",
-    "C. Hansen",
-    "Jonathan C. Roberts"
-   ],
-   "year": 2011,
-   "venue": "Information Visualization",
-   "abstract": null,
-   "tldr": "This paper proposes a general taxonomy of visual designs for comparison that groups designs into three basic categories, which can be combined, and provides a survey of work in information visualization related to comparison.",
-   "citationCount": 688,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/a5e3cf9f7bfdbc227673a6d8f4d59112f1b5bb3a",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "a5e3cf9f7bfdbc227673a6d8f4d59112f1b5bb3a",
-    "doi": "10.1177/1473871611416549"
-   },
-   "key": "doi:10.1177/1473871611416549",
-   "verified": true,
-   "firstSeen": "2026-12-20T00:29:26Z",
-   "lastSeen": "2026-12-20T00:29:26Z"
   },
   {
    "refs": [
@@ -11492,55 +12083,6 @@
      "source": "chat",
      "project": null,
      "context": "知覚の文献集め（メンタルマップ）: mental map",
-     "url": "https://doi.org/10.1006/jvlc.1995.1010"
-    },
-    {
-     "at": "2026-12-09T07:24:58Z",
-     "source": "chat",
-     "project": "修士論文",
-     "context": "差分表[17]：前後の図をそろえる考え方の出典",
-     "url": "https://doi.org/10.1006/jvlc.1995.1010"
-    },
-    {
-     "at": "2026-12-11T07:59:37Z",
-     "source": "chat",
-     "project": null,
-     "context": "メンタルマップの定義（Misueほか1995、二次確認）",
-     "url": null
-    }
-   ],
-   "title": "Layout Adjustment and the Mental Map",
-   "authors": [
-    "K. Misue",
-    "P. Eades",
-    "W. Lai",
-    "K. Sugiyama"
-   ],
-   "year": 1995,
-   "venue": "Journal of Visual Languages and Computing",
-   "abstract": null,
-   "tldr": "This paper discusses some layout adjustment methods and the preservation of the 'mental map' of the diagram, and two kinds of layout adjustments are described, an algorithm for rearranging a diagram to avoid overlapping nodes and a method aimed at changing the focus of interest of the user without destroying the mental map.",
-   "citationCount": 682,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/8f3ea4c4374a59f2625a68e9498da03195f2efc0",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "8f3ea4c4374a59f2625a68e9498da03195f2efc0",
-    "doi": "10.1006/jvlc.1995.1010"
-   },
-   "key": "doi:10.1006/jvlc.1995.1010",
-   "verified": true,
-   "firstSeen": "2026-12-03T11:54:26Z",
-   "lastSeen": "2026-12-11T07:59:37Z",
-   "matchedByTitle": true
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-03T11:54:26Z",
-     "source": "chat",
-     "project": null,
-     "context": "知覚の文献集め（メンタルマップ）: mental map",
      "url": "https://doi.org/10.1007/978-3-540-70904-6_19"
     },
     {
@@ -17220,39 +17762,6 @@
   {
    "refs": [
     {
-     "at": "2026-12-03T11:58:15Z",
-     "source": "chat",
-     "project": null,
-     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
-     "url": "https://doi.org/10.1371/journal.pone.0008694"
-    }
-   ],
-   "title": "Mapping Change in Large Networks",
-   "authors": [
-    "M. Rosvall",
-    "Carl T. Bergstrom"
-   ],
-   "year": 2008,
-   "venue": "PLoS ONE",
-   "abstract": "Change is a fundamental ingredient of interaction patterns in biology, technology, the economy, and science itself: Interactions within and between organisms change; transportation patterns by air, land, and sea all change; the global financial flow changes; and the frontiers of scientific research change. Networks and clustering methods have become important tools to comprehend instances of these large-scale structures, but without methods to distinguish between real trends and noisy data, these approaches are not useful for studying how networks change. Only if we can assign significance to the partitioning of single networks can we distinguish meaningful structural changes from random fluctuations. Here we show that bootstrap resampling accompanied by significance clustering provides a solution to this problem. To connect changing structures with the changing function of networks, we highlight and summarize the significant structural changes with alluvial diagrams and realize de Solla Price's vision of mapping change in science: studying the citation pattern between about 7000 scientific journals over the past decade, we find that neuroscience has transformed from an interdisciplinary specialty to a mature and stand-alone discipline.",
-   "tldr": "It is shown that bootstrap resampling accompanied by significance clustering provides a solution to the problem of distinguishing meaningful structural changes from random fluctuations and is realized de Solla Price's vision of mapping change in science.",
-   "citationCount": 670,
-   "pdf": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0008694&type=printable",
-   "url": "https://www.semanticscholar.org/paper/3514b60bdde2bbde93f80f193fbc41893b289262",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "3514b60bdde2bbde93f80f193fbc41893b289262",
-    "arxiv": "0812.1242",
-    "doi": "10.1371/journal.pone.0008694"
-   },
-   "key": "arxiv:0812.1242",
-   "verified": true,
-   "firstSeen": "2026-12-03T11:58:15Z",
-   "lastSeen": "2026-12-03T11:58:15Z"
-  },
-  {
-   "refs": [
-    {
      "at": "2026-12-01T15:59:33Z",
      "source": "chat",
      "project": null,
@@ -18647,52 +19156,6 @@
    "verified": true,
    "firstSeen": "2026-12-03T11:54:47Z",
    "lastSeen": "2026-12-03T11:54:47Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-10-26T15:52:54Z",
-     "source": "chat",
-     "project": null,
-     "context": "研究紹介画像の素材。インタラクションで見やすくなる例の根拠（Overview→Zoom/Filter→Details）",
-     "url": null
-    },
-    {
-     "at": "2026-12-03T09:52:09Z",
-     "source": "chat",
-     "project": null,
-     "context": "可視化の経験則ルール5（全体→絞り込み→詳細）の出典",
-     "url": "https://doi.org/10.1109/vl.1996.545307"
-    },
-    {
-     "at": "2026-12-03T11:54:39Z",
-     "source": "chat",
-     "project": null,
-     "context": "知覚の文献集め（対話）: overview first, zoom and filter, details on demand",
-     "url": "https://doi.org/10.1109/vl.1996.545307"
-    }
-   ],
-   "title": "The eyes have it: a task by data type taxonomy for information visualizations",
-   "authors": [
-    "B. Shneiderman"
-   ],
-   "year": 1996,
-   "venue": "Proceedings 1996 IEEE Symposium on Visual Languages",
-   "abstract": null,
-   "tldr": null,
-   "citationCount": 6448,
-   "pdf": "https://drum.lib.umd.edu/bitstreams/5f7e640d-1669-496a-90a5-85737df97e88/download",
-   "url": "https://www.semanticscholar.org/paper/1ca641a3ec2cb3445fd62a4350a73401485603fb",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "1ca641a3ec2cb3445fd62a4350a73401485603fb",
-    "doi": "10.1109/vl.1996.545307"
-   },
-   "key": "doi:10.1109/vl.1996.545307",
-   "verified": true,
-   "firstSeen": "2026-10-26T15:52:54Z",
-   "lastSeen": "2026-12-03T11:54:39Z"
   },
   {
    "refs": [
