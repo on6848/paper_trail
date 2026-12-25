@@ -1,6 +1,37 @@
 {
- "updated": "2026-12-25T18:06:01+00:00",
+ "updated": "2026-12-25T18:07:33+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-25T18:07:03Z",
+     "source": "chat",
+     "project": "master-thesis",
+     "context": "本文確認。既知の組の系列の類似を無作為な組と比べるU・V指標。代表選択や可視化は扱わない。時間軸は年齢",
+     "url": "https://doi.org/10.15195/v8.a3"
+    }
+   ],
+   "title": "Using Sequence Analysis to Quantify How Strongly Life Courses Are Linked",
+   "authors": [
+    "T. Liao"
+   ],
+   "year": 2021,
+   "venue": null,
+   "abstract": "Dyadic or, more generally, polyadic life course sequences can be more associated within dyads or polyads than between randomly assigned dyadic/polyadic member sequences, a phenomenon reflecting the life course principle of linked lives. In this article, I propose a method of U and V measures for quantifying and assessing linked life course trajectories in sequence data. Specifically, I compare the sequence distance between members of an observed dyad/polyad against a set of randomly generated dyads/polyads. TheU measure quantifies how much greater, in terms of a given distance measure, the members in a dyad/polyad resemble one another than do members of randomly generated dyads/polyads, and the V measure quantifies the degree of linked lives in terms of how much observed dyads/polyads outperform randomized dyads/polyads. I present a simulation study, an empirical study analyzing dyadic family formation sequence data from the Longitudinal Study of Generations, and a random seed sensitivity analysis in the online supplement. Through these analyses, I demonstrate the versatility and usefulness of the proposed method for quantifying linked lives analysis with sequence data. The method has broad applicability to sequence data in life course, business and organizational, and social network research.",
+   "tldr": null,
+   "citationCount": 8,
+   "pdf": "https://sociologicalscience.com/download/vol-8/january/SocSci_v8_48to72.pdf",
+   "url": "https://www.semanticscholar.org/paper/91425f1040920f9cd0239efd38c70b5850896f8e",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "91425f1040920f9cd0239efd38c70b5850896f8e",
+    "doi": "10.15195/v8.a3"
+   },
+   "key": "doi:10.15195/v8.a3",
+   "verified": true,
+   "firstSeen": "2026-12-25T18:07:03Z",
+   "lastSeen": "2026-12-25T18:07:03Z"
+  },
   {
    "refs": [
     {
