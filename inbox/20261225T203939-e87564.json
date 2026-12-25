@@ -1,0 +1,61 @@
+[
+ {
+  "url": "10.1109/vast.2017.8585487",
+  "title": "The \"y\" of it Matters, Even for Storyline Visualization",
+  "context": "PDFで本文確認。直線が一定の状態を意味するという利用者の思い込みと誤解を報告。y に一貫した意味を持たせるよう推奨",
+  "project": "storyline-line-motion-meaning",
+  "tags": [
+   "storyline",
+   "ユーザー評価"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T20:39:26Z"
+ },
+ {
+  "url": "10.1109/tvcg.2012.212",
+  "title": "Design Considerations for Optimizing Storyline Visualizations",
+  "context": "PDFで本文確認。原則 3 により逸脱を社会的な変化として直接解釈できると明記。場所をスロットに割り当てる拡張あり",
+  "project": "storyline-line-motion-meaning",
+  "tags": [
+   "storyline",
+   "レイアウト手法"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T20:39:26Z"
+ },
+ {
+  "url": "10.1109/tvcg.2018.2864899",
+  "title": "iStoryline: Effective Convergence to Hand-drawn Storylines",
+  "context": "PDFで本文確認。wiggle と余白は理解を高めると明言。StoryFlow は直線を好み豊かな情報を表せないと批判",
+  "project": "storyline-line-motion-meaning",
+  "tags": [
+   "storyline",
+   "レイアウト手法"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T20:39:26Z"
+ },
+ {
+  "url": "",
+  "title": "Software Evolution Storylines",
+  "context": "PDFで該当箇所確認。規則 3「既存の管は y 位置をほとんど変えない」",
+  "project": "storyline-line-motion-meaning",
+  "tags": [
+   "storyline"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T20:39:26Z"
+ },
+ {
+  "url": "",
+  "title": "Examining the Effectiveness of Storyline Visualisation for Understanding Wargame Scenarios: A Pilot Study",
+  "context": "PDFで冒頭確認。領域を縦軸に割り当てた Storyline と地図の比較、4 人の予備実験",
+  "project": "storyline-line-motion-meaning",
+  "tags": [
+   "storyline",
+   "ユーザー評価"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T20:39:26Z"
+ }
+]
