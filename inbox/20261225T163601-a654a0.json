@@ -1,0 +1,79 @@
+[
+ {
+  "url": "2210.11528",
+  "title": "Unsupervised Text Deidentification",
+  "context": "ランダム伏せ字のWikipedia人物記事から人物を特定する再識別モデル",
+  "project": "",
+  "tags": [
+   "匿名化"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T16:35:50Z"
+ },
+ {
+  "url": "2505.12859",
+  "title": "Re-identification of De-identified Documents with Autoregressive Infilling",
+  "context": "伏せ字化文書の再識別攻撃の関連研究",
+  "project": "",
+  "tags": [
+   "匿名化"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T16:35:50Z"
+ },
+ {
+  "url": "2510.09184",
+  "title": "Stronger Re-identification Attacks through Reasoning and Aggregation",
+  "context": "伏せ字化文書の再識別攻撃の関連研究",
+  "project": "",
+  "tags": [
+   "匿名化"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T16:35:50Z"
+ },
+ {
+  "url": "2505.16548",
+  "title": "Incremental Sequence Classification with Temporal Consistency",
+  "context": "要素が順に開示される系列の逐次分類",
+  "project": "",
+  "tags": [
+   "逐次分類"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T16:35:50Z"
+ },
+ {
+  "url": "2402.00857",
+  "title": "Early Time Classification with Accumulated Accuracy Gap Control",
+  "context": "入力を全部読まずに分類を打ち切る早期分類",
+  "project": "",
+  "tags": [
+   "逐次分類"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T16:35:50Z"
+ },
+ {
+  "url": "2601.20671",
+  "title": "Overview of the TREC 2025 Tip-of-the-Tongue track",
+  "context": "曖昧な記述から既知項目を特定する検索タスク",
+  "project": "",
+  "tags": [
+   "情報検索"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T16:35:50Z"
+ },
+ {
+  "url": "2610.13948",
+  "title": "Can Language Models Play the Wikipedia Game?",
+  "context": "Wikipediaゲームの研究だがリンク移動課題で伏せ字とは別",
+  "project": "",
+  "tags": [
+   "情報検索"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T16:35:50Z"
+ }
+]
