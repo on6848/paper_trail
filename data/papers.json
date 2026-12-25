@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T21:03:59+00:00",
+ "updated": "2026-12-25T21:08:32+00:00",
  "papers": [
   {
    "refs": [
@@ -65,6 +65,13 @@
      "project": "storyline-line-motion-meaning",
      "context": "要旨と検索結果のみ確認。場所を y 軸に割り当て、順序は人の移動から決める。地理の順かは未確認",
      "url": "https://doi.org/10.1016/j.cag.2025.104166"
+    },
+    {
+     "at": "2026-12-25T21:07:45Z",
+     "source": "chat",
+     "project": "storyline-line-motion-meaning",
+     "context": "PDFで本文確認。y 軸の場所には固有の順序がないと述べ、人の移動から求めた論理的な距離で並べる。地理の順ではない",
+     "url": "https://doi.org/10.1016/j.cag.2025.104166"
     }
    ],
    "title": "Stratiline: A visualization system based on stratified storyline",
@@ -88,7 +95,155 @@
    "key": "doi:10.1016/j.cag.2025.104166",
    "verified": true,
    "firstSeen": "2026-12-01T15:59:25Z",
-   "lastSeen": "2026-12-25T21:02:48Z"
+   "lastSeen": "2026-12-25T21:07:45Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T21:07:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "TVCG 2022。地図とstorylineの統合",
+     "url": null
+    },
+    {
+     "at": "2026-09-29T21:12:24Z",
+     "source": "chat",
+     "project": null,
+     "context": "要約:storylineに地図情報を統合。新規性:時間と場所を1つのビューで扱う設計の選択肢を整理し提示",
+     "url": null
+    },
+    {
+     "at": "2026-09-30T03:52:35Z",
+     "source": "chat",
+     "project": null,
+     "context": "たぐり×storyline。劇場の位置と地域の粒度を扱う案の先行研究",
+     "url": "https://doi.org/10.1109/tvcg.2022.3209480"
+    },
+    {
+     "at": "2026-12-01T15:59:25Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（地図との統合）",
+     "url": "https://doi.org/10.1109/tvcg.2022.3209480"
+    },
+    {
+     "at": "2026-12-09T07:24:58Z",
+     "source": "chat",
+     "project": "修士論文",
+     "context": "差分表[14]：地理を扱うが地理の粒度は扱わない",
+     "url": "https://doi.org/10.1109/tvcg.2022.3209480"
+    },
+    {
+     "at": "2026-12-17T11:13:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "地図を組み込む Storyline。場所の扱いの関連研究",
+     "url": null
+    },
+    {
+     "at": "2026-12-20T01:40:27Z",
+     "source": "chat",
+     "project": "storyline",
+     "context": "複数粒度の場所を扱う案の新規性の点検で出た",
+     "url": "https://doi.org/10.1109/tvcg.2022.3209480"
+    },
+    {
+     "at": "2026-12-25T14:25:47Z",
+     "source": "chat",
+     "project": "storyline-line-motion-meaning",
+     "context": "草稿 2 章で引用。地理を扱う次の課題の関連研究、本文は未確認",
+     "url": null
+    },
+    {
+     "at": "2026-12-25T21:02:48Z",
+     "source": "chat",
+     "project": "storyline-line-motion-meaning",
+     "context": "要約のみ確認。Storyline は地理的な方向や範囲を伝えないと問題を述べ、地図の統合で対処。水準 3〜4 の問題設定の先例",
+     "url": "https://doi.org/10.1109/tvcg.2022.3209480"
+    },
+    {
+     "at": "2026-12-25T21:07:45Z",
+     "source": "chat",
+     "project": "storyline-line-motion-meaning",
+     "context": "PDFで本文確認。y 軸に空間を縮める設計は距離を示せるが横方向の方角と隣接が分からないと述べ、地図を選ぶ",
+     "url": "https://doi.org/10.1109/tvcg.2022.3209480"
+    }
+   ],
+   "title": "Geo-Storylines: Integrating Maps into Storyline Visualizations",
+   "authors": [
+    "G. Hulstein",
+    "Vanessa Peña-Araya",
+    "A. Bezerianos"
+   ],
+   "year": 2022,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": "Storyline visualizations are a powerful way to compactly visualize how the relationships between people evolve over time. Real-world relationships often also involve space, for example the cities that two political rivals visited together or alone over the years. By default, Storyline visualizations only show implicitly geospatial co-occurrence between people (drawn as lines), by bringing their lines together. Even the few designs that do explicitly show geographic locations only do so in abstract ways (e.g., annotations) and do not communicate geospatial information, such as the direction or extent of their political campains. We introduce Geo-Storylines, a collection of visualisation designs that integrate geospatial context into Storyline visualizations, using different strategies for compositing time and space. Our contribution is twofold. First, we present the results of a sketching workshop with 11 participants, that we used to derive a design space for integrating maps into Storylines. Second, by analyzing the strengths and weaknesses of the potential designs of the design space in terms of legibility and ability to scale to multiple relationships, we extract the three most promising: Time Glyphs, Coordinated Views, and Map Glyphs. We compare these three techniques first in a controlled study with 18 participants, under five different geospatial tasks and two maps of different complexity. We additionally collected informal feedback about their usefulness from domain experts in data journalism. Our results indicate that, as expected, detailed performance depends on the task. Nevertheless, Coordinated Views remain a highly effective and preferred technique across the board.",
+   "tldr": null,
+   "citationCount": 22,
+   "pdf": "https://inria.hal.science/hal-03752409v1/document",
+   "url": "https://www.semanticscholar.org/paper/11e484c15e81f9ec16fb025ea180afefd7d06e1d",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "11e484c15e81f9ec16fb025ea180afefd7d06e1d",
+    "doi": "10.1109/tvcg.2022.3209480"
+   },
+   "key": "doi:10.1109/tvcg.2022.3209480",
+   "verified": true,
+   "firstSeen": "2026-09-29T21:07:13Z",
+   "lastSeen": "2026-12-25T21:07:45Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-17T11:26:10Z",
+     "source": "chat",
+     "project": null,
+     "context": "ネットワークの階層を y 軸に符号化する例として Arendt 2017 が引用",
+     "url": null
+    },
+    {
+     "at": "2026-12-19T12:18:51Z",
+     "source": "chat",
+     "project": null,
+     "context": "階層の入れ子の箱を y 軸に固定する先行研究として確認",
+     "url": "https://doi.org/10.1109/vizsec.2016.7739586"
+    },
+    {
+     "at": "2026-12-25T21:07:45Z",
+     "source": "chat",
+     "project": "storyline-line-motion-meaning",
+     "context": "第 1 の論文の審査記録経由。階層に沿う入れ子の領域を y 軸に固定する先例。水準 2 の位置づけに必要。本文未確認",
+     "url": null
+    }
+   ],
+   "title": "Visually guided flow tracking in software-defined networking",
+   "authors": [
+    "Tobias Post",
+    "T. Wischgoll",
+    "Adam R. Bryant",
+    "B. Hamann",
+    "Paul Muller",
+    "H. Hagen"
+   ],
+   "year": 2016,
+   "venue": "Visualization for Computer Security",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 2,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/002b5988e408347a7a15a31e214175fee7dd3600",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "002b5988e408347a7a15a31e214175fee7dd3600",
+    "doi": "10.1109/vizsec.2016.7739586"
+   },
+   "key": "doi:10.1109/vizsec.2016.7739586",
+   "verified": true,
+   "firstSeen": "2026-12-17T11:26:10Z",
+   "lastSeen": "2026-12-25T21:07:45Z"
   },
   {
    "refs": [
@@ -240,96 +395,6 @@
    "firstSeen": "2026-09-29T21:07:13Z",
    "lastSeen": "2026-12-25T21:02:48Z",
    "matchedByTitle": true
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-09-29T21:07:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "TVCG 2022。地図とstorylineの統合",
-     "url": null
-    },
-    {
-     "at": "2026-09-29T21:12:24Z",
-     "source": "chat",
-     "project": null,
-     "context": "要約:storylineに地図情報を統合。新規性:時間と場所を1つのビューで扱う設計の選択肢を整理し提示",
-     "url": null
-    },
-    {
-     "at": "2026-09-30T03:52:35Z",
-     "source": "chat",
-     "project": null,
-     "context": "たぐり×storyline。劇場の位置と地域の粒度を扱う案の先行研究",
-     "url": "https://doi.org/10.1109/tvcg.2022.3209480"
-    },
-    {
-     "at": "2026-12-01T15:59:25Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（地図との統合）",
-     "url": "https://doi.org/10.1109/tvcg.2022.3209480"
-    },
-    {
-     "at": "2026-12-09T07:24:58Z",
-     "source": "chat",
-     "project": "修士論文",
-     "context": "差分表[14]：地理を扱うが地理の粒度は扱わない",
-     "url": "https://doi.org/10.1109/tvcg.2022.3209480"
-    },
-    {
-     "at": "2026-12-17T11:13:52Z",
-     "source": "chat",
-     "project": null,
-     "context": "地図を組み込む Storyline。場所の扱いの関連研究",
-     "url": null
-    },
-    {
-     "at": "2026-12-20T01:40:27Z",
-     "source": "chat",
-     "project": "storyline",
-     "context": "複数粒度の場所を扱う案の新規性の点検で出た",
-     "url": "https://doi.org/10.1109/tvcg.2022.3209480"
-    },
-    {
-     "at": "2026-12-25T14:25:47Z",
-     "source": "chat",
-     "project": "storyline-line-motion-meaning",
-     "context": "草稿 2 章で引用。地理を扱う次の課題の関連研究、本文は未確認",
-     "url": null
-    },
-    {
-     "at": "2026-12-25T21:02:48Z",
-     "source": "chat",
-     "project": "storyline-line-motion-meaning",
-     "context": "要約のみ確認。Storyline は地理的な方向や範囲を伝えないと問題を述べ、地図の統合で対処。水準 3〜4 の問題設定の先例",
-     "url": "https://doi.org/10.1109/tvcg.2022.3209480"
-    }
-   ],
-   "title": "Geo-Storylines: Integrating Maps into Storyline Visualizations",
-   "authors": [
-    "G. Hulstein",
-    "Vanessa Peña-Araya",
-    "A. Bezerianos"
-   ],
-   "year": 2022,
-   "venue": "IEEE Transactions on Visualization and Computer Graphics",
-   "abstract": "Storyline visualizations are a powerful way to compactly visualize how the relationships between people evolve over time. Real-world relationships often also involve space, for example the cities that two political rivals visited together or alone over the years. By default, Storyline visualizations only show implicitly geospatial co-occurrence between people (drawn as lines), by bringing their lines together. Even the few designs that do explicitly show geographic locations only do so in abstract ways (e.g., annotations) and do not communicate geospatial information, such as the direction or extent of their political campains. We introduce Geo-Storylines, a collection of visualisation designs that integrate geospatial context into Storyline visualizations, using different strategies for compositing time and space. Our contribution is twofold. First, we present the results of a sketching workshop with 11 participants, that we used to derive a design space for integrating maps into Storylines. Second, by analyzing the strengths and weaknesses of the potential designs of the design space in terms of legibility and ability to scale to multiple relationships, we extract the three most promising: Time Glyphs, Coordinated Views, and Map Glyphs. We compare these three techniques first in a controlled study with 18 participants, under five different geospatial tasks and two maps of different complexity. We additionally collected informal feedback about their usefulness from domain experts in data journalism. Our results indicate that, as expected, detailed performance depends on the task. Nevertheless, Coordinated Views remain a highly effective and preferred technique across the board.",
-   "tldr": null,
-   "citationCount": 22,
-   "pdf": "https://inria.hal.science/hal-03752409v1/document",
-   "url": "https://www.semanticscholar.org/paper/11e484c15e81f9ec16fb025ea180afefd7d06e1d",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "11e484c15e81f9ec16fb025ea180afefd7d06e1d",
-    "doi": "10.1109/tvcg.2022.3209480"
-   },
-   "key": "doi:10.1109/tvcg.2022.3209480",
-   "verified": true,
-   "firstSeen": "2026-09-29T21:07:13Z",
-   "lastSeen": "2026-12-25T21:02:48Z"
   },
   {
    "refs": [
@@ -6418,50 +6483,6 @@
    "key": "doi:10.1111/j.1467-8659.2011.01955.x",
    "verified": true,
    "firstSeen": "2026-09-29T21:11:08Z",
-   "lastSeen": "2026-12-19T12:18:51Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-17T11:26:10Z",
-     "source": "chat",
-     "project": null,
-     "context": "ネットワークの階層を y 軸に符号化する例として Arendt 2017 が引用",
-     "url": null
-    },
-    {
-     "at": "2026-12-19T12:18:51Z",
-     "source": "chat",
-     "project": null,
-     "context": "階層の入れ子の箱を y 軸に固定する先行研究として確認",
-     "url": "https://doi.org/10.1109/vizsec.2016.7739586"
-    }
-   ],
-   "title": "Visually guided flow tracking in software-defined networking",
-   "authors": [
-    "Tobias Post",
-    "T. Wischgoll",
-    "Adam R. Bryant",
-    "B. Hamann",
-    "Paul Muller",
-    "H. Hagen"
-   ],
-   "year": 2016,
-   "venue": "Visualization for Computer Security",
-   "abstract": null,
-   "tldr": null,
-   "citationCount": 2,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/002b5988e408347a7a15a31e214175fee7dd3600",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "002b5988e408347a7a15a31e214175fee7dd3600",
-    "doi": "10.1109/vizsec.2016.7739586"
-   },
-   "key": "doi:10.1109/vizsec.2016.7739586",
-   "verified": true,
-   "firstSeen": "2026-12-17T11:26:10Z",
    "lastSeen": "2026-12-19T12:18:51Z"
   },
   {
