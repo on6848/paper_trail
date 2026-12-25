@@ -1,0 +1,14 @@
+[
+ {
+  "url": "10.5220/0002300400620069",
+  "title": "Summarizing Sets of Categorical Sequences: Selecting and Visualizing Representative Sequences",
+  "context": "本文確認。代表系列を被覆率で選ぶ。系列は独立に扱い、同時に同じ状態にいた関係は基準にない。読み取り実験なし",
+  "project": "master-thesis",
+  "tags": [
+   "storyline周辺",
+   "可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T18:02:18Z"
+ }
+]
