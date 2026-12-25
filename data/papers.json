@@ -1,6 +1,643 @@
 {
- "updated": "2026-12-25T20:32:28+00:00",
+ "updated": "2026-12-25T20:40:32+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T21:07:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Arendt & Pirrung 2017。縦位置の意味づけに関する研究",
+     "url": null
+    },
+    {
+     "at": "2026-12-01T15:59:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（縦軸の意味づけ）",
+     "url": "https://doi.org/10.1109/vast.2017.8585487"
+    },
+    {
+     "at": "2026-12-03T08:01:56Z",
+     "source": "chat",
+     "project": null,
+     "context": "SVEN（Arendt & Pirrung 2017）。無料で動く基準の候補",
+     "url": "https://doi.org/10.1109/vast.2017.8585487"
+    },
+    {
+     "at": "2026-12-03T08:20:28Z",
+     "source": "chat",
+     "project": null,
+     "context": "SVENの論文。起案者からPDF。線の間隔などは未記載",
+     "url": "https://doi.org/10.1109/vast.2017.8585487"
+    },
+    {
+     "at": "2026-12-03T10:37:06Z",
+     "source": "chat",
+     "project": null,
+     "context": "SVENを論文5.1節どおりに作り直し、1段目144本で動かした",
+     "url": "https://doi.org/10.1109/vast.2017.8585487"
+    },
+    {
+     "at": "2026-12-03T12:23:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "序論の下書きで、縦位置の影響とSVENの出典として引用",
+     "url": "https://doi.org/10.1109/vast.2017.8585487"
+    },
+    {
+     "at": "2026-12-11T08:50:59Z",
+     "source": "chat",
+     "project": null,
+     "context": "総説 Table 2 の Limit Whitespace の行の文献",
+     "url": "https://doi.org/10.1109/vast.2017.8585487"
+    },
+    {
+     "at": "2026-12-17T11:13:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "場所の高さを一定にする Storyline の先行研究（利用者実験あり）",
+     "url": "https://doi.org/10.1109/vast.2017.8585487"
+    },
+    {
+     "at": "2026-12-19T12:18:51Z",
+     "source": "chat",
+     "project": null,
+     "context": "著者のコードで配置を再現し、提案手法と比較",
+     "url": "https://doi.org/10.1109/vast.2017.8585487"
+    },
+    {
+     "at": "2026-12-22T00:05:13Z",
+     "source": "chat",
+     "project": "storyline-vlm",
+     "context": "文献担当の定期調査（2026-12-22）の候補",
+     "url": "https://doi.org/10.1109/VAST.2017.8585487](https://doi.org/10.1109/VAST.2017.8585487"
+    },
+    {
+     "at": "2026-12-23T04:21:40Z",
+     "source": "chat",
+     "project": null,
+     "context": "藤田先生への相談スライド：縦の位置を固定する先行研究として追加",
+     "url": "https://doi.org/10.1109/vast.2017.8585487"
+    },
+    {
+     "at": "2026-12-24T00:03:14Z",
+     "source": "chat",
+     "project": null,
+     "context": "利用者実験の課題の作り方と、除外した設問の基準を参照",
+     "url": "https://doi.org/10.1109/vast.2017.8585487"
+    },
+    {
+     "at": "2026-12-25T03:02:21Z",
+     "source": "chat",
+     "project": null,
+     "context": "修士論文の残作業の整理：y 座標の決め方と読者での実験の参考",
+     "url": "https://doi.org/10.1109/vast.2017.8585487"
+    },
+    {
+     "at": "2026-12-25T14:25:47Z",
+     "source": "chat",
+     "project": "storyline-line-motion-meaning",
+     "context": "地理順の配置との比較対象。地方が南北逆に並ぶ傾向を確認",
+     "url": "https://doi.org/10.1109/vast.2017.8585487"
+    },
+    {
+     "at": "2026-12-25T14:57:01Z",
+     "source": "chat",
+     "project": "storyline-interval-repair",
+     "context": "論文 B の図 2 (b) と配置一貫度の比較対象（0.67）",
+     "url": "https://doi.org/10.1109/vast.2017.8585487"
+    },
+    {
+     "at": "2026-12-25T17:29:10Z",
+     "source": "chat",
+     "project": "storyline-line-motion-meaning",
+     "context": "新規性の確認：最も近い先行研究。配置間の成績差を示すが場面ごとの誤読は未確認",
+     "url": "https://doi.org/10.1109/vast.2017.8585487"
+    },
+    {
+     "at": "2026-12-25T20:28:30Z",
+     "source": "chat",
+     "project": null,
+     "context": "藤田先生からの想定質問：配置の違いが読み取りに効くことの先行研究として挙げた",
+     "url": "https://doi.org/10.1109/vast.2017.8585487"
+    },
+    {
+     "at": "2026-12-25T20:30:02Z",
+     "source": "chat",
+     "project": null,
+     "context": "藤田先生への答え方：配置で成績が変わった先行研究として引用（本文未確認）",
+     "url": "https://doi.org/10.1109/vast.2017.8585487"
+    },
+    {
+     "at": "2026-12-25T20:39:26Z",
+     "source": "chat",
+     "project": "storyline-line-motion-meaning",
+     "context": "PDFで本文確認。直線が一定の状態を意味するという利用者の思い込みと誤解を報告。y に一貫した意味を持たせるよう推奨",
+     "url": "https://doi.org/10.1109/vast.2017.8585487"
+    }
+   ],
+   "title": "The “y” of it Matters, Even for Storyline Visualization",
+   "authors": [
+    "Dustin Arendt",
+    "M. Pirrung"
+   ],
+   "year": 2017,
+   "venue": "IEEE Conference on Visual Analytics Science and Technology",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 25,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/b25f098e7c1411d99797f0e558cb1c906c0bdd59",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "b25f098e7c1411d99797f0e558cb1c906c0bdd59",
+    "doi": "10.1109/vast.2017.8585487"
+   },
+   "key": "doi:10.1109/vast.2017.8585487",
+   "verified": true,
+   "firstSeen": "2026-09-29T21:07:13Z",
+   "lastSeen": "2026-12-25T20:39:26Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T20:50:20Z",
+     "source": "chat",
+     "project": null,
+     "context": "源氏物語の可視化案でストーリーライン図の代表例として紹介",
+     "url": null
+    },
+    {
+     "at": "2026-09-29T21:07:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Tanahashi & Ma 2012。レイアウト最適化の基準を整理した古典",
+     "url": "https://doi.org/10.1109/tvcg.2012.212"
+    },
+    {
+     "at": "2026-12-01T15:59:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（交差・波打ち・余白の3基準を定式化）",
+     "url": "https://doi.org/10.1109/tvcg.2012.212"
+    },
+    {
+     "at": "2026-12-02T11:56:16Z",
+     "source": "chat",
+     "project": null,
+     "context": "XKCD風の図からセッション所属を読む課題の、セッション定義の根拠",
+     "url": null
+    },
+    {
+     "at": "2026-12-02T18:21:25Z",
+     "source": "chat",
+     "project": "Storyline研究",
+     "context": "交差・揺れ・余白の3基準の出典（Tanahashi & Ma, VIS 2012）",
+     "url": null
+    },
+    {
+     "at": "2026-12-03T08:00:50Z",
+     "source": "chat",
+     "project": null,
+     "context": "StoryFlowの比較相手・データの出典。線の間隔などの決め方を確認",
+     "url": "https://doi.org/10.1109/tvcg.2012.212"
+    },
+    {
+     "at": "2026-12-03T11:03:43Z",
+     "source": "chat",
+     "project": null,
+     "context": "背景の contour で場所・出来事を囲む描き方の元（StoryFlow が引用）",
+     "url": null
+    },
+    {
+     "at": "2026-12-03T12:23:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "序論の下書きで、Storyline可視化の定義として引用",
+     "url": null
+    },
+    {
+     "at": "2026-12-03T13:48:02Z",
+     "source": "chat",
+     "project": null,
+     "context": "急所2: 実データ（Star Wars・Matrix・Inception）の出どころ",
+     "url": "https://doi.org/10.1109/tvcg.2012.212"
+    },
+    {
+     "at": "2026-12-04T03:44:16Z",
+     "source": "chat",
+     "project": null,
+     "context": "storylineの最適化手法の整理（遺伝的アルゴリズム）",
+     "url": "https://doi.org/10.1109/tvcg.2012.212"
+    },
+    {
+     "at": "2026-12-06T04:53:40Z",
+     "source": "chat",
+     "project": "Storyline AI",
+     "context": "線幅・間隔の値の確認先（本文未確認）",
+     "url": "https://doi.org/10.1109/tvcg.2012.212"
+    },
+    {
+     "at": "2026-12-09T01:47:48Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline の図の質を交差・揺れ・余白で測る前例（難しさの軸の候補）",
+     "url": null
+    },
+    {
+     "at": "2026-12-09T02:07:35Z",
+     "source": "chat",
+     "project": null,
+     "context": "線の間隔の値を書いていないことの確認",
+     "url": "https://doi.org/10.1109/tvcg.2012.212"
+    },
+    {
+     "at": "2026-12-09T07:24:58Z",
+     "source": "chat",
+     "project": "修士論文",
+     "context": "差分表[2]：重み付き和の多目的最適化の先例",
+     "url": "https://doi.org/10.1109/tvcg.2012.212"
+    },
+    {
+     "at": "2026-12-11T06:50:02Z",
+     "source": "chat",
+     "project": null,
+     "context": "第1章の既存研究：交差・wiggle・余白の設計の考え方",
+     "url": null
+    },
+    {
+     "at": "2026-12-11T08:50:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "隣接・非隣接の基準と slot（総説経由）",
+     "url": "https://doi.org/10.1109/tvcg.2012.212"
+    },
+    {
+     "at": "2026-12-11T10:11:01Z",
+     "source": "chat",
+     "project": null,
+     "context": "修論1.4既存研究：原典PDFを入手できず二次資料で記述",
+     "url": "https://doi.org/10.1109/tvcg.2012.212"
+    },
+    {
+     "at": "2026-12-11T10:53:03Z",
+     "source": "chat",
+     "project": null,
+     "context": "修論1.4既存研究：原典PDFで1ページ資料を書き直し",
+     "url": "https://doi.org/10.1109/tvcg.2012.212"
+    },
+    {
+     "at": "2026-12-14T17:09:33Z",
+     "source": "chat",
+     "project": "修士論文",
+     "context": "修論計画の付録F：遺伝的アルゴリズムによるStoryline配置の例",
+     "url": "https://doi.org/10.1109/tvcg.2012.212"
+    },
+    {
+     "at": "2026-12-15T20:29:21Z",
+     "source": "chat",
+     "project": null,
+     "context": "Star Wars データでの再現・比較の対象",
+     "url": "https://doi.org/10.1109/tvcg.2012.212"
+    },
+    {
+     "at": "2026-12-25T20:39:26Z",
+     "source": "chat",
+     "project": "storyline-line-motion-meaning",
+     "context": "PDFで本文確認。原則 3 により逸脱を社会的な変化として直接解釈できると明記。場所をスロットに割り当てる拡張あり",
+     "url": "https://doi.org/10.1109/tvcg.2012.212"
+    }
+   ],
+   "title": "Design Considerations for Optimizing Storyline Visualizations",
+   "authors": [
+    "Yuzuru Tanahashi",
+    "K. Ma"
+   ],
+   "year": 2012,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 215,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/a88d7d5bed8f7b30b5ac50a1b250000ec4913f66",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "a88d7d5bed8f7b30b5ac50a1b250000ec4913f66",
+    "doi": "10.1109/tvcg.2012.212"
+   },
+   "key": "doi:10.1109/tvcg.2012.212",
+   "verified": true,
+   "firstSeen": "2026-09-29T20:50:20Z",
+   "lastSeen": "2026-12-25T20:39:26Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T21:07:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Ogawa & Ma 2010。storyline可視化を最初に論文化した研究",
+     "url": null
+    },
+    {
+     "at": "2026-09-29T21:12:24Z",
+     "source": "chat",
+     "project": null,
+     "context": "要約:開発履歴から開発者の協力関係を時系列で表示。新規性:xkcd型storylineを初めて自動生成し論文化",
+     "url": null
+    },
+    {
+     "at": "2026-12-01T15:59:25Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（最初期の自動生成）",
+     "url": "https://doi.org/10.1145/1879211.1879219"
+    },
+    {
+     "at": "2026-12-03T08:00:50Z",
+     "source": "chat",
+     "project": null,
+     "context": "StoryFlowが下敷きにした初期のストーリーライン手法",
+     "url": null
+    },
+    {
+     "at": "2026-12-11T06:50:02Z",
+     "source": "chat",
+     "project": null,
+     "context": "第1章の既存研究：自動配置の初期の例",
+     "url": null
+    },
+    {
+     "at": "2026-12-11T08:50:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "線を隣接させ群を離す最初の規則（総説経由）",
+     "url": "https://doi.org/10.1145/1879211.1879219"
+    },
+    {
+     "at": "2026-12-11T10:11:01Z",
+     "source": "chat",
+     "project": null,
+     "context": "修論1.4既存研究：原典で概要・手法・課題を確認",
+     "url": "https://doi.org/10.1145/1879211.1879219"
+    },
+    {
+     "at": "2026-12-14T14:17:51Z",
+     "source": "chat",
+     "project": null,
+     "context": "相関図で「拡張した」の向きを確認（Movie narrative charts を拡張）",
+     "url": null
+    },
+    {
+     "at": "2026-12-15T20:29:21Z",
+     "source": "chat",
+     "project": null,
+     "context": "Tanahashi 論文の文献[25]。ラベル規則と配置ヒューリスティックの再現対象",
+     "url": null
+    },
+    {
+     "at": "2026-12-25T20:39:26Z",
+     "source": "chat",
+     "project": "storyline-line-motion-meaning",
+     "context": "PDFで該当箇所確認。規則 3「既存の管は y 位置をほとんど変えない」",
+     "url": null
+    }
+   ],
+   "title": "Software evolution storylines",
+   "authors": [
+    "Michael Ogawa",
+    "K. Ma"
+   ],
+   "year": 2010,
+   "venue": "Software Visualization",
+   "abstract": null,
+   "tldr": "The software evolution storylines technique draws inspiration from XKCD's \"Movie Narrative Charts\" and the aesthetic design of metro maps to produce a visualization that shows more detail than animated software histories, but keeps the same focus on aesthetics and presentation.",
+   "citationCount": 151,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/93b20637a8fb4ef3db785e8bc618bfe051c779eb",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "93b20637a8fb4ef3db785e8bc618bfe051c779eb",
+    "doi": "10.1145/1879211.1879219"
+   },
+   "key": "doi:10.1145/1879211.1879219",
+   "verified": true,
+   "firstSeen": "2026-09-29T21:07:13Z",
+   "lastSeen": "2026-12-25T20:39:26Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T21:07:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Tang et al. 2018。手描き風レイアウトへのインタラクティブ調整",
+     "url": "https://doi.org/10.1109/tvcg.2018.2864899"
+    },
+    {
+     "at": "2026-09-29T21:17:08Z",
+     "source": "chat",
+     "project": null,
+     "context": "要約:ユーザー操作を制約として最適化に取り込む。新規性:手描きに近いstorylineへ対話的に収束させる仕組み",
+     "url": "https://www.semanticscholar.org/paper/0b0549975c366abac203294099da2e3ac9e87172"
+    },
+    {
+     "at": "2026-12-01T15:59:25Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（オーサリング）",
+     "url": "https://doi.org/10.1109/tvcg.2018.2864899"
+    },
+    {
+     "at": "2026-12-02T10:10:42Z",
+     "source": "chat",
+     "project": "Storyline可視化",
+     "context": "セッション定義・編集の比較（本文未読）",
+     "url": "https://doi.org/10.1109/tvcg.2018.2864899"
+    },
+    {
+     "at": "2026-12-02T21:15:00Z",
+     "source": "chat",
+     "project": null,
+     "context": "自動配置と手描きの違い（手描きは滑らか）の根拠",
+     "url": "https://doi.org/10.1109/tvcg.2018.2864899"
+    },
+    {
+     "at": "2026-12-03T09:02:56Z",
+     "source": "chat",
+     "project": null,
+     "context": "StoryFlowのコードを含むリポジトリ。利用者の並べ直しの追加",
+     "url": null
+    },
+    {
+     "at": "2026-12-03T11:03:43Z",
+     "source": "chat",
+     "project": null,
+     "context": "手描きで隙間の大きさに意味を持たせる例があるか、次に読む",
+     "url": "https://doi.org/10.1109/tvcg.2018.2864899"
+    },
+    {
+     "at": "2026-12-03T11:13:51Z",
+     "source": "chat",
+     "project": null,
+     "context": "手描きの design space: 関係の近さは Order（並び順）として挙がる",
+     "url": "https://doi.org/10.1109/tvcg.2018.2864899"
+    },
+    {
+     "at": "2026-12-03T12:43:39Z",
+     "source": "chat",
+     "project": "Storyline",
+     "context": "74人の手描きStoryline。表現の意図の見本（xkcd以外）",
+     "url": "https://doi.org/10.1109/tvcg.2018.2864899"
+    },
+    {
+     "at": "2026-12-04T03:44:16Z",
+     "source": "chat",
+     "project": null,
+     "context": "storylineの最適化手法の整理（利用者の制約を加えた最適化）",
+     "url": "https://doi.org/10.1109/tvcg.2018.2864899"
+    },
+    {
+     "at": "2026-12-05T09:08:20Z",
+     "source": "chat",
+     "project": null,
+     "context": "校正の図の線の並び順に使った手法（iStoryline.js）",
+     "url": "https://doi.org/10.1109/tvcg.2018.2864899"
+    },
+    {
+     "at": "2026-12-05T19:34:47Z",
+     "source": "chat",
+     "project": null,
+     "context": "既存研究ボード：手描きのstorylineの描き分け",
+     "url": "https://doi.org/10.1109/tvcg.2018.2864899"
+    },
+    {
+     "at": "2026-12-08T13:00:47Z",
+     "source": "chat",
+     "project": null,
+     "context": "戻る人物の配置: greedySort の重心が隣の列しか見ない原因の特定",
+     "url": "https://doi.org/10.1109/tvcg.2018.2864899"
+    },
+    {
+     "at": "2026-12-09T07:24:58Z",
+     "source": "chat",
+     "project": "修士論文",
+     "context": "差分表[11]：利用者が直接配置を直す。本研究はαで調整",
+     "url": "https://doi.org/10.1109/tvcg.2018.2864899"
+    },
+    {
+     "at": "2026-12-11T06:50:02Z",
+     "source": "chat",
+     "project": null,
+     "context": "第1章の既存研究：手描きの表現の整理",
+     "url": "https://doi.org/10.1109/tvcg.2018.2864899"
+    },
+    {
+     "at": "2026-12-11T08:50:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "C1・C2 の出典と Scaling・Bending（総説経由）",
+     "url": "https://doi.org/10.1109/tvcg.2018.2864899"
+    },
+    {
+     "at": "2026-12-11T10:11:01Z",
+     "source": "chat",
+     "project": null,
+     "context": "修論1.4既存研究：原典で予備実験・限界を確認",
+     "url": "https://doi.org/10.1109/tvcg.2018.2864899"
+    },
+    {
+     "at": "2026-12-25T20:39:26Z",
+     "source": "chat",
+     "project": "storyline-line-motion-meaning",
+     "context": "PDFで本文確認。wiggle と余白は理解を高めると明言。StoryFlow は直線を好み豊かな情報を表せないと批判",
+     "url": "https://doi.org/10.1109/tvcg.2018.2864899"
+    }
+   ],
+   "title": "iStoryline: Effective Convergence to Hand-drawn Storylines",
+   "authors": [
+    "Tan Tang",
+    "Sadia Rubab",
+    "Jiewen Lai",
+    "Weiwei Cui",
+    "Ling-Yun Yu",
+    "Ying-Cai Wu"
+   ],
+   "year": 2019,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": "Storyline visualization techniques have progressed significantly to generate illustrations of complex stories automatically. However, the visual layouts of storylines are not enhanced accordingly despite the improvement in the performance and extension of its application area. Existing methods attempt to achieve several shared optimization goals, such as reducing empty space and minimizing line crossings and wiggles. However, these goals do not always produce optimal results when compared to hand-drawn storylines. We conducted a preliminary study to learn how users translate a narrative into a hand-drawn storyline and check whether the visual elements in hand-drawn illustrations can be mapped back to appropriate narrative contexts. We also compared the hand-drawn storylines with storylines generated by the state-of-the-art methods and found they have significant differences. Our findings led to a design space that summarizes 1) how artists utilize narrative elements and 2) the sequence of actions artists follow to portray expressive and attractive storylines. We developed iStoryline, an authoring tool for integrating high-level user interactions into optimization algorithms and achieving a balance between hand-drawn storylines and automatic layouts. iStoryline allows users to create novel storyline visualizations easily according to their preferences by modifying the automatically generated layouts. The effectiveness and usability of iStoryline are studied with qualitative evaluations.",
+   "tldr": null,
+   "citationCount": 60,
+   "pdf": "https://pure.rug.nl/ws/files/81367771/08440828.pdf",
+   "url": "https://www.semanticscholar.org/paper/0b0549975c366abac203294099da2e3ac9e87172",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "0b0549975c366abac203294099da2e3ac9e87172",
+    "doi": "10.1109/tvcg.2018.2864899"
+   },
+   "key": "doi:10.1109/tvcg.2018.2864899",
+   "verified": true,
+   "firstSeen": "2026-09-29T21:07:13Z",
+   "lastSeen": "2026-12-25T20:39:26Z",
+   "matchedByTitle": true
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:57:57Z",
+     "source": "chat",
+     "project": null,
+     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
+     "url": "https://doi.org/10.1145/3726986.3726996"
+    },
+    {
+     "at": "2026-12-03T12:15:09Z",
+     "source": "chat",
+     "project": null,
+     "context": "起案者のPDFで本文確認。N=4参加者内、Q1で141.69s対272.99s、TLX軽い。評価設計を流用可",
+     "url": "https://doi.org/10.1145/3726986.3726996"
+    },
+    {
+     "at": "2026-12-25T20:39:26Z",
+     "source": "chat",
+     "project": "storyline-line-motion-meaning",
+     "context": "PDFで冒頭確認。領域を縦軸に割り当てた Storyline と地図の比較、4 人の予備実験",
+     "url": null
+    }
+   ],
+   "title": "Examining the Effectiveness of Storyline Visualisation for Understanding Wargame Scenarios: A Pilot Study",
+   "authors": [
+    "Andrew Cunningham",
+    "Steven Wark",
+    "Benjamin Volmer",
+    "Marcin Nowina-Krowicki",
+    "Wolfgang Mayer",
+    "S. Underwood",
+    "Greg O'Keefe",
+    "S. Shekh"
+   ],
+   "year": 2024,
+   "venue": "Australasian Computer-Human Interaction Conference",
+   "abstract": "Wargames are a training tool for developing strategic knowledge and approaches to complex situations. Understanding the wargame scenario for review and post-game analysis is an important aspect of the learning process. We have developed a storyline visualisation for a wargame scenario that depicts the units, their actions, and interactions overtime in a single view. We ran a quantitative pilot user study (N = 4) comparing storyline visualisation to the more common geospatial map of approached used for wargame scenarios. Our early pilot results suggest storyline visualisation was both faster and more accurate for complex questions. We also found that participants subjectively rated a lower level of effort required when using the storyline visualisation.",
+   "tldr": "A storyline visualisation for a wargame scenario that depicts the units, their actions, and interactions overtime in a single view, and it is found that participants subjectively rated a lower level of effort required when using the storyline visualisation.",
+   "citationCount": 0,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/bd39f34d3a86eab41e8a387143efad09774f4197",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "bd39f34d3a86eab41e8a387143efad09774f4197",
+    "doi": "10.1145/3726986.3726996"
+   },
+   "key": "doi:10.1145/3726986.3726996",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:57:57Z",
+   "lastSeen": "2026-12-25T20:39:26Z",
+   "matchedByTitle": true
+  },
   {
    "refs": [
     {
@@ -401,154 +1038,41 @@
   {
    "refs": [
     {
-     "at": "2026-09-29T21:07:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Arendt & Pirrung 2017。縦位置の意味づけに関する研究",
-     "url": null
-    },
-    {
      "at": "2026-12-01T15:59:13Z",
      "source": "chat",
      "project": null,
-     "context": "Storyline可視化の網羅調査（縦軸の意味づけ）",
-     "url": "https://doi.org/10.1109/vast.2017.8585487"
+     "context": "Storyline可視化の網羅調査（波打ち最小化）",
+     "url": null
     },
     {
-     "at": "2026-12-03T08:01:56Z",
-     "source": "chat",
-     "project": null,
-     "context": "SVEN（Arendt & Pirrung 2017）。無料で動く基準の候補",
-     "url": "https://doi.org/10.1109/vast.2017.8585487"
-    },
-    {
-     "at": "2026-12-03T08:20:28Z",
-     "source": "chat",
-     "project": null,
-     "context": "SVENの論文。起案者からPDF。線の間隔などは未記載",
-     "url": "https://doi.org/10.1109/vast.2017.8585487"
-    },
-    {
-     "at": "2026-12-03T10:37:06Z",
-     "source": "chat",
-     "project": null,
-     "context": "SVENを論文5.1節どおりに作り直し、1段目144本で動かした",
-     "url": "https://doi.org/10.1109/vast.2017.8585487"
-    },
-    {
-     "at": "2026-12-03T12:23:52Z",
-     "source": "chat",
-     "project": null,
-     "context": "序論の下書きで、縦位置の影響とSVENの出典として引用",
-     "url": "https://doi.org/10.1109/vast.2017.8585487"
-    },
-    {
-     "at": "2026-12-11T08:50:59Z",
-     "source": "chat",
-     "project": null,
-     "context": "総説 Table 2 の Limit Whitespace の行の文献",
-     "url": "https://doi.org/10.1109/vast.2017.8585487"
-    },
-    {
-     "at": "2026-12-17T11:13:52Z",
-     "source": "chat",
-     "project": null,
-     "context": "場所の高さを一定にする Storyline の先行研究（利用者実験あり）",
-     "url": "https://doi.org/10.1109/vast.2017.8585487"
-    },
-    {
-     "at": "2026-12-19T12:18:51Z",
-     "source": "chat",
-     "project": null,
-     "context": "著者のコードで配置を再現し、提案手法と比較",
-     "url": "https://doi.org/10.1109/vast.2017.8585487"
-    },
-    {
-     "at": "2026-12-22T00:05:13Z",
-     "source": "chat",
-     "project": "storyline-vlm",
-     "context": "文献担当の定期調査（2026-12-22）の候補",
-     "url": "https://doi.org/10.1109/VAST.2017.8585487](https://doi.org/10.1109/VAST.2017.8585487"
-    },
-    {
-     "at": "2026-12-23T04:21:40Z",
-     "source": "chat",
-     "project": null,
-     "context": "藤田先生への相談スライド：縦の位置を固定する先行研究として追加",
-     "url": "https://doi.org/10.1109/vast.2017.8585487"
-    },
-    {
-     "at": "2026-12-24T00:03:14Z",
-     "source": "chat",
-     "project": null,
-     "context": "利用者実験の課題の作り方と、除外した設問の基準を参照",
-     "url": "https://doi.org/10.1109/vast.2017.8585487"
-    },
-    {
-     "at": "2026-12-25T03:02:21Z",
-     "source": "chat",
-     "project": null,
-     "context": "修士論文の残作業の整理：y 座標の決め方と読者での実験の参考",
-     "url": "https://doi.org/10.1109/vast.2017.8585487"
-    },
-    {
-     "at": "2026-12-25T14:25:47Z",
+     "at": "2026-12-25T20:31:19Z",
      "source": "chat",
      "project": "storyline-line-motion-meaning",
-     "context": "地理順の配置との比較対象。地方が南北逆に並ぶ傾向を確認",
-     "url": "https://doi.org/10.1109/vast.2017.8585487"
-    },
-    {
-     "at": "2026-12-25T14:57:01Z",
-     "source": "chat",
-     "project": "storyline-interval-repair",
-     "context": "論文 B の図 2 (b) と配置一貫度の比較対象（0.67）",
-     "url": "https://doi.org/10.1109/vast.2017.8585487"
-    },
-    {
-     "at": "2026-12-25T17:29:10Z",
-     "source": "chat",
-     "project": "storyline-line-motion-meaning",
-     "context": "新規性の確認：最も近い先行研究。配置間の成績差を示すが場面ごとの誤読は未確認",
-     "url": "https://doi.org/10.1109/vast.2017.8585487"
-    },
-    {
-     "at": "2026-12-25T20:28:30Z",
-     "source": "chat",
-     "project": null,
-     "context": "藤田先生からの想定質問：配置の違いが読み取りに効くことの先行研究として挙げた",
-     "url": "https://doi.org/10.1109/vast.2017.8585487"
-    },
-    {
-     "at": "2026-12-25T20:30:02Z",
-     "source": "chat",
-     "project": null,
-     "context": "藤田先生への答え方：配置で成績が変わった先行研究として引用（本文未確認）",
-     "url": "https://doi.org/10.1109/vast.2017.8585487"
+     "context": "本文確認。不要な上下動を減らすと述べ、集まりの終わりの wiggle は避けられないと認めるが、指標は分けない",
+     "url": "https://repositum.tuwien.at/bitstream/20.500.12708/7277/2/Froeschl%20Theresa%20-%202018%20-%20Minimizing%20wiggles%20in%20storyline%20visualizations.pdf"
     }
    ],
-   "title": "The “y” of it Matters, Even for Storyline Visualization",
+   "title": "Minimizing Wiggles in Storyline Visualizations",
    "authors": [
-    "Dustin Arendt",
-    "M. Pirrung"
+    "Theresa Fröschl",
+    "M. Nöllenburg"
    ],
    "year": 2017,
-   "venue": "IEEE Conference on Visual Analytics Science and Technology",
+   "venue": null,
    "abstract": null,
-   "tldr": null,
-   "citationCount": 25,
+   "tldr": "This thesis examines line wiggles as another important quality criteria of storyline visualizations and how such wiggle can be minimized to generate storyline visualization with good legibility.",
+   "citationCount": 8,
    "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/b25f098e7c1411d99797f0e558cb1c906c0bdd59",
+   "url": "https://www.semanticscholar.org/paper/bfa872d9033c8ed2b7b086f75db792fffce73988",
    "metaSource": "semanticscholar",
    "matchedByTitle": true,
    "ids": {
-    "s2": "b25f098e7c1411d99797f0e558cb1c906c0bdd59",
-    "doi": "10.1109/vast.2017.8585487"
+    "s2": "bfa872d9033c8ed2b7b086f75db792fffce73988"
    },
-   "key": "doi:10.1109/vast.2017.8585487",
+   "key": "s2:bfa872d9033c8ed2b7b086f75db792fffce73988",
    "verified": true,
-   "firstSeen": "2026-09-29T21:07:13Z",
-   "lastSeen": "2026-12-25T20:30:02Z"
+   "firstSeen": "2026-12-01T15:59:13Z",
+   "lastSeen": "2026-12-25T20:31:19Z"
   },
   {
    "refs": [
@@ -7492,261 +8016,6 @@
   {
    "refs": [
     {
-     "at": "2026-09-29T20:50:20Z",
-     "source": "chat",
-     "project": null,
-     "context": "源氏物語の可視化案でストーリーライン図の代表例として紹介",
-     "url": null
-    },
-    {
-     "at": "2026-09-29T21:07:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Tanahashi & Ma 2012。レイアウト最適化の基準を整理した古典",
-     "url": "https://doi.org/10.1109/tvcg.2012.212"
-    },
-    {
-     "at": "2026-12-01T15:59:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（交差・波打ち・余白の3基準を定式化）",
-     "url": "https://doi.org/10.1109/tvcg.2012.212"
-    },
-    {
-     "at": "2026-12-02T11:56:16Z",
-     "source": "chat",
-     "project": null,
-     "context": "XKCD風の図からセッション所属を読む課題の、セッション定義の根拠",
-     "url": null
-    },
-    {
-     "at": "2026-12-02T18:21:25Z",
-     "source": "chat",
-     "project": "Storyline研究",
-     "context": "交差・揺れ・余白の3基準の出典（Tanahashi & Ma, VIS 2012）",
-     "url": null
-    },
-    {
-     "at": "2026-12-03T08:00:50Z",
-     "source": "chat",
-     "project": null,
-     "context": "StoryFlowの比較相手・データの出典。線の間隔などの決め方を確認",
-     "url": "https://doi.org/10.1109/tvcg.2012.212"
-    },
-    {
-     "at": "2026-12-03T11:03:43Z",
-     "source": "chat",
-     "project": null,
-     "context": "背景の contour で場所・出来事を囲む描き方の元（StoryFlow が引用）",
-     "url": null
-    },
-    {
-     "at": "2026-12-03T12:23:52Z",
-     "source": "chat",
-     "project": null,
-     "context": "序論の下書きで、Storyline可視化の定義として引用",
-     "url": null
-    },
-    {
-     "at": "2026-12-03T13:48:02Z",
-     "source": "chat",
-     "project": null,
-     "context": "急所2: 実データ（Star Wars・Matrix・Inception）の出どころ",
-     "url": "https://doi.org/10.1109/tvcg.2012.212"
-    },
-    {
-     "at": "2026-12-04T03:44:16Z",
-     "source": "chat",
-     "project": null,
-     "context": "storylineの最適化手法の整理（遺伝的アルゴリズム）",
-     "url": "https://doi.org/10.1109/tvcg.2012.212"
-    },
-    {
-     "at": "2026-12-06T04:53:40Z",
-     "source": "chat",
-     "project": "Storyline AI",
-     "context": "線幅・間隔の値の確認先（本文未確認）",
-     "url": "https://doi.org/10.1109/tvcg.2012.212"
-    },
-    {
-     "at": "2026-12-09T01:47:48Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline の図の質を交差・揺れ・余白で測る前例（難しさの軸の候補）",
-     "url": null
-    },
-    {
-     "at": "2026-12-09T02:07:35Z",
-     "source": "chat",
-     "project": null,
-     "context": "線の間隔の値を書いていないことの確認",
-     "url": "https://doi.org/10.1109/tvcg.2012.212"
-    },
-    {
-     "at": "2026-12-09T07:24:58Z",
-     "source": "chat",
-     "project": "修士論文",
-     "context": "差分表[2]：重み付き和の多目的最適化の先例",
-     "url": "https://doi.org/10.1109/tvcg.2012.212"
-    },
-    {
-     "at": "2026-12-11T06:50:02Z",
-     "source": "chat",
-     "project": null,
-     "context": "第1章の既存研究：交差・wiggle・余白の設計の考え方",
-     "url": null
-    },
-    {
-     "at": "2026-12-11T08:50:52Z",
-     "source": "chat",
-     "project": null,
-     "context": "隣接・非隣接の基準と slot（総説経由）",
-     "url": "https://doi.org/10.1109/tvcg.2012.212"
-    },
-    {
-     "at": "2026-12-11T10:11:01Z",
-     "source": "chat",
-     "project": null,
-     "context": "修論1.4既存研究：原典PDFを入手できず二次資料で記述",
-     "url": "https://doi.org/10.1109/tvcg.2012.212"
-    },
-    {
-     "at": "2026-12-11T10:53:03Z",
-     "source": "chat",
-     "project": null,
-     "context": "修論1.4既存研究：原典PDFで1ページ資料を書き直し",
-     "url": "https://doi.org/10.1109/tvcg.2012.212"
-    },
-    {
-     "at": "2026-12-14T17:09:33Z",
-     "source": "chat",
-     "project": "修士論文",
-     "context": "修論計画の付録F：遺伝的アルゴリズムによるStoryline配置の例",
-     "url": "https://doi.org/10.1109/tvcg.2012.212"
-    },
-    {
-     "at": "2026-12-15T20:29:21Z",
-     "source": "chat",
-     "project": null,
-     "context": "Star Wars データでの再現・比較の対象",
-     "url": "https://doi.org/10.1109/tvcg.2012.212"
-    }
-   ],
-   "title": "Design Considerations for Optimizing Storyline Visualizations",
-   "authors": [
-    "Yuzuru Tanahashi",
-    "K. Ma"
-   ],
-   "year": 2012,
-   "venue": "IEEE Transactions on Visualization and Computer Graphics",
-   "abstract": null,
-   "tldr": null,
-   "citationCount": 215,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/a88d7d5bed8f7b30b5ac50a1b250000ec4913f66",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "a88d7d5bed8f7b30b5ac50a1b250000ec4913f66",
-    "doi": "10.1109/tvcg.2012.212"
-   },
-   "key": "doi:10.1109/tvcg.2012.212",
-   "verified": true,
-   "firstSeen": "2026-09-29T20:50:20Z",
-   "lastSeen": "2026-12-15T20:29:21Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-09-29T21:07:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Ogawa & Ma 2010。storyline可視化を最初に論文化した研究",
-     "url": null
-    },
-    {
-     "at": "2026-09-29T21:12:24Z",
-     "source": "chat",
-     "project": null,
-     "context": "要約:開発履歴から開発者の協力関係を時系列で表示。新規性:xkcd型storylineを初めて自動生成し論文化",
-     "url": null
-    },
-    {
-     "at": "2026-12-01T15:59:25Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（最初期の自動生成）",
-     "url": "https://doi.org/10.1145/1879211.1879219"
-    },
-    {
-     "at": "2026-12-03T08:00:50Z",
-     "source": "chat",
-     "project": null,
-     "context": "StoryFlowが下敷きにした初期のストーリーライン手法",
-     "url": null
-    },
-    {
-     "at": "2026-12-11T06:50:02Z",
-     "source": "chat",
-     "project": null,
-     "context": "第1章の既存研究：自動配置の初期の例",
-     "url": null
-    },
-    {
-     "at": "2026-12-11T08:50:52Z",
-     "source": "chat",
-     "project": null,
-     "context": "線を隣接させ群を離す最初の規則（総説経由）",
-     "url": "https://doi.org/10.1145/1879211.1879219"
-    },
-    {
-     "at": "2026-12-11T10:11:01Z",
-     "source": "chat",
-     "project": null,
-     "context": "修論1.4既存研究：原典で概要・手法・課題を確認",
-     "url": "https://doi.org/10.1145/1879211.1879219"
-    },
-    {
-     "at": "2026-12-14T14:17:51Z",
-     "source": "chat",
-     "project": null,
-     "context": "相関図で「拡張した」の向きを確認（Movie narrative charts を拡張）",
-     "url": null
-    },
-    {
-     "at": "2026-12-15T20:29:21Z",
-     "source": "chat",
-     "project": null,
-     "context": "Tanahashi 論文の文献[25]。ラベル規則と配置ヒューリスティックの再現対象",
-     "url": null
-    }
-   ],
-   "title": "Software evolution storylines",
-   "authors": [
-    "Michael Ogawa",
-    "K. Ma"
-   ],
-   "year": 2010,
-   "venue": "Software Visualization",
-   "abstract": null,
-   "tldr": "The software evolution storylines technique draws inspiration from XKCD's \"Movie Narrative Charts\" and the aesthetic design of metro maps to produce a visualization that shows more detail than animated software histories, but keeps the same focus on aesthetics and presentation.",
-   "citationCount": 151,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/93b20637a8fb4ef3db785e8bc618bfe051c779eb",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "93b20637a8fb4ef3db785e8bc618bfe051c779eb",
-    "doi": "10.1145/1879211.1879219"
-   },
-   "key": "doi:10.1145/1879211.1879219",
-   "verified": true,
-   "firstSeen": "2026-09-29T21:07:13Z",
-   "lastSeen": "2026-12-15T20:29:21Z"
-  },
-  {
-   "refs": [
-    {
      "at": "2026-12-14T17:09:33Z",
      "source": "chat",
      "project": "修士論文",
@@ -11119,155 +11388,6 @@
    "verified": true,
    "firstSeen": "2026-12-06T04:53:40Z",
    "lastSeen": "2026-12-11T10:31:57Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-09-29T21:07:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Tang et al. 2018。手描き風レイアウトへのインタラクティブ調整",
-     "url": "https://doi.org/10.1109/tvcg.2018.2864899"
-    },
-    {
-     "at": "2026-09-29T21:17:08Z",
-     "source": "chat",
-     "project": null,
-     "context": "要約:ユーザー操作を制約として最適化に取り込む。新規性:手描きに近いstorylineへ対話的に収束させる仕組み",
-     "url": "https://www.semanticscholar.org/paper/0b0549975c366abac203294099da2e3ac9e87172"
-    },
-    {
-     "at": "2026-12-01T15:59:25Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（オーサリング）",
-     "url": "https://doi.org/10.1109/tvcg.2018.2864899"
-    },
-    {
-     "at": "2026-12-02T10:10:42Z",
-     "source": "chat",
-     "project": "Storyline可視化",
-     "context": "セッション定義・編集の比較（本文未読）",
-     "url": "https://doi.org/10.1109/tvcg.2018.2864899"
-    },
-    {
-     "at": "2026-12-02T21:15:00Z",
-     "source": "chat",
-     "project": null,
-     "context": "自動配置と手描きの違い（手描きは滑らか）の根拠",
-     "url": "https://doi.org/10.1109/tvcg.2018.2864899"
-    },
-    {
-     "at": "2026-12-03T09:02:56Z",
-     "source": "chat",
-     "project": null,
-     "context": "StoryFlowのコードを含むリポジトリ。利用者の並べ直しの追加",
-     "url": null
-    },
-    {
-     "at": "2026-12-03T11:03:43Z",
-     "source": "chat",
-     "project": null,
-     "context": "手描きで隙間の大きさに意味を持たせる例があるか、次に読む",
-     "url": "https://doi.org/10.1109/tvcg.2018.2864899"
-    },
-    {
-     "at": "2026-12-03T11:13:51Z",
-     "source": "chat",
-     "project": null,
-     "context": "手描きの design space: 関係の近さは Order（並び順）として挙がる",
-     "url": "https://doi.org/10.1109/tvcg.2018.2864899"
-    },
-    {
-     "at": "2026-12-03T12:43:39Z",
-     "source": "chat",
-     "project": "Storyline",
-     "context": "74人の手描きStoryline。表現の意図の見本（xkcd以外）",
-     "url": "https://doi.org/10.1109/tvcg.2018.2864899"
-    },
-    {
-     "at": "2026-12-04T03:44:16Z",
-     "source": "chat",
-     "project": null,
-     "context": "storylineの最適化手法の整理（利用者の制約を加えた最適化）",
-     "url": "https://doi.org/10.1109/tvcg.2018.2864899"
-    },
-    {
-     "at": "2026-12-05T09:08:20Z",
-     "source": "chat",
-     "project": null,
-     "context": "校正の図の線の並び順に使った手法（iStoryline.js）",
-     "url": "https://doi.org/10.1109/tvcg.2018.2864899"
-    },
-    {
-     "at": "2026-12-05T19:34:47Z",
-     "source": "chat",
-     "project": null,
-     "context": "既存研究ボード：手描きのstorylineの描き分け",
-     "url": "https://doi.org/10.1109/tvcg.2018.2864899"
-    },
-    {
-     "at": "2026-12-08T13:00:47Z",
-     "source": "chat",
-     "project": null,
-     "context": "戻る人物の配置: greedySort の重心が隣の列しか見ない原因の特定",
-     "url": "https://doi.org/10.1109/tvcg.2018.2864899"
-    },
-    {
-     "at": "2026-12-09T07:24:58Z",
-     "source": "chat",
-     "project": "修士論文",
-     "context": "差分表[11]：利用者が直接配置を直す。本研究はαで調整",
-     "url": "https://doi.org/10.1109/tvcg.2018.2864899"
-    },
-    {
-     "at": "2026-12-11T06:50:02Z",
-     "source": "chat",
-     "project": null,
-     "context": "第1章の既存研究：手描きの表現の整理",
-     "url": "https://doi.org/10.1109/tvcg.2018.2864899"
-    },
-    {
-     "at": "2026-12-11T08:50:52Z",
-     "source": "chat",
-     "project": null,
-     "context": "C1・C2 の出典と Scaling・Bending（総説経由）",
-     "url": "https://doi.org/10.1109/tvcg.2018.2864899"
-    },
-    {
-     "at": "2026-12-11T10:11:01Z",
-     "source": "chat",
-     "project": null,
-     "context": "修論1.4既存研究：原典で予備実験・限界を確認",
-     "url": "https://doi.org/10.1109/tvcg.2018.2864899"
-    }
-   ],
-   "title": "iStoryline: Effective Convergence to Hand-drawn Storylines",
-   "authors": [
-    "Tan Tang",
-    "Sadia Rubab",
-    "Jiewen Lai",
-    "Weiwei Cui",
-    "Ling-Yun Yu",
-    "Ying-Cai Wu"
-   ],
-   "year": 2019,
-   "venue": "IEEE Transactions on Visualization and Computer Graphics",
-   "abstract": "Storyline visualization techniques have progressed significantly to generate illustrations of complex stories automatically. However, the visual layouts of storylines are not enhanced accordingly despite the improvement in the performance and extension of its application area. Existing methods attempt to achieve several shared optimization goals, such as reducing empty space and minimizing line crossings and wiggles. However, these goals do not always produce optimal results when compared to hand-drawn storylines. We conducted a preliminary study to learn how users translate a narrative into a hand-drawn storyline and check whether the visual elements in hand-drawn illustrations can be mapped back to appropriate narrative contexts. We also compared the hand-drawn storylines with storylines generated by the state-of-the-art methods and found they have significant differences. Our findings led to a design space that summarizes 1) how artists utilize narrative elements and 2) the sequence of actions artists follow to portray expressive and attractive storylines. We developed iStoryline, an authoring tool for integrating high-level user interactions into optimization algorithms and achieving a balance between hand-drawn storylines and automatic layouts. iStoryline allows users to create novel storyline visualizations easily according to their preferences by modifying the automatically generated layouts. The effectiveness and usability of iStoryline are studied with qualitative evaluations.",
-   "tldr": null,
-   "citationCount": 60,
-   "pdf": "https://research.rug.nl/files/81367771/08440828.pdf",
-   "url": "https://www.semanticscholar.org/paper/0b0549975c366abac203294099da2e3ac9e87172",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "0b0549975c366abac203294099da2e3ac9e87172",
-    "doi": "10.1109/tvcg.2018.2864899"
-   },
-   "key": "doi:10.1109/tvcg.2018.2864899",
-   "verified": true,
-   "firstSeen": "2026-09-29T21:07:13Z",
-   "lastSeen": "2026-12-11T10:11:01Z",
-   "matchedByTitle": true
   },
   {
    "refs": [
@@ -19509,51 +19629,6 @@
     "doi": "10.1145/3638380.3638384"
    },
    "key": "doi:10.1145/3638380.3638384",
-   "verified": true,
-   "firstSeen": "2026-12-03T11:57:57Z",
-   "lastSeen": "2026-12-03T12:15:09Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-03T11:57:57Z",
-     "source": "chat",
-     "project": null,
-     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
-     "url": "https://doi.org/10.1145/3726986.3726996"
-    },
-    {
-     "at": "2026-12-03T12:15:09Z",
-     "source": "chat",
-     "project": null,
-     "context": "起案者のPDFで本文確認。N=4参加者内、Q1で141.69s対272.99s、TLX軽い。評価設計を流用可",
-     "url": "https://doi.org/10.1145/3726986.3726996"
-    }
-   ],
-   "title": "Examining the Effectiveness of Storyline Visualisation for Understanding Wargame Scenarios: A Pilot Study",
-   "authors": [
-    "A. Cunningham",
-    "Steven Wark",
-    "Benjamin Volmer",
-    "Marcin Nowina-Krowicki",
-    "Wolfgang Mayer",
-    "S. Underwood",
-    "Greg O'Keefe",
-    "S. Shekh"
-   ],
-   "year": 2024,
-   "venue": "Australasian Computer-Human Interaction Conference",
-   "abstract": "Wargames are a training tool for developing strategic knowledge and approaches to complex situations. Understanding the wargame scenario for review and post-game analysis is an important aspect of the learning process. We have developed a storyline visualisation for a wargame scenario that depicts the units, their actions, and interactions overtime in a single view. We ran a quantitative pilot user study (N = 4) comparing storyline visualisation to the more common geospatial map of approached used for wargame scenarios. Our early pilot results suggest storyline visualisation was both faster and more accurate for complex questions. We also found that participants subjectively rated a lower level of effort required when using the storyline visualisation.",
-   "tldr": "A storyline visualisation for a wargame scenario that depicts the units, their actions, and interactions overtime in a single view, and it is found that participants subjectively rated a lower level of effort required when using the storyline visualisation.",
-   "citationCount": 0,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/bd39f34d3a86eab41e8a387143efad09774f4197",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "bd39f34d3a86eab41e8a387143efad09774f4197",
-    "doi": "10.1145/3726986.3726996"
-   },
-   "key": "doi:10.1145/3726986.3726996",
    "verified": true,
    "firstSeen": "2026-12-03T11:57:57Z",
    "lastSeen": "2026-12-03T12:15:09Z"
@@ -28717,38 +28792,6 @@
    "verified": true,
    "firstSeen": "2026-09-29T21:09:31Z",
    "lastSeen": "2026-12-01T15:59:25Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-01T15:59:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（波打ち最小化）",
-     "url": null
-    }
-   ],
-   "title": "Minimizing Wiggles in Storyline Visualizations",
-   "authors": [
-    "Theresa Fröschl",
-    "M. Nöllenburg"
-   ],
-   "year": 2017,
-   "venue": null,
-   "abstract": null,
-   "tldr": "This thesis examines line wiggles as another important quality criteria of storyline visualizations and how such wiggle can be minimized to generate storyline visualization with good legibility.",
-   "citationCount": 8,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/bfa872d9033c8ed2b7b086f75db792fffce73988",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "bfa872d9033c8ed2b7b086f75db792fffce73988"
-   },
-   "key": "s2:bfa872d9033c8ed2b7b086f75db792fffce73988",
-   "verified": true,
-   "firstSeen": "2026-12-01T15:59:13Z",
-   "lastSeen": "2026-12-01T15:59:13Z"
   },
   {
    "refs": [
