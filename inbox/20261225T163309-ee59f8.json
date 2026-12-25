@@ -1,0 +1,46 @@
+[
+ {
+  "url": "1904.04792",
+  "title": "Quizbowl: The Case for Incremental Question Answering",
+  "context": "Wikipedia記事名を当てる逐次開示型タスクの代表例",
+  "project": "",
+  "tags": [
+   "質問応答"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T16:32:46Z"
+ },
+ {
+  "url": "1803.08652",
+  "title": "Studio Ousia's Quiz Bowl Question Answering System",
+  "context": "Quizbowlで人間チームに勝った日本発のシステム",
+  "project": "",
+  "tags": [
+   "質問応答"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T16:32:46Z"
+ },
+ {
+  "url": "2410.07772",
+  "title": "Towards Quantifying The Privacy Of Redacted Text",
+  "context": "伏せ字化した文書から元文書を特定する研究",
+  "project": "",
+  "tags": [
+   "匿名化"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T16:32:46Z"
+ },
+ {
+  "url": "",
+  "title": "Unsupervised Text Deidentification",
+  "context": "Wikipedia人物記事の語を隠し再識別モデルで人物を当てる研究",
+  "project": "",
+  "tags": [
+   "匿名化"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T16:32:46Z"
+ }
+]
