@@ -1,6 +1,116 @@
 {
- "updated": "2026-12-25T20:28:57+00:00",
+ "updated": "2026-12-25T20:29:36+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:53:53Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（グラフ知覚）: expressiveness/effectiveness ranking (APT)",
+     "url": "https://doi.org/10.1145/22949.22950"
+    },
+    {
+     "at": "2026-12-11T09:50:59Z",
+     "source": "chat",
+     "project": null,
+     "context": "expressiveness と effectiveness、尺度別の知覚課題の順位（Fig.15）",
+     "url": "https://doi.org/10.1145/22949.22950"
+    },
+    {
+     "at": "2026-12-25T20:28:43Z",
+     "source": "chat",
+     "project": "storyline-line-motion-meaning",
+     "context": "記憶に基づく。表現性の基準（データの事実を全て、かつそれのみを表す）。原文は未確認",
+     "url": null
+    }
+   ],
+   "title": "Automating the design of graphical presentations of relational information",
+   "authors": [
+    "Jock D. Mackinlay"
+   ],
+   "year": 1986,
+   "venue": "ACM Transactions on Graphics",
+   "abstract": null,
+   "tldr": "The goal of the research described in this paper is to develop an application-independent presentation tool that automatically designs effective graphical presentations (such as bar charts, scatter plots, and connected graphs) of relational information.",
+   "citationCount": 2063,
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/22949.22950",
+   "url": "https://www.semanticscholar.org/paper/f03eb469a1c83d97559960f8c4509423e4481b68",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "f03eb469a1c83d97559960f8c4509423e4481b68",
+    "doi": "10.1145/22949.22950"
+   },
+   "key": "doi:10.1145/22949.22950",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:53:53Z",
+   "lastSeen": "2026-12-25T20:28:43Z",
+   "matchedByTitle": true
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-25T20:28:43Z",
+     "source": "chat",
+     "project": "storyline-line-motion-meaning",
+     "context": "検索結果の要約のみ確認。読みやすさとは別の基準として忠実さを提案。視点の変更の根拠候補",
+     "url": "https://doi.org/10.1007/978-3-642-36763-2_55"
+    }
+   ],
+   "title": "On the faithfulness of graph visualizations",
+   "authors": [
+    "Q. Nguyen",
+    "P. Eades",
+    "Seok-Hee Hong"
+   ],
+   "year": 2012,
+   "venue": "IEEE Pacific Visualization Symposium",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 63,
+   "pdf": "https://link.springer.com/content/pdf/10.1007/978-3-642-36763-2_55.pdf",
+   "url": "https://www.semanticscholar.org/paper/f266b51eca89806d1f8e2077157e6b99dc8d6461",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "f266b51eca89806d1f8e2077157e6b99dc8d6461",
+    "doi": "10.1007/978-3-642-36763-2_55"
+   },
+   "key": "doi:10.1007/978-3-642-36763-2_55",
+   "verified": true,
+   "firstSeen": "2026-12-25T20:28:43Z",
+   "lastSeen": "2026-12-25T20:28:43Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-25T20:28:43Z",
+     "source": "chat",
+     "project": "storyline-line-motion-meaning",
+     "context": "検索結果の要約のみ確認。情報・課題・変化の 3 種の忠実さ。Storyline への適用の有無は未確認",
+     "url": "https://arxiv.org/abs/1701.00921"
+    }
+   ],
+   "title": "Towards Faithful Graph Visualizations",
+   "authors": [
+    "Quan Hoang Nguyen",
+    "Peter Eades"
+   ],
+   "year": 2017,
+   "venue": "arXiv",
+   "abstract": "Readability criteria have been addressed as a measurement of the quality of graph visualizations. In this paper, we argue that readability criteria are necessary but not sufficient. We propose a new kind of criteria, namely faithfulness, to evaluate the quality of graph layouts. We introduce a general model for quantify faithfulness, and contrast it with the well established readability criteria. We show examples of common visualization techniques, such as multidimensional scaling, edge bundling and several other visualization metaphors for the study of faithfulness.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/1701.00921",
+   "url": "https://arxiv.org/abs/1701.00921",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "1701.00921"
+   },
+   "key": "arxiv:1701.00921",
+   "verified": true,
+   "firstSeen": "2026-12-25T20:28:43Z",
+   "lastSeen": "2026-12-25T20:28:43Z"
+  },
   {
    "refs": [
     {
@@ -11496,44 +11606,6 @@
    "verified": true,
    "firstSeen": "2026-12-11T08:50:53Z",
    "lastSeen": "2026-12-11T10:06:07Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-03T11:53:53Z",
-     "source": "chat",
-     "project": null,
-     "context": "知覚の文献集め（グラフ知覚）: expressiveness/effectiveness ranking (APT)",
-     "url": "https://doi.org/10.1145/22949.22950"
-    },
-    {
-     "at": "2026-12-11T09:50:59Z",
-     "source": "chat",
-     "project": null,
-     "context": "expressiveness と effectiveness、尺度別の知覚課題の順位（Fig.15）",
-     "url": "https://doi.org/10.1145/22949.22950"
-    }
-   ],
-   "title": "Automating the design of graphical presentations of relational information",
-   "authors": [
-    "Jock D. Mackinlay"
-   ],
-   "year": 1986,
-   "venue": "ACM Transactions on Graphics",
-   "abstract": null,
-   "tldr": "The goal of the research described in this paper is to develop an application-independent presentation tool that automatically designs effective graphical presentations (such as bar charts, scatter plots, and connected graphs) of relational information.",
-   "citationCount": 2060,
-   "pdf": "https://dl.acm.org/doi/pdf/10.1145/22949.22950",
-   "url": "https://www.semanticscholar.org/paper/f03eb469a1c83d97559960f8c4509423e4481b68",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "f03eb469a1c83d97559960f8c4509423e4481b68",
-    "doi": "10.1145/22949.22950"
-   },
-   "key": "doi:10.1145/22949.22950",
-   "verified": true,
-   "firstSeen": "2026-12-03T11:53:53Z",
-   "lastSeen": "2026-12-11T09:50:59Z"
   },
   {
    "refs": [
