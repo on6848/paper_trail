@@ -1,0 +1,13 @@
+[
+ {
+  "url": "2612.34382",
+  "title": "The Ruler and the Judge: Benchmark-Conditional Evaluation of LLM-as-a-Judge",
+  "context": "文献担当の定期調査（2026-12-25）の候補",
+  "project": "storyline-vlm",
+  "tags": [
+   "文献担当の定期調査"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T00:03:10Z"
+ }
+]
