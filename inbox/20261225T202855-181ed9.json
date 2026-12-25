@@ -1,0 +1,37 @@
+[
+ {
+  "url": "10.1007/978-3-642-36763-2_55",
+  "title": "On the Faithfulness of Graph Visualizations",
+  "context": "検索結果の要約のみ確認。読みやすさとは別の基準として忠実さを提案。視点の変更の根拠候補",
+  "project": "storyline-line-motion-meaning",
+  "tags": [
+   "ネットワーク可視化",
+   "可視化の評価"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T20:28:43Z"
+ },
+ {
+  "url": "1701.00921",
+  "title": "Towards Faithful Graph Visualizations",
+  "context": "検索結果の要約のみ確認。情報・課題・変化の 3 種の忠実さ。Storyline への適用の有無は未確認",
+  "project": "storyline-line-motion-meaning",
+  "tags": [
+   "ネットワーク可視化",
+   "可視化の評価"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T20:28:43Z"
+ },
+ {
+  "url": "",
+  "title": "Automating the design of graphical presentations of relational information",
+  "context": "記憶に基づく。表現性の基準（データの事実を全て、かつそれのみを表す）。原文は未確認",
+  "project": "storyline-line-motion-meaning",
+  "tags": [
+   "可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T20:28:43Z"
+ }
+]
