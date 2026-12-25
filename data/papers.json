@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T14:26:25+00:00",
+ "updated": "2026-12-25T14:57:28+00:00",
  "papers": [
   {
    "refs": [
@@ -100,6 +100,13 @@
      "project": "storyline-line-motion-meaning",
      "context": "地理順の配置との比較対象。地方が南北逆に並ぶ傾向を確認",
      "url": "https://doi.org/10.1109/vast.2017.8585487"
+    },
+    {
+     "at": "2026-12-25T14:57:01Z",
+     "source": "chat",
+     "project": "storyline-interval-repair",
+     "context": "論文 B の図 2 (b) と配置一貫度の比較対象（0.67）",
+     "url": "https://doi.org/10.1109/vast.2017.8585487"
     }
    ],
    "title": "The “y” of it Matters, Even for Storyline Visualization",
@@ -123,7 +130,7 @@
    "key": "doi:10.1109/vast.2017.8585487",
    "verified": true,
    "firstSeen": "2026-09-29T21:07:13Z",
-   "lastSeen": "2026-12-25T14:25:47Z"
+   "lastSeen": "2026-12-25T14:57:01Z"
   },
   {
    "refs": [
@@ -315,6 +322,13 @@
      "project": "storyline-line-motion-meaning",
      "context": "地理順の配置との比較対象（向きの一致 51%、順位相関 0.08）",
      "url": "https://doi.org/10.1109/tvcg.2013.196"
+    },
+    {
+     "at": "2026-12-25T14:57:01Z",
+     "source": "chat",
+     "project": "storyline-interval-repair",
+     "context": "論文 B の図 2 と配置一貫度の比較対象（0.39）。そろえる版の再計算の基準",
+     "url": "https://doi.org/10.1109/tvcg.2013.196"
     }
    ],
    "title": "StoryFlow: Tracking the Evolution of Stories",
@@ -340,7 +354,7 @@
    "key": "doi:10.1109/tvcg.2013.196",
    "verified": true,
    "firstSeen": "2026-09-29T20:21:38+00:00",
-   "lastSeen": "2026-12-25T14:25:47Z",
+   "lastSeen": "2026-12-25T14:57:01Z",
    "matchedByTitle": true
   },
   {
