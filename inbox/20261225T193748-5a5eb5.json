@@ -1,0 +1,144 @@
+[
+ {
+  "url": "2606.03142",
+  "title": "Disentangling Visual and Factual Correctness in LVLMs' Visualization Literacy",
+  "context": "本文確認。図と知識の食い違い時の選択を15モデルと人30人で測定。空間配置は今後の課題と明記",
+  "project": "storyline-line-motion-meaning",
+  "tags": [
+   "VLM",
+   "可視化の評価"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T19:37:38Z"
+ },
+ {
+  "url": "2604.08959",
+  "title": "How Do LLMs See Charts? A Comparative Study on High-Level Visualization Comprehension in Humans and LLMs",
+  "context": "本文確認。棒・線・散布図60枚の自由記述を人24人とLLM3種で比較。LLMは列挙、人は物語",
+  "project": "storyline-line-motion-meaning",
+  "tags": [
+   "VLM",
+   "可視化の評価"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T19:37:38Z"
+ },
+ {
+  "url": "2604.15329",
+  "title": "Evaluating LLMs as Human Surrogates in Controlled Experiments",
+  "context": "本文確認。LLMは効果の向きは再現するが大きさは再現しない。仮説の選別には使える",
+  "project": "storyline-line-motion-meaning",
+  "tags": [
+   "LLM"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T19:37:38Z"
+ },
+ {
+  "url": "2603.22368",
+  "title": "When Visuals Aren't the Problem: Evaluating Vision-Language Models on Misleading Data Visualizations",
+  "context": "本文確認。設計の誤りと説明文の推論の誤りの検出。配置の副産物は対象外",
+  "project": "storyline-line-motion-meaning",
+  "tags": [
+   "VLM",
+   "可視化の評価"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T19:37:38Z"
+ },
+ {
+  "url": "2607.22600",
+  "title": "Chart Deception in Vision-Language Models: From Vulnerability to Mitigation",
+  "context": "本文確認。忠実な図と誤解を招く図の対1600組。対にして差を測る設計が本研究と同じ型",
+  "project": "storyline-line-motion-meaning",
+  "tags": [
+   "VLM",
+   "可視化の評価"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T19:37:38Z"
+ },
+ {
+  "url": "2610.33997",
+  "title": "Detecting and Understanding Ambiguity in Visualizations with Role-Playing Vision Language Model Interpretations",
+  "context": "本文確認。VLMを人の代わりではなく診断の道具として使う位置づけの先例",
+  "project": "storyline-line-motion-meaning",
+  "tags": [
+   "VLM",
+   "可視化の評価"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T19:37:38Z"
+ },
+ {
+  "url": "2607.25021",
+  "title": "Chart-Supported or Model-Supplied? Examining MLLM-Generated Claims for Accessible Visualization",
+  "context": "本文確認。図にない原因や意味をモデルが補う量を測定。推察の問いの結果と関係",
+  "project": "storyline-line-motion-meaning",
+  "tags": [
+   "VLM",
+   "可視化の評価"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T19:37:38Z"
+ },
+ {
+  "url": "2602.15785",
+  "title": "This human study did not involve human subjects: Validating LLM simulations as behavioral evidence",
+  "context": "本文確認。LLMの模擬は探索には使えるが確認の証拠にはならない。先に模擬し人で検証する手順",
+  "project": "storyline-line-motion-meaning",
+  "tags": [
+   "LLM"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T19:37:38Z"
+ },
+ {
+  "url": "10.1016/S0378-8733(96)00299-7",
+  "title": "The effect of spatial arrangement on judgments and errors in interpreting graphs",
+  "context": "要旨のみ確認。同じネットワークでも配置で重要さや集団の判断が変わる。配置の副産物が意味として読まれる先例",
+  "project": "storyline-line-motion-meaning",
+  "tags": [
+   "ネットワーク可視化",
+   "ユーザー評価"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T19:37:38Z"
+ },
+ {
+  "url": "",
+  "title": "How people read sociograms: a questionnaire study",
+  "context": "検索結果の要約のみ確認。上や中央の点を重要と読み、近い点を同じ集団と読む",
+  "project": "storyline-line-motion-meaning",
+  "tags": [
+   "ネットワーク可視化",
+   "ユーザー評価"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T19:37:38Z"
+ },
+ {
+  "url": "",
+  "title": "Implied Dynamics in Information Visualization",
+  "context": "検索結果の要約のみ確認。静止した図に力学的な性質を読み込む。線の動きに意志を読む結果の先例",
+  "project": "storyline-line-motion-meaning",
+  "tags": [
+   "可視化",
+   "ユーザー評価"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T19:37:38Z"
+ },
+ {
+  "url": "",
+  "title": "How Aligned are Human Chart Takeaways and LLM Predictions? A Case Study on Bar Charts with Varying Layouts",
+  "context": "他論文の引用経由でのみ確認。棒の並びが人とLLMの読み取りに与える影響",
+  "project": "storyline-line-motion-meaning",
+  "tags": [
+   "VLM",
+   "可視化の評価"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T19:37:38Z"
+ }
+]
