@@ -1,6 +1,48 @@
 {
- "updated": "2026-12-25T18:03:02+00:00",
+ "updated": "2026-12-25T18:03:18+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-25T18:01:25Z",
+     "source": "chat",
+     "project": "master-thesis",
+     "context": "状態系列から被覆率を満たす代表系列を選ぶ（TraMineR）。代表選択案の最近接。要旨のみ",
+     "url": null
+    },
+    {
+     "at": "2026-12-25T18:02:18Z",
+     "source": "chat",
+     "project": "master-thesis",
+     "context": "本文確認。代表系列を被覆率で選ぶ。系列は独立に扱い、同時に同じ状態にいた関係は基準にない。読み取り実験なし",
+     "url": "https://doi.org/10.5220/0002300400620069"
+    }
+   ],
+   "title": "Summarizing Sets of Categorical Sequences - Selecting and Visualizing Representative Sequences",
+   "authors": [
+    "A. Gabadinho",
+    "G. Ritschard",
+    "M. Studer",
+    "Nicolas S. Müller"
+   ],
+   "year": 2009,
+   "venue": "International Conference on Knowledge Discovery and Information Retrieval",
+   "abstract": "This paper is concerned with the summarization of a set of categorical sequence data. More specifically, the problem studied is the determination of the smallest possible number of representative sequences that ensure a given coverage of the whole set, i.e. that have together a given percentage of sequences in their neighborhood. The goal is to yield a representative set that exhibits the key features of the whole sequence data set and permits easy sounded interpretation. We propose an heuristic for determining the representative set that first builds a list of candidates using a representativeness score and then eliminates redundancy. We propose also a visualization tool for rendering the results and quality measures for evaluating them. The proposed tools have been implemented in TraMineR our R package for mining and visualizing sequence data and we demonstrate their efficiency on a real world example from social sciences. The methods are nonetheless by no way limited to social science data and should prove useful in many other domains.",
+   "tldr": "An heuristic for determining the representative set that first builds a list of candidates using a representativeness score and then eliminates redundancy is proposed and also a visualization tool for rendering the results and quality measures for evaluating them are proposed.",
+   "citationCount": 3,
+   "pdf": "https://doi.org/10.5220/0002300400620069",
+   "url": "https://www.semanticscholar.org/paper/7190d6d016078b0378745b2f231e8ee0de79c341",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "7190d6d016078b0378745b2f231e8ee0de79c341",
+    "doi": "10.5220/0002300400620069"
+   },
+   "key": "doi:10.5220/0002300400620069",
+   "verified": true,
+   "firstSeen": "2026-12-25T18:01:25Z",
+   "lastSeen": "2026-12-25T18:02:18Z"
+  },
   {
    "refs": [
     {
@@ -38,41 +80,6 @@
    "key": "arxiv:2611.06272",
    "verified": true,
    "firstSeen": "2026-12-18T23:02:51Z",
-   "lastSeen": "2026-12-25T18:01:25Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-25T18:01:25Z",
-     "source": "chat",
-     "project": "master-thesis",
-     "context": "状態系列から被覆率を満たす代表系列を選ぶ（TraMineR）。代表選択案の最近接。要旨のみ",
-     "url": null
-    }
-   ],
-   "title": "Summarizing Sets of Categorical Sequences - Selecting and Visualizing Representative Sequences",
-   "authors": [
-    "A. Gabadinho",
-    "G. Ritschard",
-    "M. Studer",
-    "Nicolas S. Müller"
-   ],
-   "year": 2009,
-   "venue": "International Conference on Knowledge Discovery and Information Retrieval",
-   "abstract": "This paper is concerned with the summarization of a set of categorical sequence data. More specifically, the problem studied is the determination of the smallest possible number of representative sequences that ensure a given coverage of the whole set, i.e. that have together a given percentage of sequences in their neighborhood. The goal is to yield a representative set that exhibits the key features of the whole sequence data set and permits easy sounded interpretation. We propose an heuristic for determining the representative set that first builds a list of candidates using a representativeness score and then eliminates redundancy. We propose also a visualization tool for rendering the results and quality measures for evaluating them. The proposed tools have been implemented in TraMineR our R package for mining and visualizing sequence data and we demonstrate their efficiency on a real world example from social sciences. The methods are nonetheless by no way limited to social science data and should prove useful in many other domains.",
-   "tldr": "An heuristic for determining the representative set that first builds a list of candidates using a representativeness score and then eliminates redundancy is proposed and also a visualization tool for rendering the results and quality measures for evaluating them are proposed.",
-   "citationCount": 3,
-   "pdf": "https://doi.org/10.5220/0002300400620069",
-   "url": "https://www.semanticscholar.org/paper/7190d6d016078b0378745b2f231e8ee0de79c341",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "7190d6d016078b0378745b2f231e8ee0de79c341",
-    "doi": "10.5220/0002300400620069"
-   },
-   "key": "doi:10.5220/0002300400620069",
-   "verified": true,
-   "firstSeen": "2026-12-25T18:01:25Z",
    "lastSeen": "2026-12-25T18:01:25Z"
   },
   {
