@@ -1,6 +1,111 @@
 {
- "updated": "2026-12-25T19:44:24+00:00",
+ "updated": "2026-12-25T20:19:47+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-23T22:06:40Z",
+     "source": "chat",
+     "project": null,
+     "context": "ノードを探す課題では交差の影響が小さい",
+     "url": "https://arxiv.org/abs/0810.4431"
+    },
+    {
+     "at": "2026-12-25T20:18:53Z",
+     "source": "chat",
+     "project": "storyline-line-motion-meaning",
+     "context": "検索結果の要約のみ確認。交差は経路探索の視線にほぼ影響しないと報告。意味のない特徴と注意の先例",
+     "url": "https://arxiv.org/abs/0810.4431"
+    }
+   ],
+   "title": "An Eye Tracking Study into the Effects of Graph Layout",
+   "authors": [
+    "Weidong Huang"
+   ],
+   "year": 2008,
+   "venue": "arXiv",
+   "abstract": "Graphs are typically visualized as node-link diagrams. Although there is a fair amount of research focusing on crossing minimization to improve readability, little attention has been paid on how to handle crossings when they are an essential part of the final visualizations. This requires us to understand how people read graphs and how crossings affect reading performance. As an initial step to this end, a preliminary eye tracking experiment was conducted. The specific purpose of this experiment was to test the effects of crossing angles and geometric-path tendency on eye movements and performance. Sixteen subjects performed both path search and node locating tasks with six drawings. The results showed that small angles can slow down and trigger extra eye movements, causing delays for path search tasks, whereas crossings have little impact on node locating tasks. Geometric-path tendency indicates that a path between two nodes can become harder to follow when many branches of the path go toward the target node. The insights obtained are discussed with a view to further confirmation in future work.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/0810.4431",
+   "url": "https://arxiv.org/abs/0810.4431",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "0810.4431"
+   },
+   "key": "arxiv:0810.4431",
+   "verified": true,
+   "firstSeen": "2026-12-23T22:06:40Z",
+   "lastSeen": "2026-12-25T20:18:53Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-25T20:18:53Z",
+     "source": "chat",
+     "project": "storyline-line-motion-meaning",
+     "context": "本文確認。値を正しく読めても、軸の切り詰めによる主観的な効果の大きさは残る。理解と印象の分離の先例",
+     "url": "https://arxiv.org/abs/1907.02035"
+    }
+   ],
+   "title": "Truncating the Y-Axis: Threat or Menace?",
+   "authors": [
+    "Michael Correll",
+    "Enrico Bertini",
+    "Steven Franconeri"
+   ],
+   "year": 2019,
+   "venue": "arXiv",
+   "abstract": "Bar charts with y-axes that don't begin at zero can visually exaggerate effect sizes. However, advice for whether or not to truncate the y-axis can be equivocal for other visualization types. In this paper we present examples of visualizations where this y-axis truncation can be beneficial as well as harmful, depending on the communicative and analytic intent. We also present the results of a series of crowd-sourced experiments in which we examine how y-axis truncation impacts subjective effect size across visualization types, and we explore alternative designs that more directly alert viewers to this truncation. We find that the subjective impact of axis truncation is persistent across visualizations designs, even for designs with explicit visual cues that indicate truncation has taken place. We suggest that designers consider the scale of the meaningful effect sizes and variation they intend to communicate, regardless of the visual encoding.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/1907.02035",
+   "url": "https://arxiv.org/abs/1907.02035",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "1907.02035",
+    "doi": "10.1145/3313831.3376222"
+   },
+   "key": "arxiv:1907.02035",
+   "verified": true,
+   "firstSeen": "2026-12-25T20:18:53Z",
+   "lastSeen": "2026-12-25T20:18:53Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-25T20:18:53Z",
+     "source": "chat",
+     "project": "storyline-line-motion-meaning",
+     "context": "題目のみ確認。図がデータ以外の印象を与えることの研究。理解と印象の分離の関連候補",
+     "url": "https://arxiv.org/abs/2508.06775"
+    }
+   ],
+   "title": "Visualization Vibes: The Socio-Indexical Function of Visualization Design",
+   "authors": [
+    "Michelle Morgenstern",
+    "Amy Rae Fox",
+    "Graham M. Jones",
+    "Arvindmani Satyanarayan"
+   ],
+   "year": 2025,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": "In contemporary information ecologies saturated with misinformation, disinformation, and a distrust of science itself, public data communication faces significant hurdles. Although visualization research has broadened criteria for effective design, governing paradigms privilege the accurate and efficient transmission of data. Drawing on theory from linguistic anthropology, we argue that such approaches-focused on encoding and decoding propositional content-cannot fully account for how people engage with visualizations and why particular visualizations might invite adversarial or receptive responses. In this paper, we present evidence that data visualizations communicate not only semantic, propositional meaning-meaning about data-but also social, indexical meaning-meaning beyond data. From a series of ethnographically-informed interviews, we document how readers make rich and varied assessments of a visualization's “vibes”-inferences about the social provenance of a visualization based on its design features. Furthermore, these social attributions have the power to influence reception, as readers' decisions about how to engage with a visualization concern not only content, or even aesthetic appeal, but also their sense of alignment or disalignment with the entities they imagine to be involved in its production and circulation. We argue these inferences hinge on a function of human sign systems that has thus far been little studied in data visualization: socio-indexicality, whereby the formal features (rather than the content) of communication evoke social contexts, identities, and characteristics. Demonstrating the presence and significance of this socio-indexical function in visualization, this paper offers both a conceptual foundation and practical intervention for troubleshooting breakdowns in public data communication.",
+   "tldr": null,
+   "citationCount": 5,
+   "pdf": "https://arxiv.org/pdf/2508.06775",
+   "url": "https://www.semanticscholar.org/paper/812f09966aeb80f2eb1de317242fb137f264229b",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "812f09966aeb80f2eb1de317242fb137f264229b",
+    "arxiv": "2508.06775",
+    "doi": "10.1109/tvcg.2025.3634814"
+   },
+   "key": "arxiv:2508.06775",
+   "verified": true,
+   "firstSeen": "2026-12-25T20:18:53Z",
+   "lastSeen": "2026-12-25T20:18:53Z"
+  },
   {
    "refs": [
     {
@@ -4287,36 +4392,6 @@
    "verified": true,
    "firstSeen": "2026-12-25T00:03:10Z",
    "lastSeen": "2026-12-25T00:03:10Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-23T22:06:40Z",
-     "source": "chat",
-     "project": null,
-     "context": "ノードを探す課題では交差の影響が小さい",
-     "url": "https://arxiv.org/abs/0810.4431"
-    }
-   ],
-   "title": "An Eye Tracking Study into the Effects of Graph Layout",
-   "authors": [
-    "Weidong Huang"
-   ],
-   "year": 2008,
-   "venue": "arXiv",
-   "abstract": "Graphs are typically visualized as node-link diagrams. Although there is a fair amount of research focusing on crossing minimization to improve readability, little attention has been paid on how to handle crossings when they are an essential part of the final visualizations. This requires us to understand how people read graphs and how crossings affect reading performance. As an initial step to this end, a preliminary eye tracking experiment was conducted. The specific purpose of this experiment was to test the effects of crossing angles and geometric-path tendency on eye movements and performance. Sixteen subjects performed both path search and node locating tasks with six drawings. The results showed that small angles can slow down and trigger extra eye movements, causing delays for path search tasks, whereas crossings have little impact on node locating tasks. Geometric-path tendency indicates that a path between two nodes can become harder to follow when many branches of the path go toward the target node. The insights obtained are discussed with a view to further confirmation in future work.",
-   "tldr": null,
-   "citationCount": null,
-   "pdf": "https://arxiv.org/pdf/0810.4431",
-   "url": "https://arxiv.org/abs/0810.4431",
-   "metaSource": "arxiv",
-   "ids": {
-    "arxiv": "0810.4431"
-   },
-   "key": "arxiv:0810.4431",
-   "verified": true,
-   "firstSeen": "2026-12-23T22:06:40Z",
-   "lastSeen": "2026-12-23T22:06:40Z"
   },
   {
    "refs": [
