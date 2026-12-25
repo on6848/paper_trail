@@ -1,6 +1,619 @@
 {
- "updated": "2026-12-25T19:39:50+00:00",
+ "updated": "2026-12-25T19:44:24+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-01T15:59:25Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（安定性を目的に含む階層型）",
+     "url": "https://doi.org/10.1016/j.cag.2025.104166"
+    },
+    {
+     "at": "2026-12-02T14:27:42Z",
+     "source": "chat",
+     "project": "Storyline研究",
+     "context": "原典確認：卒研の配置一貫性（anchor）との違いを比べた",
+     "url": "https://doi.org/10.1016/j.cag.2025.104166"
+    },
+    {
+     "at": "2026-12-11T08:50:53Z",
+     "source": "chat",
+     "project": null,
+     "context": "場所の並びを類似度で決める事例（総説経由）",
+     "url": "https://doi.org/10.1016/j.cag.2025.104166"
+    },
+    {
+     "at": "2026-12-17T11:13:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "場所を固定した行に置く Storyline の先行研究",
+     "url": "https://doi.org/10.1016/j.cag.2025.104166"
+    },
+    {
+     "at": "2026-12-23T03:58:55Z",
+     "source": "chat",
+     "project": null,
+     "context": "新規性の確認：絞り込み時の配置の安定性（総説の記述で確認）",
+     "url": "https://doi.org/10.1016/j.cag.2025.104166"
+    },
+    {
+     "at": "2026-12-25T17:39:59Z",
+     "source": "chat",
+     "project": "master-thesis",
+     "context": "サーベイ3.1節。フィルタや選択の変更時にレイアウトの変化を抑える安定性の目的",
+     "url": "https://doi.org/10.1016/j.cag.2025.104166"
+    },
+    {
+     "at": "2026-12-25T17:46:52Z",
+     "source": "chat",
+     "project": "master-thesis",
+     "context": "本文未入手（出版社版とSSRN版は取得不可）。内容はサーベイの記述のみ",
+     "url": "https://doi.org/10.1016/j.cag.2025.104166"
+    },
+    {
+     "at": "2026-12-25T19:42:26Z",
+     "source": "chat",
+     "project": "master-thesis",
+     "context": "新規性審査：人物のsignificanceを計算し操作で更新。本文は未入手のまま。新規性の判定の最大の留保",
+     "url": "https://doi.org/10.1016/j.cag.2025.104166"
+    }
+   ],
+   "title": "Stratiline: A visualization system based on stratified storyline",
+   "authors": [
+    "Mingdong Zhang",
+    "Li Chen",
+    "Junhai Yong"
+   ],
+   "year": 2025,
+   "venue": "Computers & graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 3,
+   "pdf": "https://doi.org/10.2139/ssrn.4835629",
+   "url": "https://www.semanticscholar.org/paper/b267a69dd8fc5e3e534560808af6c3dc357d22d0",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "b267a69dd8fc5e3e534560808af6c3dc357d22d0",
+    "doi": "10.1016/j.cag.2025.104166"
+   },
+   "key": "doi:10.1016/j.cag.2025.104166",
+   "verified": true,
+   "firstSeen": "2026-12-01T15:59:25Z",
+   "lastSeen": "2026-12-25T19:42:26Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T12:12:18Z",
+     "source": "chat",
+     "project": "storyline-vlm-reading",
+     "context": "近くの線があると線の追跡が崩れる。束の中の間隔の効き目の予想",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-03T06:43:12Z",
+     "source": "chat",
+     "project": null,
+     "context": "交差なしでも近い線へ乗り移る誤り。線の間隔とAIの読み取りの根拠",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-03T11:22:42Z",
+     "source": "chat",
+     "project": null,
+     "context": "横の相対（前後の time frame）には線をたどる必要。VLM はそこが弱い根拠",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-03T11:26:32Z",
+     "source": "chat",
+     "project": null,
+     "context": "本文で確認: 線の追跡は符号化器から崩れ、指示でも安定しない",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-03T12:23:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "序論の下書きで、隣の線へ乗り移る誤りとして引用",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-03T13:38:28Z",
+     "source": "chat",
+     "project": null,
+     "context": "pilot2 の画像と数値の差を視覚の損失と言い切れない根拠（隣の線への乗り移り）",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-03T13:48:02Z",
+     "source": "chat",
+     "project": null,
+     "context": "急所1: 画像の誤りが線の追跡の失敗か意味の取り違えかの切り分け",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-05T09:20:35Z",
+     "source": "chat",
+     "project": null,
+     "context": "近くの線へ乗り移る。色の近い線が誤りを増やす仕組みの候補",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-05T12:00:15Z",
+     "source": "chat",
+     "project": null,
+     "context": "色・近い線で線の追跡が崩れるか（色の関連研究）",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-05T12:11:28Z",
+     "source": "chat",
+     "project": "Storyline 近さの読み",
+     "context": "色ではなく近くの似た線が線の追跡を誤らせる根拠",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-05T19:34:47Z",
+     "source": "chat",
+     "project": null,
+     "context": "既存研究ボード：線の追跡と隣の線への乗り移り",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-09T12:23:01Z",
+     "source": "chat",
+     "project": null,
+     "context": "教授宛てメール：VLMの線の追跡の失敗を示す先行研究として引用",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-11T04:44:39Z",
+     "source": "chat",
+     "project": null,
+     "context": "近い線への乗り移り。Storyline の読みすぎ・黒線の確かめに関わる",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-11T05:05:18Z",
+     "source": "chat",
+     "project": null,
+     "context": "黒線でyesを取りこぼした結果と、線の追跡の失敗との関係（PROBE-TRACE の根拠）",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-11T05:31:34Z",
+     "source": "chat",
+     "project": null,
+     "context": "名前を各時刻に置くと白黒の見落としが消えた（線の特定が詰まり所）との対応",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-11T06:40:30Z",
+     "source": "chat",
+     "project": null,
+     "context": "近くの線へ乗り移る追跡誤り（線の追跡の段階）",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-11T08:47:45Z",
+     "source": "chat",
+     "project": null,
+     "context": "修論概要本の省略監査：線たどりの誤りの型の全列挙",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-11T09:34:00Z",
+     "source": "chat",
+     "project": null,
+     "context": "Ullman・Jolicoeur の二次確認元として引用一覧を確認",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-18T23:02:50Z",
+     "source": "chat",
+     "project": "storyline-vlm",
+     "context": "文献担当の定期調査（12-11）の候補",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-25T19:42:26Z",
+     "source": "chat",
+     "project": "master-thesis",
+     "context": "新規性審査で再確認。近くの線2本で100%→28%、解像度2倍でも回復せず。人物数の劣化の主張は漸進的",
+     "url": "https://arxiv.org/abs/2605.15672"
+    }
+   ],
+   "title": "VLMs Trace Without Tracking: Diagnosing Failures in Visual Path Following",
+   "authors": [
+    "Hyesoo Hong",
+    "Minsoo Kim",
+    "Wonje Jeung",
+    "Sangyeon Yoon",
+    "Dongjae Jeon",
+    "Albert No"
+   ],
+   "year": 2026,
+   "venue": "arXiv.org",
+   "abstract": "Vision-language models (VLMs) perform strongly on multimodal benchmarks, yet their ability to reliably follow continuous visual structure remains unclear. We focus on path following, a basic operation that requires following a selected path through successive visual continuations. Before considering complex factors such as crossings or overlaps, we first test whether current VLMs can robustly follow a simple continuous line under controlled settings that remove such confounds. Across frontier models, we find that tracing is already fragile, with this vulnerability manifesting as unstable path preservation in the presence of other nearby paths. Analysis of internal representations shows that information needed to determine the correct path continuation becomes weaker, with this degradation already emerging in the visual encoding stage. Common remedies do not resolve this weakness: model scaling provides limited improvement, additional reasoning provides uneven gains at substantial cost, and explicit tracing instructions fail to stabilize performance. The same path-preservation failures and sensitivity to nearby paths persist in visually richer and more realistic settings, suggesting that current VLMs lack a robust mechanism for following a selected path.",
+   "tldr": "This work tests whether current VLMs can robustly follow a simple continuous line under controlled settings that remove such confounds, and finds that tracing is already fragile, with this vulnerability manifesting as unstable path preservation in the presence of other nearby paths.",
+   "citationCount": 1,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/8da14db068281c65704a4d0c17d1cd7d2b8a3c6b",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "8da14db068281c65704a4d0c17d1cd7d2b8a3c6b",
+    "arxiv": "2605.15672",
+    "doi": "10.48550/arxiv.2605.15672"
+   },
+   "key": "arxiv:2605.15672",
+   "verified": true,
+   "firstSeen": "2026-12-02T12:12:18Z",
+   "lastSeen": "2026-12-25T19:42:26Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T12:12:18Z",
+     "source": "chat",
+     "project": "storyline-vlm-reading",
+     "context": "交差が経路追跡の主な失敗要因→入れ替わり誤りの仮説の根拠",
+     "url": "https://arxiv.org/abs/2604.10999"
+    },
+    {
+     "at": "2026-12-03T06:43:12Z",
+     "source": "chat",
+     "project": null,
+     "context": "VLMは線の交差で追跡に失敗する根拠。どのレイアウトがAIに読みやすいかの研究",
+     "url": "https://arxiv.org/abs/2604.10999"
+    },
+    {
+     "at": "2026-12-03T12:23:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "序論の下書きで、交差での線追跡の失敗として引用",
+     "url": "https://arxiv.org/abs/2604.10999"
+    },
+    {
+     "at": "2026-12-03T23:20:02Z",
+     "source": "chat",
+     "project": null,
+     "context": "線の追跡（T課題）に近い、VLMの経路追跡の評価",
+     "url": "https://arxiv.org/abs/2604.10999"
+    },
+    {
+     "at": "2026-12-05T19:34:47Z",
+     "source": "chat",
+     "project": null,
+     "context": "既存研究ボード：自己交差が追跡の誤りの主因",
+     "url": "https://arxiv.org/abs/2604.10999"
+    },
+    {
+     "at": "2026-12-11T04:44:39Z",
+     "source": "chat",
+     "project": null,
+     "context": "同じ論文で比べられた線の追跡のベンチマーク",
+     "url": "https://arxiv.org/abs/2604.10999"
+    },
+    {
+     "at": "2026-12-25T19:42:26Z",
+     "source": "chat",
+     "project": "master-thesis",
+     "context": "新規性審査で再確認。交差と近くの線による経路追跡の失敗。要約のみ",
+     "url": "https://arxiv.org/abs/2604.10999"
+    }
+   ],
+   "title": "TraversalBench: Challenging Paths to Follow for Vision Language Models",
+   "authors": [
+    "C. Петрова",
+    "Zhuo Chen",
+    "M. Soljačić"
+   ],
+   "year": 2026,
+   "venue": "arXiv.org",
+   "abstract": "Vision-language models (VLMs) perform strongly on multimodal benchmarks, but their ability to follow complex visual paths remains under-tested. We introduce TraversalBench, a controlled benchmark for exact visual path traversal. Each instance contains a continuous polyline with a unique start marker and labeled vertices; models must recover the ordered sequence encountered from start to finish. The benchmark balances self-intersection count, tortuosity, vertex count, and nearby confounding lines while limiting reliance on OCR, world knowledge, or open-ended planning. We find that self-intersections are the dominant source of difficulty. A first-crossing analysis localizes failures to crossing points: performance is stable before the first crossing, then drops sharply when the model must resolve the correct continuation. Nearby confounders have weaker but compounding effects, and an auxiliary reading-order benchmark reveals a consistent left-to-right bias. Together, these results characterize how VLMs perceive and fail on visual paths. Finally, we position TraversalBench as a new contribution to the growing line of sustained and precise visual grounding benchmarks for VLMs. Code, benchmark data, and rendered examples are available at https://github.com/clarapetrova/traversalbench.",
+   "tldr": "TraversalBench is introduced, a controlled benchmark for exact visual path traversal that balances self-intersection count, tortuosity, vertex count, and nearby confounding lines while limiting reliance on OCR, world knowledge, or open-ended planning.",
+   "citationCount": 1,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/2ac967e052c4d212778599aa974b52d3aa8b5e42",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "2ac967e052c4d212778599aa974b52d3aa8b5e42",
+    "arxiv": "2604.10999",
+    "doi": "10.48550/arxiv.2604.10999"
+   },
+   "key": "arxiv:2604.10999",
+   "verified": true,
+   "firstSeen": "2026-12-02T12:12:18Z",
+   "lastSeen": "2026-12-25T19:42:26Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:58:11Z",
+     "source": "chat",
+     "project": null,
+     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
+     "url": "https://arxiv.org/abs/2603.08340"
+    },
+    {
+     "at": "2026-12-25T19:42:26Z",
+     "source": "chat",
+     "project": "master-thesis",
+     "context": "新規性審査で発見。部分的なStorylineに欠けた人物を挿入する問題。要旨のみ",
+     "url": "https://arxiv.org/abs/2603.08340"
+    }
+   ],
+   "title": "On the Complexity of Extending Storylines",
+   "authors": [
+    "Alexander Dobler",
+    "Siddharth Gupta",
+    "Philipp Kindermann",
+    "Fabrizio Montecchiani",
+    "Martin Nöllenburg"
+   ],
+   "year": 2026,
+   "venue": "arXiv",
+   "abstract": "Storyline layouts visualize temporal interactions by drawing each character as an x-monotone curve and enforcing that the participants of every meeting form a contiguous vertical group. We study a drawing extension variant in which a layout of a sub-storyline is fixed and has to be extended by inserting $k$ missing characters while adhering to all meeting constraints. We consider two optimization objectives: minimizing the number of additional crossings introduced to complete the storyline, and minimizing the maximum number of crossings incurred by any single character. For both variants, we analyze the parameterized complexity with respect to the natural parameter $k$ representing the size of the missing information, as well as additional structural parameters such as the number of characters $σ$ per time instant and the number of meetings $μ$ involving missing characters. We contribute a broad collection of results, most of them tight, drawing a nearly complete picture of the complexity landscape of these extension problems.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2603.08340",
+   "url": "https://arxiv.org/abs/2603.08340",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2603.08340"
+   },
+   "key": "arxiv:2603.08340",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:58:11Z",
+   "lastSeen": "2026-12-25T19:42:26Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-25T19:42:26Z",
+     "source": "chat",
+     "project": "master-thesis",
+     "context": "新規性審査で発見。動的ネットワークの関心度。人物選択の比較手法の候補。要約のみ",
+     "url": "https://doi.org/10.1109/tvcg.2013.109"
+    }
+   ],
+   "title": "A Modular Degree-of-Interest Specification for the Visual Analysis of Large Dynamic Networks",
+   "authors": [
+    "J. Abello",
+    "S. Hadlak",
+    "H. Schumann",
+    "Hans-Jörg Schulz"
+   ],
+   "year": 2014,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 40,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/9b4bdab7a4d4a04032a0eeb7fd402a1703ed57fc",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "9b4bdab7a4d4a04032a0eeb7fd402a1703ed57fc",
+    "doi": "10.1109/tvcg.2013.109"
+   },
+   "key": "doi:10.1109/tvcg.2013.109",
+   "verified": true,
+   "firstSeen": "2026-12-25T19:42:26Z",
+   "lastSeen": "2026-12-25T19:42:26Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-25T19:42:26Z",
+     "source": "chat",
+     "project": "master-thesis",
+     "context": "新規性審査で発見。サンプリングは群の構造を強める。部分集合が全体を代表する前提への反証。要約のみ",
+     "url": "https://arxiv.org/abs/1504.03097"
+    }
+   ],
+   "title": "Sampling promotes community structure in social and information networks",
+   "authors": [
+    "Neli Blagus",
+    "Lovro Šubelj",
+    "Gregor Weiss",
+    "M. Bajec"
+   ],
+   "year": 2015,
+   "venue": "arXiv.org",
+   "abstract": "Any network studied in the literature is inevitably just a sampled representative of its real-world analogue. Additionally, network sampling is lately often applied to large networks to allow for their faster and more efficient analysis. Nevertheless, the changes in network structure introduced by sampling are still far from understood. In this paper, we study the presence of characteristic groups of nodes in sampled social and information networks. We consider different network sampling techniques including random node and link selection, network exploration and expansion. We first observe that the structure of social networks reveals densely linked groups like communities, while the structure of information networks is better described by modules of structurally equivalent nodes. However, despite these notable differences, the structure of sampled networks exhibits stronger characterization by community-like groups than the original networks, irrespective of their type and consistently across various sampling techniques. Hence, rich community structure commonly observed in social and information networks is to some extent merely an artifact of sampling.",
+   "tldr": "The presence of characteristic groups of nodes in sampled social and information networks and the structure of sampled networks exhibits stronger characterization by community-like groups than the original networks, irrespective of their type and consistently across various sampling techniques are studied.",
+   "citationCount": 20,
+   "pdf": "https://arxiv.org/pdf/1504.03097",
+   "url": "https://www.semanticscholar.org/paper/f7b5a1744706f2ed07feaa33154b638c5c02809b",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "f7b5a1744706f2ed07feaa33154b638c5c02809b",
+    "arxiv": "1504.03097",
+    "doi": "10.1016/j.physa.2015.03.048"
+   },
+   "key": "arxiv:1504.03097",
+   "verified": true,
+   "firstSeen": "2026-12-25T19:42:26Z",
+   "lastSeen": "2026-12-25T19:42:26Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-25T19:42:26Z",
+     "source": "chat",
+     "project": "master-thesis",
+     "context": "新規性審査で発見。整合度で線を採点し上位を残す。線の部分選択の最近接。審査役が本文確認",
+     "url": "https://arxiv.org/abs/2607.25121"
+    }
+   ],
+   "title": "Structuring Line Ensembles with Path-Integrated Fidelity and Structural Inconsistency Fields",
+   "authors": [
+    "Yumeng Xue",
+    "Patrick Paetzold",
+    "Bin Chen",
+    "Yunhai Wang",
+    "Christophe Hurter",
+    "Oliver Deussen"
+   ],
+   "year": 2026,
+   "venue": "arXiv",
+   "abstract": "When visualizing large-scale line ensembles, trajectory continuity and visual scalability are inherently antagonistic. Trajectory-centric renderings preserve path information but rapidly degenerate into clutter as line density increases and mutual occlusion dominates. In contrast, field-based density representations enhance visibility while sacrificing structural coherence: density reflects accumulation rather than agreement, such that scalar aggregation alone cannot discriminate between consistent and conflicting configurations. Rather than replacing density-based views, we complement them with a path-integrated trajectory-fidelity measure that quantifies the agreement of each trajectory with a surrounding tensor field. By projecting this passage-centered structural support back into image space, we obtain what we call a Structural Inconsistency Field, which localizes regions where dense patterns correspond to coherent structure versus disagreement, outliers, or connectivity-induced ambiguity. Dynamic leave-one-out correction reduces self-bias in the path integral. Efficient fixed-grid updates combined with prefix-sum evaluation enable interactive analysis and iterative extraction of coherent structures. Synthetic benchmarks, scalability analyses, and real-world case studies demonstrate that, when paired with conventional density views, the proposed method disambiguates dense line patterns by exposing spatially localized coherence and structural breakdown that remain concealed in density-only representations.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2607.25121",
+   "url": "https://arxiv.org/abs/2607.25121",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2607.25121"
+   },
+   "key": "arxiv:2607.25121",
+   "verified": true,
+   "firstSeen": "2026-12-25T19:42:26Z",
+   "lastSeen": "2026-12-25T19:42:26Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-25T19:42:26Z",
+     "source": "chat",
+     "project": "master-thesis",
+     "context": "新規性審査で発見。知覚モデルを目的に入れた標本の選択。選択手法の目的関数の先行例。要旨のみ",
+     "url": "https://arxiv.org/abs/2504.20369"
+    }
+   ],
+   "title": "Perception-Augmented Databases for Effective Visual Analytics",
+   "authors": [
+    "Zafeiria Moumoulidou",
+    "Hamza Elhamdadi",
+    "Redwan Ahmed Rizvee",
+    "Ke Yang",
+    "Subrata Mitra",
+    "Cindy Xiong Bearfield",
+    "Alexandra Meliou"
+   ],
+   "year": 2025,
+   "venue": "arXiv",
+   "abstract": "Analysts often use sampling in visual exploration to overcome the computational and perceptual bottlenecks of working with massive datasets. Yet, existing sampling methods optimize for statistical or geometric data properties, without explicit consideration for how humans perceive a visualization. We propose perception-augmented databases: a database framework that stores perceptual models of data as precomputed metadata and exposes a new query operator---perception-aware sampling---that selects subsets optimized for how humans visually perceive the result. We make the following contributions: (1) We introduce perception-augmented databases and design PAwS, a perception-aware sampling operator for scatterplot visualizations that leverages saliency maps---a computer vision tool for predicting areas of visual attention---combined with density and coverage objectives. (2) We design ApproPAwS: a fast approximate visualization method that works directly over a perception-aware compressed synopsis of the data, achieving up to 100x speed-ups with minimal loss in visual fidelity, and without accessing the underlying data at query time. (3) We contribute a perceptual similarity metric that evaluates the quality of a sample by comparing its saliency map to that of the original dataset, a novel evaluation methodology, applicable to any sampling method for scatterplots. (4) Our extensive experimental evaluation over datasets up to 3.5M points demonstrates that our methods consistently outperform five state-of-the-art sampling algorithms. A user study confirms that PAwS samples are preferred by humans, validating our quantitative findings.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2504.20369",
+   "url": "https://arxiv.org/abs/2504.20369",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2504.20369"
+   },
+   "key": "arxiv:2504.20369",
+   "verified": true,
+   "firstSeen": "2026-12-25T19:42:26Z",
+   "lastSeen": "2026-12-25T19:42:26Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-25T19:42:26Z",
+     "source": "chat",
+     "project": "master-thesis",
+     "context": "新規性審査で発見。読みやすさの指標の改善でLLMの正答率が上がる。人の代理になるかは未解決と明記。審査役が本文確認",
+     "url": "https://arxiv.org/abs/2505.03678"
+    }
+   ],
+   "title": "Graph Drawing for LLMs: An Empirical Evaluation",
+   "authors": [
+    "Walter Didimo",
+    "Fabrizio Montecchiani",
+    "Tommaso Piselli"
+   ],
+   "year": 2025,
+   "venue": "arXiv",
+   "abstract": "Our work contributes to the fast-growing literature on the use of Large Language Models (LLMs) to perform graph-related tasks. In particular, we focus on usage scenarios that rely on the visual modality, feeding the model with a drawing of the graph under analysis. We investigate how the model's performance is affected by the chosen layout paradigm, the aesthetics of the drawing, and the prompting technique used for the queries. We formulate three corresponding research questions and present the results of a thorough experimental analysis. Our findings reveal that choosing the right layout paradigm and optimizing the readability of the input drawing from a human perspective can significantly improve the performance of the model on the given task. Moreover, selecting the most effective prompting technique is a challenging yet crucial task for achieving optimal performance.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2505.03678",
+   "url": "https://arxiv.org/abs/2505.03678",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2505.03678"
+   },
+   "key": "arxiv:2505.03678",
+   "verified": true,
+   "firstSeen": "2026-12-25T19:42:26Z",
+   "lastSeen": "2026-12-25T19:42:26Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-25T19:42:26Z",
+     "source": "chat",
+     "project": "master-thesis",
+     "context": "新規性審査で発見。サンプリング後の図の知覚的な代表性を人の実験で評価。評価設計の先例。要約のみ",
+     "url": null
+    }
+   ],
+   "title": "Evaluation of Graph Sampling: A Visualization Perspective",
+   "authors": [
+    "Yanhong Wu",
+    "Nan Cao",
+    "D. Archambault",
+    "Qiao-Mu Shen",
+    "Hua-Min Qu",
+    "Weiwei Cui"
+   ],
+   "year": 2017,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 67,
+   "pdf": "https://cronfa.swan.ac.uk/Record/cronfa31205/Download/0031205-25112016075256.pdf",
+   "url": "https://www.semanticscholar.org/paper/0f7b18afb2c70ff682cb2ed5de4d6d5d8cf05c7e",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "0f7b18afb2c70ff682cb2ed5de4d6d5d8cf05c7e",
+    "doi": "10.1109/tvcg.2016.2598867"
+   },
+   "key": "doi:10.1109/tvcg.2016.2598867",
+   "verified": true,
+   "firstSeen": "2026-12-25T19:42:26Z",
+   "lastSeen": "2026-12-25T19:42:26Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-25T19:42:26Z",
+     "source": "chat",
+     "project": "master-thesis",
+     "context": "新規性審査で発見。時間ネットワークのサンプリングの偏り。要約のみ",
+     "url": "https://arxiv.org/abs/1707.02108"
+    }
+   ],
+   "title": "Sampling of Temporal Networks: Methods and Biases",
+   "authors": [
+    "Luis E. C. Rocha",
+    "N. Masuda",
+    "Petter Holme"
+   ],
+   "year": 2017,
+   "venue": "Physical Review E",
+   "abstract": "Temporal networks have been increasingly used to model a diversity of systems that evolve in time; for example, human contact structures over which dynamic processes such as epidemics take place. A fundamental aspect of real-life networks is that they are sampled within temporal and spatial frames. Furthermore, one might wish to subsample networks to reduce their size for better visualization or to perform computationally intensive simulations. The sampling method may affect the network structure and thus caution is necessary to generalize results based on samples. In this paper, we study four sampling strategies applied to a variety of real-life temporal networks. We quantify the biases generated by each sampling strategy on a number of relevant statistics such as link activity, temporal paths and epidemic spread. We find that some biases are common in a variety of networks and statistics, but one strategy, uniform sampling of nodes, shows improved performance in most scenarios. Given the particularities of temporal network data and the variety of network structures, we recommend that the choice of sampling methods be problem oriented to minimize the potential biases for the specific research questions on hand. Our results help researchers to better design network data collection protocols and to understand the limitations of sampled temporal network data.",
+   "tldr": "The biases generated by each sampling strategy are quantified on a number of relevant statistics such as link activity, temporal paths and epidemic spread and one strategy, uniform sampling of nodes, shows improved performance in most scenarios.",
+   "citationCount": 36,
+   "pdf": "https://link.aps.org/pdf/10.1103/PhysRevE.96.052302",
+   "url": "https://www.semanticscholar.org/paper/19f3e18bf1da36aae8dd9140d82f1f29f5b54118",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "19f3e18bf1da36aae8dd9140d82f1f29f5b54118",
+    "arxiv": "1707.02108",
+    "doi": "10.1103/physreve.96.052302"
+   },
+   "key": "arxiv:1707.02108",
+   "verified": true,
+   "firstSeen": "2026-12-25T19:42:26Z",
+   "lastSeen": "2026-12-25T19:42:26Z"
+  },
   {
    "refs": [
     {
@@ -1304,81 +1917,6 @@
    ],
    "firstSeen": "2026-12-11T08:50:53Z",
    "lastSeen": "2026-12-25T17:58:35Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-01T15:59:25Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（安定性を目的に含む階層型）",
-     "url": "https://doi.org/10.1016/j.cag.2025.104166"
-    },
-    {
-     "at": "2026-12-02T14:27:42Z",
-     "source": "chat",
-     "project": "Storyline研究",
-     "context": "原典確認：卒研の配置一貫性（anchor）との違いを比べた",
-     "url": "https://doi.org/10.1016/j.cag.2025.104166"
-    },
-    {
-     "at": "2026-12-11T08:50:53Z",
-     "source": "chat",
-     "project": null,
-     "context": "場所の並びを類似度で決める事例（総説経由）",
-     "url": "https://doi.org/10.1016/j.cag.2025.104166"
-    },
-    {
-     "at": "2026-12-17T11:13:52Z",
-     "source": "chat",
-     "project": null,
-     "context": "場所を固定した行に置く Storyline の先行研究",
-     "url": "https://doi.org/10.1016/j.cag.2025.104166"
-    },
-    {
-     "at": "2026-12-23T03:58:55Z",
-     "source": "chat",
-     "project": null,
-     "context": "新規性の確認：絞り込み時の配置の安定性（総説の記述で確認）",
-     "url": "https://doi.org/10.1016/j.cag.2025.104166"
-    },
-    {
-     "at": "2026-12-25T17:39:59Z",
-     "source": "chat",
-     "project": "master-thesis",
-     "context": "サーベイ3.1節。フィルタや選択の変更時にレイアウトの変化を抑える安定性の目的",
-     "url": "https://doi.org/10.1016/j.cag.2025.104166"
-    },
-    {
-     "at": "2026-12-25T17:46:52Z",
-     "source": "chat",
-     "project": "master-thesis",
-     "context": "本文未入手（出版社版とSSRN版は取得不可）。内容はサーベイの記述のみ",
-     "url": "https://doi.org/10.1016/j.cag.2025.104166"
-    }
-   ],
-   "title": "Stratiline: A visualization system based on stratified storyline",
-   "authors": [
-    "Mingdong Zhang",
-    "Li Chen",
-    "Junhai Yong"
-   ],
-   "year": 2025,
-   "venue": "Computers & graphics",
-   "abstract": null,
-   "tldr": null,
-   "citationCount": 3,
-   "pdf": "https://doi.org/10.2139/ssrn.4835629",
-   "url": "https://www.semanticscholar.org/paper/b267a69dd8fc5e3e534560808af6c3dc357d22d0",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "b267a69dd8fc5e3e534560808af6c3dc357d22d0",
-    "doi": "10.1016/j.cag.2025.104166"
-   },
-   "key": "doi:10.1016/j.cag.2025.104166",
-   "verified": true,
-   "firstSeen": "2026-12-01T15:59:25Z",
-   "lastSeen": "2026-12-25T17:46:52Z"
   },
   {
    "refs": [
@@ -5774,169 +6312,6 @@
    "verified": true,
    "firstSeen": "2026-12-18T23:02:51Z",
    "lastSeen": "2026-12-18T23:02:51Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-02T12:12:18Z",
-     "source": "chat",
-     "project": "storyline-vlm-reading",
-     "context": "近くの線があると線の追跡が崩れる。束の中の間隔の効き目の予想",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-03T06:43:12Z",
-     "source": "chat",
-     "project": null,
-     "context": "交差なしでも近い線へ乗り移る誤り。線の間隔とAIの読み取りの根拠",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-03T11:22:42Z",
-     "source": "chat",
-     "project": null,
-     "context": "横の相対（前後の time frame）には線をたどる必要。VLM はそこが弱い根拠",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-03T11:26:32Z",
-     "source": "chat",
-     "project": null,
-     "context": "本文で確認: 線の追跡は符号化器から崩れ、指示でも安定しない",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-03T12:23:52Z",
-     "source": "chat",
-     "project": null,
-     "context": "序論の下書きで、隣の線へ乗り移る誤りとして引用",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-03T13:38:28Z",
-     "source": "chat",
-     "project": null,
-     "context": "pilot2 の画像と数値の差を視覚の損失と言い切れない根拠（隣の線への乗り移り）",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-03T13:48:02Z",
-     "source": "chat",
-     "project": null,
-     "context": "急所1: 画像の誤りが線の追跡の失敗か意味の取り違えかの切り分け",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-05T09:20:35Z",
-     "source": "chat",
-     "project": null,
-     "context": "近くの線へ乗り移る。色の近い線が誤りを増やす仕組みの候補",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-05T12:00:15Z",
-     "source": "chat",
-     "project": null,
-     "context": "色・近い線で線の追跡が崩れるか（色の関連研究）",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-05T12:11:28Z",
-     "source": "chat",
-     "project": "Storyline 近さの読み",
-     "context": "色ではなく近くの似た線が線の追跡を誤らせる根拠",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-05T19:34:47Z",
-     "source": "chat",
-     "project": null,
-     "context": "既存研究ボード：線の追跡と隣の線への乗り移り",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-09T12:23:01Z",
-     "source": "chat",
-     "project": null,
-     "context": "教授宛てメール：VLMの線の追跡の失敗を示す先行研究として引用",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-11T04:44:39Z",
-     "source": "chat",
-     "project": null,
-     "context": "近い線への乗り移り。Storyline の読みすぎ・黒線の確かめに関わる",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-11T05:05:18Z",
-     "source": "chat",
-     "project": null,
-     "context": "黒線でyesを取りこぼした結果と、線の追跡の失敗との関係（PROBE-TRACE の根拠）",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-11T05:31:34Z",
-     "source": "chat",
-     "project": null,
-     "context": "名前を各時刻に置くと白黒の見落としが消えた（線の特定が詰まり所）との対応",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-11T06:40:30Z",
-     "source": "chat",
-     "project": null,
-     "context": "近くの線へ乗り移る追跡誤り（線の追跡の段階）",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-11T08:47:45Z",
-     "source": "chat",
-     "project": null,
-     "context": "修論概要本の省略監査：線たどりの誤りの型の全列挙",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-11T09:34:00Z",
-     "source": "chat",
-     "project": null,
-     "context": "Ullman・Jolicoeur の二次確認元として引用一覧を確認",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-18T23:02:50Z",
-     "source": "chat",
-     "project": "storyline-vlm",
-     "context": "文献担当の定期調査（12-11）の候補",
-     "url": "https://arxiv.org/abs/2605.15672"
-    }
-   ],
-   "title": "VLMs Trace Without Tracking: Diagnosing Failures in Visual Path Following",
-   "authors": [
-    "Hyesoo Hong",
-    "Minsoo Kim",
-    "Wonje Jeung",
-    "Sangyeon Yoon",
-    "Dongjae Jeon",
-    "Albert No"
-   ],
-   "year": 2026,
-   "venue": "arXiv.org",
-   "abstract": "Vision-language models (VLMs) perform strongly on multimodal benchmarks, yet their ability to reliably follow continuous visual structure remains unclear. We focus on path following, a basic operation that requires following a selected path through successive visual continuations. Before considering complex factors such as crossings or overlaps, we first test whether current VLMs can robustly follow a simple continuous line under controlled settings that remove such confounds. Across frontier models, we find that tracing is already fragile, with this vulnerability manifesting as unstable path preservation in the presence of other nearby paths. Analysis of internal representations shows that information needed to determine the correct path continuation becomes weaker, with this degradation already emerging in the visual encoding stage. Common remedies do not resolve this weakness: model scaling provides limited improvement, additional reasoning provides uneven gains at substantial cost, and explicit tracing instructions fail to stabilize performance. The same path-preservation failures and sensitivity to nearby paths persist in visually richer and more realistic settings, suggesting that current VLMs lack a robust mechanism for following a selected path.",
-   "tldr": "This work tests whether current VLMs can robustly follow a simple continuous line under controlled settings that remove such confounds, and finds that tracing is already fragile, with this vulnerability manifesting as unstable path preservation in the presence of other nearby paths.",
-   "citationCount": 1,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/8da14db068281c65704a4d0c17d1cd7d2b8a3c6b",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "8da14db068281c65704a4d0c17d1cd7d2b8a3c6b",
-    "arxiv": "2605.15672",
-    "doi": "10.48550/arxiv.2605.15672"
-   },
-   "key": "arxiv:2605.15672",
-   "verified": true,
-   "firstSeen": "2026-12-02T12:12:18Z",
-   "lastSeen": "2026-12-18T23:02:50Z"
   },
   {
    "refs": [
@@ -13694,76 +14069,6 @@
   {
    "refs": [
     {
-     "at": "2026-12-02T12:12:18Z",
-     "source": "chat",
-     "project": "storyline-vlm-reading",
-     "context": "交差が経路追跡の主な失敗要因→入れ替わり誤りの仮説の根拠",
-     "url": "https://arxiv.org/abs/2604.10999"
-    },
-    {
-     "at": "2026-12-03T06:43:12Z",
-     "source": "chat",
-     "project": null,
-     "context": "VLMは線の交差で追跡に失敗する根拠。どのレイアウトがAIに読みやすいかの研究",
-     "url": "https://arxiv.org/abs/2604.10999"
-    },
-    {
-     "at": "2026-12-03T12:23:52Z",
-     "source": "chat",
-     "project": null,
-     "context": "序論の下書きで、交差での線追跡の失敗として引用",
-     "url": "https://arxiv.org/abs/2604.10999"
-    },
-    {
-     "at": "2026-12-03T23:20:02Z",
-     "source": "chat",
-     "project": null,
-     "context": "線の追跡（T課題）に近い、VLMの経路追跡の評価",
-     "url": "https://arxiv.org/abs/2604.10999"
-    },
-    {
-     "at": "2026-12-05T19:34:47Z",
-     "source": "chat",
-     "project": null,
-     "context": "既存研究ボード：自己交差が追跡の誤りの主因",
-     "url": "https://arxiv.org/abs/2604.10999"
-    },
-    {
-     "at": "2026-12-11T04:44:39Z",
-     "source": "chat",
-     "project": null,
-     "context": "同じ論文で比べられた線の追跡のベンチマーク",
-     "url": "https://arxiv.org/abs/2604.10999"
-    }
-   ],
-   "title": "TraversalBench: Challenging Paths to Follow for Vision Language Models",
-   "authors": [
-    "C. Петрова",
-    "Zhuo Chen",
-    "M. Soljačić"
-   ],
-   "year": 2026,
-   "venue": "arXiv.org",
-   "abstract": "Vision-language models (VLMs) perform strongly on multimodal benchmarks, but their ability to follow complex visual paths remains under-tested. We introduce TraversalBench, a controlled benchmark for exact visual path traversal. Each instance contains a continuous polyline with a unique start marker and labeled vertices; models must recover the ordered sequence encountered from start to finish. The benchmark balances self-intersection count, tortuosity, vertex count, and nearby confounding lines while limiting reliance on OCR, world knowledge, or open-ended planning. We find that self-intersections are the dominant source of difficulty. A first-crossing analysis localizes failures to crossing points: performance is stable before the first crossing, then drops sharply when the model must resolve the correct continuation. Nearby confounders have weaker but compounding effects, and an auxiliary reading-order benchmark reveals a consistent left-to-right bias. Together, these results characterize how VLMs perceive and fail on visual paths. Finally, we position TraversalBench as a new contribution to the growing line of sustained and precise visual grounding benchmarks for VLMs. Code, benchmark data, and rendered examples are available at https://github.com/clarapetrova/traversalbench.",
-   "tldr": "TraversalBench is introduced, a controlled benchmark for exact visual path traversal that balances self-intersection count, tortuosity, vertex count, and nearby confounding lines while limiting reliance on OCR, world knowledge, or open-ended planning.",
-   "citationCount": 1,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/2ac967e052c4d212778599aa974b52d3aa8b5e42",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "2ac967e052c4d212778599aa974b52d3aa8b5e42",
-    "arxiv": "2604.10999",
-    "doi": "10.48550/arxiv.2604.10999"
-   },
-   "key": "arxiv:2604.10999",
-   "verified": true,
-   "firstSeen": "2026-12-02T12:12:18Z",
-   "lastSeen": "2026-12-11T04:44:39Z"
-  },
-  {
-   "refs": [
-    {
      "at": "2026-12-11T04:44:39Z",
      "source": "chat",
      "project": null,
@@ -19294,40 +19599,6 @@
     "arxiv": "2608.17834"
    },
    "key": "arxiv:2608.17834",
-   "verified": true,
-   "firstSeen": "2026-12-03T11:58:11Z",
-   "lastSeen": "2026-12-03T11:58:11Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-03T11:58:11Z",
-     "source": "chat",
-     "project": null,
-     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
-     "url": "https://arxiv.org/abs/2603.08340"
-    }
-   ],
-   "title": "On the Complexity of Extending Storylines",
-   "authors": [
-    "Alexander Dobler",
-    "Siddharth Gupta",
-    "Philipp Kindermann",
-    "Fabrizio Montecchiani",
-    "Martin Nöllenburg"
-   ],
-   "year": 2026,
-   "venue": "arXiv",
-   "abstract": "Storyline layouts visualize temporal interactions by drawing each character as an x-monotone curve and enforcing that the participants of every meeting form a contiguous vertical group. We study a drawing extension variant in which a layout of a sub-storyline is fixed and has to be extended by inserting $k$ missing characters while adhering to all meeting constraints. We consider two optimization objectives: minimizing the number of additional crossings introduced to complete the storyline, and minimizing the maximum number of crossings incurred by any single character. For both variants, we analyze the parameterized complexity with respect to the natural parameter $k$ representing the size of the missing information, as well as additional structural parameters such as the number of characters $σ$ per time instant and the number of meetings $μ$ involving missing characters. We contribute a broad collection of results, most of them tight, drawing a nearly complete picture of the complexity landscape of these extension problems.",
-   "tldr": null,
-   "citationCount": null,
-   "pdf": "https://arxiv.org/pdf/2603.08340",
-   "url": "https://arxiv.org/abs/2603.08340",
-   "metaSource": "arxiv",
-   "ids": {
-    "arxiv": "2603.08340"
-   },
-   "key": "arxiv:2603.08340",
    "verified": true,
    "firstSeen": "2026-12-03T11:58:11Z",
    "lastSeen": "2026-12-03T11:58:11Z"
