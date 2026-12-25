@@ -1,6 +1,107 @@
 {
- "updated": "2026-12-25T18:07:33+00:00",
+ "updated": "2026-12-25T18:12:17+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-25T18:11:48Z",
+     "source": "chat",
+     "project": "master-thesis",
+     "context": "本文確認。1人が持つ複数領域の系列を同時に整列して距離を求める。人物間の同時性や選択は扱わない",
+     "url": "https://doi.org/10.1111/j.1467-9531.2010.01227.x"
+    }
+   ],
+   "title": "1. Multichannel Sequence Analysis Applied to Social Science Data",
+   "authors": [
+    "J. Gauthier",
+    "E. Widmer",
+    "P. Bucher",
+    "C. Notredame"
+   ],
+   "year": 2010,
+   "venue": "Sociological methodology",
+   "abstract": "Applications of optimal matching analysis in the social sciences are typically based on sequences of specific social statuses that model the residential, family, or occupational trajectories of individuals. Despite the broadly recognized interdependence of these statuses, few attempts have been made to systematize the ways in which optimal matching analysis should be applied multidimensionally—that is, in an approach that takes into account multiple trajectories simultaneously. Based on methods pioneered in the field of bioinformatics, this paper proposes a method of multichannel sequence analysis (MCSA) that simultaneously extends the usual optimal matching analysis (OMA) to multiple life spheres. Using data from the Swiss household panel (SHP), we examine the types of trajectories obtained using MCSA. We also consider a random data set and find that MCSA offers an alternative to the sole use of ex-post sum of distance matrices by locally aligning distinct life trajectories simultaneously. Moreover, MCSA reduces the complexity of the typologies it allows to produce, without making them less informative. It is more robust to noise in the data, and it provides more reliable alignments than two independent OMA.",
+   "tldr": "A method of multichannel sequence analysis (MCSA) that simultaneously extends the usual optimal matching analysis (OMA) to multiple life spheres and reduces the complexity of the typologies it allows to produce, without making them less informative is proposed.",
+   "citationCount": 242,
+   "pdf": "https://infoscience.epfl.ch/bitstreams/b948cdae-6d7c-42ec-b9a8-82d3f0eec409/download",
+   "url": "https://www.semanticscholar.org/paper/40d2af1c22ed38760c63d51fbd2294bc0b05cd7b",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "40d2af1c22ed38760c63d51fbd2294bc0b05cd7b",
+    "doi": "10.1111/j.1467-9531.2010.01227.x"
+   },
+   "key": "doi:10.1111/j.1467-9531.2010.01227.x",
+   "verified": true,
+   "firstSeen": "2026-12-25T18:11:48Z",
+   "lastSeen": "2026-12-25T18:11:48Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-25T18:11:48Z",
+     "source": "chat",
+     "project": "master-thesis",
+     "context": "本文確認（限界の節は要約）。2人の同時刻の状態の組を格子のセルにし系列化。108組、2人組限定",
+     "url": "https://doi.org/10.1093/geronb/gbw160"
+    }
+   ],
+   "title": "Analyzing Dyadic Data Using Grid-Sequence Analysis: Interdyad Differences in Intradyad Dynamics.",
+   "authors": [
+    "Miriam Brinberg",
+    "Nilám Ram",
+    "G. Hülür",
+    "Timothy R. Brick",
+    "D. Gerstorf"
+   ],
+   "year": 2017,
+   "venue": "The journals of gerontology. Series B, Psychological sciences and social sciences",
+   "abstract": null,
+   "tldr": "An integrated approach that merges state space grid methods adapted from the dynamic systems literature with sequence analysis methods adaptedfrom molecular biology into a \"grid-sequence\" method for studying interdyad differences in intradyad dynamics is forward.",
+   "citationCount": 23,
+   "pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6515523/pdf/gbw160.pdf",
+   "url": "https://www.semanticscholar.org/paper/af7e45daf9a912c3d732b3fa01b7a5953efb95b7",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "af7e45daf9a912c3d732b3fa01b7a5953efb95b7",
+    "doi": "10.1093/geronb/gbw160"
+   },
+   "key": "doi:10.1093/geronb/gbw160",
+   "verified": true,
+   "firstSeen": "2026-12-25T18:11:48Z",
+   "lastSeen": "2026-12-25T18:11:48Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-25T18:11:48Z",
+     "source": "chat",
+     "project": "master-thesis",
+     "context": "本文・要旨とも未入手。内容はLiao(2021)の説明のみ（親子の部分系列の共有数による類似度）",
+     "url": "https://doi.org/10.1016/j.alcr.2012.01.002"
+    }
+   ],
+   "title": "Intergenerational transmission of behavioural patterns: How similar are parents’ and children's demographic trajectories?",
+   "authors": [
+    "A. Liefbroer",
+    "C. Elzinga"
+   ],
+   "year": 2012,
+   "venue": null,
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 102,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/c287213186a5d6daff1564bebc146ff4652d9197",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "c287213186a5d6daff1564bebc146ff4652d9197",
+    "doi": "10.1016/j.alcr.2012.01.002"
+   },
+   "key": "doi:10.1016/j.alcr.2012.01.002",
+   "verified": true,
+   "firstSeen": "2026-12-25T18:11:48Z",
+   "lastSeen": "2026-12-25T18:11:48Z"
+  },
   {
    "refs": [
     {
