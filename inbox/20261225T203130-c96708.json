@@ -1,0 +1,50 @@
+[
+ {
+  "url": "2508.19802",
+  "title": "Optimizing Wiggle in Storylines",
+  "context": "本文確認。wiggle の 3 指標は全ての上下動を区別せず合計する。読みやすさへの効果の利用者評価はないと明記",
+  "project": "storyline-line-motion-meaning",
+  "tags": [
+   "storyline",
+   "レイアウト手法"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T20:31:19Z"
+ },
+ {
+  "url": "1701.00921",
+  "title": "Towards Faithful Graph Visualizations",
+  "context": "本文確認。変化の忠実さ＝図の変化がデータの変化と整合すること。例は MDS・束ね・行列で Storyline はない",
+  "project": "storyline-line-motion-meaning",
+  "tags": [
+   "ネットワーク可視化",
+   "可視化の評価"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T20:31:19Z"
+ },
+ {
+  "url": "https://repositum.tuwien.at/bitstream/20.500.12708/7277/2/Froeschl%20Theresa%20-%202018%20-%20Minimizing%20wiggles%20in%20storyline%20visualizations.pdf",
+  "title": "Minimizing Wiggles in Storyline Visualizations",
+  "context": "本文確認。不要な上下動を減らすと述べ、集まりの終わりの wiggle は避けられないと認めるが、指標は分けない",
+  "project": "storyline-line-motion-meaning",
+  "tags": [
+   "storyline",
+   "理論・アルゴリズム"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T20:31:19Z"
+ },
+ {
+  "url": "10.1111/cgf.70499",
+  "title": "The Story(line) So Far: A Survey on Storyline Visualization",
+  "context": "本文確認（3.1.2 節）。wiggle は総数と総高さで定義。少ないほど読みやすいと仮定されていると記述",
+  "project": "storyline-line-motion-meaning",
+  "tags": [
+   "storyline",
+   "サーベイ"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T20:31:19Z"
+ }
+]
