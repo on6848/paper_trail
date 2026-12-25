@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-25T14:58:07+00:00",
+ "updated": "2026-12-25T15:00:37+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-25T15:00:08Z",
+     "source": "chat",
+     "project": "storyline-interval-repair",
+     "context": "論文 B の 2.1 節の出典。著者最終稿で本文を確認（領域間の流れへの集約、5.3 節の複数スケール）",
+     "url": "https://doi.org/10.1109/tvcg.2010.44"
+    }
+   ],
+   "title": "Spatial Generalization and Aggregation of Massive Movement Data",
+   "authors": [
+    "N. Adrienko",
+    "G. Adrienko"
+   ],
+   "year": 2011,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 449,
+   "pdf": "https://openaccess.city.ac.uk/id/eprint/7614/1/Spatial_Generalization_and_Aggregation.pdf",
+   "url": "https://www.semanticscholar.org/paper/ded4b3097c92775ce93e328c048f0b49de814ba4",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "ded4b3097c92775ce93e328c048f0b49de814ba4",
+    "doi": "10.1109/tvcg.2010.44"
+   },
+   "key": "doi:10.1109/tvcg.2010.44",
+   "verified": true,
+   "firstSeen": "2026-12-25T15:00:08Z",
+   "lastSeen": "2026-12-25T15:00:08Z"
+  },
   {
    "refs": [
     {
