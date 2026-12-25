@@ -1,0 +1,74 @@
+[
+ {
+  "url": "1912.00719",
+  "title": "Stable Visual Summaries for Trajectory Collections",
+  "context": "本文確認。移動体の 1 次元の並びで、空間の質と安定性（交差・跳び）の兼ね合いを測る。水準 3 の兼ね合いの先例",
+  "project": "storyline-line-motion-meaning",
+  "tags": [
+   "可視化",
+   "地理"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T21:02:48Z"
+ },
+ {
+  "url": "2302.13199",
+  "title": "MoReVis: A Visual Summary for Spatiotemporal Moving Regions",
+  "context": "本文確認。空間を 1 次元に射影し距離を保つ。既存の Storyline は順序のみで距離を保たないと指摘。水準 4 の先例",
+  "project": "storyline-line-motion-meaning",
+  "tags": [
+   "可視化",
+   "地理"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T21:02:48Z"
+ },
+ {
+  "url": "10.1109/IV51561.2020.00046",
+  "title": "Integrated Spatio-temporal Storyline Visualization with Low Crossover",
+  "context": "本文確認。緯度と経度の 2 軸で場所を線として描く storygraph。空間の規則的な順序を保つと主張。人の線の Storyline ではない",
+  "project": "storyline-line-motion-meaning",
+  "tags": [
+   "storyline",
+   "地理"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T21:02:48Z"
+ },
+ {
+  "url": "2508.06772",
+  "title": "Story Ribbons: Reimagining Storyline Visualizations with Large Language Models",
+  "context": "本文確認。y 軸の場所は登場順。専門家が「近さの順でないと誤解を招く」と指摘。水準 3 の必要性の根拠",
+  "project": "storyline-line-motion-meaning",
+  "tags": [
+   "storyline",
+   "LLM"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T21:02:48Z"
+ },
+ {
+  "url": "10.1016/j.cag.2025.104166",
+  "title": "Stratiline: A visualization system based on stratified storyline",
+  "context": "要旨と検索結果のみ確認。場所を y 軸に割り当て、順序は人の移動から決める。地理の順かは未確認",
+  "project": "storyline-line-motion-meaning",
+  "tags": [
+   "storyline",
+   "レイアウト手法"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T21:02:48Z"
+ },
+ {
+  "url": "10.1109/tvcg.2022.3209480",
+  "title": "Geo-Storylines: Integrating Maps into Storyline Visualizations",
+  "context": "要約のみ確認。Storyline は地理的な方向や範囲を伝えないと問題を述べ、地図の統合で対処。水準 3〜4 の問題設定の先例",
+  "project": "storyline-line-motion-meaning",
+  "tags": [
+   "storyline",
+   "地理"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T21:02:48Z"
+ }
+]
