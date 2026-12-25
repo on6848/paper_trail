@@ -1,0 +1,182 @@
+[
+ {
+  "url": "",
+  "title": "A descriptive framework for temporal data visualizations based on generalized space-time cubes",
+  "context": "論文 B の 2.1 節。著者最終稿で本文確認、支持",
+  "project": "storyline-interval-repair",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-25T15:20:32Z"
+ },
+ {
+  "url": "10.1109/TVCG.2008.166",
+  "title": "Stacked graphs – geometry & aesthetics",
+  "context": "論文 B の 2.1 節。著者公開版で本文確認、支持",
+  "project": "storyline-interval-repair",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-25T15:20:32Z"
+ },
+ {
+  "url": "10.1371/journal.pone.0008694",
+  "title": "Mapping change in large networks",
+  "context": "論文 B の 2.1 節。出版社版で本文確認、支持",
+  "project": "storyline-interval-repair",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-25T15:20:32Z"
+ },
+ {
+  "url": "10.1109/TVCG.2011.239",
+  "title": "TextFlow: Towards better understanding of evolving topics in text",
+  "context": "論文 B の 2.1 節。本文確認、支持。著者の順序に食い違い",
+  "project": "storyline-interval-repair",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-25T15:20:32Z"
+ },
+ {
+  "url": "",
+  "title": "The eyes have it: A task by data type taxonomy for information visualizations",
+  "context": "論文 B の 2.1 節。本文確認、支持",
+  "project": "storyline-interval-repair",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-25T15:20:32Z"
+ },
+ {
+  "url": "",
+  "title": "A review of overview+detail, zooming, and focus+context interfaces",
+  "context": "論文 B の 2.1 節。著者公開版で本文確認、支持",
+  "project": "storyline-interval-repair",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-25T15:20:32Z"
+ },
+ {
+  "url": "",
+  "title": "Visual analytics of movement: An overview of methods, tools and procedures",
+  "context": "論文 B の 2.1 節。本文確認、一部支持（対象は人に限らない）",
+  "project": "storyline-interval-repair",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-25T15:20:32Z"
+ },
+ {
+  "url": "",
+  "title": "Hierarchical aggregation for information visualization: Overview, techniques, and design guidelines",
+  "context": "論文 B の 2.1 節。本文確認、一部支持（基本的なのは概観）",
+  "project": "storyline-interval-repair",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-25T15:20:32Z"
+ },
+ {
+  "url": "",
+  "title": "Mental map preservation helps user orientation in dynamic graphs",
+  "context": "論文 B の 2.2 節。本文確認。28 人、保持で速く誤りも少ない",
+  "project": "storyline-interval-repair",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-25T15:20:32Z"
+ },
+ {
+  "url": "",
+  "title": "Graphs, they are changing",
+  "context": "論文 B の 2.2 節。本文確認、支持。安定性と品質は両立しない",
+  "project": "storyline-interval-repair",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-25T15:20:32Z"
+ },
+ {
+  "url": "",
+  "title": "A quantitative comparison of stress-minimization approaches for offline dynamic graph drawing",
+  "context": "論文 B の 2.2 節。本文確認、支持。品質と安定性の釣り合いの計算実験",
+  "project": "storyline-interval-repair",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-25T15:20:32Z"
+ },
+ {
+  "url": "",
+  "title": "Stable treemaps via local moves",
+  "context": "論文 B の 2.2 節。著者最終稿で本文確認、支持",
+  "project": "storyline-interval-repair",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-25T15:20:32Z"
+ },
+ {
+  "url": "1906.06014",
+  "title": "Quantitative comparison of time-dependent treemaps",
+  "context": "論文 B の 2.2 節。14 手法を品質と安定性で比較。草稿の説明の修正案あり",
+  "project": "storyline-interval-repair",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-25T15:20:32Z"
+ },
+ {
+  "url": "",
+  "title": "Visual comparison for information visualization",
+  "context": "論文 B の 2.2 節。プレプリントで確認、一部支持（規範は述べない）",
+  "project": "storyline-interval-repair",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-25T15:20:32Z"
+ },
+ {
+  "url": "",
+  "title": "Keeping multiple views consistent: Constraints, validations, and exceptions in visualization authoring",
+  "context": "論文 B の 2.2 節。本文確認、支持（同じ項目は同じ符号化）",
+  "project": "storyline-interval-repair",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-25T15:20:32Z"
+ },
+ {
+  "url": "",
+  "title": "On simultaneous planar graph embeddings",
+  "context": "論文 B の 2.2 節。著者公開版で確認、支持",
+  "project": "storyline-interval-repair",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-25T15:20:32Z"
+ },
+ {
+  "url": "",
+  "title": "Simultaneous graph drawing: Layout algorithms and visualization schemes",
+  "context": "論文 B の 2.2 節。出版社版で確認、一部支持（同じ位置は 1 手法のみ）",
+  "project": "storyline-interval-repair",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-25T15:20:32Z"
+ },
+ {
+  "url": "10.1109/TVCG.2010.78",
+  "title": "Animation, small multiples, and the effect of mental map preservation in dynamic graphs",
+  "context": "論文 B の 2.2 節。要旨のみ。保持の効果はほとんどなし。本文未入手",
+  "project": "storyline-interval-repair",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-25T15:20:32Z"
+ },
+ {
+  "url": "10.1109/2945.981848",
+  "title": "ThemeRiver: Visualizing thematic changes in large document collections",
+  "context": "論文 B の 2.1 節。雑誌版は未入手、会議版の本文で確認",
+  "project": "storyline-interval-repair",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-25T15:20:32Z"
+ },
+ {
+  "url": "10.1006/jvlc.1995.1010",
+  "title": "Layout adjustment and the mental map",
+  "context": "論文 B の 2.2 節。本文未入手",
+  "project": "storyline-interval-repair",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-25T15:20:32Z"
+ }
+]
