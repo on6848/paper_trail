@@ -1,6 +1,143 @@
 {
- "updated": "2026-12-25T15:22:25+00:00",
+ "updated": "2026-12-25T16:34:59+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-25T16:32:46Z",
+     "source": "chat",
+     "project": null,
+     "context": "Wikipedia記事名を当てる逐次開示型タスクの代表例",
+     "url": "https://arxiv.org/abs/1904.04792"
+    }
+   ],
+   "title": "Quizbowl: The Case for Incremental Question Answering",
+   "authors": [
+    "Pedro Rodriguez",
+    "Shi Feng",
+    "M. Iyyer",
+    "He He",
+    "J. Boyd-Graber"
+   ],
+   "year": 2019,
+   "venue": "arXiv.org",
+   "abstract": "Quizbowl is a scholastic trivia competition that tests human knowledge and intelligence; additionally, it supports diverse research in question answering (QA). A Quizbowl question consists of multiple sentences whose clues are arranged by difficulty (from obscure to obvious) and uniquely identify a well-known entity such as those found on Wikipedia. Since players can answer the question at any time, an elite player (human or machine) demonstrates its superiority by answering correctly given as few clues as possible. We make two key contributions to machine learning research through Quizbowl: (1) collecting and curating a large factoid QA dataset and an accompanying gameplay dataset, and (2) developing a computational approach to playing Quizbowl that involves determining both what to answer and when to answer. Our Quizbowl system has defeated some of the best trivia players in the world over a multi-year series of exhibition matches. Throughout this paper, we show that collaborations with the vibrant Quizbowl community have contributed to the high quality of our dataset, led to new research directions, and doubled as an exciting way to engage the public with research in machine learning and natural language processing.",
+   "tldr": "This work makes two key contributions to machine learning research through Quizbowl: collecting and curating a large factoid QA dataset and an accompanying gameplay dataset, and developing a computational approach to playing Quiz Bowl that involves determining both what to answer and when to answer.",
+   "citationCount": 70,
+   "pdf": "http://arxiv.org/pdf/1904.04792",
+   "url": "https://www.semanticscholar.org/paper/596b46dbe4fa8eee72e517ea9fd5f8ef83c9c64e",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "596b46dbe4fa8eee72e517ea9fd5f8ef83c9c64e",
+    "arxiv": "1904.04792",
+    "doi": "10.48550/arxiv.1904.04792"
+   },
+   "key": "arxiv:1904.04792",
+   "verified": true,
+   "firstSeen": "2026-12-25T16:32:46Z",
+   "lastSeen": "2026-12-25T16:32:46Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-25T16:32:46Z",
+     "source": "chat",
+     "project": null,
+     "context": "Quizbowlで人間チームに勝った日本発のシステム",
+     "url": "https://arxiv.org/abs/1803.08652"
+    }
+   ],
+   "title": "Studio Ousia's Quiz Bowl Question Answering System",
+   "authors": [
+    "Ikuya Yamada",
+    "Ryuji Tamaki",
+    "Hiroyuki Shindo",
+    "Yoshiyasu Takefuji"
+   ],
+   "year": 2018,
+   "venue": "arXiv",
+   "abstract": "In this chapter, we describe our question answering system, which was the winning system at the Human-Computer Question Answering (HCQA) Competition at the Thirty-first Annual Conference on Neural Information Processing Systems (NIPS). The competition requires participants to address a factoid question answering task referred to as quiz bowl. To address this task, we use two novel neural network models and combine these models with conventional information retrieval models using a supervised machine learning model. Our system achieved the best performance among the systems submitted in the competition and won a match against six top human quiz experts by a wide margin.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/1803.08652",
+   "url": "https://arxiv.org/abs/1803.08652",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "1803.08652"
+   },
+   "key": "arxiv:1803.08652",
+   "verified": true,
+   "firstSeen": "2026-12-25T16:32:46Z",
+   "lastSeen": "2026-12-25T16:32:46Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-25T16:32:46Z",
+     "source": "chat",
+     "project": null,
+     "context": "伏せ字化した文書から元文書を特定する研究",
+     "url": "https://arxiv.org/abs/2410.07772"
+    }
+   ],
+   "title": "Towards Quantifying The Privacy Of Redacted Text",
+   "authors": [
+    "Vaibhav Gusain",
+    "Douglas Leith"
+   ],
+   "year": 2024,
+   "venue": "arXiv",
+   "abstract": "In this paper we propose use of a k-anonymity-like approach for evaluating the privacy of redacted text. Given a piece of redacted text we use a state of the art transformer-based deep learning network to reconstruct the original text. This generates multiple full texts that are consistent with the redacted text, i.e. which are grammatical, have the same non-redacted words etc, and represents each of these using an embedding vector that captures sentence similarity. In this way we can estimate the number, diversity and quality of full text consistent with the redacted text and so evaluate privacy.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2410.07772",
+   "url": "https://arxiv.org/abs/2410.07772",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2410.07772",
+    "doi": "10.1007/978-3-031-28238-6_32"
+   },
+   "key": "arxiv:2410.07772",
+   "verified": true,
+   "firstSeen": "2026-12-25T16:32:46Z",
+   "lastSeen": "2026-12-25T16:32:46Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-25T16:32:46Z",
+     "source": "chat",
+     "project": null,
+     "context": "Wikipedia人物記事の語を隠し再識別モデルで人物を当てる研究",
+     "url": null
+    }
+   ],
+   "title": "Unsupervised Text Deidentification",
+   "authors": [
+    "John X. Morris",
+    "Justin T Chiu",
+    "R. Zabih",
+    "Alexander M. Rush"
+   ],
+   "year": 2022,
+   "venue": "Conference on Empirical Methods in Natural Language Processing",
+   "abstract": "Deidentification seeks to anonymize textual data prior to distribution. Automatic deidentification primarily uses supervised named entity recognition from human-labeled data points. We propose an unsupervised deidentification method that masks words that leak personally-identifying information. The approach utilizes a specially trained reidentification model to identify individuals from redacted personal documents. Motivated by K-anonymity based privacy, we generate redactions that ensure a minimum reidentification rank for the correct profile of the document. To evaluate this approach, we consider the task of deidentifying Wikipedia Biographies, and evaluate using an adversarial reidentification metric. Compared to a set of unsupervised baselines, our approach deidentifies documents more completely while removing fewer words. Qualitatively, we see that the approach eliminates many identifying aspects that would fall outside of the common named entity based approach.",
+   "tldr": "This work proposes an unsupervised deidentification method that masks words that leak personally-identifying information, and utilizes a specially trained reidentification model to identify individuals from redacted personal documents.",
+   "citationCount": 17,
+   "pdf": "http://arxiv.org/pdf/2210.11528",
+   "url": "https://www.semanticscholar.org/paper/c3e846a906f2bd7cb1ac39068a4f95e7adc1818b",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "c3e846a906f2bd7cb1ac39068a4f95e7adc1818b",
+    "arxiv": "2210.11528",
+    "doi": "10.48550/arxiv.2210.11528"
+   },
+   "key": "arxiv:2210.11528",
+   "verified": true,
+   "firstSeen": "2026-12-25T16:32:46Z",
+   "lastSeen": "2026-12-25T16:32:46Z"
+  },
   {
    "refs": [
     {
@@ -134,25 +271,27 @@
      "url": "https://arxiv.org/abs/1906.06014"
     }
    ],
-   "title": "Quantitative Comparison of Time-Dependent Treemaps",
+   "title": "Quantitative Comparison of Time‐Dependent Treemaps",
    "authors": [
-    "Eduardo Vernier",
-    "Max Sondag",
-    "Joao Comba",
-    "Bettina Speckmann",
-    "Alexandru Telea",
-    "Kevin Verbeek"
+    "E. F. Vernier",
+    "M. Sondag",
+    "J. Comba",
+    "B. Speckmann",
+    "A. Telea",
+    "K. Verbeek"
    ],
    "year": 2019,
-   "venue": "arXiv",
-   "abstract": "Rectangular treemaps are often the method of choice to visualize large hierarchical datasets. Nowadays such datasets are available over time, hence there is a need for (a) treemaps that can handle time-dependent data, and (b) corresponding quality criteria that cover both a treemap's visual quality and its stability over time. In recent years a wide variety of (stable) treemapping algorithms has been proposed, with various advantages and limitations. We aim to provide insights to researchers and practitioners to allow them to make an informed choice when selecting a treemapping algorithm for specific applications and data. To this end, we perform an extensive quantitative evaluation of rectangular treemaps for time-dependent data. As part of this evaluation we propose a novel classification scheme for time-dependent datasets. Specifically, we observe that the performance of treemapping algorithms depends on the characteristics of the datasets used. We identify four potential representative features that characterize time-dependent hierarchical datasets and classify all datasets used in our experiments accordingly. We experimentally test the validity of this classification on more than 2000 datasets, and analyze the relative performance of 14 state-of-the-art rectangular treemapping algorithms across varying features. Finally, we visually summarize our results with respect to both visual quality and stability to aid users in making an informed choice among treemapping algorithms. All datasets, metrics, and algorithms are openly available to facilitate reuse and further comparative studies.",
-   "tldr": null,
-   "citationCount": null,
-   "pdf": "https://arxiv.org/pdf/1906.06014",
-   "url": "https://arxiv.org/abs/1906.06014",
-   "metaSource": "arxiv",
+   "venue": "Computer graphics forum (Print)",
+   "abstract": "Rectangular treemaps are often the method of choice to visualize large hierarchical datasets. Nowadays such datasets are available over time, hence there is a need for (a) treemaps that can handle time‐dependent data, and (b) corresponding quality criteria that cover both a treemap's visual quality and its stability over time. In recent years a wide variety of (stable) treemapping algorithms has been proposed, with various advantages and limitations. We aim to provide insights to researchers and practitioners to allow them to make an informed choice when selecting a treemapping algorithm for specific applications and data. To this end, we perform an extensive quantitative evaluation of rectangular treemaps for time‐dependent data. As part of this evaluation we propose a novel classification scheme for time‐dependent datasets. Specifically, we observe that the performance of treemapping algorithms depends on the characteristics of the datasets used. We identify four potential representative features that characterize time‐dependent hierarchical datasets and classify all datasets used in our experiments accordingly. We experimentally test the validity of this classification on more than 2000 datasets, and analyze the relative performance of 14 state‐of‐the‐art rectangular treemapping algorithms across varying features. Finally, we visually summarize our results with respect to both visual quality and stability to aid users in making an informed choice among treemapping algorithms. All datasets, metrics, and algorithms are openly available to facilitate reuse and further comparative studies.",
+   "tldr": "It is observed that the performance of treemapping algorithms depends on the characteristics of the datasets used, and a novel classification scheme for time‐dependent datasets is proposed, which identifies four potential representative features that characterize time-dependent hierarchical datasets.",
+   "citationCount": 27,
+   "pdf": "https://research.rug.nl/en/publications/95d7dfd5-84c3-4f9e-a011-518b72a7c65c",
+   "url": "https://www.semanticscholar.org/paper/18819ae035a54cea7c74591b71197051375e2afc",
+   "metaSource": "semanticscholar",
    "ids": {
-    "arxiv": "1906.06014"
+    "arxiv": "1906.06014",
+    "s2": "18819ae035a54cea7c74591b71197051375e2afc",
+    "doi": "10.1111/cgf.13989"
    },
    "key": "arxiv:1906.06014",
    "verified": true,
@@ -338,7 +477,7 @@
    "venue": "Proceedings 1996 IEEE Symposium on Visual Languages",
    "abstract": null,
    "tldr": null,
-   "citationCount": 6485,
+   "citationCount": 6486,
    "pdf": "https://drum.lib.umd.edu/bitstreams/5f7e640d-1669-496a-90a5-85737df97e88/download",
    "url": "https://www.semanticscholar.org/paper/1ca641a3ec2cb3445fd62a4350a73401485603fb",
    "metaSource": "semanticscholar",
@@ -762,6 +901,39 @@
     "doi": "10.1109/2945.981848"
    },
    "key": "doi:10.1109/2945.981848",
+   "verified": true,
+   "firstSeen": "2026-12-25T15:20:32Z",
+   "lastSeen": "2026-12-25T15:20:32Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-25T15:20:32Z",
+     "source": "chat",
+     "project": "storyline-interval-repair",
+     "context": "論文 B の 2.1 節。本文確認、一部支持（対象は人に限らない）",
+     "url": null
+    }
+   ],
+   "title": "Visual analytics of movement: An overview of methods, tools and procedures",
+   "authors": [
+    "N. Andrienko",
+    "G. Andrienko"
+   ],
+   "year": 2013,
+   "venue": "Information Visualization",
+   "abstract": null,
+   "tldr": "An illustrated structured survey of the state of the art in visual analytics concerning the analysis of movement data is presented and it is demonstrated, using examples, how different visual analytics techniques can support the understanding of various aspects of movement.",
+   "citationCount": 381,
+   "pdf": "https://openaccess.city.ac.uk/id/eprint/2856/1/Visual_Analytics_of_Movement.pdf",
+   "url": "https://www.semanticscholar.org/paper/cde0855cb750d15790c7dbd1f657a90fae9d2630",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "cde0855cb750d15790c7dbd1f657a90fae9d2630",
+    "doi": "10.1177/1473871612457601"
+   },
+   "key": "doi:10.1177/1473871612457601",
    "verified": true,
    "firstSeen": "2026-12-25T15:20:32Z",
    "lastSeen": "2026-12-25T15:20:32Z"
