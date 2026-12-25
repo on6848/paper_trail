@@ -1,0 +1,127 @@
+[
+ {
+  "url": "10.1109/TVCG.2013.109",
+  "title": "A Modular Degree-of-Interest Specification for the Visual Analysis of Large Dynamic Networks",
+  "context": "新規性審査で発見。動的ネットワークの関心度。人物選択の比較手法の候補。要約のみ",
+  "project": "master-thesis",
+  "tags": [
+   "動的ネットワーク",
+   "対話的操作"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T19:42:26Z"
+ },
+ {
+  "url": "1504.03097",
+  "title": "Sampling promotes community structure in social and information networks",
+  "context": "新規性審査で発見。サンプリングは群の構造を強める。部分集合が全体を代表する前提への反証。要約のみ",
+  "project": "master-thesis",
+  "tags": [
+   "動的ネットワーク"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T19:42:26Z"
+ },
+ {
+  "url": "2607.25121",
+  "title": "Structuring Line Ensembles with Path-Integrated Fidelity and Structural Inconsistency Fields",
+  "context": "新規性審査で発見。整合度で線を採点し上位を残す。線の部分選択の最近接。審査役が本文確認",
+  "project": "master-thesis",
+  "tags": [
+   "可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T19:42:26Z"
+ },
+ {
+  "url": "2504.20369",
+  "title": "Perception-Augmented Databases (PAwS): perception-aware sampling for scatterplots",
+  "context": "新規性審査で発見。知覚モデルを目的に入れた標本の選択。選択手法の目的関数の先行例。要旨のみ",
+  "project": "master-thesis",
+  "tags": [
+   "可視化",
+   "知覚"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T19:42:26Z"
+ },
+ {
+  "url": "2505.03678",
+  "title": "Graph Drawing for LLMs",
+  "context": "新規性審査で発見。読みやすさの指標の改善でLLMの正答率が上がる。人の代理になるかは未解決と明記。審査役が本文確認",
+  "project": "master-thesis",
+  "tags": [
+   "VLM",
+   "可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T19:42:26Z"
+ },
+ {
+  "url": "2605.15672",
+  "title": "VLMs Trace Without Tracking",
+  "context": "新規性審査で再確認。近くの線2本で100%→28%、解像度2倍でも回復せず。人物数の劣化の主張は漸進的",
+  "project": "master-thesis",
+  "tags": [
+   "VLM"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T19:42:26Z"
+ },
+ {
+  "url": "2604.10999",
+  "title": "TraversalBench",
+  "context": "新規性審査で再確認。交差と近くの線による経路追跡の失敗。要約のみ",
+  "project": "master-thesis",
+  "tags": [
+   "VLM"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T19:42:26Z"
+ },
+ {
+  "url": "",
+  "title": "Evaluation of Graph Sampling: A Visualization Perspective",
+  "context": "新規性審査で発見。サンプリング後の図の知覚的な代表性を人の実験で評価。評価設計の先例。要約のみ",
+  "project": "master-thesis",
+  "tags": [
+   "可視化",
+   "知覚"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T19:42:26Z"
+ },
+ {
+  "url": "1707.02108",
+  "title": "Sampling of temporal networks: Methods and biases",
+  "context": "新規性審査で発見。時間ネットワークのサンプリングの偏り。要約のみ",
+  "project": "master-thesis",
+  "tags": [
+   "動的ネットワーク"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T19:42:26Z"
+ },
+ {
+  "url": "2603.08340",
+  "title": "On the Complexity of Extending Storylines",
+  "context": "新規性審査で発見。部分的なStorylineに欠けた人物を挿入する問題。要旨のみ",
+  "project": "master-thesis",
+  "tags": [
+   "storyline周辺"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T19:42:26Z"
+ },
+ {
+  "url": "10.1016/j.cag.2025.104166",
+  "title": "Stratiline: A visualization system based on stratified storyline",
+  "context": "新規性審査：人物のsignificanceを計算し操作で更新。本文は未入手のまま。新規性の判定の最大の留保",
+  "project": "master-thesis",
+  "tags": [
+   "storyline周辺"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T19:42:26Z"
+ }
+]
