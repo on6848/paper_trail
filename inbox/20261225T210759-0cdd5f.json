@@ -1,0 +1,38 @@
+[
+ {
+  "url": "10.1109/tvcg.2022.3209480",
+  "title": "Geo-Storylines: Integrating Maps into Storyline Visualizations",
+  "context": "PDFで本文確認。y 軸に空間を縮める設計は距離を示せるが横方向の方角と隣接が分からないと述べ、地図を選ぶ",
+  "project": "storyline-line-motion-meaning",
+  "tags": [
+   "storyline",
+   "地理"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T21:07:45Z"
+ },
+ {
+  "url": "10.1016/j.cag.2025.104166",
+  "title": "Stratiline: A visualization system based on stratified storyline",
+  "context": "PDFで本文確認。y 軸の場所には固有の順序がないと述べ、人の移動から求めた論理的な距離で並べる。地理の順ではない",
+  "project": "storyline-line-motion-meaning",
+  "tags": [
+   "storyline",
+   "レイアウト手法"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T21:07:45Z"
+ },
+ {
+  "url": "",
+  "title": "Visually guided flow tracking in software-defined networking",
+  "context": "第 1 の論文の審査記録経由。階層に沿う入れ子の領域を y 軸に固定する先例。水準 2 の位置づけに必要。本文未確認",
+  "project": "storyline-line-motion-meaning",
+  "tags": [
+   "storyline",
+   "レイアウト手法"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T21:07:45Z"
+ }
+]
