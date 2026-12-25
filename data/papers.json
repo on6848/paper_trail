@@ -1,6 +1,98 @@
 {
- "updated": "2026-12-25T18:03:18+00:00",
+ "updated": "2026-12-25T18:06:01+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-25T18:05:14Z",
+     "source": "chat",
+     "project": "master-thesis",
+     "context": "2009年KDIR論文の拡張版。本文・要旨とも未入手（出版社と著者所属の保存先が取得不可）",
+     "url": "https://doi.org/10.1007/978-3-642-19032-2_7"
+    }
+   ],
+   "title": "Extracting and Rendering Representative Sequences",
+   "authors": [
+    "A. Gabadinho",
+    "G. Ritschard",
+    "M. Studer",
+    "Nicolas S. Müller"
+   ],
+   "year": 2009,
+   "venue": "International Joint Conference on Knowledge Discovery, Knowledge Engineering and Knowledge Management",
+   "abstract": null,
+   "tldr": "The proposed heuristic for extracting the representative subset requires as main arguments a pairwise distance matrix, a representativeness criterion and a distance threshold under which two sequences are considered as redundant or, identically, in the neighborhood of each other.",
+   "citationCount": 43,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/ced17096a74661e656edbaa8741e93710c40bb2f",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "ced17096a74661e656edbaa8741e93710c40bb2f",
+    "doi": "10.1007/978-3-642-19032-2_7"
+   },
+   "key": "doi:10.1007/978-3-642-19032-2_7",
+   "verified": true,
+   "firstSeen": "2026-12-25T18:05:14Z",
+   "lastSeen": "2026-12-25T18:05:14Z"
+  },
+  {
+   "key": "title:visualizing sequences in the social sciences: relative frequency sequence plots",
+   "title": "Visualizing Sequences in the Social Sciences: Relative Frequency Sequence Plots",
+   "authors": [],
+   "year": null,
+   "venue": null,
+   "abstract": null,
+   "tldr": null,
+   "citationCount": null,
+   "pdf": null,
+   "url": null,
+   "ids": {
+    "title": "visualizing sequences in the social sciences: relative frequency sequence plots"
+   },
+   "verified": false,
+   "refs": [
+    {
+     "at": "2026-12-25T18:05:14Z",
+     "source": "chat",
+     "project": "master-thesis",
+     "context": "TraMineR現行版のseqrfの出典。並べた系列を等サイズのk群に分け各群のメドイドを描く。説明書の記述のみ",
+     "url": null
+    }
+   ],
+   "firstSeen": "2026-12-25T18:05:14Z",
+   "lastSeen": "2026-12-25T18:05:14Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-25T18:05:14Z",
+     "source": "chat",
+     "project": "master-thesis",
+     "context": "TraMineR現行版が引用。複数領域の系列の連関。人物間の関係ではない。説明書の記述のみ",
+     "url": "https://doi.org/10.1177/0049124115591013"
+    }
+   ],
+   "title": "Joint Sequence Analysis",
+   "authors": [
+    "R. Piccarreta"
+   ],
+   "year": 2017,
+   "venue": null,
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 22,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/7da2f63d5a308419b7879f30f67a11dcf1f62481",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "7da2f63d5a308419b7879f30f67a11dcf1f62481",
+    "doi": "10.1177/0049124115591013"
+   },
+   "key": "doi:10.1177/0049124115591013",
+   "verified": true,
+   "firstSeen": "2026-12-25T18:05:14Z",
+   "lastSeen": "2026-12-25T18:05:14Z"
+  },
   {
    "refs": [
     {
