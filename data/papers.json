@@ -1,39 +1,6 @@
 {
- "updated": "2026-12-25T00:03:38+00:00",
+ "updated": "2026-12-25T03:02:55+00:00",
  "papers": [
-  {
-   "refs": [
-    {
-     "at": "2026-12-25T00:03:10Z",
-     "source": "chat",
-     "project": "storyline-vlm",
-     "context": "文献担当の定期調査（2026-12-25）の候補",
-     "url": "https://arxiv.org/abs/2612.34382"
-    }
-   ],
-   "title": "The Ruler and the Judge: Benchmark-Conditional Evaluation of LLM-as-a-Judge",
-   "authors": [
-    "Adrián Ghajari",
-    "Alejandro Benito-Santos",
-    "V. Fresno"
-   ],
-   "year": 2026,
-   "venue": null,
-   "abstract": "LLM judges are increasingly used to rank systems and validate claimed improvements, but their validation often reduces to a single question: how well do judge scores correlate with aggregated human ratings? We argue that this question is too fragile. A judge can correlate with human averages while collapsing the rating scale, compressing meaningful margins, or confidently separating systems that humans do not distinguish. Furthermore, a correlation-based workflow always returns a leaderboard, even when the human benchmark cannot support one. We propose a benchmark-conditional measurement framework for LLM-judge validation. Stage 1 audits the human benchmark as a reference ruler using a many-facet ordered Rasch-style model, estimating rater/item fit, conditional precision, and supported pairwise resolution. Stage 2 calibrates each judge as a linked measurement instrument with judge-specific ordinal thresholds. Stage 3 evaluates out-of-sample system-level fidelity using normalized signed-margin fidelity, false-separation diagnostics, empirical transfer intervals, and distributional EMD. On SummEval, HiTZ-BASSE, and HANNA, the framework yields four outcomes: selection, warning, refusal, and abstention, depending on the ruler and judge pool. Calibrated predictions improve observable human-score distribution EMD in 111/135 judge--dimension cases, while the remaining failures are concentrated in the regions flagged by the ruler or judge-instrument audits. Together, these results instantiate benchmark-conditional LLM-judge validation as a protocol for deciding when judge-based claims are warranted, uncertain, or unsupported, addressing a central blind spot of correlation-based judge evaluation.",
-   "tldr": "A benchmark-conditional measurement framework for LLM-judge validation as a protocol for deciding when judge-based claims are warranted, uncertain, or unsupported is proposed, addressing a central blind spot of correlation-based judge evaluation.",
-   "citationCount": 0,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/3787124a1e77087265d22c9557416e47c39d7d99",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "3787124a1e77087265d22c9557416e47c39d7d99",
-    "arxiv": "2612.34382"
-   },
-   "key": "arxiv:2612.34382",
-   "verified": true,
-   "firstSeen": "2026-12-25T00:03:10Z",
-   "lastSeen": "2026-12-25T00:03:10Z"
-  },
   {
    "refs": [
     {
@@ -119,6 +86,13 @@
      "project": null,
      "context": "利用者実験の課題の作り方と、除外した設問の基準を参照",
      "url": "https://doi.org/10.1109/vast.2017.8585487"
+    },
+    {
+     "at": "2026-12-25T03:02:21Z",
+     "source": "chat",
+     "project": null,
+     "context": "修士論文の残作業の整理：y 座標の決め方と読者での実験の参考",
+     "url": "https://doi.org/10.1109/vast.2017.8585487"
     }
    ],
    "title": "The “y” of it Matters, Even for Storyline Visualization",
@@ -142,7 +116,40 @@
    "key": "doi:10.1109/vast.2017.8585487",
    "verified": true,
    "firstSeen": "2026-09-29T21:07:13Z",
-   "lastSeen": "2026-12-24T00:03:14Z"
+   "lastSeen": "2026-12-25T03:02:21Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-25T00:03:10Z",
+     "source": "chat",
+     "project": "storyline-vlm",
+     "context": "文献担当の定期調査（2026-12-25）の候補",
+     "url": "https://arxiv.org/abs/2612.34382"
+    }
+   ],
+   "title": "The Ruler and the Judge: Benchmark-Conditional Evaluation of LLM-as-a-Judge",
+   "authors": [
+    "Adrián Ghajari",
+    "Alejandro Benito-Santos",
+    "V. Fresno"
+   ],
+   "year": 2026,
+   "venue": null,
+   "abstract": "LLM judges are increasingly used to rank systems and validate claimed improvements, but their validation often reduces to a single question: how well do judge scores correlate with aggregated human ratings? We argue that this question is too fragile. A judge can correlate with human averages while collapsing the rating scale, compressing meaningful margins, or confidently separating systems that humans do not distinguish. Furthermore, a correlation-based workflow always returns a leaderboard, even when the human benchmark cannot support one. We propose a benchmark-conditional measurement framework for LLM-judge validation. Stage 1 audits the human benchmark as a reference ruler using a many-facet ordered Rasch-style model, estimating rater/item fit, conditional precision, and supported pairwise resolution. Stage 2 calibrates each judge as a linked measurement instrument with judge-specific ordinal thresholds. Stage 3 evaluates out-of-sample system-level fidelity using normalized signed-margin fidelity, false-separation diagnostics, empirical transfer intervals, and distributional EMD. On SummEval, HiTZ-BASSE, and HANNA, the framework yields four outcomes: selection, warning, refusal, and abstention, depending on the ruler and judge pool. Calibrated predictions improve observable human-score distribution EMD in 111/135 judge--dimension cases, while the remaining failures are concentrated in the regions flagged by the ruler or judge-instrument audits. Together, these results instantiate benchmark-conditional LLM-judge validation as a protocol for deciding when judge-based claims are warranted, uncertain, or unsupported, addressing a central blind spot of correlation-based judge evaluation.",
+   "tldr": "A benchmark-conditional measurement framework for LLM-judge validation as a protocol for deciding when judge-based claims are warranted, uncertain, or unsupported is proposed, addressing a central blind spot of correlation-based judge evaluation.",
+   "citationCount": 0,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/3787124a1e77087265d22c9557416e47c39d7d99",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "3787124a1e77087265d22c9557416e47c39d7d99",
+    "arxiv": "2612.34382"
+   },
+   "key": "arxiv:2612.34382",
+   "verified": true,
+   "firstSeen": "2026-12-25T00:03:10Z",
+   "lastSeen": "2026-12-25T00:03:10Z"
   },
   {
    "refs": [
