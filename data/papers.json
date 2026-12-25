@@ -1,6 +1,213 @@
 {
- "updated": "2026-12-25T17:59:03+00:00",
+ "updated": "2026-12-25T18:03:02+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-18T23:02:51Z",
+     "source": "chat",
+     "project": "storyline-vlm",
+     "context": "文献担当の定期調査（12-16）の候補",
+     "url": "https://arxiv.org/abs/2611.06272"
+    },
+    {
+     "at": "2026-12-25T18:01:25Z",
+     "source": "chat",
+     "project": "master-thesis",
+     "context": "VLMを読み手の代理に使う妥当性の関連研究。題目のみ確認",
+     "url": "https://arxiv.org/abs/2611.06272"
+    }
+   ],
+   "title": "Evaluating Human-LLM Alignment on Visualization Preference",
+   "authors": [
+    "Tanmay Bakshi",
+    "Chenglong Wang",
+    "Simra Shahid"
+   ],
+   "year": 2026,
+   "venue": "arXiv",
+   "abstract": "There are often multiple valid visualizations, spanning different chart types, visual encodings, and aesthetic choices, that can all support a user's goal of analyzing a dataset. Determining which of these candidate visualizations is most appropriate, however, remains challenging. Prior work has leveraged expert-curated taxonomies to guide visualization design and subsequent quality evaluation, a practical evaluation model must also account for human-centric factors. Latest visualization tools integrate Large Language Models (LLMs) to generate and refine visualizations, using LLM-as-a-judge to provide design feedback. Without a deeper understanding of whether, and in what ways, human and LLM perceptions of visualizations align, there is a real risk of deploying low-quality agents that do not reflect human judgment. We study this question through a pilot experiment - we formulate the problem as a preference task over curated chart pairs and compare the judgments of state-of-the-art vision models with those of a panel of human annotators. We establish a cautionary tale: such judges risk filtering out informative, compelling displays. We find that frontier models collapse human subjectivity, a rich signal that reveals contrasting design choices, into near-deterministic verdicts.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2611.06272",
+   "url": "https://arxiv.org/abs/2611.06272",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2611.06272"
+   },
+   "key": "arxiv:2611.06272",
+   "verified": true,
+   "firstSeen": "2026-12-18T23:02:51Z",
+   "lastSeen": "2026-12-25T18:01:25Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-25T18:01:25Z",
+     "source": "chat",
+     "project": "master-thesis",
+     "context": "状態系列から被覆率を満たす代表系列を選ぶ（TraMineR）。代表選択案の最近接。要旨のみ",
+     "url": null
+    }
+   ],
+   "title": "Summarizing Sets of Categorical Sequences - Selecting and Visualizing Representative Sequences",
+   "authors": [
+    "A. Gabadinho",
+    "G. Ritschard",
+    "M. Studer",
+    "Nicolas S. Müller"
+   ],
+   "year": 2009,
+   "venue": "International Conference on Knowledge Discovery and Information Retrieval",
+   "abstract": "This paper is concerned with the summarization of a set of categorical sequence data. More specifically, the problem studied is the determination of the smallest possible number of representative sequences that ensure a given coverage of the whole set, i.e. that have together a given percentage of sequences in their neighborhood. The goal is to yield a representative set that exhibits the key features of the whole sequence data set and permits easy sounded interpretation. We propose an heuristic for determining the representative set that first builds a list of candidates using a representativeness score and then eliminates redundancy. We propose also a visualization tool for rendering the results and quality measures for evaluating them. The proposed tools have been implemented in TraMineR our R package for mining and visualizing sequence data and we demonstrate their efficiency on a real world example from social sciences. The methods are nonetheless by no way limited to social science data and should prove useful in many other domains.",
+   "tldr": "An heuristic for determining the representative set that first builds a list of candidates using a representativeness score and then eliminates redundancy is proposed and also a visualization tool for rendering the results and quality measures for evaluating them are proposed.",
+   "citationCount": 3,
+   "pdf": "https://doi.org/10.5220/0002300400620069",
+   "url": "https://www.semanticscholar.org/paper/7190d6d016078b0378745b2f231e8ee0de79c341",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "7190d6d016078b0378745b2f231e8ee0de79c341",
+    "doi": "10.5220/0002300400620069"
+   },
+   "key": "doi:10.5220/0002300400620069",
+   "verified": true,
+   "firstSeen": "2026-12-25T18:01:25Z",
+   "lastSeen": "2026-12-25T18:01:25Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-25T18:01:25Z",
+     "source": "chat",
+     "project": "master-thesis",
+     "context": "軌跡群の代表軌跡を示して煩雑さを減らす。代表選択の先行研究。要旨のみ",
+     "url": "https://arxiv.org/abs/1501.01822"
+    }
+   ],
+   "title": "Central Trajectories",
+   "authors": [
+    "Marc van Kreveld",
+    "Maarten Loffler",
+    "Frank Staals"
+   ],
+   "year": 2015,
+   "venue": "arXiv",
+   "abstract": "An important task in trajectory analysis is clustering. The results of a clustering are often summarized by a single representative trajectory and an associated size of each cluster. We study the problem of computing a suitable representative of a set of similar trajectories. To this end we define a central trajectory $\\mathcal{C}$, which consists of pieces of the input trajectories, switches from one entity to another only if they are within a small distance of each other, and such that at any time $t$, the point $\\mathcal{C}(t)$ is as central as possible. We measure centrality in terms of the radius of the smallest disk centered at $\\mathcal{C}(t)$ enclosing all entities at time $t$, and discuss how the techniques can be adapted to other measures of centrality. We first study the problem in $\\mathbb{R}^1$, where we show that an optimal central trajectory $\\mathcal{C}$ representing $n$ trajectories, each consisting of $τ$ edges, has complexity $Θ(τn^2)$ and can be computed in $O(τn^2 \\log n)$ time. We then consider trajectories in $\\mathbb{R}^d$ with $d\\geq 2$, and show that the complexity of $\\mathcal{C}$ is at most $O(τn^{5/2})$ and can be computed in $O(τn^3)$ time.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/1501.01822",
+   "url": "https://arxiv.org/abs/1501.01822",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "1501.01822"
+   },
+   "key": "arxiv:1501.01822",
+   "verified": true,
+   "firstSeen": "2026-12-25T18:01:25Z",
+   "lastSeen": "2026-12-25T18:01:25Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-25T18:01:25Z",
+     "source": "chat",
+     "project": "master-thesis",
+     "context": "群の中心軌跡と群空間への変換。群の動きの可視分析の先行研究。要旨のみ",
+     "url": "https://doi.org/10.1109/tvcg.2013.193"
+    }
+   ],
+   "title": "Space Transformation for Understanding Group Movement",
+   "authors": [
+    "N. Andrienko",
+    "G. Andrienko",
+    "L. Barrett",
+    "M. Dostie",
+    "P. Henzi"
+   ],
+   "year": 2013,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 82,
+   "pdf": "https://openaccess.city.ac.uk/id/eprint/4326/1/and-vast2013.pdf",
+   "url": "https://www.semanticscholar.org/paper/137814202e78e67b3eae6670e08004e2c82a37fb",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "137814202e78e67b3eae6670e08004e2c82a37fb",
+    "doi": "10.1109/tvcg.2013.193"
+   },
+   "key": "doi:10.1109/tvcg.2013.193",
+   "verified": true,
+   "firstSeen": "2026-12-25T18:01:25Z",
+   "lastSeen": "2026-12-25T18:01:25Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-25T18:01:25Z",
+     "source": "chat",
+     "project": "master-thesis",
+     "context": "代表的な時系列を選んで煩雑さを減らす。代表選択の近接研究。要旨のみ",
+     "url": "https://arxiv.org/abs/2601.01361"
+    }
+   ],
+   "title": "VARTS: A Tool for the Visualization and Analysis of Representative Time Series Data",
+   "authors": [
+    "Duosi Jin",
+    "Jianqiu Xu",
+    "Guidong Zhang"
+   ],
+   "year": 2026,
+   "venue": "arXiv",
+   "abstract": "Large-scale time series visualization often suffers from excessive visual clutter and redundant patterns, making it difficult for users to understand the main temporal trends. To address this challenge, we present VARTS, an interactive visual analytics tool for representative time series selection and visualization. Building upon our previous work M4-Greedy, VARTS integrates M4-based sampling, DTW-based similarity computation, and greedy selection into a unified workflow for the identification and visualization of representative series. The tool provides a responsive graphical interface that allows users to import time series datasets, perform representative selection, and visualize both raw and reduced data through multiple coordinated views. By reducing redundancy while preserving essential data patterns, VARTS effectively enhances visual clarity and interpretability for large-scale time series analysis. The demo video is available at https://youtu.be/mS9f12Rf0jo.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2601.01361",
+   "url": "https://arxiv.org/abs/2601.01361",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2601.01361"
+   },
+   "key": "arxiv:2601.01361",
+   "verified": true,
+   "firstSeen": "2026-12-25T18:01:25Z",
+   "lastSeen": "2026-12-25T18:01:25Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-25T18:01:25Z",
+     "source": "chat",
+     "project": "master-thesis",
+     "context": "多数の時系列の視覚的要約。規模と明瞭さの両立。要旨のみ",
+     "url": "https://arxiv.org/abs/2507.18972"
+    }
+   ],
+   "title": "TiVy: Time Series Visual Summary for Scalable Visualization",
+   "authors": [
+    "Gromit Yeuk-Yin Chan",
+    "Luis Gustavo Nonato",
+    "Themis Palpanas",
+    "Cláudio T. Silva",
+    "Juliana Freire"
+   ],
+   "year": 2025,
+   "venue": "arXiv",
+   "abstract": "Visualizing multiple time series presents fundamental tradeoffs between scalability and visual clarity. Time series capture the behavior of many large-scale real-world processes, from stock market trends to urban activities. Users often gain insights by visualizing them as line charts, juxtaposing or superposing multiple time series to compare them and identify trends and patterns. However, existing representations struggle with scalability: when covering long time spans, leading to visual clutter from too many small multiples or overlapping lines. We propose TiVy, a new algorithm that summarizes time series using sequential patterns. It transforms the series into a set of symbolic sequences based on subsequence visual similarity using Dynamic Time Warping (DTW), then constructs a disjoint grouping of similar subsequences based on the frequent sequential patterns. The grouping result, a visual summary of time series, provides uncluttered superposition with fewer small multiples. Unlike common clustering techniques, TiVy extracts similar subsequences (of varying lengths) aligned in time. We also present an interactive time series visualization that renders large-scale time series in real-time. Our experimental evaluation shows that our algorithm (1) extracts clear and accurate patterns when visualizing time series data, (2) achieves a significant speed-up (1000X) compared to a straightforward DTW clustering. We also demonstrate the efficiency of our approach to explore hidden structures in massive time series data in two usage scenarios.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2507.18972",
+   "url": "https://arxiv.org/abs/2507.18972",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2507.18972"
+   },
+   "key": "arxiv:2507.18972",
+   "verified": true,
+   "firstSeen": "2026-12-25T18:01:25Z",
+   "lastSeen": "2026-12-25T18:01:25Z"
+  },
   {
    "refs": [
     {
@@ -4373,38 +4580,6 @@
     "arxiv": "2609.38781"
    },
    "key": "arxiv:2609.38781",
-   "verified": true,
-   "firstSeen": "2026-12-18T23:02:51Z",
-   "lastSeen": "2026-12-18T23:02:51Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-18T23:02:51Z",
-     "source": "chat",
-     "project": "storyline-vlm",
-     "context": "文献担当の定期調査（12-16）の候補",
-     "url": "https://arxiv.org/abs/2611.06272"
-    }
-   ],
-   "title": "Evaluating Human-LLM Alignment on Visualization Preference",
-   "authors": [
-    "Tanmay Bakshi",
-    "Chenglong Wang",
-    "Simra Shahid"
-   ],
-   "year": 2026,
-   "venue": "arXiv",
-   "abstract": "There are often multiple valid visualizations, spanning different chart types, visual encodings, and aesthetic choices, that can all support a user's goal of analyzing a dataset. Determining which of these candidate visualizations is most appropriate, however, remains challenging. Prior work has leveraged expert-curated taxonomies to guide visualization design and subsequent quality evaluation, a practical evaluation model must also account for human-centric factors. Latest visualization tools integrate Large Language Models (LLMs) to generate and refine visualizations, using LLM-as-a-judge to provide design feedback. Without a deeper understanding of whether, and in what ways, human and LLM perceptions of visualizations align, there is a real risk of deploying low-quality agents that do not reflect human judgment. We study this question through a pilot experiment - we formulate the problem as a preference task over curated chart pairs and compare the judgments of state-of-the-art vision models with those of a panel of human annotators. We establish a cautionary tale: such judges risk filtering out informative, compelling displays. We find that frontier models collapse human subjectivity, a rich signal that reveals contrasting design choices, into near-deterministic verdicts.",
-   "tldr": null,
-   "citationCount": null,
-   "pdf": "https://arxiv.org/pdf/2611.06272",
-   "url": "https://arxiv.org/abs/2611.06272",
-   "metaSource": "arxiv",
-   "ids": {
-    "arxiv": "2611.06272"
-   },
-   "key": "arxiv:2611.06272",
    "verified": true,
    "firstSeen": "2026-12-18T23:02:51Z",
    "lastSeen": "2026-12-18T23:02:51Z"
