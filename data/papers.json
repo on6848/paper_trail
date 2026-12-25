@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-25T14:57:28+00:00",
+ "updated": "2026-12-25T14:58:07+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-25T14:57:38Z",
+     "source": "chat",
+     "project": "storyline-interval-repair",
+     "context": "論文 B の 2.1 節の文献。巻号とページ（vol. 9, no. 2, pp. 176–187）を検索で確認",
+     "url": "https://doi.org/10.1109/tvcg.2003.1196005"
+    }
+   ],
+   "title": "Multiscale visualization using data cubes",
+   "authors": [
+    "C. Stolte",
+    "D. Tang",
+    "P. Hanrahan"
+   ],
+   "year": 2003,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 67,
+   "pdf": null,
+   "url": "https://doi.org/10.1109/tvcg.2003.1196005",
+   "metaSource": "crossref",
+   "ids": {
+    "doi": "10.1109/tvcg.2003.1196005"
+   },
+   "key": "doi:10.1109/tvcg.2003.1196005",
+   "verified": true,
+   "firstSeen": "2026-12-25T14:57:38Z",
+   "lastSeen": "2026-12-25T14:57:38Z"
+  },
   {
    "refs": [
     {
