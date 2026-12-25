@@ -1,0 +1,85 @@
+[
+ {
+  "url": "2604.08959",
+  "title": "How Do LLMs See Charts? A Comparative Study on High-Level Visualization Comprehension in Humans and LLMs",
+  "context": "AI の読み取り結果を論文に入れる場合の関連研究。人と LLM の比較。題目と要旨の冒頭のみ確認",
+  "project": "storyline-line-motion-meaning",
+  "tags": [
+   "VLM",
+   "可視化の評価"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T19:33:04Z"
+ },
+ {
+  "url": "2604.15329",
+  "title": "Evaluating LLMs as Human Surrogates in Controlled Experiments",
+  "context": "LLM を参加者の代わりに使う妥当性の関連研究。題目と要旨の冒頭のみ確認",
+  "project": "storyline-line-motion-meaning",
+  "tags": [
+   "LLM"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T19:33:04Z"
+ },
+ {
+  "url": "2606.10095",
+  "title": "LLM-Based Visualization Evaluation: How Well Do Literacy-Stratified Personas Approximate Human Judgments?",
+  "context": "LLM による可視化の評価が人の判断に近いかの関連研究。題目のみ確認",
+  "project": "storyline-line-motion-meaning",
+  "tags": [
+   "VLM",
+   "可視化の評価"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T19:33:04Z"
+ },
+ {
+  "url": "2603.22368",
+  "title": "When Visuals Aren't the Problem: Evaluating Vision-Language Models on Misleading Data Visualizations",
+  "context": "VLM が誤解を招く図にどう反応するかの関連研究。題目と要旨の冒頭のみ確認",
+  "project": "storyline-line-motion-meaning",
+  "tags": [
+   "VLM",
+   "可視化の評価"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T19:33:04Z"
+ },
+ {
+  "url": "2607.22600",
+  "title": "Chart Deception in Vision-Language Models: From Vulnerability to Mitigation",
+  "context": "VLM が図の描き方にだまされる問題の関連研究。題目と要旨の冒頭のみ確認",
+  "project": "storyline-line-motion-meaning",
+  "tags": [
+   "VLM",
+   "可視化の評価"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T19:33:04Z"
+ },
+ {
+  "url": "2606.03142",
+  "title": "Disentangling Visual and Factual Correctness in LVLMs' Visualization Literacy",
+  "context": "VLM が図と知識のどちらで答えるかの関連研究。地名・偏差値の結果と関係。題目のみ確認",
+  "project": "storyline-line-motion-meaning",
+  "tags": [
+   "VLM",
+   "可視化の評価"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T19:33:04Z"
+ },
+ {
+  "url": "2611.06272",
+  "title": "Evaluating Human-LLM Alignment on Visualization Preference",
+  "context": "AI の結果を新規性として使えるかの検討。人と LLM の一致の関連研究。題目のみ確認",
+  "project": "storyline-line-motion-meaning",
+  "tags": [
+   "VLM",
+   "可視化の評価"
+  ],
+  "source": "chat",
+  "at": "2026-12-25T19:33:04Z"
+ }
+]
