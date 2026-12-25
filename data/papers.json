@@ -1,6 +1,254 @@
 {
- "updated": "2026-12-25T16:34:59+00:00",
+ "updated": "2026-12-25T16:37:19+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-25T16:32:46Z",
+     "source": "chat",
+     "project": null,
+     "context": "Wikipedia人物記事の語を隠し再識別モデルで人物を当てる研究",
+     "url": null
+    },
+    {
+     "at": "2026-12-25T16:35:50Z",
+     "source": "chat",
+     "project": null,
+     "context": "ランダム伏せ字のWikipedia人物記事から人物を特定する再識別モデル",
+     "url": "https://arxiv.org/abs/2210.11528"
+    }
+   ],
+   "title": "Unsupervised Text Deidentification",
+   "authors": [
+    "John X. Morris",
+    "Justin T Chiu",
+    "R. Zabih",
+    "Alexander M. Rush"
+   ],
+   "year": 2022,
+   "venue": "Conference on Empirical Methods in Natural Language Processing",
+   "abstract": "Deidentification seeks to anonymize textual data prior to distribution. Automatic deidentification primarily uses supervised named entity recognition from human-labeled data points. We propose an unsupervised deidentification method that masks words that leak personally-identifying information. The approach utilizes a specially trained reidentification model to identify individuals from redacted personal documents. Motivated by K-anonymity based privacy, we generate redactions that ensure a minimum reidentification rank for the correct profile of the document. To evaluate this approach, we consider the task of deidentifying Wikipedia Biographies, and evaluate using an adversarial reidentification metric. Compared to a set of unsupervised baselines, our approach deidentifies documents more completely while removing fewer words. Qualitatively, we see that the approach eliminates many identifying aspects that would fall outside of the common named entity based approach.",
+   "tldr": "This work proposes an unsupervised deidentification method that masks words that leak personally-identifying information, and utilizes a specially trained reidentification model to identify individuals from redacted personal documents.",
+   "citationCount": 17,
+   "pdf": "http://arxiv.org/pdf/2210.11528",
+   "url": "https://www.semanticscholar.org/paper/c3e846a906f2bd7cb1ac39068a4f95e7adc1818b",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "c3e846a906f2bd7cb1ac39068a4f95e7adc1818b",
+    "arxiv": "2210.11528",
+    "doi": "10.48550/arxiv.2210.11528"
+   },
+   "key": "arxiv:2210.11528",
+   "verified": true,
+   "firstSeen": "2026-12-25T16:32:46Z",
+   "lastSeen": "2026-12-25T16:35:50Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-25T16:35:50Z",
+     "source": "chat",
+     "project": null,
+     "context": "伏せ字化文書の再識別攻撃の関連研究",
+     "url": "https://arxiv.org/abs/2505.12859"
+    }
+   ],
+   "title": "Re-identification of De-identified Documents with Autoregressive Infilling",
+   "authors": [
+    "L. Charpentier",
+    "P. Lison"
+   ],
+   "year": 2025,
+   "venue": "Annual Meeting of the Association for Computational Linguistics",
+   "abstract": "Documents revealing sensitive information about individuals must typically be de-identified. This de-identification is often done by masking all mentions of personally identifiable information (PII), thereby making it more difficult to uncover the identity of the person(s) in question. To investigate the robustness of de-identification methods, we present a novel, RAG-inspired approach that attempts the reverse process of re-identification based on a database of documents representing background knowledge. Given a text in which personal identifiers have been masked, the re-identification proceeds in two steps. A retriever first selects from the background knowledge passages deemed relevant for the re-identification. Those passages are then provided to an infilling model which seeks to infer the original content of each text span. This process is repeated until all masked spans are replaced. We evaluate the re-identification on three datasets (Wikipedia biographies, court rulings and clinical notes). Results show that (1) as many as 80% of de-identified text spans can be successfully recovered and (2) the re-identification accuracy increases along with the level of background knowledge.",
+   "tldr": "Results show that (1) as many as 80% of de-identified text spans can be successfully recovered and (2) the re-identification accuracy increases along with the level of background knowledge.",
+   "citationCount": 8,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/196711eb1cfa7cd88a04b8a2e0d8b717aa28458a",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "196711eb1cfa7cd88a04b8a2e0d8b717aa28458a",
+    "arxiv": "2505.12859",
+    "doi": "10.48550/arxiv.2505.12859"
+   },
+   "key": "arxiv:2505.12859",
+   "verified": true,
+   "firstSeen": "2026-12-25T16:35:50Z",
+   "lastSeen": "2026-12-25T16:35:50Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-25T16:35:50Z",
+     "source": "chat",
+     "project": null,
+     "context": "伏せ字化文書の再識別攻撃の関連研究",
+     "url": "https://arxiv.org/abs/2510.09184"
+    }
+   ],
+   "title": "Stronger Re-identification Attacks through Reasoning and Aggregation",
+   "authors": [
+    "Lucas Georges Gabriel Charpentier",
+    "Pierre Lison"
+   ],
+   "year": 2025,
+   "venue": "arXiv",
+   "abstract": "Text de-identification techniques are often used to mask personally identifiable information (PII) from documents. Their ability to conceal the identity of the individuals mentioned in a text is, however, hard to measure. Recent work has shown how the robustness of de-identification methods could be assessed by attempting the reverse process of _re-identification_, based on an automated adversary using its background knowledge to uncover the PIIs that have been masked. This paper presents two complementary strategies to build stronger re-identification attacks. We first show that (1) the _order_ in which the PII spans are re-identified matters, and that aggregating predictions across multiple orderings leads to improved results. We also find that (2) reasoning models can boost the re-identification performance, especially when the adversary is assumed to have access to extensive background knowledge.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2510.09184",
+   "url": "https://arxiv.org/abs/2510.09184",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2510.09184"
+   },
+   "key": "arxiv:2510.09184",
+   "verified": true,
+   "firstSeen": "2026-12-25T16:35:50Z",
+   "lastSeen": "2026-12-25T16:35:50Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-25T16:35:50Z",
+     "source": "chat",
+     "project": null,
+     "context": "要素が順に開示される系列の逐次分類",
+     "url": "https://arxiv.org/abs/2505.16548"
+    }
+   ],
+   "title": "Incremental Sequence Classification with Temporal Consistency",
+   "authors": [
+    "Lucas Maystre",
+    "Gabriel Barello",
+    "Tudor Berariu",
+    "Aleix Cambray",
+    "Rares Dolga",
+    "Alvaro Ortega Gonzalez",
+    "Andrei Nica",
+    "David Barber"
+   ],
+   "year": 2025,
+   "venue": "arXiv",
+   "abstract": "We address the problem of incremental sequence classification, where predictions are updated as new elements in the sequence are revealed. Drawing on temporal-difference learning from reinforcement learning, we identify a temporal-consistency condition that successive predictions should satisfy. We leverage this condition to develop a novel loss function for training incremental sequence classifiers. Through a concrete example, we demonstrate that optimizing this loss can offer substantial gains in data efficiency. We apply our method to text classification tasks and show that it improves predictive accuracy over competing approaches on several benchmark datasets. We further evaluate our approach on the task of verifying large language model generations for correctness in grade-school math problems. Our results show that models trained with our method are better able to distinguish promising generations from unpromising ones after observing only a few tokens.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2505.16548",
+   "url": "https://arxiv.org/abs/2505.16548",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2505.16548"
+   },
+   "key": "arxiv:2505.16548",
+   "verified": true,
+   "firstSeen": "2026-12-25T16:35:50Z",
+   "lastSeen": "2026-12-25T16:35:50Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-25T16:35:50Z",
+     "source": "chat",
+     "project": null,
+     "context": "入力を全部読まずに分類を打ち切る早期分類",
+     "url": "https://arxiv.org/abs/2402.00857"
+    }
+   ],
+   "title": "Early Time Classification with Accumulated Accuracy Gap Control",
+   "authors": [
+    "Liran Ringel",
+    "Regev Cohen",
+    "D. Freedman",
+    "Michael Elad",
+    "Y. Romano"
+   ],
+   "year": 2024,
+   "venue": "International Conference on Machine Learning",
+   "abstract": "Early time classification algorithms aim to label a stream of features without processing the full input stream, while maintaining accuracy comparable to that achieved by applying the classifier to the entire input. In this paper, we introduce a statistical framework that can be applied to any sequential classifier, formulating a calibrated stopping rule. This data-driven rule attains finite-sample, distribution-free control of the accuracy gap between full and early-time classification. We start by presenting a novel method that builds on the Learn-then-Test calibration framework to control this gap marginally, on average over i.i.d. instances. As this algorithm tends to yield an excessively high accuracy gap for early halt times, our main contribution is the proposal of a framework that controls a stronger notion of error, where the accuracy gap is controlled conditionally on the accumulated halt times. Numerical experiments demonstrate the effectiveness, applicability, and usefulness of our method. We show that our proposed early stopping mechanism reduces up to 94% of timesteps used for classification while achieving rigorous accuracy gap control.",
+   "tldr": "A statistical framework that can be applied to any sequential classifier, formulating a calibrated stopping rule that attains finite-sample, distribution-free control of the accuracy gap between full and early-time classification.",
+   "citationCount": 18,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/e004ab9800fddf6ebe236f9cc66e13b9c5c36a6a",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "e004ab9800fddf6ebe236f9cc66e13b9c5c36a6a",
+    "arxiv": "2402.00857",
+    "doi": "10.48550/arxiv.2402.00857"
+   },
+   "key": "arxiv:2402.00857",
+   "verified": true,
+   "firstSeen": "2026-12-25T16:35:50Z",
+   "lastSeen": "2026-12-25T16:35:50Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-25T16:35:50Z",
+     "source": "chat",
+     "project": null,
+     "context": "曖昧な記述から既知項目を特定する検索タスク",
+     "url": "https://arxiv.org/abs/2601.20671"
+    }
+   ],
+   "title": "Overview of the TREC 2025 Tip-of-the-Tongue track",
+   "authors": [
+    "Jaime Arguello",
+    "Fernando Diaz",
+    "Maik Fröebe",
+    "To Eun Kim",
+    "Bhaskar Mitra"
+   ],
+   "year": 2026,
+   "venue": "arXiv",
+   "abstract": "Tip-of-the-tongue (ToT) known-item retrieval involves re-finding an item for which the searcher does not reliably recall an identifier. ToT information requests (or queries) are verbose and tend to include several complex phenomena, making them especially difficult for existing information retrieval systems. The TREC 2025 ToT track focused on a single ad-hoc retrieval task. This year, we extended the track to general domain and incorporated different sets of test queries from diverse sources, namely from the MS-ToT dataset, manual topic development, and LLM-based synthetic query generation. This year, 9 groups (including the track coordinators) submitted 32 runs.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2601.20671",
+   "url": "https://arxiv.org/abs/2601.20671",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2601.20671"
+   },
+   "key": "arxiv:2601.20671",
+   "verified": true,
+   "firstSeen": "2026-12-25T16:35:50Z",
+   "lastSeen": "2026-12-25T16:35:50Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-25T16:35:50Z",
+     "source": "chat",
+     "project": null,
+     "context": "Wikipediaゲームの研究だがリンク移動課題で伏せ字とは別",
+     "url": "https://arxiv.org/abs/2610.13948"
+    }
+   ],
+   "title": "Can Language Models Play the Wikipedia Game?",
+   "authors": [
+    "Alexandra Hickey",
+    "Joanna Knight",
+    "James Bishop"
+   ],
+   "year": 2026,
+   "venue": "arXiv.org",
+   "abstract": "Language models increasingly support or automate information retrieval from document collections too large to index. This task is difficult when it requires specialist linguistic or scientific knowledge. We used the Wikipedia Game to test language models on an analogous information retrieval task. In the game, players must reach a target article using only article links. We compared sentence embedding models and LLMs across five Wikipedia languages and five academic-literature datasets. We construct very large local graphs of Wikipedia pages and of paper citations using OpenAlex and provide code to build and navigate them. This allows the study of language models'navigation capabilities without relying on third-party APIs. We compared the models with human and TF-IDF benchmarks. The Wikipedia Game format enables robust comparisons across techniques, languages, and domains. No model significantly outperformed humans, although the best models (GPT-o3 mini, GPT-4o, QwQ:32B, and DeepSeek-R1:70B) achieved comparable success. Performance and rankings varied across languages and topics, with implications for practitioners utilising these techniques.",
+   "tldr": "This work compares sentence embedding models and LLMs across five Wikipedia languages and five academic-literature datasets, and constructs very large local graphs of Wikipedia pages and of paper citations using OpenAlex and provides code to build and navigate them.",
+   "citationCount": 1,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/c120510b4d7206de775c7425e40848fc6c87f0cb",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "c120510b4d7206de775c7425e40848fc6c87f0cb",
+    "arxiv": "2610.13948",
+    "doi": "10.48550/arxiv.2610.13948"
+   },
+   "key": "arxiv:2610.13948",
+   "verified": true,
+   "firstSeen": "2026-12-25T16:35:50Z",
+   "lastSeen": "2026-12-25T16:35:50Z"
+  },
   {
    "refs": [
     {
@@ -98,42 +346,6 @@
     "doi": "10.1007/978-3-031-28238-6_32"
    },
    "key": "arxiv:2410.07772",
-   "verified": true,
-   "firstSeen": "2026-12-25T16:32:46Z",
-   "lastSeen": "2026-12-25T16:32:46Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-25T16:32:46Z",
-     "source": "chat",
-     "project": null,
-     "context": "Wikipedia人物記事の語を隠し再識別モデルで人物を当てる研究",
-     "url": null
-    }
-   ],
-   "title": "Unsupervised Text Deidentification",
-   "authors": [
-    "John X. Morris",
-    "Justin T Chiu",
-    "R. Zabih",
-    "Alexander M. Rush"
-   ],
-   "year": 2022,
-   "venue": "Conference on Empirical Methods in Natural Language Processing",
-   "abstract": "Deidentification seeks to anonymize textual data prior to distribution. Automatic deidentification primarily uses supervised named entity recognition from human-labeled data points. We propose an unsupervised deidentification method that masks words that leak personally-identifying information. The approach utilizes a specially trained reidentification model to identify individuals from redacted personal documents. Motivated by K-anonymity based privacy, we generate redactions that ensure a minimum reidentification rank for the correct profile of the document. To evaluate this approach, we consider the task of deidentifying Wikipedia Biographies, and evaluate using an adversarial reidentification metric. Compared to a set of unsupervised baselines, our approach deidentifies documents more completely while removing fewer words. Qualitatively, we see that the approach eliminates many identifying aspects that would fall outside of the common named entity based approach.",
-   "tldr": "This work proposes an unsupervised deidentification method that masks words that leak personally-identifying information, and utilizes a specially trained reidentification model to identify individuals from redacted personal documents.",
-   "citationCount": 17,
-   "pdf": "http://arxiv.org/pdf/2210.11528",
-   "url": "https://www.semanticscholar.org/paper/c3e846a906f2bd7cb1ac39068a4f95e7adc1818b",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "c3e846a906f2bd7cb1ac39068a4f95e7adc1818b",
-    "arxiv": "2210.11528",
-    "doi": "10.48550/arxiv.2210.11528"
-   },
-   "key": "arxiv:2210.11528",
    "verified": true,
    "firstSeen": "2026-12-25T16:32:46Z",
    "lastSeen": "2026-12-25T16:32:46Z"
