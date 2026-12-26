@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-26T19:19:32+00:00",
+ "updated": "2026-12-26T19:23:15+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-01T15:59:33Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（ゲームへの応用）",
+     "url": null
+    },
+    {
+     "at": "2026-12-26T12:25:36Z",
+     "source": "chat",
+     "project": "storyline-interval-repair",
+     "context": "場所を y 軸に固定し、7 か所と 17 か所の 2 粒度で描く",
+     "url": null
+    },
+    {
+     "at": "2026-12-26T19:22:49Z",
+     "source": "chat",
+     "project": "storyline-interval-repair",
+     "context": "y 座標に一貫した意味を持たせない理由（交差と wiggle）の出典。論文 B の 1 章で引用",
+     "url": "https://doi.org/10.1145/3611058"
+    }
+   ],
+   "title": "Visualizing the Spatio-Temporal Evolution of Gameplay using Storyline Visualization: A Study with League of Legends",
+   "authors": [
+    "G. Wallner",
+    "Letian Wang",
+    "C. Dormann"
+   ],
+   "year": 2023,
+   "venue": "Proc. ACM Hum. Comput. Interact.",
+   "abstract": "Players increasingly adopt a data-driven approach to review and improve their gaming skills. In the wake of this, spatio-temporal visualizations gained popularity but remain challenging to design. Storyline visualizations are unique in the way they integrate time and location information into a single view to show how entity relationships develop over time. We adopt the storyline visualization technique to summarize gameplay for the purpose of post-play review. We demonstrate the method by applying it to League of Legends matches and evaluated it with 39 players of the game in a task-based online study using the triad framework for spatio-temporal queries by Peuquet. Results indicate that players responded positively to the approach and could, by and large, solve tasks well but that time-based tasks proved most challenging and least efficient to solve. Based on our findings, we reflect on possibilities for enhancing the design of storyline visualizations for game-related data analysis.",
+   "tldr": "This work adopts the storyline visualization technique to summarize gameplay for the purpose of post-play review and reflects on possibilities for enhancing the design of storyline visualizations for game-related data analysis.",
+   "citationCount": 16,
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3611058",
+   "url": "https://www.semanticscholar.org/paper/63d61de40d2e005639ce096c9e672ffd2d4a6c8e",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "63d61de40d2e005639ce096c9e672ffd2d4a6c8e",
+    "doi": "10.1145/3611058"
+   },
+   "key": "doi:10.1145/3611058",
+   "verified": true,
+   "firstSeen": "2026-12-01T15:59:33Z",
+   "lastSeen": "2026-12-26T19:22:49Z"
+  },
   {
    "refs": [
     {
@@ -2292,47 +2340,6 @@
    "key": "arxiv:2612.07283",
    "verified": true,
    "firstSeen": "2026-12-23T03:58:55Z",
-   "lastSeen": "2026-12-26T12:25:36Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-01T15:59:33Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（ゲームへの応用）",
-     "url": null
-    },
-    {
-     "at": "2026-12-26T12:25:36Z",
-     "source": "chat",
-     "project": "storyline-interval-repair",
-     "context": "場所を y 軸に固定し、7 か所と 17 か所の 2 粒度で描く",
-     "url": null
-    }
-   ],
-   "title": "Visualizing the Spatio-Temporal Evolution of Gameplay using Storyline Visualization: A Study with League of Legends",
-   "authors": [
-    "G. Wallner",
-    "Letian Wang",
-    "C. Dormann"
-   ],
-   "year": 2023,
-   "venue": "Proc. ACM Hum. Comput. Interact.",
-   "abstract": "Players increasingly adopt a data-driven approach to review and improve their gaming skills. In the wake of this, spatio-temporal visualizations gained popularity but remain challenging to design. Storyline visualizations are unique in the way they integrate time and location information into a single view to show how entity relationships develop over time. We adopt the storyline visualization technique to summarize gameplay for the purpose of post-play review. We demonstrate the method by applying it to League of Legends matches and evaluated it with 39 players of the game in a task-based online study using the triad framework for spatio-temporal queries by Peuquet. Results indicate that players responded positively to the approach and could, by and large, solve tasks well but that time-based tasks proved most challenging and least efficient to solve. Based on our findings, we reflect on possibilities for enhancing the design of storyline visualizations for game-related data analysis.",
-   "tldr": "This work adopts the storyline visualization technique to summarize gameplay for the purpose of post-play review and reflects on possibilities for enhancing the design of storyline visualizations for game-related data analysis.",
-   "citationCount": 16,
-   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3611058",
-   "url": "https://www.semanticscholar.org/paper/63d61de40d2e005639ce096c9e672ffd2d4a6c8e",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "63d61de40d2e005639ce096c9e672ffd2d4a6c8e",
-    "doi": "10.1145/3611058"
-   },
-   "key": "doi:10.1145/3611058",
-   "verified": true,
-   "firstSeen": "2026-12-01T15:59:33Z",
    "lastSeen": "2026-12-26T12:25:36Z"
   },
   {
