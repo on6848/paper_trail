@@ -1,6 +1,108 @@
 {
- "updated": "2026-12-26T17:22:42+00:00",
+ "updated": "2026-12-26T17:28:41+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-25T18:07:03Z",
+     "source": "chat",
+     "project": "master-thesis",
+     "context": "本文確認。既知の組の系列の類似を無作為な組と比べるU・V指標。代表選択や可視化は扱わない。時間軸は年齢",
+     "url": "https://doi.org/10.15195/v8.a3"
+    },
+    {
+     "at": "2026-12-26T17:27:13Z",
+     "source": "chat",
+     "project": "storyline-person-selection",
+     "context": "無作為な組と比べて結びつきを測る。意外さの基準の作り方の参考",
+     "url": "https://doi.org/10.15195/v8.a3"
+    }
+   ],
+   "title": "Using Sequence Analysis to Quantify How Strongly Life Courses Are Linked",
+   "authors": [
+    "T. Liao"
+   ],
+   "year": 2021,
+   "venue": null,
+   "abstract": "Dyadic or, more generally, polyadic life course sequences can be more associated within dyads or polyads than between randomly assigned dyadic/polyadic member sequences, a phenomenon reflecting the life course principle of linked lives. In this article, I propose a method of U and V measures for quantifying and assessing linked life course trajectories in sequence data. Specifically, I compare the sequence distance between members of an observed dyad/polyad against a set of randomly generated dyads/polyads. TheU measure quantifies how much greater, in terms of a given distance measure, the members in a dyad/polyad resemble one another than do members of randomly generated dyads/polyads, and the V measure quantifies the degree of linked lives in terms of how much observed dyads/polyads outperform randomized dyads/polyads. I present a simulation study, an empirical study analyzing dyadic family formation sequence data from the Longitudinal Study of Generations, and a random seed sensitivity analysis in the online supplement. Through these analyses, I demonstrate the versatility and usefulness of the proposed method for quantifying linked lives analysis with sequence data. The method has broad applicability to sequence data in life course, business and organizational, and social network research.",
+   "tldr": null,
+   "citationCount": 8,
+   "pdf": "https://sociologicalscience.com/download/vol-8/january/SocSci_v8_48to72.pdf",
+   "url": "https://www.semanticscholar.org/paper/91425f1040920f9cd0239efd38c70b5850896f8e",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "91425f1040920f9cd0239efd38c70b5850896f8e",
+    "doi": "10.15195/v8.a3"
+   },
+   "key": "doi:10.15195/v8.a3",
+   "verified": true,
+   "firstSeen": "2026-12-25T18:07:03Z",
+   "lastSeen": "2026-12-26T17:27:13Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-26T17:27:13Z",
+     "source": "chat",
+     "project": "storyline-person-selection",
+     "context": "予想からのずれ（意外さ）で地図の値を重み付け。人物選択に意外性を入れる先例。要旨のみ",
+     "url": "https://idl.uw.edu/papers/surprise-maps"
+    }
+   ],
+   "title": "Surprise! Bayesian Weighting for De-Biasing Thematic Maps",
+   "authors": [
+    "Michael Correll",
+    "Jeffrey Heer"
+   ],
+   "year": 2017,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 43,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/6a73eb77ecb871660e69bcb3f02ebb8e90046742",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "6a73eb77ecb871660e69bcb3f02ebb8e90046742",
+    "doi": "10.1109/tvcg.2016.2598618"
+   },
+   "key": "doi:10.1109/tvcg.2016.2598618",
+   "verified": true,
+   "firstSeen": "2026-12-26T17:27:13Z",
+   "lastSeen": "2026-12-26T17:27:13Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-26T17:27:13Z",
+     "source": "chat",
+     "project": "storyline-person-selection",
+     "context": "意外さを示す地図を300人で評価。意外性の評価実験の先例。本文確認",
+     "url": "https://arxiv.org/abs/2307.15138"
+    }
+   ],
+   "title": "Taken By Surprise? Evaluating how Bayesian Weighting Influences Peoples' Takeaways in Map Visualizations",
+   "authors": [
+    "Akim Ndlovu",
+    "Hilson Shrestha",
+    "Lane T. Harrison"
+   ],
+   "year": 2023,
+   "venue": "arXiv",
+   "abstract": "Choropleth maps have been studied and extended in many ways to counteract the many biases that can occur when using them. Two recent techniques, Surprise metrics and Value Suppressing Uncertainty Palettes (VSUPs), offer promising solutions but have yet to be tested empirically with users of visualizations. In this paper, we explore how well people can make use of these techniques in map exploration tasks. We report a crowdsourced experiment where n = 300 participants are assigned to one of Choropleth, Surprise (only), and VSUP conditions (depicting rates and Surprise in a suppressed palette). Results show clear differences in map analysis outcomes, e.g. with Surprise maps leading people to significantly higher areas of population, or VSUPs performing similar or better than Choropleths for rate selection. Qualitative analysis suggests that many participants may only consider a subset of the metrics presented to them during exploration and decision-making. We discuss how these results generally support the use of Surprise and VSUP techniques in practice, and opportunities for further technique development. The material for the study (data, study results and code) is publicly available on https://osf.io/exb95/.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2307.15138",
+   "url": "https://arxiv.org/abs/2307.15138",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2307.15138"
+   },
+   "key": "arxiv:2307.15138",
+   "verified": true,
+   "firstSeen": "2026-12-26T17:27:13Z",
+   "lastSeen": "2026-12-26T17:27:13Z"
+  },
   {
    "refs": [
     {
@@ -420,7 +522,7 @@
     "Zafeiria Moumoulidou",
     "Hamza Elhamdadi",
     "Redwan Ahmed Rizvee",
-    "Ke Yang",
+    "Keyi Yang",
     "Subrata Mitra",
     "Cindy Xiong Bearfield",
     "Alexandra Meliou"
@@ -429,12 +531,13 @@
    "venue": "arXiv",
    "abstract": "Analysts often use sampling in visual exploration to overcome the computational and perceptual bottlenecks of working with massive datasets. Yet, existing sampling methods optimize for statistical or geometric data properties, without explicit consideration for how humans perceive a visualization. We propose perception-augmented databases: a database framework that stores perceptual models of data as precomputed metadata and exposes a new query operator---perception-aware sampling---that selects subsets optimized for how humans visually perceive the result. We make the following contributions: (1) We introduce perception-augmented databases and design PAwS, a perception-aware sampling operator for scatterplot visualizations that leverages saliency maps---a computer vision tool for predicting areas of visual attention---combined with density and coverage objectives. (2) We design ApproPAwS: a fast approximate visualization method that works directly over a perception-aware compressed synopsis of the data, achieving up to 100x speed-ups with minimal loss in visual fidelity, and without accessing the underlying data at query time. (3) We contribute a perceptual similarity metric that evaluates the quality of a sample by comparing its saliency map to that of the original dataset, a novel evaluation methodology, applicable to any sampling method for scatterplots. (4) Our extensive experimental evaluation over datasets up to 3.5M points demonstrates that our methods consistently outperform five state-of-the-art sampling algorithms. A user study confirms that PAwS samples are preferred by humans, validating our quantitative findings.",
    "tldr": null,
-   "citationCount": null,
-   "pdf": "https://arxiv.org/pdf/2504.20369",
-   "url": "https://arxiv.org/abs/2504.20369",
-   "metaSource": "arxiv",
+   "citationCount": 0,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/14792e2e8379a29b2f4a7ef74833d74c1023e6c6",
+   "metaSource": "semanticscholar",
    "ids": {
-    "arxiv": "2504.20369"
+    "arxiv": "2504.20369",
+    "s2": "14792e2e8379a29b2f4a7ef74833d74c1023e6c6"
    },
    "key": "arxiv:2504.20369",
    "verified": true,
@@ -613,6 +716,38 @@
     "doi": "10.1109/vast.2015.7347632"
    },
    "key": "doi:10.1109/vast.2015.7347632",
+   "verified": true,
+   "firstSeen": "2026-12-26T17:21:21Z",
+   "lastSeen": "2026-12-26T17:21:21Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-26T17:21:21Z",
+     "source": "chat",
+     "project": "storyline-person-selection",
+     "context": "飽和する網羅度と多様性の劣モジュラ関数。人物選択の目的関数の候補。本文確認",
+     "url": "https://aclanthology.org/P11-1052"
+    }
+   ],
+   "title": "A Class of Submodular Functions for Document Summarization",
+   "authors": [
+    "Hui-Ching Lin",
+    "J. Bilmes"
+   ],
+   "year": 2011,
+   "venue": "Annual Meeting of the Association for Computational Linguistics",
+   "abstract": null,
+   "tldr": "A class of submodular functions meant for document summarization tasks which combine two terms, one which encourages the summary to be representative of the corpus, and the other which positively rewards diversity, which means that an efficient scalable greedy optimization scheme has a constant factor guarantee of optimality.",
+   "citationCount": 928,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/f5ce3e9636bed47b377405cd85d3a4abc3b3a234",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "f5ce3e9636bed47b377405cd85d3a4abc3b3a234",
+    "acl": "P11-1052"
+   },
+   "key": "acl:P11-1052",
    "verified": true,
    "firstSeen": "2026-12-26T17:21:21Z",
    "lastSeen": "2026-12-26T17:21:21Z"
@@ -3704,37 +3839,6 @@
    "verified": true,
    "firstSeen": "2026-12-25T18:11:48Z",
    "lastSeen": "2026-12-25T18:11:48Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-25T18:07:03Z",
-     "source": "chat",
-     "project": "master-thesis",
-     "context": "本文確認。既知の組の系列の類似を無作為な組と比べるU・V指標。代表選択や可視化は扱わない。時間軸は年齢",
-     "url": "https://doi.org/10.15195/v8.a3"
-    }
-   ],
-   "title": "Using Sequence Analysis to Quantify How Strongly Life Courses Are Linked",
-   "authors": [
-    "T. Liao"
-   ],
-   "year": 2021,
-   "venue": null,
-   "abstract": "Dyadic or, more generally, polyadic life course sequences can be more associated within dyads or polyads than between randomly assigned dyadic/polyadic member sequences, a phenomenon reflecting the life course principle of linked lives. In this article, I propose a method of U and V measures for quantifying and assessing linked life course trajectories in sequence data. Specifically, I compare the sequence distance between members of an observed dyad/polyad against a set of randomly generated dyads/polyads. TheU measure quantifies how much greater, in terms of a given distance measure, the members in a dyad/polyad resemble one another than do members of randomly generated dyads/polyads, and the V measure quantifies the degree of linked lives in terms of how much observed dyads/polyads outperform randomized dyads/polyads. I present a simulation study, an empirical study analyzing dyadic family formation sequence data from the Longitudinal Study of Generations, and a random seed sensitivity analysis in the online supplement. Through these analyses, I demonstrate the versatility and usefulness of the proposed method for quantifying linked lives analysis with sequence data. The method has broad applicability to sequence data in life course, business and organizational, and social network research.",
-   "tldr": null,
-   "citationCount": 8,
-   "pdf": "https://sociologicalscience.com/download/vol-8/january/SocSci_v8_48to72.pdf",
-   "url": "https://www.semanticscholar.org/paper/91425f1040920f9cd0239efd38c70b5850896f8e",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "91425f1040920f9cd0239efd38c70b5850896f8e",
-    "doi": "10.15195/v8.a3"
-   },
-   "key": "doi:10.15195/v8.a3",
-   "verified": true,
-   "firstSeen": "2026-12-25T18:07:03Z",
-   "lastSeen": "2026-12-25T18:07:03Z"
   },
   {
    "refs": [
