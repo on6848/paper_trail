@@ -1,81 +1,6 @@
 {
- "updated": "2026-12-26T21:36:22+00:00",
+ "updated": "2026-12-26T21:47:48+00:00",
  "papers": [
-  {
-   "refs": [
-    {
-     "at": "2026-12-26T19:25:43Z",
-     "source": "chat",
-     "project": "storyline-interval-repair",
-     "context": "treemap の空間的な安定性の利用者実験。本文は未確認",
-     "url": "https://doi.org/10.1109/tvcg.2012.108"
-    },
-    {
-     "at": "2026-12-26T19:26:56Z",
-     "source": "chat",
-     "project": "storyline-interval-repair",
-     "context": "本文を確認。30 人、位置を固定すると選択が最速。論文 B で引用",
-     "url": "https://doi.org/10.1109/tvcg.2012.108"
-    }
-   ],
-   "title": "Enhanced Spatial Stability with Hilbert and Moore Treemaps",
-   "authors": [
-    "Susanne Tak",
-    "A. Cockburn"
-   ],
-   "year": 2013,
-   "venue": "IEEE Transactions on Visualization and Computer Graphics",
-   "abstract": null,
-   "tldr": null,
-   "citationCount": 64,
-   "pdf": "https://publications.tno.nl/publication/101111/1nYAEU/tak-2012-enhanced.pdf",
-   "url": "https://www.semanticscholar.org/paper/b1d5ac2d568a99e6db3799a75af65f174d0a37b0",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "b1d5ac2d568a99e6db3799a75af65f174d0a37b0",
-    "doi": "10.1109/tvcg.2012.108"
-   },
-   "key": "doi:10.1109/tvcg.2012.108",
-   "verified": true,
-   "firstSeen": "2026-12-26T19:25:43Z",
-   "lastSeen": "2026-12-26T19:26:56Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-26T19:25:43Z",
-     "source": "chat",
-     "project": "storyline-interval-repair",
-     "context": "位置を固定すると再び探す時間が短い。論文 B の 1 章と 2.2 節で引用",
-     "url": null
-    }
-   ],
-   "title": "Testing the Limits of the Spatial Approach: Comparing Retrieval and Revisitation Performance of Spatial and Paged Data Organizations for Large Item Sets",
-   "authors": [
-    "C. Gutwin",
-    "Michael V. Kamp",
-    "J. Storring",
-    "A. Cockburn",
-    "Cody J. Phillips"
-   ],
-   "year": 2020,
-   "venue": "Graphics Interface",
-   "abstract": null,
-   "tldr": "It is found that although overall times were similar, the spatial interface was faster for revisitation, and participants used fewer filters than in the paged interface as they gained familiarity with the data.",
-   "citationCount": 2,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/1b1ba46bf5d0f828603300a615aede2d87a368f1",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "1b1ba46bf5d0f828603300a615aede2d87a368f1",
-    "doi": "10.20380/gi2020.22"
-   },
-   "key": "doi:10.20380/gi2020.22",
-   "verified": true,
-   "firstSeen": "2026-12-26T19:25:43Z",
-   "lastSeen": "2026-12-26T19:25:43Z"
-  },
   {
    "refs": [
     {
@@ -105,6 +30,13 @@
      "project": null,
      "context": "場所を地理的な近さの順に並べる難しさを述べる先例（論文 A の新規性、共有された内容）",
      "url": "https://doi.org/10.1145/3611058"
+    },
+    {
+     "at": "2026-12-26T21:47:19Z",
+     "source": "chat",
+     "project": null,
+     "context": "場所を y 軸上で固定すると交差を解消する柔軟性が下がるとの指摘を確認",
+     "url": "https://doi.org/10.1145/3611058"
     }
    ],
    "title": "Visualizing the Spatio-Temporal Evolution of Gameplay using Storyline Visualization: A Study with League of Legends",
@@ -129,75 +61,7 @@
    "key": "doi:10.1145/3611058",
    "verified": true,
    "firstSeen": "2026-12-01T15:59:33Z",
-   "lastSeen": "2026-12-26T19:25:22Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-03T11:57:57Z",
-     "source": "chat",
-     "project": null,
-     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
-     "url": "https://doi.org/10.1109/IV51561.2020.00046"
-    },
-    {
-     "at": "2026-12-03T12:15:09Z",
-     "source": "chat",
-     "project": null,
-     "context": "起案者のPDFで本文確認。線は場所(緯度経度)で人物でない。交差のみmedian法。人の評価なし",
-     "url": "https://doi.org/10.1109/IV51561.2020.00046"
-    },
-    {
-     "at": "2026-12-17T11:23:15Z",
-     "source": "chat",
-     "project": null,
-     "context": "場所の縦の位置を一定にする図。階層と粒度は扱わないと本文で確認",
-     "url": null
-    },
-    {
-     "at": "2026-12-25T21:02:48Z",
-     "source": "chat",
-     "project": "storyline-line-motion-meaning",
-     "context": "本文確認。緯度と経度の 2 軸で場所を線として描く storygraph。空間の規則的な順序を保つと主張。人の線の Storyline ではない",
-     "url": "https://doi.org/10.1109/iv51561.2020.00046"
-    },
-    {
-     "at": "2026-12-26T12:25:36Z",
-     "source": "chat",
-     "project": "storyline-interval-repair",
-     "context": "緯度を縦軸に置く Storyline。縦軸の意味の水準の先例",
-     "url": null
-    },
-    {
-     "at": "2026-12-26T19:25:22Z",
-     "source": "chat",
-     "project": null,
-     "context": "空間の座標を縦軸に置く先例（論文 A の新規性、本文未確認）",
-     "url": "https://doi.org/10.1109/iv51561.2020.00046"
-    }
-   ],
-   "title": "Integrated Spatio-temporal Storyline Visualization with Low Crossover",
-   "authors": [
-    "Xi He",
-    "Ying Zhu"
-   ],
-   "year": 2020,
-   "venue": "International Conference on Information Visualisation",
-   "abstract": "A story is a chain of events. Each event has multiple dimensions, including time, location, characters, actions, and context. Storyline visualizations attempt to visually present the many dimensions of a story’s events and their relationships. Integrating the temporal and spatial dimension in a single visualization view is often desirable but highly challenging. One of the main reasons is that spatial data is inherently 2D while temporal data is inherently 1D. We propose a storyline visualization technique that integrate both time and location information in a single view. We have developed a timeline-based visualization method that maintains regular ordering of temporal and spatial dimensions. We also developed a heuristic method to reduce excessive line crossovers for large data sets. Through case studies, we show that this visualization method provide a good balance in integrating temporal and spatial dimensions.",
-   "tldr": null,
-   "citationCount": 2,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/f5e9ad095163be37d5c6550e255c4b9835da72d7",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "f5e9ad095163be37d5c6550e255c4b9835da72d7",
-    "doi": "10.1109/iv51561.2020.00046"
-   },
-   "key": "doi:10.1109/iv51561.2020.00046",
-   "verified": true,
-   "firstSeen": "2026-12-03T11:57:57Z",
-   "lastSeen": "2026-12-26T19:25:22Z",
-   "matchedByTitle": true
+   "lastSeen": "2026-12-26T21:47:19Z"
   },
   {
    "refs": [
@@ -417,6 +281,13 @@
      "project": null,
      "context": "平行な線は集団として読まれるとの記述と、配置の決定が理解に与える影響は未検証との記述を本文で確認",
      "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-26T21:47:19Z",
+     "source": "chat",
+     "project": null,
+     "context": "縦の順序が固定された範囲を horizontal strip と呼ぶ箇所を確認",
+     "url": "https://doi.org/10.1111/cgf.70499"
     }
    ],
    "title": "The\n Story(line)\n So Far: A Survey on Storyline Visualization",
@@ -443,148 +314,7 @@
    "key": "doi:10.1111/cgf.70499",
    "verified": true,
    "firstSeen": "2026-09-29T20:50:20Z",
-   "lastSeen": "2026-12-26T19:18:39Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-01T15:59:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（波打ちの3指標をLP/QPで比較）",
-     "url": "https://arxiv.org/abs/2508.19802"
-    },
-    {
-     "at": "2026-12-02T18:21:25Z",
-     "source": "chat",
-     "project": "Storyline研究",
-     "context": "時間軸可変の案：最も近い先行研究。縦の動きの量をLP/QPで最小化、線の引き方も提案（本文未読）",
-     "url": "https://arxiv.org/abs/2508.19802"
-    },
-    {
-     "at": "2026-12-02T21:15:00Z",
-     "source": "chat",
-     "project": null,
-     "context": "揺れ最小化で線が直線＋角になる傾向の比較先",
-     "url": "https://arxiv.org/abs/2508.19802"
-    },
-    {
-     "at": "2026-12-03T08:01:56Z",
-     "source": "chat",
-     "project": null,
-     "context": "NarratiViz。並び固定でwiggle最適、HiGHSで無料",
-     "url": "https://arxiv.org/abs/2508.19802"
-    },
-    {
-     "at": "2026-12-05T15:39:08Z",
-     "source": "chat",
-     "project": null,
-     "context": "Codex指摘：NarratiVizの主論文。復帰位置を揺れ最小化に組み込む参考",
-     "url": "https://arxiv.org/abs/2508.19802"
-    },
-    {
-     "at": "2026-12-06T04:53:40Z",
-     "source": "chat",
-     "project": "Storyline AI",
-     "context": "時刻の幅を移動量と曲率半径から決める方法",
-     "url": "https://arxiv.org/abs/2508.19802"
-    },
-    {
-     "at": "2026-12-09T07:24:58Z",
-     "source": "chat",
-     "project": "修士論文",
-     "context": "差分表[9]：揺れの最適化。一つの図の質のみ",
-     "url": "https://arxiv.org/abs/2508.19802"
-    },
-    {
-     "at": "2026-12-11T06:50:02Z",
-     "source": "chat",
-     "project": null,
-     "context": "第1章の既存研究：NarratiViz",
-     "url": "https://arxiv.org/abs/2508.19802"
-    },
-    {
-     "at": "2026-12-11T08:50:52Z",
-     "source": "chat",
-     "project": null,
-     "context": "time step 間の横幅の LP と (Δ,Δ')-nice の間隔の事例",
-     "url": "https://arxiv.org/abs/2508.19802"
-    },
-    {
-     "at": "2026-12-11T10:11:01Z",
-     "source": "chat",
-     "project": null,
-     "context": "修論1.4既存研究：原典で結論の利用者評価の欠如を確認",
-     "url": "https://arxiv.org/abs/2508.19802"
-    },
-    {
-     "at": "2026-12-18T23:02:50Z",
-     "source": "chat",
-     "project": "storyline-vlm",
-     "context": "文献担当の定期調査（12-14）の候補",
-     "url": "https://arxiv.org/abs/2508.19802"
-    },
-    {
-     "at": "2026-12-20T01:40:27Z",
-     "source": "chat",
-     "project": "storyline",
-     "context": "人の行を固定する案の新規性の点検で、最も近い先行研究として出た",
-     "url": "https://doi.org/10.4230/lipics.gd.2025.39"
-    },
-    {
-     "at": "2026-12-21T20:39:07Z",
-     "source": "chat",
-     "project": null,
-     "context": "解説ページの図3で線の不要な歪みを直した際、wiggle 最小化の根拠として引用",
-     "url": "https://arxiv.org/abs/2508.19802"
-    },
-    {
-     "at": "2026-12-25T20:31:19Z",
-     "source": "chat",
-     "project": "storyline-line-motion-meaning",
-     "context": "本文確認。wiggle の 3 指標は全ての上下動を区別せず合計する。読みやすさへの効果の利用者評価はないと明記",
-     "url": "https://arxiv.org/abs/2508.19802"
-    },
-    {
-     "at": "2026-12-26T15:47:35Z",
-     "source": "chat",
-     "project": "文豪の Storyline",
-     "context": "文豪92人の Storyline の問題点（上下動の量と読みやすさの関係は未評価）",
-     "url": "https://arxiv.org/abs/2508.19802"
-    },
-    {
-     "at": "2026-12-26T19:18:39Z",
-     "source": "chat",
-     "project": null,
-     "context": "平行に動く線の間隔を保つ描き方と、横位置が時刻を大まかにしか表さない記述を本文で確認",
-     "url": "https://arxiv.org/abs/2508.19802"
-    }
-   ],
-   "title": "Optimizing Wiggle in Storylines",
-   "authors": [
-    "A. Dobler",
-    "Tim Hegemann",
-    "M. Nöllenburg",
-    "A. Wolff"
-   ],
-   "year": 2025,
-   "venue": "International Symposium Graph Drawing and Network Visualization",
-   "abstract": "A storyline visualization shows interactions between characters over time. Each character is represented by an x-monotone curve. Time is mapped to the x-axis, and groups of characters that interact at a particular point $t$ in time must be ordered consecutively in the y-dimension at $x=t$. The predominant objective in storyline optimization so far has been the minimization of crossings between (blocks of) characters. Building on this work, we investigate another important, but less studied quality criterion, namely the minimization of wiggle, i.e., the amount of vertical movement of the characters over time. Given a storyline instance together with an ordering of the characters at any point in time, we show that wiggle count minimization is NP-complete. In contrast, we provide algorithms based on mathematical programming to solve linear wiggle height minimization and quadratic wiggle height minimization efficiently. Finally, we introduce a new method for routing character curves that focuses on keeping distances between neighboring curves constant as long as they run in parallel. We have implemented our algorithms, and we conduct a case study that explores the differences between the three optimization objectives. We use existing benchmark data, but we also present a new use case for storylines, namely the visualization of rolling stock schedules in railway operation.",
-   "tldr": "This work investigates another important, but less studied quality criterion, namely the minimization of wiggle, i.e., the amount of vertical movement of the characters over time, and shows that wiggle count minimization is NP-complete.",
-   "citationCount": 3,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/56f0f9257d2e5cb699cdedd10e2dbd461f19e902",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "arxiv": "2508.19802",
-    "s2": "56f0f9257d2e5cb699cdedd10e2dbd461f19e902",
-    "doi": "10.48550/arxiv.2508.19802"
-   },
-   "key": "arxiv:2508.19802",
-   "verified": true,
-   "firstSeen": "2026-12-01T15:59:13Z",
-   "lastSeen": "2026-12-26T19:18:39Z",
-   "matchedByTitle": true
+   "lastSeen": "2026-12-26T21:47:19Z"
   },
   {
    "refs": [
@@ -727,6 +457,13 @@
      "project": null,
      "context": "利用者の思い込みによる誤読に合わせて場所の y を固定する提案（新規性審査、本文確認）",
      "url": "https://doi.org/10.1109/vast.2017.8585487"
+    },
+    {
+     "at": "2026-12-26T21:47:19Z",
+     "source": "chat",
+     "project": null,
+     "context": "場所ごとの y 座標の範囲の呼び方と、概観の課題の設問を確認中（本文は未確認）",
+     "url": "https://doi.org/10.1109/vast.2017.8585487"
     }
    ],
    "title": "The “y” of it Matters, Even for Storyline Visualization",
@@ -750,7 +487,291 @@
    "key": "doi:10.1109/vast.2017.8585487",
    "verified": true,
    "firstSeen": "2026-09-29T21:07:13Z",
-   "lastSeen": "2026-12-26T19:18:39Z"
+   "lastSeen": "2026-12-26T21:47:19Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-26T19:25:43Z",
+     "source": "chat",
+     "project": "storyline-interval-repair",
+     "context": "treemap の空間的な安定性の利用者実験。本文は未確認",
+     "url": "https://doi.org/10.1109/tvcg.2012.108"
+    },
+    {
+     "at": "2026-12-26T19:26:56Z",
+     "source": "chat",
+     "project": "storyline-interval-repair",
+     "context": "本文を確認。30 人、位置を固定すると選択が最速。論文 B で引用",
+     "url": "https://doi.org/10.1109/tvcg.2012.108"
+    }
+   ],
+   "title": "Enhanced Spatial Stability with Hilbert and Moore Treemaps",
+   "authors": [
+    "Susanne Tak",
+    "A. Cockburn"
+   ],
+   "year": 2013,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 64,
+   "pdf": "https://publications.tno.nl/publication/101111/1nYAEU/tak-2012-enhanced.pdf",
+   "url": "https://www.semanticscholar.org/paper/b1d5ac2d568a99e6db3799a75af65f174d0a37b0",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "b1d5ac2d568a99e6db3799a75af65f174d0a37b0",
+    "doi": "10.1109/tvcg.2012.108"
+   },
+   "key": "doi:10.1109/tvcg.2012.108",
+   "verified": true,
+   "firstSeen": "2026-12-26T19:25:43Z",
+   "lastSeen": "2026-12-26T19:26:56Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-26T19:25:43Z",
+     "source": "chat",
+     "project": "storyline-interval-repair",
+     "context": "位置を固定すると再び探す時間が短い。論文 B の 1 章と 2.2 節で引用",
+     "url": null
+    }
+   ],
+   "title": "Testing the Limits of the Spatial Approach: Comparing Retrieval and Revisitation Performance of Spatial and Paged Data Organizations for Large Item Sets",
+   "authors": [
+    "C. Gutwin",
+    "Michael V. Kamp",
+    "J. Storring",
+    "A. Cockburn",
+    "Cody J. Phillips"
+   ],
+   "year": 2020,
+   "venue": "Graphics Interface",
+   "abstract": null,
+   "tldr": "It is found that although overall times were similar, the spatial interface was faster for revisitation, and participants used fewer filters than in the paged interface as they gained familiarity with the data.",
+   "citationCount": 2,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/1b1ba46bf5d0f828603300a615aede2d87a368f1",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "1b1ba46bf5d0f828603300a615aede2d87a368f1",
+    "doi": "10.20380/gi2020.22"
+   },
+   "key": "doi:10.20380/gi2020.22",
+   "verified": true,
+   "firstSeen": "2026-12-26T19:25:43Z",
+   "lastSeen": "2026-12-26T19:25:43Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:57:57Z",
+     "source": "chat",
+     "project": null,
+     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
+     "url": "https://doi.org/10.1109/IV51561.2020.00046"
+    },
+    {
+     "at": "2026-12-03T12:15:09Z",
+     "source": "chat",
+     "project": null,
+     "context": "起案者のPDFで本文確認。線は場所(緯度経度)で人物でない。交差のみmedian法。人の評価なし",
+     "url": "https://doi.org/10.1109/IV51561.2020.00046"
+    },
+    {
+     "at": "2026-12-17T11:23:15Z",
+     "source": "chat",
+     "project": null,
+     "context": "場所の縦の位置を一定にする図。階層と粒度は扱わないと本文で確認",
+     "url": null
+    },
+    {
+     "at": "2026-12-25T21:02:48Z",
+     "source": "chat",
+     "project": "storyline-line-motion-meaning",
+     "context": "本文確認。緯度と経度の 2 軸で場所を線として描く storygraph。空間の規則的な順序を保つと主張。人の線の Storyline ではない",
+     "url": "https://doi.org/10.1109/iv51561.2020.00046"
+    },
+    {
+     "at": "2026-12-26T12:25:36Z",
+     "source": "chat",
+     "project": "storyline-interval-repair",
+     "context": "緯度を縦軸に置く Storyline。縦軸の意味の水準の先例",
+     "url": null
+    },
+    {
+     "at": "2026-12-26T19:25:22Z",
+     "source": "chat",
+     "project": null,
+     "context": "空間の座標を縦軸に置く先例（論文 A の新規性、本文未確認）",
+     "url": "https://doi.org/10.1109/iv51561.2020.00046"
+    }
+   ],
+   "title": "Integrated Spatio-temporal Storyline Visualization with Low Crossover",
+   "authors": [
+    "Xi He",
+    "Ying Zhu"
+   ],
+   "year": 2020,
+   "venue": "International Conference on Information Visualisation",
+   "abstract": "A story is a chain of events. Each event has multiple dimensions, including time, location, characters, actions, and context. Storyline visualizations attempt to visually present the many dimensions of a story’s events and their relationships. Integrating the temporal and spatial dimension in a single visualization view is often desirable but highly challenging. One of the main reasons is that spatial data is inherently 2D while temporal data is inherently 1D. We propose a storyline visualization technique that integrate both time and location information in a single view. We have developed a timeline-based visualization method that maintains regular ordering of temporal and spatial dimensions. We also developed a heuristic method to reduce excessive line crossovers for large data sets. Through case studies, we show that this visualization method provide a good balance in integrating temporal and spatial dimensions.",
+   "tldr": null,
+   "citationCount": 2,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/f5e9ad095163be37d5c6550e255c4b9835da72d7",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "f5e9ad095163be37d5c6550e255c4b9835da72d7",
+    "doi": "10.1109/iv51561.2020.00046"
+   },
+   "key": "doi:10.1109/iv51561.2020.00046",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:57:57Z",
+   "lastSeen": "2026-12-26T19:25:22Z",
+   "matchedByTitle": true
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-01T15:59:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（波打ちの3指標をLP/QPで比較）",
+     "url": "https://arxiv.org/abs/2508.19802"
+    },
+    {
+     "at": "2026-12-02T18:21:25Z",
+     "source": "chat",
+     "project": "Storyline研究",
+     "context": "時間軸可変の案：最も近い先行研究。縦の動きの量をLP/QPで最小化、線の引き方も提案（本文未読）",
+     "url": "https://arxiv.org/abs/2508.19802"
+    },
+    {
+     "at": "2026-12-02T21:15:00Z",
+     "source": "chat",
+     "project": null,
+     "context": "揺れ最小化で線が直線＋角になる傾向の比較先",
+     "url": "https://arxiv.org/abs/2508.19802"
+    },
+    {
+     "at": "2026-12-03T08:01:56Z",
+     "source": "chat",
+     "project": null,
+     "context": "NarratiViz。並び固定でwiggle最適、HiGHSで無料",
+     "url": "https://arxiv.org/abs/2508.19802"
+    },
+    {
+     "at": "2026-12-05T15:39:08Z",
+     "source": "chat",
+     "project": null,
+     "context": "Codex指摘：NarratiVizの主論文。復帰位置を揺れ最小化に組み込む参考",
+     "url": "https://arxiv.org/abs/2508.19802"
+    },
+    {
+     "at": "2026-12-06T04:53:40Z",
+     "source": "chat",
+     "project": "Storyline AI",
+     "context": "時刻の幅を移動量と曲率半径から決める方法",
+     "url": "https://arxiv.org/abs/2508.19802"
+    },
+    {
+     "at": "2026-12-09T07:24:58Z",
+     "source": "chat",
+     "project": "修士論文",
+     "context": "差分表[9]：揺れの最適化。一つの図の質のみ",
+     "url": "https://arxiv.org/abs/2508.19802"
+    },
+    {
+     "at": "2026-12-11T06:50:02Z",
+     "source": "chat",
+     "project": null,
+     "context": "第1章の既存研究：NarratiViz",
+     "url": "https://arxiv.org/abs/2508.19802"
+    },
+    {
+     "at": "2026-12-11T08:50:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "time step 間の横幅の LP と (Δ,Δ')-nice の間隔の事例",
+     "url": "https://arxiv.org/abs/2508.19802"
+    },
+    {
+     "at": "2026-12-11T10:11:01Z",
+     "source": "chat",
+     "project": null,
+     "context": "修論1.4既存研究：原典で結論の利用者評価の欠如を確認",
+     "url": "https://arxiv.org/abs/2508.19802"
+    },
+    {
+     "at": "2026-12-18T23:02:50Z",
+     "source": "chat",
+     "project": "storyline-vlm",
+     "context": "文献担当の定期調査（12-14）の候補",
+     "url": "https://arxiv.org/abs/2508.19802"
+    },
+    {
+     "at": "2026-12-20T01:40:27Z",
+     "source": "chat",
+     "project": "storyline",
+     "context": "人の行を固定する案の新規性の点検で、最も近い先行研究として出た",
+     "url": "https://doi.org/10.4230/lipics.gd.2025.39"
+    },
+    {
+     "at": "2026-12-21T20:39:07Z",
+     "source": "chat",
+     "project": null,
+     "context": "解説ページの図3で線の不要な歪みを直した際、wiggle 最小化の根拠として引用",
+     "url": "https://arxiv.org/abs/2508.19802"
+    },
+    {
+     "at": "2026-12-25T20:31:19Z",
+     "source": "chat",
+     "project": "storyline-line-motion-meaning",
+     "context": "本文確認。wiggle の 3 指標は全ての上下動を区別せず合計する。読みやすさへの効果の利用者評価はないと明記",
+     "url": "https://arxiv.org/abs/2508.19802"
+    },
+    {
+     "at": "2026-12-26T15:47:35Z",
+     "source": "chat",
+     "project": "文豪の Storyline",
+     "context": "文豪92人の Storyline の問題点（上下動の量と読みやすさの関係は未評価）",
+     "url": "https://arxiv.org/abs/2508.19802"
+    },
+    {
+     "at": "2026-12-26T19:18:39Z",
+     "source": "chat",
+     "project": null,
+     "context": "平行に動く線の間隔を保つ描き方と、横位置が時刻を大まかにしか表さない記述を本文で確認",
+     "url": "https://arxiv.org/abs/2508.19802"
+    }
+   ],
+   "title": "Optimizing Wiggle in Storylines",
+   "authors": [
+    "A. Dobler",
+    "Tim Hegemann",
+    "M. Nöllenburg",
+    "A. Wolff"
+   ],
+   "year": 2025,
+   "venue": "International Symposium Graph Drawing and Network Visualization",
+   "abstract": "A storyline visualization shows interactions between characters over time. Each character is represented by an x-monotone curve. Time is mapped to the x-axis, and groups of characters that interact at a particular point $t$ in time must be ordered consecutively in the y-dimension at $x=t$. The predominant objective in storyline optimization so far has been the minimization of crossings between (blocks of) characters. Building on this work, we investigate another important, but less studied quality criterion, namely the minimization of wiggle, i.e., the amount of vertical movement of the characters over time. Given a storyline instance together with an ordering of the characters at any point in time, we show that wiggle count minimization is NP-complete. In contrast, we provide algorithms based on mathematical programming to solve linear wiggle height minimization and quadratic wiggle height minimization efficiently. Finally, we introduce a new method for routing character curves that focuses on keeping distances between neighboring curves constant as long as they run in parallel. We have implemented our algorithms, and we conduct a case study that explores the differences between the three optimization objectives. We use existing benchmark data, but we also present a new use case for storylines, namely the visualization of rolling stock schedules in railway operation.",
+   "tldr": "This work investigates another important, but less studied quality criterion, namely the minimization of wiggle, i.e., the amount of vertical movement of the characters over time, and shows that wiggle count minimization is NP-complete.",
+   "citationCount": 3,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/56f0f9257d2e5cb699cdedd10e2dbd461f19e902",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "arxiv": "2508.19802",
+    "s2": "56f0f9257d2e5cb699cdedd10e2dbd461f19e902",
+    "doi": "10.48550/arxiv.2508.19802"
+   },
+   "key": "arxiv:2508.19802",
+   "verified": true,
+   "firstSeen": "2026-12-01T15:59:13Z",
+   "lastSeen": "2026-12-26T19:18:39Z",
+   "matchedByTitle": true
   },
   {
    "refs": [
