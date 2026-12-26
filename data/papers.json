@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T23:32:25+00:00",
+ "updated": "2026-12-26T23:37:09+00:00",
  "papers": [
   {
    "refs": [
@@ -15,6 +15,13 @@
      "source": "chat",
      "project": null,
      "context": "階層に沿った集約の手法の文献として、2.2.1 節での位置づけを整理",
+     "url": "https://doi.org/10.1109/tvcg.2009.84"
+    },
+    {
+     "at": "2026-12-26T23:36:30Z",
+     "source": "chat",
+     "project": null,
+     "context": "集約の必要性と貢献（モデル、手法の整理、6 つの指針）を本文で確認",
      "url": "https://doi.org/10.1109/tvcg.2009.84"
     }
    ],
@@ -39,7 +46,39 @@
    "key": "doi:10.1109/tvcg.2009.84",
    "verified": true,
    "firstSeen": "2026-12-25T15:20:32Z",
-   "lastSeen": "2026-12-26T23:31:59Z"
+   "lastSeen": "2026-12-26T23:36:30Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-26T23:36:30Z",
+     "source": "chat",
+     "project": null,
+     "context": "大規模なデータの集約を早くに提案した文献として 2.2.1 節に引用",
+     "url": "https://doi.org/10.1145/191666.191682"
+    }
+   ],
+   "title": "Using aggregation and dynamic queries for exploring large data sets",
+   "authors": [
+    "Jade Goldstein",
+    "Steven F. Roth"
+   ],
+   "year": 1994,
+   "venue": "International Conference on Human Factors in Computing Systems",
+   "abstract": null,
+   "tldr": "An interface mechanism called the Aggregate Manipulator is expanded and combined it with Dynamic Query to provide complete coverage of the data manipulation goals and to demonstrate how the AM and DQ synergistically function in the interface.",
+   "citationCount": 32,
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/259963.260262",
+   "url": "https://www.semanticscholar.org/paper/86eb5c6eec97b779be825207a33962d80afda241",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "86eb5c6eec97b779be825207a33962d80afda241",
+    "doi": "10.1145/191666.191682"
+   },
+   "key": "doi:10.1145/191666.191682",
+   "verified": true,
+   "firstSeen": "2026-12-26T23:36:30Z",
+   "lastSeen": "2026-12-26T23:36:30Z"
   },
   {
    "refs": [
