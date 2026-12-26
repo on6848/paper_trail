@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T21:58:12+00:00",
+ "updated": "2026-12-26T22:03:28+00:00",
  "papers": [
   {
    "refs": [
@@ -156,6 +156,13 @@
      "project": null,
      "context": "実験の配置は場所ごとに y 座標を1つ固定、範囲の固定は未評価（別作業の本文確認）",
      "url": "https://doi.org/10.1109/vast.2017.8585487"
+    },
+    {
+     "at": "2026-12-26T22:02:31Z",
+     "source": "chat",
+     "project": null,
+     "context": "利用者実験の対象が範囲でなく 1 つの y 座標の固定であることを本文で確認",
+     "url": "https://doi.org/10.1109/vast.2017.8585487"
     }
    ],
    "title": "The “y” of it Matters, Even for Storyline Visualization",
@@ -179,7 +186,117 @@
    "key": "doi:10.1109/vast.2017.8585487",
    "verified": true,
    "firstSeen": "2026-09-29T21:07:13Z",
-   "lastSeen": "2026-12-26T21:57:28Z"
+   "lastSeen": "2026-12-26T22:02:31Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-25T21:02:48Z",
+     "source": "chat",
+     "project": "storyline-line-motion-meaning",
+     "context": "本文確認。移動体の 1 次元の並びで、空間の質と安定性（交差・跳び）の兼ね合いを測る。水準 3 の兼ね合いの先例",
+     "url": "https://arxiv.org/abs/1912.00719"
+    },
+    {
+     "at": "2026-12-26T22:02:31Z",
+     "source": "chat",
+     "project": null,
+     "context": "線の動きの論文の審査。1 次元の並びの空間の質と安定性",
+     "url": "https://arxiv.org/abs/1912.00719"
+    }
+   ],
+   "title": "Stable Visual Summaries for Trajectory Collections",
+   "authors": [
+    "Jules Wulms",
+    "Juri Buchmüller",
+    "Wouter Meulemans",
+    "Kevin Verbeek",
+    "Bettina Speckmann"
+   ],
+   "year": 2019,
+   "venue": "arXiv",
+   "abstract": "The availability of devices that track moving objects has led to an explosive growth in trajectory data. When exploring the resulting large trajectory collections, visual summaries are a useful tool to identify time intervals of interest. A typical approach is to represent the spatial positions of the tracked objects at each time step via a one-dimensional ordering; visualizations of such orderings can then be placed in temporal order along a time line. There are two main criteria to assess the quality of the resulting visual summary: spatial quality -- how well does the ordering capture the structure of the data at each time step, and stability -- how coherent are the orderings over consecutive time steps or temporal ranges? In this paper we introduce a new Stable Principal Component (SPC) method to compute such orderings, which is explicitly parameterized for stability, allowing a trade-off between the spatial quality and stability. We conduct extensive computational experiments that quantitatively compare the orderings produced by ours and other stable dimensionality-reduction methods to various state-of-the-art approaches using a set of well-established quality metrics that capture spatial quality and stability. We conclude that stable dimensionality reduction outperforms existing methods on stability, without sacrificing spatial quality or efficiency; in particular, our new SPC method does so at a fraction of the computational costs.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/1912.00719",
+   "url": "https://arxiv.org/abs/1912.00719",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "1912.00719"
+   },
+   "key": "arxiv:1912.00719",
+   "verified": true,
+   "firstSeen": "2026-12-25T21:02:48Z",
+   "lastSeen": "2026-12-26T22:02:31Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-26T22:02:31Z",
+     "source": "chat",
+     "project": null,
+     "context": "線の動きの論文の審査。図の上のみの誤ったつながりを減らす先例の候補",
+     "url": "https://arxiv.org/abs/2108.05467"
+    }
+   ],
+   "title": "Edge-Path Bundling: A Less Ambiguous Edge Bundling Approach",
+   "authors": [
+    "Mark Wallinger",
+    "D. Archambault",
+    "D. Auber",
+    "M. Nöllenburg",
+    "J. Peltonen"
+   ],
+   "year": 2021,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": "Edge bundling techniques cluster edges with similar attributes (i.e. similarity in direction and proximity) together to reduce the visual clutter. All edge bundling techniques to date implicitly or explicitly cluster groups of individual edges, or parts of them, together based on these attributes. These clusters can result in ambiguous connections that do not exist in the data. Confluent drawings of networks do not have these ambiguities, but require the layout to be computed as part of the bundling process. We devise a new bundling method, Edge-Path bundling, to simplify edge clutter while greatly reducing ambiguities compared to previous bundling techniques. Edge-Path bundling takes a layout as input and clusters each edge along a weighted, shortest path to limit its deviation from a straight line. Edge-Path bundling does not incur independent edge ambiguities typically seen in all edge bundling methods, and the level of bundling can be tuned through shortest path distances, Euclidean distances, and combinations of the two. Also, directed edge bundling naturally emerges from the model. Through metric evaluations, we demonstrate the advantages of Edge-Path bundling over other techniques.",
+   "tldr": "This work devise a new bundling method, Edge- path bundling, to simplify edge clutter while greatly reducing ambiguities compared to previous bundling techniques, and demonstrates the advantages of Edge-Path bundling over other techniques.",
+   "citationCount": 31,
+   "pdf": "https://arxiv.org/pdf/2108.05467",
+   "url": "https://www.semanticscholar.org/paper/523ae8a0841eb59d643dd0e3436f4ceb912f0e51",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "523ae8a0841eb59d643dd0e3436f4ceb912f0e51",
+    "arxiv": "2108.05467",
+    "doi": "10.1109/tvcg.2021.3114795"
+   },
+   "key": "arxiv:2108.05467",
+   "verified": true,
+   "firstSeen": "2026-12-26T22:02:31Z",
+   "lastSeen": "2026-12-26T22:02:31Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-26T22:02:31Z",
+     "source": "chat",
+     "project": null,
+     "context": "線の動きの論文の審査。データが生む見かけのまとまり",
+     "url": "https://arxiv.org/abs/2601.08256"
+    }
+   ],
+   "title": "Data-Induced Groupings and How To Find Them",
+   "authors": [
+    "Yilan Jiang",
+    "Cindy Xiong Bearfield",
+    "Steven Franconeri",
+    "Eugene Wu"
+   ],
+   "year": 2026,
+   "venue": "arXiv",
+   "abstract": "Making sense of a visualization requires the reader to consider both the visualization design and the underlying data values. Existing work in the visualization community has largely considered affordances driven by visualization design elements, such as color or chart type, but how visual design interacts with data values to impact interpretation and reasoning has remained under-explored. Dot plots and bar graphs are commonly used to help users identify groups of points that form trends and clusters, but are liable to manifest groupings that are artifacts of spatial arrangement rather than inherent patterns in the data itself. These ``Data-induced Groups'' can drive suboptimal data comparisons and potentially lead the user to incorrect conclusions. We conduct two user studies using dot plots as a case study to understand the prevalence of data-induced groupings. We find that users rely on data-induced groupings in both conditions despite the fact that trend-based groupings are irrelevant in nominal data. Based on the study results, we build a model to predict whether users are likely to perceive a given set of dot plot points as a group. We discuss two use cases illustrating how the model can assist visualization designers by both diagnosing potential user-perceived groupings in dot plots and offering redesigns that better accentuate desired groupings through data rearrangement.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2601.08256",
+   "url": "https://arxiv.org/abs/2601.08256",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2601.08256"
+   },
+   "key": "arxiv:2601.08256",
+   "verified": true,
+   "firstSeen": "2026-12-26T22:02:31Z",
+   "lastSeen": "2026-12-26T22:02:31Z"
   },
   {
    "refs": [
@@ -2853,40 +2970,6 @@
    "firstSeen": "2026-09-29T21:07:13Z",
    "lastSeen": "2026-12-25T21:02:48Z",
    "matchedByTitle": true
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-25T21:02:48Z",
-     "source": "chat",
-     "project": "storyline-line-motion-meaning",
-     "context": "本文確認。移動体の 1 次元の並びで、空間の質と安定性（交差・跳び）の兼ね合いを測る。水準 3 の兼ね合いの先例",
-     "url": "https://arxiv.org/abs/1912.00719"
-    }
-   ],
-   "title": "Stable Visual Summaries for Trajectory Collections",
-   "authors": [
-    "Jules Wulms",
-    "Juri Buchmüller",
-    "Wouter Meulemans",
-    "Kevin Verbeek",
-    "Bettina Speckmann"
-   ],
-   "year": 2019,
-   "venue": "arXiv",
-   "abstract": "The availability of devices that track moving objects has led to an explosive growth in trajectory data. When exploring the resulting large trajectory collections, visual summaries are a useful tool to identify time intervals of interest. A typical approach is to represent the spatial positions of the tracked objects at each time step via a one-dimensional ordering; visualizations of such orderings can then be placed in temporal order along a time line. There are two main criteria to assess the quality of the resulting visual summary: spatial quality -- how well does the ordering capture the structure of the data at each time step, and stability -- how coherent are the orderings over consecutive time steps or temporal ranges? In this paper we introduce a new Stable Principal Component (SPC) method to compute such orderings, which is explicitly parameterized for stability, allowing a trade-off between the spatial quality and stability. We conduct extensive computational experiments that quantitatively compare the orderings produced by ours and other stable dimensionality-reduction methods to various state-of-the-art approaches using a set of well-established quality metrics that capture spatial quality and stability. We conclude that stable dimensionality reduction outperforms existing methods on stability, without sacrificing spatial quality or efficiency; in particular, our new SPC method does so at a fraction of the computational costs.",
-   "tldr": null,
-   "citationCount": null,
-   "pdf": "https://arxiv.org/pdf/1912.00719",
-   "url": "https://arxiv.org/abs/1912.00719",
-   "metaSource": "arxiv",
-   "ids": {
-    "arxiv": "1912.00719"
-   },
-   "key": "arxiv:1912.00719",
-   "verified": true,
-   "firstSeen": "2026-12-25T21:02:48Z",
-   "lastSeen": "2026-12-25T21:02:48Z"
   },
   {
    "refs": [
