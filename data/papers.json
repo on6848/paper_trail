@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T19:23:15+00:00",
+ "updated": "2026-12-26T19:25:48+00:00",
  "papers": [
   {
    "refs": [
@@ -22,6 +22,13 @@
      "source": "chat",
      "project": "storyline-interval-repair",
      "context": "y 座標に一貫した意味を持たせない理由（交差と wiggle）の出典。論文 B の 1 章で引用",
+     "url": "https://doi.org/10.1145/3611058"
+    },
+    {
+     "at": "2026-12-26T19:25:22Z",
+     "source": "chat",
+     "project": null,
+     "context": "場所を地理的な近さの順に並べる難しさを述べる先例（論文 A の新規性、共有された内容）",
      "url": "https://doi.org/10.1145/3611058"
     }
    ],
@@ -47,7 +54,75 @@
    "key": "doi:10.1145/3611058",
    "verified": true,
    "firstSeen": "2026-12-01T15:59:33Z",
-   "lastSeen": "2026-12-26T19:22:49Z"
+   "lastSeen": "2026-12-26T19:25:22Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:57:57Z",
+     "source": "chat",
+     "project": null,
+     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
+     "url": "https://doi.org/10.1109/IV51561.2020.00046"
+    },
+    {
+     "at": "2026-12-03T12:15:09Z",
+     "source": "chat",
+     "project": null,
+     "context": "起案者のPDFで本文確認。線は場所(緯度経度)で人物でない。交差のみmedian法。人の評価なし",
+     "url": "https://doi.org/10.1109/IV51561.2020.00046"
+    },
+    {
+     "at": "2026-12-17T11:23:15Z",
+     "source": "chat",
+     "project": null,
+     "context": "場所の縦の位置を一定にする図。階層と粒度は扱わないと本文で確認",
+     "url": null
+    },
+    {
+     "at": "2026-12-25T21:02:48Z",
+     "source": "chat",
+     "project": "storyline-line-motion-meaning",
+     "context": "本文確認。緯度と経度の 2 軸で場所を線として描く storygraph。空間の規則的な順序を保つと主張。人の線の Storyline ではない",
+     "url": "https://doi.org/10.1109/iv51561.2020.00046"
+    },
+    {
+     "at": "2026-12-26T12:25:36Z",
+     "source": "chat",
+     "project": "storyline-interval-repair",
+     "context": "緯度を縦軸に置く Storyline。縦軸の意味の水準の先例",
+     "url": null
+    },
+    {
+     "at": "2026-12-26T19:25:22Z",
+     "source": "chat",
+     "project": null,
+     "context": "空間の座標を縦軸に置く先例（論文 A の新規性、本文未確認）",
+     "url": "https://doi.org/10.1109/iv51561.2020.00046"
+    }
+   ],
+   "title": "Integrated Spatio-temporal Storyline Visualization with Low Crossover",
+   "authors": [
+    "Xi He",
+    "Ying Zhu"
+   ],
+   "year": 2020,
+   "venue": "International Conference on Information Visualisation",
+   "abstract": "A story is a chain of events. Each event has multiple dimensions, including time, location, characters, actions, and context. Storyline visualizations attempt to visually present the many dimensions of a story’s events and their relationships. Integrating the temporal and spatial dimension in a single visualization view is often desirable but highly challenging. One of the main reasons is that spatial data is inherently 2D while temporal data is inherently 1D. We propose a storyline visualization technique that integrate both time and location information in a single view. We have developed a timeline-based visualization method that maintains regular ordering of temporal and spatial dimensions. We also developed a heuristic method to reduce excessive line crossovers for large data sets. Through case studies, we show that this visualization method provide a good balance in integrating temporal and spatial dimensions.",
+   "tldr": null,
+   "citationCount": 2,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/f5e9ad095163be37d5c6550e255c4b9835da72d7",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "f5e9ad095163be37d5c6550e255c4b9835da72d7",
+    "doi": "10.1109/iv51561.2020.00046"
+   },
+   "key": "doi:10.1109/iv51561.2020.00046",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:57:57Z",
+   "lastSeen": "2026-12-26T19:25:22Z",
+   "matchedByTitle": true
   },
   {
    "refs": [
@@ -2181,67 +2256,6 @@
    "verified": true,
    "firstSeen": "2026-12-01T15:59:13Z",
    "lastSeen": "2026-12-26T15:47:35Z",
-   "matchedByTitle": true
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-03T11:57:57Z",
-     "source": "chat",
-     "project": null,
-     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
-     "url": "https://doi.org/10.1109/IV51561.2020.00046"
-    },
-    {
-     "at": "2026-12-03T12:15:09Z",
-     "source": "chat",
-     "project": null,
-     "context": "起案者のPDFで本文確認。線は場所(緯度経度)で人物でない。交差のみmedian法。人の評価なし",
-     "url": "https://doi.org/10.1109/IV51561.2020.00046"
-    },
-    {
-     "at": "2026-12-17T11:23:15Z",
-     "source": "chat",
-     "project": null,
-     "context": "場所の縦の位置を一定にする図。階層と粒度は扱わないと本文で確認",
-     "url": null
-    },
-    {
-     "at": "2026-12-25T21:02:48Z",
-     "source": "chat",
-     "project": "storyline-line-motion-meaning",
-     "context": "本文確認。緯度と経度の 2 軸で場所を線として描く storygraph。空間の規則的な順序を保つと主張。人の線の Storyline ではない",
-     "url": "https://doi.org/10.1109/iv51561.2020.00046"
-    },
-    {
-     "at": "2026-12-26T12:25:36Z",
-     "source": "chat",
-     "project": "storyline-interval-repair",
-     "context": "緯度を縦軸に置く Storyline。縦軸の意味の水準の先例",
-     "url": null
-    }
-   ],
-   "title": "Integrated Spatio-temporal Storyline Visualization with Low Crossover",
-   "authors": [
-    "Xi He",
-    "Ying Zhu"
-   ],
-   "year": 2020,
-   "venue": "International Conference on Information Visualisation",
-   "abstract": "A story is a chain of events. Each event has multiple dimensions, including time, location, characters, actions, and context. Storyline visualizations attempt to visually present the many dimensions of a story’s events and their relationships. Integrating the temporal and spatial dimension in a single visualization view is often desirable but highly challenging. One of the main reasons is that spatial data is inherently 2D while temporal data is inherently 1D. We propose a storyline visualization technique that integrate both time and location information in a single view. We have developed a timeline-based visualization method that maintains regular ordering of temporal and spatial dimensions. We also developed a heuristic method to reduce excessive line crossovers for large data sets. Through case studies, we show that this visualization method provide a good balance in integrating temporal and spatial dimensions.",
-   "tldr": null,
-   "citationCount": 2,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/f5e9ad095163be37d5c6550e255c4b9835da72d7",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "f5e9ad095163be37d5c6550e255c4b9835da72d7",
-    "doi": "10.1109/iv51561.2020.00046"
-   },
-   "key": "doi:10.1109/iv51561.2020.00046",
-   "verified": true,
-   "firstSeen": "2026-12-03T11:57:57Z",
-   "lastSeen": "2026-12-26T12:25:36Z",
    "matchedByTitle": true
   },
   {
