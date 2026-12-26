@@ -1,0 +1,29 @@
+[
+ {
+  "url": "10.1177/1473871611416549",
+  "title": "Visual comparison for information visualization",
+  "context": "「はじめに」第4段落で、似た配置にすると比較しやすいことの根拠として引用",
+  "project": "",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-26T21:57:28Z"
+ },
+ {
+  "url": "",
+  "title": "Geo-Storylines: Integrating maps into storyline visualizations",
+  "context": "「はじめに」第4段落で、粒度の切り替えが今後の課題とされる根拠として引用",
+  "project": "",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-26T21:57:28Z"
+ },
+ {
+  "url": "10.1109/vast.2017.8585487",
+  "title": "The “y” of it Matters, Even for Storyline Visualization",
+  "context": "実験の配置は場所ごとに y 座標を1つ固定、範囲の固定は未評価（別作業の本文確認）",
+  "project": "",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-26T21:57:28Z"
+ }
+]
