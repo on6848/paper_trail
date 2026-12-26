@@ -1,0 +1,31 @@
+[
+ {
+  "url": "2507.18972",
+  "title": "TiVy: Time Series Visual Summary for Scalable Visualization",
+  "context": "多数の線から似た形をまとめて見せる先例。似た動きの人物の発見に関係。要旨のみ",
+  "project": "storyline-person-selection",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-26T17:30:27Z"
+ },
+ {
+  "url": "2611.00179",
+  "title": "How to Simplify a Line Chart: A Taxonomy and Feature-Based Evaluation",
+  "context": "簡略化で傾向・極値などの特徴が残るかを評価する先例。要旨のみ",
+  "project": "storyline-person-selection",
+  "tags": [
+   "可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-26T17:30:27Z"
+ },
+ {
+  "url": "2607.25121",
+  "title": "Structuring Line Ensembles with Path-Integrated Fidelity and Structural Inconsistency Fields",
+  "context": "線を採点して上位を残すと少数派の構造が抑えられる。意外性を残す選択の比較対象",
+  "project": "storyline-person-selection",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-26T17:30:27Z"
+ }
+]
