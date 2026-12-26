@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-26T23:39:27+00:00",
+ "updated": "2026-12-26T23:46:24+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-26T23:45:43Z",
+     "source": "chat",
+     "project": null,
+     "context": "時間の表し方を静的と動的（アニメーション）に分ける根拠",
+     "url": null
+    }
+   ],
+   "title": "Images of time Visual representations of time-oriented data",
+   "authors": [
+    "Christian Tominski",
+    "W. Aigner",
+    "S. Miksch"
+   ],
+   "year": 2016,
+   "venue": null,
+   "abstract": null,
+   "tldr": "The TimeViz Browser, an interactive visual survey of visualization for time-oriented data, categorizes more than 100 visualization techniques with respect to the nature of the dimension of time, the character of the data, and the properties of the visual representation.",
+   "citationCount": 0,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/003e0b6fe5cd09589fe158b3e8117e49b6e7f4fa",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "003e0b6fe5cd09589fe158b3e8117e49b6e7f4fa"
+   },
+   "key": "s2:003e0b6fe5cd09589fe158b3e8117e49b6e7f4fa",
+   "verified": true,
+   "firstSeen": "2026-12-26T23:45:43Z",
+   "lastSeen": "2026-12-26T23:45:43Z"
+  },
   {
    "refs": [
     {
