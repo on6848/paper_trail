@@ -1,0 +1,32 @@
+[
+ {
+  "url": "",
+  "title": "Cross-cultural and developmental trends in graphic productions",
+  "context": "時系列の図の慣習（時間の向き、上ほど多い）の根拠",
+  "project": "",
+  "tags": [
+   "知覚",
+   "可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-26T23:29:48Z"
+ },
+ {
+  "url": "10.3758/bf03201236",
+  "title": "Bars and lines: A study of graphic communication",
+  "context": "線は傾向、棒は個々の値の比較という慣習の根拠",
+  "project": "",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-26T23:29:48Z"
+ },
+ {
+  "url": "10.1007/978-1-4471-7527-8",
+  "title": "Visualization of Time-Oriented Data",
+  "context": "時間を横軸に置く慣習の根拠（第2版）",
+  "project": "",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-26T23:29:48Z"
+ }
+]
