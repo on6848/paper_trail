@@ -1,0 +1,24 @@
+[
+ {
+  "url": "10.1145/191666.191682",
+  "title": "Using aggregation and dynamic queries for exploring large data sets",
+  "context": "大規模なデータの集約を早くに提案した文献として 2.2.1 節に引用",
+  "project": "",
+  "tags": [
+   "集約",
+   "対話的操作",
+   "可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-26T23:36:30Z"
+ },
+ {
+  "url": "10.1109/tvcg.2009.84",
+  "title": "Hierarchical Aggregation for Information Visualization: Overview, Techniques, and Design Guidelines",
+  "context": "集約の必要性と貢献（モデル、手法の整理、6 つの指針）を本文で確認",
+  "project": "",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-26T23:36:30Z"
+ }
+]
