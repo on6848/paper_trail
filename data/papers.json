@@ -1,6 +1,178 @@
 {
- "updated": "2026-12-26T23:23:07+00:00",
+ "updated": "2026-12-26T23:26:44+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-25T21:02:48Z",
+     "source": "chat",
+     "project": "storyline-line-motion-meaning",
+     "context": "本文確認。移動体の 1 次元の並びで、空間の質と安定性（交差・跳び）の兼ね合いを測る。水準 3 の兼ね合いの先例",
+     "url": "https://arxiv.org/abs/1912.00719"
+    },
+    {
+     "at": "2026-12-26T22:02:31Z",
+     "source": "chat",
+     "project": null,
+     "context": "線の動きの論文の審査。1 次元の並びの空間の質と安定性",
+     "url": "https://arxiv.org/abs/1912.00719"
+    },
+    {
+     "at": "2026-12-26T23:25:27Z",
+     "source": "chat",
+     "project": null,
+     "context": "粒度の論文の関連研究の抜け。1次元の並びの安定性と空間の品質",
+     "url": "https://arxiv.org/abs/1912.00719"
+    }
+   ],
+   "title": "Stable Visual Summaries for Trajectory Collections",
+   "authors": [
+    "Jules Wulms",
+    "Juri Buchmüller",
+    "Wouter Meulemans",
+    "Kevin Verbeek",
+    "Bettina Speckmann"
+   ],
+   "year": 2019,
+   "venue": "arXiv",
+   "abstract": "The availability of devices that track moving objects has led to an explosive growth in trajectory data. When exploring the resulting large trajectory collections, visual summaries are a useful tool to identify time intervals of interest. A typical approach is to represent the spatial positions of the tracked objects at each time step via a one-dimensional ordering; visualizations of such orderings can then be placed in temporal order along a time line. There are two main criteria to assess the quality of the resulting visual summary: spatial quality -- how well does the ordering capture the structure of the data at each time step, and stability -- how coherent are the orderings over consecutive time steps or temporal ranges? In this paper we introduce a new Stable Principal Component (SPC) method to compute such orderings, which is explicitly parameterized for stability, allowing a trade-off between the spatial quality and stability. We conduct extensive computational experiments that quantitatively compare the orderings produced by ours and other stable dimensionality-reduction methods to various state-of-the-art approaches using a set of well-established quality metrics that capture spatial quality and stability. We conclude that stable dimensionality reduction outperforms existing methods on stability, without sacrificing spatial quality or efficiency; in particular, our new SPC method does so at a fraction of the computational costs.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/1912.00719",
+   "url": "https://arxiv.org/abs/1912.00719",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "1912.00719"
+   },
+   "key": "arxiv:1912.00719",
+   "verified": true,
+   "firstSeen": "2026-12-25T21:02:48Z",
+   "lastSeen": "2026-12-26T23:25:27Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-23T03:58:55Z",
+     "source": "chat",
+     "project": null,
+     "context": "新規性の確認：粗い図と細かい図の並びの一致を測る最も近い先行研究",
+     "url": "https://arxiv.org/abs/2612.07283"
+    },
+    {
+     "at": "2026-12-23T04:21:40Z",
+     "source": "chat",
+     "project": null,
+     "context": "新規性の審査で「新規」とされた粒度間の指標に近い研究",
+     "url": "https://arxiv.org/abs/2612.07283"
+    },
+    {
+     "at": "2026-12-26T12:25:36Z",
+     "source": "chat",
+     "project": "storyline-interval-repair",
+     "context": "粗い図と細かい図の一貫性の指標。配置一貫度の近い先例",
+     "url": "https://arxiv.org/abs/2612.07283"
+    },
+    {
+     "at": "2026-12-26T23:25:27Z",
+     "source": "chat",
+     "project": null,
+     "context": "粒度の論文の関連研究の抜け。粗い図と細かい図の間の順序の一貫性の指標",
+     "url": "https://arxiv.org/abs/2612.07283"
+    }
+   ],
+   "title": "Quality Metrics for Lattice Drawings and Their Consistency Across Scaled Views",
+   "authors": [
+    "Marcel Nöhre",
+    "Anurag Sharma",
+    "G. Stumme"
+   ],
+   "year": 2026,
+   "venue": "arXiv",
+   "abstract": "Concept lattices are a powerful tool for data analysis in Formal Concept Analysis. Drawing readable line diagrams of concept lattices requires balancing competing criteria, making the search for good layouts challenging. Yet existing graph-drawing metrics do not account for the structural constraints of lattices. We introduce 14 lattice-specific quality metrics in four families, covering edge crossings, layering, slopes, and visual clearance, and use them to benchmark eight drawing algorithms. Building on this, we address a follow-up problem: real-world data often yield concept lattices too large for a readable line diagram. Scale-measures address this by providing coarser views whose formal concepts are also concepts of the full lattice. When moving from coarser to finer views, readers keep the relative positions of shared concepts as a reference. Preserving their left-to-right order across views helps readers recognize familiar concepts in the finer views. To measure how well drawing algorithms preserve this order, we introduce order consistency and evaluate it against a permutation-based null model. DimDraw performs best overall on the 14 lattice-specific quality metrics, closely followed by DimFlux, which improves visual clearance at the cost of less consistent slopes. On the scaled views, DimDraw again performs best overall, while DimFlux ranks first on order consistency, though not significantly ahead of DimDraw and Sugiyama.",
+   "tldr": "This work introduces 14 lattice-specific quality metrics in four families, covering edge crossings, layering, slopes, and visual clearance, and uses them to benchmark eight drawing algorithms to measure how well drawing algorithms preserve order consistency against a permutation-based null model.",
+   "citationCount": 0,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/a974bf775d1ab22c548b1035fa53ca134cc9a6d4",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "a974bf775d1ab22c548b1035fa53ca134cc9a6d4",
+    "arxiv": "2612.07283"
+   },
+   "key": "arxiv:2612.07283",
+   "verified": true,
+   "firstSeen": "2026-12-23T03:58:55Z",
+   "lastSeen": "2026-12-26T23:25:27Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-26T23:25:27Z",
+     "source": "chat",
+     "project": null,
+     "context": "粒度の論文の関連研究の抜け。拡大段階の間で頂点と辺を保つ",
+     "url": "https://arxiv.org/abs/1906.05996"
+    }
+   ],
+   "title": "Multi-level tree based approach for interactive graph visualization with semantic zoom",
+   "authors": [
+    "Felice De Luca",
+    "Iqbal Hossain",
+    "Kathryn Gray",
+    "Stephen Kobourov",
+    "Katy Börner"
+   ],
+   "year": 2019,
+   "venue": "arXiv",
+   "abstract": "Human subject studies that map-like visualizations are as good or better than standard node-link representations of graphs, in terms of task performance, memorization and recall of the underlying data, and engagement [SSKB14, SSKB15]. With this in mind, we propose the Zoomable Multi-Level Tree (ZMLT) algorithm for multi-level tree-based, map-like visualization of large graphs. We propose seven desirable properties that such visualization should maintain and an algorithm that accomplishes them. (1) The abstract trees represent the underlying graph appropriately at different level of details; (2) The embedded trees represent the underlying graph appropriately at different levels of details; (3) At every level of detail we show real vertices and real paths from the underlying graph; (4) If any node or edge appears in a given level, then they also appear in all deeper levels; (5) All nodes at the current level and higher levels are labeled and there are no label overlaps; (6) There are no edge crossings on any level; (7) The drawing area is proportional to the total area of the labels. This algorithm is implemented and we have a functional prototype for the interactive interface in a web browser.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/1906.05996",
+   "url": "https://arxiv.org/abs/1906.05996",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "1906.05996"
+   },
+   "key": "arxiv:1906.05996",
+   "verified": true,
+   "firstSeen": "2026-12-26T23:25:27Z",
+   "lastSeen": "2026-12-26T23:25:27Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-26T23:25:27Z",
+     "source": "chat",
+     "project": null,
+     "context": "粒度の論文の関連研究の抜け。時間変化する階層の描画",
+     "url": null
+    }
+   ],
+   "title": "SplitStreams: A Visual Metaphor for Evolving Hierarchies",
+   "authors": [
+    "Fabian Bolte",
+    "Mahsan Nourani",
+    "Eric D. Ragan",
+    "S. Bruckner"
+   ],
+   "year": 2020,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": "The visualization of hierarchically structured data over time is an ongoing challenge and several approaches exist trying to solve it. Techniques such as animated or juxtaposed tree visualizations are not capable of providing a good overview of the time series and lack expressiveness in conveying changes over time. Nested streamgraphs provide a better understanding of the data evolution, but lack the clear outline of hierarchical structures at a given timestep. Furthermore, these approaches are often limited to static hierarchies or exclude complex hierarchical changes in the data, limiting their use cases. We propose a novel visual metaphor capable of providing a static overview of all hierarchical changes over time, as well as clearly outlining the hierarchical structure at each individual time step. Our method allows for smooth transitions between treemaps and nested streamgraphs, enabling the exploration of the trade-off between dynamic behavior and hierarchical structure. As our technique handles topological changes of all types, it is suitable for a wide range of applications. We demonstrate the utility of our method on several use cases, evaluate it with a user study, and provide its full source code.",
+   "tldr": "This work proposes a novel visual metaphor capable of providing a static overview of all hierarchical changes over time, as well as clearly outlining the hierarchical structure at each individual time step, enabling the exploration of the trade-off between dynamic behavior and hierarchical structure.",
+   "citationCount": 8,
+   "pdf": "https://arxiv.org/pdf/2002.03891",
+   "url": "https://www.semanticscholar.org/paper/ebd1c37b43c3ee78a16ebbd63770885f54748254",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "ebd1c37b43c3ee78a16ebbd63770885f54748254",
+    "arxiv": "2002.03891",
+    "doi": "10.48550/arxiv.2002.03891"
+   },
+   "key": "arxiv:2002.03891",
+   "verified": true,
+   "firstSeen": "2026-12-26T23:25:27Z",
+   "lastSeen": "2026-12-26T23:25:27Z"
+  },
   {
    "refs": [
     {
@@ -1277,47 +1449,6 @@
    "key": "doi:10.1109/vast.2017.8585487",
    "verified": true,
    "firstSeen": "2026-09-29T21:07:13Z",
-   "lastSeen": "2026-12-26T22:02:31Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-25T21:02:48Z",
-     "source": "chat",
-     "project": "storyline-line-motion-meaning",
-     "context": "本文確認。移動体の 1 次元の並びで、空間の質と安定性（交差・跳び）の兼ね合いを測る。水準 3 の兼ね合いの先例",
-     "url": "https://arxiv.org/abs/1912.00719"
-    },
-    {
-     "at": "2026-12-26T22:02:31Z",
-     "source": "chat",
-     "project": null,
-     "context": "線の動きの論文の審査。1 次元の並びの空間の質と安定性",
-     "url": "https://arxiv.org/abs/1912.00719"
-    }
-   ],
-   "title": "Stable Visual Summaries for Trajectory Collections",
-   "authors": [
-    "Jules Wulms",
-    "Juri Buchmüller",
-    "Wouter Meulemans",
-    "Kevin Verbeek",
-    "Bettina Speckmann"
-   ],
-   "year": 2019,
-   "venue": "arXiv",
-   "abstract": "The availability of devices that track moving objects has led to an explosive growth in trajectory data. When exploring the resulting large trajectory collections, visual summaries are a useful tool to identify time intervals of interest. A typical approach is to represent the spatial positions of the tracked objects at each time step via a one-dimensional ordering; visualizations of such orderings can then be placed in temporal order along a time line. There are two main criteria to assess the quality of the resulting visual summary: spatial quality -- how well does the ordering capture the structure of the data at each time step, and stability -- how coherent are the orderings over consecutive time steps or temporal ranges? In this paper we introduce a new Stable Principal Component (SPC) method to compute such orderings, which is explicitly parameterized for stability, allowing a trade-off between the spatial quality and stability. We conduct extensive computational experiments that quantitatively compare the orderings produced by ours and other stable dimensionality-reduction methods to various state-of-the-art approaches using a set of well-established quality metrics that capture spatial quality and stability. We conclude that stable dimensionality reduction outperforms existing methods on stability, without sacrificing spatial quality or efficiency; in particular, our new SPC method does so at a fraction of the computational costs.",
-   "tldr": null,
-   "citationCount": null,
-   "pdf": "https://arxiv.org/pdf/1912.00719",
-   "url": "https://arxiv.org/abs/1912.00719",
-   "metaSource": "arxiv",
-   "ids": {
-    "arxiv": "1912.00719"
-   },
-   "key": "arxiv:1912.00719",
-   "verified": true,
-   "firstSeen": "2026-12-25T21:02:48Z",
    "lastSeen": "2026-12-26T22:02:31Z"
   },
   {
@@ -3002,53 +3133,6 @@
    "firstSeen": "2026-12-01T15:59:13Z",
    "lastSeen": "2026-12-26T15:47:35Z",
    "matchedByTitle": true
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-23T03:58:55Z",
-     "source": "chat",
-     "project": null,
-     "context": "新規性の確認：粗い図と細かい図の並びの一致を測る最も近い先行研究",
-     "url": "https://arxiv.org/abs/2612.07283"
-    },
-    {
-     "at": "2026-12-23T04:21:40Z",
-     "source": "chat",
-     "project": null,
-     "context": "新規性の審査で「新規」とされた粒度間の指標に近い研究",
-     "url": "https://arxiv.org/abs/2612.07283"
-    },
-    {
-     "at": "2026-12-26T12:25:36Z",
-     "source": "chat",
-     "project": "storyline-interval-repair",
-     "context": "粗い図と細かい図の一貫性の指標。配置一貫度の近い先例",
-     "url": "https://arxiv.org/abs/2612.07283"
-    }
-   ],
-   "title": "Quality Metrics for Lattice Drawings and Their Consistency Across Scaled Views",
-   "authors": [
-    "Marcel Nöhre",
-    "Anurag Sharma",
-    "G. Stumme"
-   ],
-   "year": 2026,
-   "venue": "arXiv",
-   "abstract": "Concept lattices are a powerful tool for data analysis in Formal Concept Analysis. Drawing readable line diagrams of concept lattices requires balancing competing criteria, making the search for good layouts challenging. Yet existing graph-drawing metrics do not account for the structural constraints of lattices. We introduce 14 lattice-specific quality metrics in four families, covering edge crossings, layering, slopes, and visual clearance, and use them to benchmark eight drawing algorithms. Building on this, we address a follow-up problem: real-world data often yield concept lattices too large for a readable line diagram. Scale-measures address this by providing coarser views whose formal concepts are also concepts of the full lattice. When moving from coarser to finer views, readers keep the relative positions of shared concepts as a reference. Preserving their left-to-right order across views helps readers recognize familiar concepts in the finer views. To measure how well drawing algorithms preserve this order, we introduce order consistency and evaluate it against a permutation-based null model. DimDraw performs best overall on the 14 lattice-specific quality metrics, closely followed by DimFlux, which improves visual clearance at the cost of less consistent slopes. On the scaled views, DimDraw again performs best overall, while DimFlux ranks first on order consistency, though not significantly ahead of DimDraw and Sugiyama.",
-   "tldr": "This work introduces 14 lattice-specific quality metrics in four families, covering edge crossings, layering, slopes, and visual clearance, and uses them to benchmark eight drawing algorithms to measure how well drawing algorithms preserve order consistency against a permutation-based null model.",
-   "citationCount": 0,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/a974bf775d1ab22c548b1035fa53ca134cc9a6d4",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "a974bf775d1ab22c548b1035fa53ca134cc9a6d4",
-    "arxiv": "2612.07283"
-   },
-   "key": "arxiv:2612.07283",
-   "verified": true,
-   "firstSeen": "2026-12-23T03:58:55Z",
-   "lastSeen": "2026-12-26T12:25:36Z"
   },
   {
    "refs": [
