@@ -1,6 +1,113 @@
 {
- "updated": "2026-12-26T23:26:44+00:00",
+ "updated": "2026-12-26T23:30:33+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:54:06Z",
+     "source": "chat",
+     "project": null,
+     "context": "知覚の文献集め（グラフ知覚）: bar-line message",
+     "url": "https://doi.org/10.3758/BF03201236"
+    },
+    {
+     "at": "2026-12-26T23:29:48Z",
+     "source": "chat",
+     "project": null,
+     "context": "線は傾向、棒は個々の値の比較という慣習の根拠",
+     "url": "https://doi.org/10.3758/bf03201236"
+    }
+   ],
+   "title": "Bars and lines: A study of graphic communication",
+   "authors": [
+    "Jeffrey M. Zacks",
+    "B. Tversky"
+   ],
+   "year": 1999,
+   "venue": "Memory & Cognition",
+   "abstract": null,
+   "tldr": "These predictions predict that people should more readily associate bars with discrete comparisons between data points because bars are discrete entities and facilitate point estimates.",
+   "citationCount": 338,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/467a337884e2efcc2253aa0e4adc1a7651ee97d5",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "467a337884e2efcc2253aa0e4adc1a7651ee97d5",
+    "doi": "10.3758/bf03201236"
+   },
+   "key": "doi:10.3758/bf03201236",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:54:06Z",
+   "lastSeen": "2026-12-26T23:29:48Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-26T23:29:48Z",
+     "source": "chat",
+     "project": null,
+     "context": "時系列の図の慣習（時間の向き、上ほど多い）の根拠",
+     "url": null
+    }
+   ],
+   "title": "Cross-cultural and developmental trends in graphic productions ☆",
+   "authors": [
+    "B. Tversky",
+    "S. Kugelmass",
+    "A. Winter"
+   ],
+   "year": 1991,
+   "venue": null,
+   "abstract": "Abstract How does space come to be used to represent nonspatial relations, as in graphs? Approximately 1200 children and adults from three language cultures, English, Hebrew, and Arabic, produced graphic representations of spatial, temporal, quantitative, and preference relations. Children placed stickers on square pieces of paper to represent, for example, a disliked food, a liked food, and a favorite food. Two major analyses of these data were performed. The analysis of directionality of the represented relation showed effects of direction of written language only for representations of temporal concepts, where left-to-right was dominant for speakers of English and right-to-left for speakers of Arabic, with Hebrew speakers in between. For quantity and preference, all canonical directions except top-to-bottom were used approximately equally by all cultures and ages. The analysis of information represented in the graphic representations showed an age trend; more of the older children represented ordinal and some interval information in their mappings. There was a small effect of abstractness of concept on information represented, with more interval information represented by children for the more concrete concepts, space, time, quantity, and preference in that order. Directionality findings were related to language-specific left-to-right or right-to-left directionality and to universal association of more or better with upward. The difficulties in externally representing interval information were related to prevalent difficulties in expressing comparative information. Children's graphic productions were compared to other invented notation systems, by children and by cultures, particularly for numbers and language.",
+   "tldr": null,
+   "citationCount": 605,
+   "pdf": "https://doi.org/10.1016/0010-0285(91)90005-9",
+   "url": "https://www.semanticscholar.org/paper/5036aa9b8200ee51f8954970c5a3279f3ae10302",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "5036aa9b8200ee51f8954970c5a3279f3ae10302",
+    "doi": "10.1016/0010-0285(91)90005-9"
+   },
+   "key": "doi:10.1016/0010-0285(91)90005-9",
+   "verified": true,
+   "firstSeen": "2026-12-26T23:29:48Z",
+   "lastSeen": "2026-12-26T23:29:48Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-26T23:29:48Z",
+     "source": "chat",
+     "project": null,
+     "context": "時間を横軸に置く慣習の根拠（第2版）",
+     "url": "https://doi.org/10.1007/978-1-4471-7527-8"
+    }
+   ],
+   "title": "Visualization of Time-Oriented Data",
+   "authors": [
+    "W. Aigner",
+    "S. Miksch",
+    "H. Schumann",
+    "Christian Tominski"
+   ],
+   "year": 2011,
+   "venue": "Human-Computer Interaction Series",
+   "abstract": "Time is an exceptional dimension that is common to many application domains such as medicine, engineering, business, or science. Due to the distinct characteristics of time, appropriate visual and analytical methods are required to explore and analyze them. This book starts with an introduction to visualization and historical examples of visual representations. At its core, the book presents and discusses a systematic view of the visualization of time-oriented data along three key questions: what is being visualized (data), why something is visualized (user tasks), and how it is presented (visual representation). To support visual exploration, interaction techniques and analytical methods are required that are discussed in separate chapters. A large part of this book is devoted to a structured survey of 101 different visualization techniques as a reference for scientists conducting related research as well as for practitioners seeking information on how their time-oriented data can best be visualized.",
+   "tldr": "A structured survey of 101 different visualization techniques as a reference for scientists conducting related research as well as for practitioners seeking information on how their time-oriented data can best be visualized are presented.",
+   "citationCount": 866,
+   "pdf": "https://doi.org/10.1007/978-1-4471-7527-8",
+   "url": "https://www.semanticscholar.org/paper/a4a84f5b19aa8c1eb8b31db67d2534ad3565ccab",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "a4a84f5b19aa8c1eb8b31db67d2534ad3565ccab",
+    "doi": "10.1007/978-1-4471-7527-8"
+   },
+   "key": "doi:10.1007/978-1-4471-7527-8",
+   "verified": true,
+   "firstSeen": "2026-12-26T23:29:48Z",
+   "lastSeen": "2026-12-26T23:29:48Z"
+  },
   {
    "refs": [
     {
@@ -23467,38 +23574,6 @@
    "verified": true,
    "firstSeen": "2026-12-03T11:54:26Z",
    "lastSeen": "2026-12-03T11:54:26Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-03T11:54:06Z",
-     "source": "chat",
-     "project": null,
-     "context": "知覚の文献集め（グラフ知覚）: bar-line message",
-     "url": "https://doi.org/10.3758/BF03201236"
-    }
-   ],
-   "title": "Bars and lines: A study of graphic communication",
-   "authors": [
-    "Jeffrey M. Zacks",
-    "B. Tversky"
-   ],
-   "year": 1999,
-   "venue": "Memory & Cognition",
-   "abstract": null,
-   "tldr": "These predictions predict that people should more readily associate bars with discrete comparisons between data points because bars are discrete entities and facilitate point estimates.",
-   "citationCount": 336,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/467a337884e2efcc2253aa0e4adc1a7651ee97d5",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "467a337884e2efcc2253aa0e4adc1a7651ee97d5",
-    "doi": "10.3758/bf03201236"
-   },
-   "key": "doi:10.3758/bf03201236",
-   "verified": true,
-   "firstSeen": "2026-12-03T11:54:06Z",
-   "lastSeen": "2026-12-03T11:54:06Z"
   },
   {
    "refs": [
