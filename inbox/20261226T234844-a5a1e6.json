@@ -1,0 +1,26 @@
+[
+ {
+  "url": "2507.14920",
+  "title": "Time Series Information Visualization - A Review of Approaches and Tools",
+  "context": "時系列データの可視化のサーベイ（2.1 節の整理の候補）",
+  "project": "",
+  "tags": [
+   "サーベイ",
+   "可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-26T23:48:17Z"
+ },
+ {
+  "url": "2006.14291",
+  "title": "Survey on Visual Analysis of Event Sequence Data",
+  "context": "出来事の系列の可視化のサーベイ（2.1 節の整理の候補）",
+  "project": "",
+  "tags": [
+   "サーベイ",
+   "イベント系列"
+  ],
+  "source": "chat",
+  "at": "2026-12-26T23:48:17Z"
+ }
+]
