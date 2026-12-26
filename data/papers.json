@@ -1,6 +1,74 @@
 {
- "updated": "2026-12-26T19:25:48+00:00",
+ "updated": "2026-12-26T19:26:11+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-26T19:25:43Z",
+     "source": "chat",
+     "project": "storyline-interval-repair",
+     "context": "位置を固定すると再び探す時間が短い。論文 B の 1 章と 2.2 節で引用",
+     "url": null
+    }
+   ],
+   "title": "Testing the Limits of the Spatial Approach: Comparing Retrieval and Revisitation Performance of Spatial and Paged Data Organizations for Large Item Sets",
+   "authors": [
+    "C. Gutwin",
+    "Michael V. Kamp",
+    "J. Storring",
+    "A. Cockburn",
+    "Cody J. Phillips"
+   ],
+   "year": 2020,
+   "venue": "Graphics Interface",
+   "abstract": null,
+   "tldr": "It is found that although overall times were similar, the spatial interface was faster for revisitation, and participants used fewer filters than in the paged interface as they gained familiarity with the data.",
+   "citationCount": 2,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/1b1ba46bf5d0f828603300a615aede2d87a368f1",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "1b1ba46bf5d0f828603300a615aede2d87a368f1",
+    "doi": "10.20380/gi2020.22"
+   },
+   "key": "doi:10.20380/gi2020.22",
+   "verified": true,
+   "firstSeen": "2026-12-26T19:25:43Z",
+   "lastSeen": "2026-12-26T19:25:43Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-26T19:25:43Z",
+     "source": "chat",
+     "project": "storyline-interval-repair",
+     "context": "treemap の空間的な安定性の利用者実験。本文は未確認",
+     "url": "https://doi.org/10.1109/tvcg.2012.108"
+    }
+   ],
+   "title": "Enhanced Spatial Stability with Hilbert and Moore Treemaps",
+   "authors": [
+    "Susanne Tak",
+    "A. Cockburn"
+   ],
+   "year": 2013,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 64,
+   "pdf": "https://publications.tno.nl/publication/101111/1nYAEU/tak-2012-enhanced.pdf",
+   "url": "https://www.semanticscholar.org/paper/b1d5ac2d568a99e6db3799a75af65f174d0a37b0",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "b1d5ac2d568a99e6db3799a75af65f174d0a37b0",
+    "doi": "10.1109/tvcg.2012.108"
+   },
+   "key": "doi:10.1109/tvcg.2012.108",
+   "verified": true,
+   "firstSeen": "2026-12-26T19:25:43Z",
+   "lastSeen": "2026-12-26T19:25:43Z"
+  },
   {
    "refs": [
     {
