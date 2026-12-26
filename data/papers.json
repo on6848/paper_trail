@@ -1,6 +1,75 @@
 {
- "updated": "2026-12-26T23:46:24+00:00",
+ "updated": "2026-12-26T23:49:24+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-26T23:48:17Z",
+     "source": "chat",
+     "project": null,
+     "context": "時系列データの可視化のサーベイ（2.1 節の整理の候補）",
+     "url": "https://arxiv.org/abs/2507.14920"
+    }
+   ],
+   "title": "Time Series Information Visualization -- A Review of Approaches and Tools",
+   "authors": [
+    "Evandro S. Ortigossa",
+    "Fábio F. Dias",
+    "Diego C. Nascimento",
+    "Luis Gustavo Nonato"
+   ],
+   "year": 2025,
+   "venue": "arXiv",
+   "abstract": "Time series data are prevalent across various domains and often encompass large datasets containing multiple time-dependent features in each sample. Exploring time-varying data is critical for data science practitioners aiming to understand dynamic behaviors and discover periodic patterns and trends. However, the analysis of such data often requires sophisticated procedures and tools. Information visualization is a communication channel that leverages human perceptual abilities to transform abstract data into visual representations. Visualization techniques have been successfully applied in the context of time series to enhance interpretability by graphically representing the temporal evolution of data. The challenge for information visualization developers lies in integrating a wide range of analytical tools into rich visualization systems that can summarize complex datasets while clearly describing the impacts of the temporal component. Such systems enable data scientists to turn raw data into understandable and potentially useful knowledge. This review examines techniques and approaches designed for handling time series data, guiding users through knowledge discovery processes based on visual analysis. We also provide readers with theoretical insights and design guidelines for considering when developing comprehensive information visualization approaches for time series, with a particular focus on time series with multiple features. As a result, we highlight the challenges and future research directions to address open questions in the visualization of time-dependent data.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2507.14920",
+   "url": "https://arxiv.org/abs/2507.14920",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2507.14920",
+    "doi": "10.1109/access.2025.3609404"
+   },
+   "key": "arxiv:2507.14920",
+   "verified": true,
+   "firstSeen": "2026-12-26T23:48:17Z",
+   "lastSeen": "2026-12-26T23:48:17Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-26T23:48:17Z",
+     "source": "chat",
+     "project": null,
+     "context": "出来事の系列の可視化のサーベイ（2.1 節の整理の候補）",
+     "url": "https://arxiv.org/abs/2006.14291"
+    }
+   ],
+   "title": "Survey on Visual Analysis of Event Sequence Data",
+   "authors": [
+    "Yi Guo",
+    "Shunan Guo",
+    "Zhuochen Jin",
+    "Smiti Kaul",
+    "David Gotz",
+    "Nan Cao"
+   ],
+   "year": 2020,
+   "venue": "arXiv",
+   "abstract": "Event sequence data record series of discrete events in the time order of occurrence. They are commonly observed in a variety of applications ranging from electronic health records to network logs, with the characteristics of large-scale, high-dimensional, and heterogeneous. This high complexity of event sequence data makes it difficult for analysts to manually explore and find patterns, resulting in ever-increasing needs for computational and perceptual aids from visual analytics techniques to extract and communicate insights from event sequence datasets. In this paper, we review the state-of-the-art visual analytics approaches, characterize them with our proposed design space, and categorize them based on analytical tasks and applications. From our review of relevant literature, we have also identified several remaining research challenges and future research opportunities.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2006.14291",
+   "url": "https://arxiv.org/abs/2006.14291",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2006.14291"
+   },
+   "key": "arxiv:2006.14291",
+   "verified": true,
+   "firstSeen": "2026-12-26T23:48:17Z",
+   "lastSeen": "2026-12-26T23:48:17Z"
+  },
   {
    "refs": [
     {
