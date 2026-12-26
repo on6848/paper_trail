@@ -16,7 +16,8 @@ ROOT = Path(__file__).resolve().parent.parent
 INBOX = ROOT / "inbox"
 DATA = ROOT / "data" / "papers.json"
 NOTES = ROOT / "data" / "notes.json"
-MOVED = []  # 未確認から確認済みに統合されたときの (旧key, 新key)
+SUMMARIES = ROOT / "data" / "summaries.json"
+MOVED = []  # 論文の key が変わったときの (旧key, 新key)
 S2 = "https://api.semanticscholar.org/graph/v1/paper/"
 S2_FIELDS = "paperId,title,authors,year,venue,abstract,tldr,externalIds,url,citationCount,openAccessPdf"
 UA = "paper-trail/1.0 (personal paper log)"
@@ -292,11 +293,12 @@ def merge(papers, e, meta):
         if p is None:
             p = {"refs": []}
             papers.append(p)
+        old_keys = [p.get("key")]
         if stale is not None and stale is not p:
             for r in stale["refs"]:
                 add_ref(p, r)
             papers.remove(stale)
-            MOVED.append(stale["key"])
+            old_keys.append(stale["key"])
         downgrade = p.get("metaSource") == "semanticscholar" and meta["metaSource"] != "semanticscholar"
         for k, v in meta.items():
             if k == "ids" or (downgrade and p.get(k) is not None):
@@ -306,8 +308,7 @@ def merge(papers, e, meta):
         p["ids"] = {**p.get("ids", {}), **meta["ids"]}
         p["key"] = key_of(p["ids"])
         p["verified"] = True
-        if MOVED and isinstance(MOVED[-1], str):
-            MOVED[-1] = (MOVED[-1], p["key"])
+        MOVED.extend((old, p["key"]) for old in old_keys if old and old != p["key"])
     else:
         if not raw["url"]:
             raw = {"title": (e.get("title") or "").strip().lower()}
@@ -349,13 +350,18 @@ def normalize(e):
 
 
 def save_tags(papers, tagged):
-    """届いたタグを notes.json に足し、統合で key が変わった論文のタグとメモを引き継ぐ"""
+    """届いたタグを notes.json に足し、key が変わった論文のタグ・メモ・要約を新しい key に引き継ぐ"""
     if not tagged and not MOVED:
         return
     notes = json.loads(NOTES.read_text(encoding="utf-8")) if NOTES.exists() else {}
     before = json.dumps(notes, ensure_ascii=False, sort_keys=True)
-    for old, new in (m for m in MOVED if isinstance(m, tuple)):
-        if old in notes and old != new:
+    sums = json.loads(SUMMARIES.read_text(encoding="utf-8")) if SUMMARIES.exists() else {}
+    sums_moved = False
+    for old, new in MOVED:
+        if old in sums:
+            sums.setdefault(new, sums.pop(old))  # 新しい key に要約があれば、そちらを残す
+            sums_moved = True
+        if old in notes:
             src, dst = notes.pop(old), notes.setdefault(new, {})
             dst["tags"] = list(dict.fromkeys(dst.get("tags", []) + src.get("tags", [])))
             if src.get("note") and not dst.get("note"):
@@ -370,6 +376,9 @@ def save_tags(papers, tagged):
     if json.dumps(notes, ensure_ascii=False, sort_keys=True) != before:
         NOTES.write_text(json.dumps(notes, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
         print("notes.json のタグを更新しました")
+    if sums_moved:
+        SUMMARIES.write_text(json.dumps(sums, ensure_ascii=False, indent=1), encoding="utf-8")
+        print("summaries.json の key を更新しました")
 
 
 def main():
