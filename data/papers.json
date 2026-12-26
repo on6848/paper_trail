@@ -1,6 +1,74 @@
 {
- "updated": "2026-12-26T23:37:09+00:00",
+ "updated": "2026-12-26T23:39:27+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-26T23:38:42Z",
+     "source": "chat",
+     "project": null,
+     "context": "同じデータでも集計単位（個人、48州、9地域）で相関が変わる根拠",
+     "url": null
+    }
+   ],
+   "title": "Ecological correlations and the behavior of individuals.",
+   "authors": [
+    "W. Robinson"
+   ],
+   "year": 1950,
+   "venue": "International Journal of Epidemiology",
+   "abstract": null,
+   "tldr": "The purpose of this paper is to clarify the ecological correlation problem by stating the exact relation between ecological and individual correlations, and by showing the bearing of that relation upon the practice of using ecological correlations as substitutes for individual correlations.",
+   "citationCount": 3537,
+   "pdf": "https://academic.oup.com/ije/article-pdf/40/4/1134/2000223/dyr082.pdf",
+   "url": "https://www.semanticscholar.org/paper/ce3cb52a44a332ba176ff9e8901026b5be919c59",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "ce3cb52a44a332ba176ff9e8901026b5be919c59",
+    "doi": "10.1093/ije/dyn357"
+   },
+   "key": "doi:10.1093/ije/dyn357",
+   "verified": true,
+   "firstSeen": "2026-12-26T23:38:42Z",
+   "lastSeen": "2026-12-26T23:38:42Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-26T23:38:42Z",
+     "source": "chat",
+     "project": null,
+     "context": "236人の小規模なデータでも、時間の粒度によって見える内容が変わる根拠",
+     "url": "https://arxiv.org/abs/2304.03828"
+    }
+   ],
+   "title": "ZigzagNetVis: Suggesting Temporal Resolutions for Graph Visualization Using Zigzag Persistence",
+   "authors": [
+    "Raphaël Tinarrage",
+    "J. R. Ponciano",
+    "Cláudio D. G. Linhares",
+    "A. Traina",
+    "Jorge Poco"
+   ],
+   "year": 2023,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": "Temporal graphs are commonly used to represent complex systems and track the evolution of their constituents over time. Visualizing these graphs is crucial as it allows one to quickly identify anomalies, trends, patterns, and other properties that facilitate better decision-making. In this context, selecting an appropriate temporal resolution is essential for constructing and visually analyzing the layout. The choice of resolution is particularly important, especially when dealing with temporally sparse graphs. In such cases, changing the temporal resolution by grouping events (i.e., edges) from consecutive timestamps — a technique known as timeslicing — can aid in the analysis and reveal patterns that might not be discernible otherwise. However, selecting an appropriate temporal resolution is a challenging task. In this paper, we propose ZigzagNetVis, a methodology that suggests temporal resolutions potentially relevant for analyzing a given graph, i.e., resolutions that lead to substantial topological changes in the graph structure. ZigzagNetVis achieves this by leveraging zigzag persistent homology, a well-established technique from Topological Data Analysis (TDA). To improve visual graph analysis, ZigzagNetVis incorporates the colored barcode, a novel timeline-based visualization inspired by persistence barcodes commonly used in TDA. We also contribute with a web-based system prototype that implements suggestion methodology and visualization tools. Finally, we demonstrate the usefulness and effectiveness of ZigzagNetVis through a usage scenario, a user study with 27 participants, and a detailed quantitative evaluation.",
+   "tldr": "To improve visual graph analysis, ZigzagNetVis incorporates the colored barcode, a novel timeline-based visualization inspired by persistence barcodes commonly used in TDA, a well-established technique from Topological Data Analysis (TDA).",
+   "citationCount": 5,
+   "pdf": "https://doi.org/10.1109/tvcg.2025.3528197",
+   "url": "https://www.semanticscholar.org/paper/55fba24e344ab4203cf0589ad56922ca8d560682",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "55fba24e344ab4203cf0589ad56922ca8d560682",
+    "arxiv": "2304.03828",
+    "doi": "10.1109/tvcg.2025.3528197"
+   },
+   "key": "arxiv:2304.03828",
+   "verified": true,
+   "firstSeen": "2026-12-26T23:38:42Z",
+   "lastSeen": "2026-12-26T23:38:42Z"
+  },
   {
    "refs": [
     {
