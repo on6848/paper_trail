@@ -1,6 +1,152 @@
 {
- "updated": "2026-12-26T22:13:16+00:00",
+ "updated": "2026-12-26T22:18:41+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:57:57Z",
+     "source": "chat",
+     "project": null,
+     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
+     "url": "https://doi.org/10.1109/IV51561.2020.00046"
+    },
+    {
+     "at": "2026-12-03T12:15:09Z",
+     "source": "chat",
+     "project": null,
+     "context": "起案者のPDFで本文確認。線は場所(緯度経度)で人物でない。交差のみmedian法。人の評価なし",
+     "url": "https://doi.org/10.1109/IV51561.2020.00046"
+    },
+    {
+     "at": "2026-12-17T11:23:15Z",
+     "source": "chat",
+     "project": null,
+     "context": "場所の縦の位置を一定にする図。階層と粒度は扱わないと本文で確認",
+     "url": null
+    },
+    {
+     "at": "2026-12-25T21:02:48Z",
+     "source": "chat",
+     "project": "storyline-line-motion-meaning",
+     "context": "本文確認。緯度と経度の 2 軸で場所を線として描く storygraph。空間の規則的な順序を保つと主張。人の線の Storyline ではない",
+     "url": "https://doi.org/10.1109/iv51561.2020.00046"
+    },
+    {
+     "at": "2026-12-26T12:25:36Z",
+     "source": "chat",
+     "project": "storyline-interval-repair",
+     "context": "緯度を縦軸に置く Storyline。縦軸の意味の水準の先例",
+     "url": null
+    },
+    {
+     "at": "2026-12-26T19:25:22Z",
+     "source": "chat",
+     "project": null,
+     "context": "空間の座標を縦軸に置く先例（論文 A の新規性、本文未確認）",
+     "url": "https://doi.org/10.1109/iv51561.2020.00046"
+    },
+    {
+     "at": "2026-12-26T22:17:47Z",
+     "source": "chat",
+     "project": null,
+     "context": "緯度や経度を縦軸に置く例として（本文未確認）",
+     "url": "https://doi.org/10.1109/iv51561.2020.00046"
+    }
+   ],
+   "title": "Integrated Spatio-temporal Storyline Visualization with Low Crossover",
+   "authors": [
+    "Xi He",
+    "Ying Zhu"
+   ],
+   "year": 2020,
+   "venue": "International Conference on Information Visualisation",
+   "abstract": "A story is a chain of events. Each event has multiple dimensions, including time, location, characters, actions, and context. Storyline visualizations attempt to visually present the many dimensions of a story’s events and their relationships. Integrating the temporal and spatial dimension in a single visualization view is often desirable but highly challenging. One of the main reasons is that spatial data is inherently 2D while temporal data is inherently 1D. We propose a storyline visualization technique that integrate both time and location information in a single view. We have developed a timeline-based visualization method that maintains regular ordering of temporal and spatial dimensions. We also developed a heuristic method to reduce excessive line crossovers for large data sets. Through case studies, we show that this visualization method provide a good balance in integrating temporal and spatial dimensions.",
+   "tldr": null,
+   "citationCount": 2,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/f5e9ad095163be37d5c6550e255c4b9835da72d7",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "f5e9ad095163be37d5c6550e255c4b9835da72d7",
+    "doi": "10.1109/iv51561.2020.00046"
+   },
+   "key": "doi:10.1109/iv51561.2020.00046",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:57:57Z",
+   "lastSeen": "2026-12-26T22:17:47Z",
+   "matchedByTitle": true
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T21:11:08Z",
+     "source": "chat",
+     "project": null,
+     "context": "storylineの応用例。SNSのコミュニティ構造の時間変化",
+     "url": null
+    },
+    {
+     "at": "2026-09-29T21:17:08Z",
+     "source": "chat",
+     "project": null,
+     "context": "要約:SNSのコミュニティ変化を人物の線と集団の帯で表示。新規性:コミュニティ検出結果をstoryline型で描き米下院に適用",
+     "url": "https://www.semanticscholar.org/paper/f7d3b47f21b19faa1da7aad282a7c326a91f1520"
+    },
+    {
+     "at": "2026-12-01T15:59:25Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（コミュニティの変化）",
+     "url": "https://doi.org/10.1111/j.1467-8659.2011.01955.x"
+    },
+    {
+     "at": "2026-12-17T11:26:10Z",
+     "source": "chat",
+     "project": null,
+     "context": "y 軸を層に分けて一定に保つ先行例として Arendt 2017 が引用",
+     "url": "https://doi.org/10.1111/j.1467-8659.2011.01955.x"
+    },
+    {
+     "at": "2026-12-19T12:18:51Z",
+     "source": "chat",
+     "project": null,
+     "context": "y 座標を固定する Storyline の先行研究として配置の方法を確認",
+     "url": "https://doi.org/10.1111/j.1467-8659.2011.01955.x"
+    },
+    {
+     "at": "2026-12-26T22:17:47Z",
+     "source": "chat",
+     "project": null,
+     "context": "コミュニティごとに縦軸の範囲を割り当てる例として",
+     "url": null
+    }
+   ],
+   "title": "Visualizing the Evolution of Community Structures in Dynamic Social Networks",
+   "authors": [
+    "K. Reda",
+    "C. Tantipathananandh",
+    "Andrew E. Johnson",
+    "J. Leigh",
+    "T. Berger-Wolf"
+   ],
+   "year": 2011,
+   "venue": "Computer graphics forum (Print)",
+   "abstract": null,
+   "tldr": "This paper presents an interactive visualization methodology for dynamic social networks that focuses on revealing the community structure implied by the evolving interaction patterns between individuals, and applies this technique to analyze thecommunity structure in the US House of Representatives.",
+   "citationCount": 106,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/f7d3b47f21b19faa1da7aad282a7c326a91f1520",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "f7d3b47f21b19faa1da7aad282a7c326a91f1520",
+    "doi": "10.1111/j.1467-8659.2011.01955.x"
+   },
+   "key": "doi:10.1111/j.1467-8659.2011.01955.x",
+   "verified": true,
+   "firstSeen": "2026-09-29T21:11:08Z",
+   "lastSeen": "2026-12-26T22:17:47Z"
+  },
   {
    "refs": [
     {
@@ -34,19 +180,22 @@
    ],
    "title": "Towards Faithful Graph Visualizations",
    "authors": [
-    "Quan Hoang Nguyen",
-    "Peter Eades"
+    "Q. Nguyen",
+    "P. Eades",
+    "Seok-Hee Hong"
    ],
    "year": 2017,
-   "venue": "arXiv",
+   "venue": "arXiv.org",
    "abstract": "Readability criteria have been addressed as a measurement of the quality of graph visualizations. In this paper, we argue that readability criteria are necessary but not sufficient. We propose a new kind of criteria, namely faithfulness, to evaluate the quality of graph layouts. We introduce a general model for quantify faithfulness, and contrast it with the well established readability criteria. We show examples of common visualization techniques, such as multidimensional scaling, edge bundling and several other visualization metaphors for the study of faithfulness.",
-   "tldr": null,
-   "citationCount": null,
-   "pdf": "https://arxiv.org/pdf/1701.00921",
-   "url": "https://arxiv.org/abs/1701.00921",
-   "metaSource": "arxiv",
+   "tldr": "It is argued that readability criteria are necessary but not sufficient, and a new kind of criteria, namely faithfulness, is proposed to evaluate the quality of graph layouts.",
+   "citationCount": 13,
+   "pdf": "http://arxiv.org/pdf/1701.00921",
+   "url": "https://www.semanticscholar.org/paper/3ac1755f460535222710be85740d11b2180e4e29",
+   "metaSource": "semanticscholar",
    "ids": {
-    "arxiv": "1701.00921"
+    "arxiv": "1701.00921",
+    "s2": "3ac1755f460535222710be85740d11b2180e4e29",
+    "doi": "10.48550/arxiv.1701.00921"
    },
    "key": "arxiv:1701.00921",
    "verified": true,
@@ -162,6 +311,81 @@
    "key": "doi:10.1109/tvcg.2023.3327162",
    "verified": true,
    "firstSeen": "2026-12-01T15:59:25Z",
+   "lastSeen": "2026-12-26T22:11:37Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-26T12:25:36Z",
+     "source": "chat",
+     "project": "storyline-interval-repair",
+     "context": "階層の部分木を 1 次元で連続に並べる。配置手法の近い先例",
+     "url": null
+    },
+    {
+     "at": "2026-12-26T22:11:37Z",
+     "source": "chat",
+     "project": null,
+     "context": "審査 A4・A5 の追加候補。地理を 1 次元に並べる",
+     "url": null
+    }
+   ],
+   "title": "Visual Analysis of Spatio‐temporal Phenomena with 1D Projections",
+   "authors": [
+    "M. Franke",
+    "Henry Martin",
+    "S. Koch",
+    "K. Kurzhals"
+   ],
+   "year": 2021,
+   "venue": "Computer graphics forum (Print)",
+   "abstract": "It is crucial to visually extrapolate the characteristics of their evolution to understand critical spatio‐temporal events such as earthquakes, fires, or the spreading of a disease. Animations embedded in the spatial context can be helpful for understanding details, but have proven to be less effective for overview and comparison tasks. We present an interactive approach for the exploration of spatio‐temporal data, based on a set of neighborhood‐preserving 1D projections which help identify patterns and support the comparison of numerous time steps and multivariate data. An important objective of the proposed approach is the visual description of local neighborhoods in the 1D projection to reveal patterns of similarity and propagation. As this locality cannot generally be guaranteed, we provide a selection of different projection techniques, as well as a hierarchical approach, to support the analysis of different data characteristics. In addition, we offer an interactive exploration technique to reorganize and improve the mapping locally to users' foci of interest. We demonstrate the usefulness of our approach with different real‐world application scenarios and discuss the feedback we received from domain and visualization experts.",
+   "tldr": "An interactive approach for the exploration of spatio‐temporal data is presented, based on a set of neighborhood‐preserving 1D projections which help identify patterns and support the comparison of numerous time steps and multivariate data.",
+   "citationCount": 15,
+   "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/cgf.14311",
+   "url": "https://www.semanticscholar.org/paper/c4c15df218501c917be7f18f00c14c63fda68bc7",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "c4c15df218501c917be7f18f00c14c63fda68bc7",
+    "doi": "10.1111/cgf.14311"
+   },
+   "key": "doi:10.1111/cgf.14311",
+   "verified": true,
+   "firstSeen": "2026-12-26T12:25:36Z",
+   "lastSeen": "2026-12-26T22:11:37Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-26T22:11:37Z",
+     "source": "chat",
+     "project": null,
+     "context": "審査 A4・A5 に関わる。本文がなく未確認",
+     "url": null
+    }
+   ],
+   "title": "Spatially Ordered Treemaps",
+   "authors": [
+    "J. Wood",
+    "J. Dykes"
+   ],
+   "year": 2008,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 222,
+   "pdf": "https://openaccess.city.ac.uk/id/eprint/536/1/wood_spatially_2008.pdf",
+   "url": "https://www.semanticscholar.org/paper/06c9e187e9efa35e21192ca1c46d24af28c161e1",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "06c9e187e9efa35e21192ca1c46d24af28c161e1",
+    "doi": "10.1109/tvcg.2008.165"
+   },
+   "key": "doi:10.1109/tvcg.2008.165",
+   "verified": true,
+   "firstSeen": "2026-12-26T22:11:37Z",
    "lastSeen": "2026-12-26T22:11:37Z"
   },
   {
@@ -1019,74 +1243,6 @@
    "verified": true,
    "firstSeen": "2026-12-26T19:25:43Z",
    "lastSeen": "2026-12-26T19:25:43Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-03T11:57:57Z",
-     "source": "chat",
-     "project": null,
-     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
-     "url": "https://doi.org/10.1109/IV51561.2020.00046"
-    },
-    {
-     "at": "2026-12-03T12:15:09Z",
-     "source": "chat",
-     "project": null,
-     "context": "起案者のPDFで本文確認。線は場所(緯度経度)で人物でない。交差のみmedian法。人の評価なし",
-     "url": "https://doi.org/10.1109/IV51561.2020.00046"
-    },
-    {
-     "at": "2026-12-17T11:23:15Z",
-     "source": "chat",
-     "project": null,
-     "context": "場所の縦の位置を一定にする図。階層と粒度は扱わないと本文で確認",
-     "url": null
-    },
-    {
-     "at": "2026-12-25T21:02:48Z",
-     "source": "chat",
-     "project": "storyline-line-motion-meaning",
-     "context": "本文確認。緯度と経度の 2 軸で場所を線として描く storygraph。空間の規則的な順序を保つと主張。人の線の Storyline ではない",
-     "url": "https://doi.org/10.1109/iv51561.2020.00046"
-    },
-    {
-     "at": "2026-12-26T12:25:36Z",
-     "source": "chat",
-     "project": "storyline-interval-repair",
-     "context": "緯度を縦軸に置く Storyline。縦軸の意味の水準の先例",
-     "url": null
-    },
-    {
-     "at": "2026-12-26T19:25:22Z",
-     "source": "chat",
-     "project": null,
-     "context": "空間の座標を縦軸に置く先例（論文 A の新規性、本文未確認）",
-     "url": "https://doi.org/10.1109/iv51561.2020.00046"
-    }
-   ],
-   "title": "Integrated Spatio-temporal Storyline Visualization with Low Crossover",
-   "authors": [
-    "Xi He",
-    "Ying Zhu"
-   ],
-   "year": 2020,
-   "venue": "International Conference on Information Visualisation",
-   "abstract": "A story is a chain of events. Each event has multiple dimensions, including time, location, characters, actions, and context. Storyline visualizations attempt to visually present the many dimensions of a story’s events and their relationships. Integrating the temporal and spatial dimension in a single visualization view is often desirable but highly challenging. One of the main reasons is that spatial data is inherently 2D while temporal data is inherently 1D. We propose a storyline visualization technique that integrate both time and location information in a single view. We have developed a timeline-based visualization method that maintains regular ordering of temporal and spatial dimensions. We also developed a heuristic method to reduce excessive line crossovers for large data sets. Through case studies, we show that this visualization method provide a good balance in integrating temporal and spatial dimensions.",
-   "tldr": null,
-   "citationCount": 2,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/f5e9ad095163be37d5c6550e255c4b9835da72d7",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "f5e9ad095163be37d5c6550e255c4b9835da72d7",
-    "doi": "10.1109/iv51561.2020.00046"
-   },
-   "key": "doi:10.1109/iv51561.2020.00046",
-   "verified": true,
-   "firstSeen": "2026-12-03T11:57:57Z",
-   "lastSeen": "2026-12-26T19:25:22Z",
-   "matchedByTitle": true
   },
   {
    "refs": [
@@ -2731,41 +2887,6 @@
     "doi": "10.1109/vissoft.2018.00018"
    },
    "key": "doi:10.1109/vissoft.2018.00018",
-   "verified": true,
-   "firstSeen": "2026-12-26T12:25:36Z",
-   "lastSeen": "2026-12-26T12:25:36Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-26T12:25:36Z",
-     "source": "chat",
-     "project": "storyline-interval-repair",
-     "context": "階層の部分木を 1 次元で連続に並べる。配置手法の近い先例",
-     "url": null
-    }
-   ],
-   "title": "Visual Analysis of Spatio‐temporal Phenomena with 1D Projections",
-   "authors": [
-    "M. Franke",
-    "Henry Martin",
-    "S. Koch",
-    "K. Kurzhals"
-   ],
-   "year": 2021,
-   "venue": "Computer graphics forum (Print)",
-   "abstract": "It is crucial to visually extrapolate the characteristics of their evolution to understand critical spatio‐temporal events such as earthquakes, fires, or the spreading of a disease. Animations embedded in the spatial context can be helpful for understanding details, but have proven to be less effective for overview and comparison tasks. We present an interactive approach for the exploration of spatio‐temporal data, based on a set of neighborhood‐preserving 1D projections which help identify patterns and support the comparison of numerous time steps and multivariate data. An important objective of the proposed approach is the visual description of local neighborhoods in the 1D projection to reveal patterns of similarity and propagation. As this locality cannot generally be guaranteed, we provide a selection of different projection techniques, as well as a hierarchical approach, to support the analysis of different data characteristics. In addition, we offer an interactive exploration technique to reorganize and improve the mapping locally to users' foci of interest. We demonstrate the usefulness of our approach with different real‐world application scenarios and discuss the feedback we received from domain and visualization experts.",
-   "tldr": "An interactive approach for the exploration of spatio‐temporal data is presented, based on a set of neighborhood‐preserving 1D projections which help identify patterns and support the comparison of numerous time steps and multivariate data.",
-   "citationCount": 15,
-   "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/cgf.14311",
-   "url": "https://www.semanticscholar.org/paper/c4c15df218501c917be7f18f00c14c63fda68bc7",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "c4c15df218501c917be7f18f00c14c63fda68bc7",
-    "doi": "10.1111/cgf.14311"
-   },
-   "key": "doi:10.1111/cgf.14311",
    "verified": true,
    "firstSeen": "2026-12-26T12:25:36Z",
    "lastSeen": "2026-12-26T12:25:36Z"
@@ -7540,70 +7661,6 @@
    "verified": true,
    "firstSeen": "2026-12-20T00:10:28Z",
    "lastSeen": "2026-12-20T00:10:28Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-09-29T21:11:08Z",
-     "source": "chat",
-     "project": null,
-     "context": "storylineの応用例。SNSのコミュニティ構造の時間変化",
-     "url": null
-    },
-    {
-     "at": "2026-09-29T21:17:08Z",
-     "source": "chat",
-     "project": null,
-     "context": "要約:SNSのコミュニティ変化を人物の線と集団の帯で表示。新規性:コミュニティ検出結果をstoryline型で描き米下院に適用",
-     "url": "https://www.semanticscholar.org/paper/f7d3b47f21b19faa1da7aad282a7c326a91f1520"
-    },
-    {
-     "at": "2026-12-01T15:59:25Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（コミュニティの変化）",
-     "url": "https://doi.org/10.1111/j.1467-8659.2011.01955.x"
-    },
-    {
-     "at": "2026-12-17T11:26:10Z",
-     "source": "chat",
-     "project": null,
-     "context": "y 軸を層に分けて一定に保つ先行例として Arendt 2017 が引用",
-     "url": "https://doi.org/10.1111/j.1467-8659.2011.01955.x"
-    },
-    {
-     "at": "2026-12-19T12:18:51Z",
-     "source": "chat",
-     "project": null,
-     "context": "y 座標を固定する Storyline の先行研究として配置の方法を確認",
-     "url": "https://doi.org/10.1111/j.1467-8659.2011.01955.x"
-    }
-   ],
-   "title": "Visualizing the Evolution of Community Structures in Dynamic Social Networks",
-   "authors": [
-    "K. Reda",
-    "C. Tantipathananandh",
-    "Andrew E. Johnson",
-    "J. Leigh",
-    "T. Berger-Wolf"
-   ],
-   "year": 2011,
-   "venue": "Computer graphics forum (Print)",
-   "abstract": null,
-   "tldr": "This paper presents an interactive visualization methodology for dynamic social networks that focuses on revealing the community structure implied by the evolving interaction patterns between individuals, and applies this technique to analyze thecommunity structure in the US House of Representatives.",
-   "citationCount": 106,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/f7d3b47f21b19faa1da7aad282a7c326a91f1520",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "f7d3b47f21b19faa1da7aad282a7c326a91f1520",
-    "doi": "10.1111/j.1467-8659.2011.01955.x"
-   },
-   "key": "doi:10.1111/j.1467-8659.2011.01955.x",
-   "verified": true,
-   "firstSeen": "2026-09-29T21:11:08Z",
-   "lastSeen": "2026-12-19T12:18:51Z"
   },
   {
    "refs": [
