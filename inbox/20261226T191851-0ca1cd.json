@@ -1,0 +1,78 @@
+[
+ {
+  "url": "10.1111/cgf.70499",
+  "title": "The Story(line) So Far: A Survey on Storyline Visualization",
+  "context": "平行な線は集団として読まれるとの記述と、配置の決定が理解に与える影響は未検証との記述を本文で確認",
+  "project": "",
+  "tags": [
+   "storyline",
+   "サーベイ"
+  ],
+  "source": "chat",
+  "at": "2026-12-26T19:18:39Z"
+ },
+ {
+  "url": "arXiv:2508.19802",
+  "title": "Optimizing Wiggle in Storylines",
+  "context": "平行に動く線の間隔を保つ描き方と、横位置が時刻を大まかにしか表さない記述を本文で確認",
+  "project": "",
+  "tags": [
+   "storyline"
+  ],
+  "source": "chat",
+  "at": "2026-12-26T19:18:39Z"
+ },
+ {
+  "url": "arXiv:1701.00921",
+  "title": "Towards Faithful Graph Visualizations",
+  "context": "変化の忠実さの定義を再確認（動きの同時性の新規性審査）",
+  "project": "",
+  "tags": [
+   "可視化の評価"
+  ],
+  "source": "chat",
+  "at": "2026-12-26T19:18:39Z"
+ },
+ {
+  "url": "10.1109/tvcg.2014.2346325",
+  "title": "An Algebraic Process for Visualization Design",
+  "context": "データにない見た目の変化を失敗とする一般原則（新規性審査。検索結果の要約で確認）",
+  "project": "",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-26T19:18:39Z"
+ },
+ {
+  "url": "10.1109/vast.2017.8585487",
+  "title": "The \"y\" of it Matters, Even for Storyline Visualization",
+  "context": "利用者の思い込みによる誤読に合わせて場所の y を固定する提案（新規性審査、本文確認）",
+  "project": "",
+  "tags": [
+   "storyline"
+  ],
+  "source": "chat",
+  "at": "2026-12-26T19:18:39Z"
+ },
+ {
+  "url": "10.1109/tvcg.2012.212",
+  "title": "Design Considerations for Optimizing Storyline Visualizations",
+  "context": "線の緩和で合流の時刻が歪む例（曲がる位置の先行研究、本文確認）",
+  "project": "",
+  "tags": [
+   "storyline"
+  ],
+  "source": "chat",
+  "at": "2026-12-26T19:18:39Z"
+ },
+ {
+  "url": "",
+  "title": "Crossing Minimization in Time Interval Storylines",
+  "context": "区間内の左右の順が時間の順を表さない設計（動きの時刻の先行研究、本文確認）",
+  "project": "",
+  "tags": [
+   "storyline"
+  ],
+  "source": "chat",
+  "at": "2026-12-26T19:18:39Z"
+ }
+]
