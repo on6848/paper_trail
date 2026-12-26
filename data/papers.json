@@ -1,6 +1,120 @@
 {
- "updated": "2026-12-26T17:28:41+00:00",
+ "updated": "2026-12-26T17:32:46+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-25T19:42:26Z",
+     "source": "chat",
+     "project": "master-thesis",
+     "context": "新規性審査で発見。整合度で線を採点し上位を残す。線の部分選択の最近接。審査役が本文確認",
+     "url": "https://arxiv.org/abs/2607.25121"
+    },
+    {
+     "at": "2026-12-26T17:30:27Z",
+     "source": "chat",
+     "project": "storyline-person-selection",
+     "context": "線を採点して上位を残すと少数派の構造が抑えられる。意外性を残す選択の比較対象",
+     "url": "https://arxiv.org/abs/2607.25121"
+    }
+   ],
+   "title": "Structuring Line Ensembles with Path-Integrated Fidelity and Structural Inconsistency Fields",
+   "authors": [
+    "Yumeng Xue",
+    "Patrick Paetzold",
+    "Bin Chen",
+    "Yunhai Wang",
+    "Christophe Hurter",
+    "Oliver Deussen"
+   ],
+   "year": 2026,
+   "venue": "arXiv",
+   "abstract": "When visualizing large-scale line ensembles, trajectory continuity and visual scalability are inherently antagonistic. Trajectory-centric renderings preserve path information but rapidly degenerate into clutter as line density increases and mutual occlusion dominates. In contrast, field-based density representations enhance visibility while sacrificing structural coherence: density reflects accumulation rather than agreement, such that scalar aggregation alone cannot discriminate between consistent and conflicting configurations. Rather than replacing density-based views, we complement them with a path-integrated trajectory-fidelity measure that quantifies the agreement of each trajectory with a surrounding tensor field. By projecting this passage-centered structural support back into image space, we obtain what we call a Structural Inconsistency Field, which localizes regions where dense patterns correspond to coherent structure versus disagreement, outliers, or connectivity-induced ambiguity. Dynamic leave-one-out correction reduces self-bias in the path integral. Efficient fixed-grid updates combined with prefix-sum evaluation enable interactive analysis and iterative extraction of coherent structures. Synthetic benchmarks, scalability analyses, and real-world case studies demonstrate that, when paired with conventional density views, the proposed method disambiguates dense line patterns by exposing spatially localized coherence and structural breakdown that remain concealed in density-only representations.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2607.25121",
+   "url": "https://arxiv.org/abs/2607.25121",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2607.25121"
+   },
+   "key": "arxiv:2607.25121",
+   "verified": true,
+   "firstSeen": "2026-12-25T19:42:26Z",
+   "lastSeen": "2026-12-26T17:30:27Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-25T18:01:25Z",
+     "source": "chat",
+     "project": "master-thesis",
+     "context": "多数の時系列の視覚的要約。規模と明瞭さの両立。要旨のみ",
+     "url": "https://arxiv.org/abs/2507.18972"
+    },
+    {
+     "at": "2026-12-26T17:30:27Z",
+     "source": "chat",
+     "project": "storyline-person-selection",
+     "context": "多数の線から似た形をまとめて見せる先例。似た動きの人物の発見に関係。要旨のみ",
+     "url": "https://arxiv.org/abs/2507.18972"
+    }
+   ],
+   "title": "TiVy: Time Series Visual Summary for Scalable Visualization",
+   "authors": [
+    "Gromit Yeuk-Yin Chan",
+    "Luis Gustavo Nonato",
+    "Themis Palpanas",
+    "Cláudio T. Silva",
+    "Juliana Freire"
+   ],
+   "year": 2025,
+   "venue": "arXiv",
+   "abstract": "Visualizing multiple time series presents fundamental tradeoffs between scalability and visual clarity. Time series capture the behavior of many large-scale real-world processes, from stock market trends to urban activities. Users often gain insights by visualizing them as line charts, juxtaposing or superposing multiple time series to compare them and identify trends and patterns. However, existing representations struggle with scalability: when covering long time spans, leading to visual clutter from too many small multiples or overlapping lines. We propose TiVy, a new algorithm that summarizes time series using sequential patterns. It transforms the series into a set of symbolic sequences based on subsequence visual similarity using Dynamic Time Warping (DTW), then constructs a disjoint grouping of similar subsequences based on the frequent sequential patterns. The grouping result, a visual summary of time series, provides uncluttered superposition with fewer small multiples. Unlike common clustering techniques, TiVy extracts similar subsequences (of varying lengths) aligned in time. We also present an interactive time series visualization that renders large-scale time series in real-time. Our experimental evaluation shows that our algorithm (1) extracts clear and accurate patterns when visualizing time series data, (2) achieves a significant speed-up (1000X) compared to a straightforward DTW clustering. We also demonstrate the efficiency of our approach to explore hidden structures in massive time series data in two usage scenarios.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2507.18972",
+   "url": "https://arxiv.org/abs/2507.18972",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2507.18972"
+   },
+   "key": "arxiv:2507.18972",
+   "verified": true,
+   "firstSeen": "2026-12-25T18:01:25Z",
+   "lastSeen": "2026-12-26T17:30:27Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-26T17:30:27Z",
+     "source": "chat",
+     "project": "storyline-person-selection",
+     "context": "簡略化で傾向・極値などの特徴が残るかを評価する先例。要旨のみ",
+     "url": "https://arxiv.org/abs/2611.00179"
+    }
+   ],
+   "title": "How to Simplify a Line Chart: A Taxonomy and Feature-Based Evaluation",
+   "authors": [
+    "Rifat Ara Proma",
+    "Paul Rosen"
+   ],
+   "year": 2026,
+   "venue": "arXiv",
+   "abstract": "Simplifying large or noisy time-series is often a prerequisite for producing interpretable line charts, yet existing methods vary widely in how they alter visual features such as trends, extrema, periodicity, curvature, roughness, and overall complexity. We introduce a feature-based taxonomy of line chart simplification that evaluates 19 commonly used algorithms across three families: Transformers, Reducers, and Aggregators. We also formalize 12 perceptually motivated, computationally defined visual features commonly used when analyzing time-series in line charts. We assess preservation using multiple similarity metrics per feature to capture different aspects of fidelity, yielding 21 distinct feature-preservation measurements. To capture the trade-off between fidelity and simplicity, we introduce a Feature--Complexity (FC) score that combines feature preservation with complexity. Our systematic evaluation on 80 datasets reveals distinct family-level patterns: Transformers such as Gaussian, Mean, and Median filters achieve A-mode grades on nearly all metrics but retain full temporal resolution; Reducers such as Douglas-Peucker and M4 receive predominantly D-F mode grades trading fidelity for a reduction in the number of rendered points; and Aggregators ASAP and PAA occupy a middle ground with primarily B-C mode grades. We further characterize the predictability of algorithm behavior across datasets: some methods produce consistent grades regardless of dataset type (Gaussian, Mean, Douglas-Peucker), while others exhibit high data-dependency, with performance varying substantially based on dataset characteristics (FPCS, ASAP). An interactive website supporting exploration of all evaluated techniques, datasets, and results is available at https://feature-taxonomy.vercel.app/.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2611.00179",
+   "url": "https://arxiv.org/abs/2611.00179",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2611.00179"
+   },
+   "key": "arxiv:2611.00179",
+   "verified": true,
+   "firstSeen": "2026-12-26T17:30:27Z",
+   "lastSeen": "2026-12-26T17:30:27Z"
+  },
   {
    "refs": [
     {
@@ -2954,41 +3068,6 @@
      "at": "2026-12-25T19:42:26Z",
      "source": "chat",
      "project": "master-thesis",
-     "context": "新規性審査で発見。整合度で線を採点し上位を残す。線の部分選択の最近接。審査役が本文確認",
-     "url": "https://arxiv.org/abs/2607.25121"
-    }
-   ],
-   "title": "Structuring Line Ensembles with Path-Integrated Fidelity and Structural Inconsistency Fields",
-   "authors": [
-    "Yumeng Xue",
-    "Patrick Paetzold",
-    "Bin Chen",
-    "Yunhai Wang",
-    "Christophe Hurter",
-    "Oliver Deussen"
-   ],
-   "year": 2026,
-   "venue": "arXiv",
-   "abstract": "When visualizing large-scale line ensembles, trajectory continuity and visual scalability are inherently antagonistic. Trajectory-centric renderings preserve path information but rapidly degenerate into clutter as line density increases and mutual occlusion dominates. In contrast, field-based density representations enhance visibility while sacrificing structural coherence: density reflects accumulation rather than agreement, such that scalar aggregation alone cannot discriminate between consistent and conflicting configurations. Rather than replacing density-based views, we complement them with a path-integrated trajectory-fidelity measure that quantifies the agreement of each trajectory with a surrounding tensor field. By projecting this passage-centered structural support back into image space, we obtain what we call a Structural Inconsistency Field, which localizes regions where dense patterns correspond to coherent structure versus disagreement, outliers, or connectivity-induced ambiguity. Dynamic leave-one-out correction reduces self-bias in the path integral. Efficient fixed-grid updates combined with prefix-sum evaluation enable interactive analysis and iterative extraction of coherent structures. Synthetic benchmarks, scalability analyses, and real-world case studies demonstrate that, when paired with conventional density views, the proposed method disambiguates dense line patterns by exposing spatially localized coherence and structural breakdown that remain concealed in density-only representations.",
-   "tldr": null,
-   "citationCount": null,
-   "pdf": "https://arxiv.org/pdf/2607.25121",
-   "url": "https://arxiv.org/abs/2607.25121",
-   "metaSource": "arxiv",
-   "ids": {
-    "arxiv": "2607.25121"
-   },
-   "key": "arxiv:2607.25121",
-   "verified": true,
-   "firstSeen": "2026-12-25T19:42:26Z",
-   "lastSeen": "2026-12-25T19:42:26Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-25T19:42:26Z",
-     "source": "chat",
-     "project": "master-thesis",
      "context": "新規性審査で発見。読みやすさの指標の改善でLLMの正答率が上がる。人の代理になるかは未解決と明記。審査役が本文確認",
      "url": "https://arxiv.org/abs/2505.03678"
     }
@@ -4027,40 +4106,6 @@
     "arxiv": "2601.01361"
    },
    "key": "arxiv:2601.01361",
-   "verified": true,
-   "firstSeen": "2026-12-25T18:01:25Z",
-   "lastSeen": "2026-12-25T18:01:25Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-25T18:01:25Z",
-     "source": "chat",
-     "project": "master-thesis",
-     "context": "多数の時系列の視覚的要約。規模と明瞭さの両立。要旨のみ",
-     "url": "https://arxiv.org/abs/2507.18972"
-    }
-   ],
-   "title": "TiVy: Time Series Visual Summary for Scalable Visualization",
-   "authors": [
-    "Gromit Yeuk-Yin Chan",
-    "Luis Gustavo Nonato",
-    "Themis Palpanas",
-    "Cláudio T. Silva",
-    "Juliana Freire"
-   ],
-   "year": 2025,
-   "venue": "arXiv",
-   "abstract": "Visualizing multiple time series presents fundamental tradeoffs between scalability and visual clarity. Time series capture the behavior of many large-scale real-world processes, from stock market trends to urban activities. Users often gain insights by visualizing them as line charts, juxtaposing or superposing multiple time series to compare them and identify trends and patterns. However, existing representations struggle with scalability: when covering long time spans, leading to visual clutter from too many small multiples or overlapping lines. We propose TiVy, a new algorithm that summarizes time series using sequential patterns. It transforms the series into a set of symbolic sequences based on subsequence visual similarity using Dynamic Time Warping (DTW), then constructs a disjoint grouping of similar subsequences based on the frequent sequential patterns. The grouping result, a visual summary of time series, provides uncluttered superposition with fewer small multiples. Unlike common clustering techniques, TiVy extracts similar subsequences (of varying lengths) aligned in time. We also present an interactive time series visualization that renders large-scale time series in real-time. Our experimental evaluation shows that our algorithm (1) extracts clear and accurate patterns when visualizing time series data, (2) achieves a significant speed-up (1000X) compared to a straightforward DTW clustering. We also demonstrate the efficiency of our approach to explore hidden structures in massive time series data in two usage scenarios.",
-   "tldr": null,
-   "citationCount": null,
-   "pdf": "https://arxiv.org/pdf/2507.18972",
-   "url": "https://arxiv.org/abs/2507.18972",
-   "metaSource": "arxiv",
-   "ids": {
-    "arxiv": "2507.18972"
-   },
-   "key": "arxiv:2507.18972",
    "verified": true,
    "firstSeen": "2026-12-25T18:01:25Z",
    "lastSeen": "2026-12-25T18:01:25Z"
