@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-26T23:31:52+00:00",
+ "updated": "2026-12-26T23:32:25+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-25T15:20:32Z",
+     "source": "chat",
+     "project": "storyline-interval-repair",
+     "context": "論文 B の 2.1 節。本文確認、一部支持（基本的なのは概観）",
+     "url": null
+    },
+    {
+     "at": "2026-12-26T23:31:59Z",
+     "source": "chat",
+     "project": null,
+     "context": "階層に沿った集約の手法の文献として、2.2.1 節での位置づけを整理",
+     "url": "https://doi.org/10.1109/tvcg.2009.84"
+    }
+   ],
+   "title": "Hierarchical Aggregation for Information Visualization: Overview, Techniques, and Design Guidelines",
+   "authors": [
+    "N. Elmqvist",
+    "Jean-Daniel Fekete"
+   ],
+   "year": 2010,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 474,
+   "pdf": "https://inria.hal.science/hal-00696751v1/file/hieragg.pdf",
+   "url": "https://www.semanticscholar.org/paper/6a0879b7be55f163728bd780fd64d9471796d66e",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "6a0879b7be55f163728bd780fd64d9471796d66e",
+    "doi": "10.1109/tvcg.2009.84"
+   },
+   "key": "doi:10.1109/tvcg.2009.84",
+   "verified": true,
+   "firstSeen": "2026-12-25T15:20:32Z",
+   "lastSeen": "2026-12-26T23:31:59Z"
+  },
   {
    "refs": [
     {
@@ -6508,39 +6548,6 @@
     "doi": "10.1145/1456650.1456652"
    },
    "key": "doi:10.1145/1456650.1456652",
-   "verified": true,
-   "firstSeen": "2026-12-25T15:20:32Z",
-   "lastSeen": "2026-12-25T15:20:32Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-25T15:20:32Z",
-     "source": "chat",
-     "project": "storyline-interval-repair",
-     "context": "論文 B の 2.1 節。本文確認、一部支持（基本的なのは概観）",
-     "url": null
-    }
-   ],
-   "title": "Hierarchical Aggregation for Information Visualization: Overview, Techniques, and Design Guidelines",
-   "authors": [
-    "N. Elmqvist",
-    "Jean-Daniel Fekete"
-   ],
-   "year": 2010,
-   "venue": "IEEE Transactions on Visualization and Computer Graphics",
-   "abstract": null,
-   "tldr": null,
-   "citationCount": 474,
-   "pdf": "https://inria.hal.science/hal-00696751v1/file/hieragg.pdf",
-   "url": "https://www.semanticscholar.org/paper/6a0879b7be55f163728bd780fd64d9471796d66e",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "6a0879b7be55f163728bd780fd64d9471796d66e",
-    "doi": "10.1109/tvcg.2009.84"
-   },
-   "key": "doi:10.1109/tvcg.2009.84",
    "verified": true,
    "firstSeen": "2026-12-25T15:20:32Z",
    "lastSeen": "2026-12-25T15:20:32Z"
