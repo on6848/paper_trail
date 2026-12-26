@@ -1,0 +1,35 @@
+[
+ {
+  "url": "10.1109/vast.2017.8585487",
+  "title": "The “y” of it Matters, Even for Storyline Visualization",
+  "context": "場所ごとの y 座標の範囲の呼び方と、概観の課題の設問を確認中（本文は未確認）",
+  "project": "",
+  "tags": [
+   "storyline"
+  ],
+  "source": "chat",
+  "at": "2026-12-26T21:47:19Z"
+ },
+ {
+  "url": "10.1145/3611058",
+  "title": "Visualizing the Spatio-Temporal Evolution of Gameplay using Storyline Visualization: A Study with League of Legends",
+  "context": "場所を y 軸上で固定すると交差を解消する柔軟性が下がるとの指摘を確認",
+  "project": "",
+  "tags": [
+   "storyline"
+  ],
+  "source": "chat",
+  "at": "2026-12-26T21:47:19Z"
+ },
+ {
+  "url": "10.1111/cgf.70499",
+  "title": "The Story(line) So Far: A Survey on Storyline Visualization",
+  "context": "縦の順序が固定された範囲を horizontal strip と呼ぶ箇所を確認",
+  "project": "",
+  "tags": [
+   "storyline"
+  ],
+  "source": "chat",
+  "at": "2026-12-26T21:47:19Z"
+ }
+]
