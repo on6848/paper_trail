@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T15:54:28+00:00",
+ "updated": "2026-12-26T17:22:42+00:00",
  "papers": [
   {
    "refs": [
@@ -86,6 +86,13 @@
      "project": "storyline-person-selection",
      "context": "査読前の版の本文で確認。人物の非表示はなく、指定した人数まで線を統合する圧縮がある（5.4.4節）",
      "url": "https://doi.org/10.1016/j.cag.2025.104166"
+    },
+    {
+     "at": "2026-12-26T17:21:21Z",
+     "source": "chat",
+     "project": "storyline-person-selection",
+     "context": "選択をせず線の統合で人数を減らす比較対象",
+     "url": "https://doi.org/10.1016/j.cag.2025.104166"
     }
    ],
    "title": "Stratiline: A visualization system based on stratified storyline",
@@ -109,7 +116,506 @@
    "key": "doi:10.1016/j.cag.2025.104166",
    "verified": true,
    "firstSeen": "2026-12-01T15:59:25Z",
-   "lastSeen": "2026-12-26T15:53:46Z"
+   "lastSeen": "2026-12-26T17:21:21Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T20:50:20Z",
+     "source": "chat",
+     "project": null,
+     "context": "ストーリーライン可視化の最新サーベイ（CGF 2026）として紹介",
+     "url": null
+    },
+    {
+     "at": "2026-09-29T21:07:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の最新サーベイ（2026）。文献全体の地図として",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-01T15:59:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査の土台（EuroVis 2026 STAR、53本を分類）",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-02T10:10:42Z",
+     "source": "chat",
+     "project": "Storyline可視化",
+     "context": "セッション用語・階層・粒度の整理に使ったサーベイ",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-02T14:27:42Z",
+     "source": "chat",
+     "project": "Storyline研究",
+     "context": "Storylineサーベイ。Stratilineを安定性の例として紹介",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-03T08:15:55Z",
+     "source": "chat",
+     "project": null,
+     "context": "起案者から受け取った総説PDF。手法の分類の元",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-03T11:13:51Z",
+     "source": "chat",
+     "project": null,
+     "context": "近さが social な関係も表すと書く。Spacing と Proximity の目的の区別",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-03T12:23:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "序論の下書きで、交差最小化の前提が未検証である根拠に引用",
+     "url": null
+    },
+    {
+     "at": "2026-12-04T03:44:16Z",
+     "source": "chat",
+     "project": null,
+     "context": "storylineの最適化手法の整理（サーベイ）",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-05T15:39:08Z",
+     "source": "chat",
+     "project": null,
+     "context": "Codex紹介：近接とコンテナ・イベント表現を別符号化として整理したサーベイ",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-05T19:34:47Z",
+     "source": "chat",
+     "project": null,
+     "context": "既存研究ボード：storyline描画の3段の手順",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-05T21:17:38Z",
+     "source": "chat",
+     "project": null,
+     "context": "EuroVis 2026 の Storyline の論文はこの総説のみ",
+     "url": null
+    },
+    {
+     "at": "2026-12-06T04:53:40Z",
+     "source": "chat",
+     "project": "Storyline AI",
+     "context": "間隔を目的にした研究は2件のみ、近接の原理",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-09T07:13:31Z",
+     "source": "chat",
+     "project": null,
+     "context": "修論の課題案で関連研究サーベイとして引用",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-09T07:24:58Z",
+     "source": "chat",
+     "project": "修士論文",
+     "context": "差分表[1]：最適化の目的の分類に粒度間の一貫性がないことを本文で確認",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-11T06:50:02Z",
+     "source": "chat",
+     "project": null,
+     "context": "第1章：読みやすさの前提が未検証と書く総説",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-11T07:09:57Z",
+     "source": "chat",
+     "project": null,
+     "context": "第1章：総説の正式な題名（S. Di Bartolomeo ほか、CGF 2026）",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-11T08:50:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "修論の文献事例一覧（時間軸の横幅・近接の設計）の元の総説",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-11T10:11:01Z",
+     "source": "chat",
+     "project": null,
+     "context": "修論1.4既存研究の紹介順の根拠としたサーベイ",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-17T11:13:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline のサーベイ。場所の符号化の分類を確かめた",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-18T23:02:50Z",
+     "source": "chat",
+     "project": "storyline-vlm",
+     "context": "文献担当の定期調査（12-11）の候補",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-23T03:58:55Z",
+     "source": "chat",
+     "project": null,
+     "context": "新規性の確認：最適化の目的の分類に粒度間の一貫性が無いこと",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-23T22:06:40Z",
+     "source": "chat",
+     "project": null,
+     "context": "交差・wiggle の少なさの効果は未検証と明記",
+     "url": null
+    },
+    {
+     "at": "2026-12-25T17:29:10Z",
+     "source": "chat",
+     "project": "storyline-line-motion-meaning",
+     "context": "新規性の確認：評価の節と結論を読み直し。交差・wiggle の効果は未検証と明記",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-25T17:30:12Z",
+     "source": "chat",
+     "project": "master-thesis",
+     "context": "2026年のサーベイ。人物数による煩雑さを扱う手法は少数との記述",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-25T17:39:59Z",
+     "source": "chat",
+     "project": "master-thesis",
+     "context": "5章と6章を本文確認。人物選択は課題に挙がらず、対話操作と規模が未解決と記述",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-25T17:58:35Z",
+     "source": "chat",
+     "project": "storyline-line-motion-meaning",
+     "context": "4.4 節：利用者実験で使われる課題の種類。結論：利用者の課題に基づく評価が今後の課題",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-25T20:30:02Z",
+     "source": "chat",
+     "project": null,
+     "context": "藤田先生への答え方：交差・wiggle の削減が理解を助けるかは未検証という結論を根拠に使用（本文確認）",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-25T20:31:19Z",
+     "source": "chat",
+     "project": "storyline-line-motion-meaning",
+     "context": "本文確認（3.1.2 節）。wiggle は総数と総高さで定義。少ないほど読みやすいと仮定されていると記述",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    },
+    {
+     "at": "2026-12-26T17:21:21Z",
+     "source": "chat",
+     "project": "storyline-person-selection",
+     "context": "人数による煩雑さへの対処が少数と述べる根拠。本文確認",
+     "url": "https://doi.org/10.1111/cgf.70499"
+    }
+   ],
+   "title": "The\n Story(line)\n So Far: A Survey on Storyline Visualization",
+   "authors": [
+    "S. Di Bartolomeo",
+    "A. Dobler",
+    "V. Filipov",
+    "M. Nöllenburg",
+    "H. Ehlers"
+   ],
+   "year": 2026,
+   "venue": "Computer graphics forum (Print)",
+   "abstract": "\n Storyline visualizations model narratives as temporal networks, using x‐monotone lines to represent entities and their interactions over time. This technique offers an intuitive way to reveal structural patterns over time, such as character co‐occurrence and narrative flow. Storylines represent a visualization approach with growing interest from the visualization community and applications in diverse contexts. Researchers have developed various layout algorithms and formalized a set of optimization objectives with the goal of automating their generation and balancing their readability, graph aesthetics, and efficiency. These methods vary in their algorithmic formulations and implementations as well as the visual elements they support, such as labels, grouping, or continuity preservation across time. This state‐of‐the‐art report maps the current landscape of storyline visualization approaches, with a specific focus on the visual structures, optimization objectives, and the characteristic of the layout algorithms that generate these.",
+   "tldr": "This state‐of‐the‐art report maps the current landscape of storyline visualization approaches, with a specific focus on the visual structures, optimization objectives, and the characteristic of the layout algorithms that generate these.",
+   "citationCount": 1,
+   "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/cgf.70499",
+   "url": "https://www.semanticscholar.org/paper/584c01df65dc14b6a7f9f3ecfd72e5d9417e89db",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "584c01df65dc14b6a7f9f3ecfd72e5d9417e89db",
+    "doi": "10.1111/cgf.70499"
+   },
+   "key": "doi:10.1111/cgf.70499",
+   "verified": true,
+   "firstSeen": "2026-09-29T20:50:20Z",
+   "lastSeen": "2026-12-26T17:21:21Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-25T19:42:26Z",
+     "source": "chat",
+     "project": "master-thesis",
+     "context": "新規性審査で発見。動的ネットワークの関心度。人物選択の比較手法の候補。要約のみ",
+     "url": "https://doi.org/10.1109/tvcg.2013.109"
+    },
+    {
+     "at": "2026-12-26T17:21:21Z",
+     "source": "chat",
+     "project": "storyline-person-selection",
+     "context": "動的ネットワークの関心度で選ぶ。人物選択の先行研究",
+     "url": "https://doi.org/10.1109/tvcg.2013.109"
+    }
+   ],
+   "title": "A Modular Degree-of-Interest Specification for the Visual Analysis of Large Dynamic Networks",
+   "authors": [
+    "J. Abello",
+    "S. Hadlak",
+    "H. Schumann",
+    "Hans-Jörg Schulz"
+   ],
+   "year": 2014,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 40,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/9b4bdab7a4d4a04032a0eeb7fd402a1703ed57fc",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "9b4bdab7a4d4a04032a0eeb7fd402a1703ed57fc",
+    "doi": "10.1109/tvcg.2013.109"
+   },
+   "key": "doi:10.1109/tvcg.2013.109",
+   "verified": true,
+   "firstSeen": "2026-12-25T19:42:26Z",
+   "lastSeen": "2026-12-26T17:21:21Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-25T19:42:26Z",
+     "source": "chat",
+     "project": "master-thesis",
+     "context": "新規性審査で発見。知覚モデルを目的に入れた標本の選択。選択手法の目的関数の先行例。要旨のみ",
+     "url": "https://arxiv.org/abs/2504.20369"
+    },
+    {
+     "at": "2026-12-26T17:21:21Z",
+     "source": "chat",
+     "project": "storyline-person-selection",
+     "context": "知覚モデルを目的に入れた標本の選択。人物選択の先行研究",
+     "url": "https://arxiv.org/abs/2504.20369"
+    }
+   ],
+   "title": "Perception-Augmented Databases for Effective Visual Analytics",
+   "authors": [
+    "Zafeiria Moumoulidou",
+    "Hamza Elhamdadi",
+    "Redwan Ahmed Rizvee",
+    "Ke Yang",
+    "Subrata Mitra",
+    "Cindy Xiong Bearfield",
+    "Alexandra Meliou"
+   ],
+   "year": 2025,
+   "venue": "arXiv",
+   "abstract": "Analysts often use sampling in visual exploration to overcome the computational and perceptual bottlenecks of working with massive datasets. Yet, existing sampling methods optimize for statistical or geometric data properties, without explicit consideration for how humans perceive a visualization. We propose perception-augmented databases: a database framework that stores perceptual models of data as precomputed metadata and exposes a new query operator---perception-aware sampling---that selects subsets optimized for how humans visually perceive the result. We make the following contributions: (1) We introduce perception-augmented databases and design PAwS, a perception-aware sampling operator for scatterplot visualizations that leverages saliency maps---a computer vision tool for predicting areas of visual attention---combined with density and coverage objectives. (2) We design ApproPAwS: a fast approximate visualization method that works directly over a perception-aware compressed synopsis of the data, achieving up to 100x speed-ups with minimal loss in visual fidelity, and without accessing the underlying data at query time. (3) We contribute a perceptual similarity metric that evaluates the quality of a sample by comparing its saliency map to that of the original dataset, a novel evaluation methodology, applicable to any sampling method for scatterplots. (4) Our extensive experimental evaluation over datasets up to 3.5M points demonstrates that our methods consistently outperform five state-of-the-art sampling algorithms. A user study confirms that PAwS samples are preferred by humans, validating our quantitative findings.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2504.20369",
+   "url": "https://arxiv.org/abs/2504.20369",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2504.20369"
+   },
+   "key": "arxiv:2504.20369",
+   "verified": true,
+   "firstSeen": "2026-12-25T19:42:26Z",
+   "lastSeen": "2026-12-26T17:21:21Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-25T18:01:25Z",
+     "source": "chat",
+     "project": "master-thesis",
+     "context": "状態系列から被覆率を満たす代表系列を選ぶ（TraMineR）。代表選択案の最近接。要旨のみ",
+     "url": null
+    },
+    {
+     "at": "2026-12-25T18:02:18Z",
+     "source": "chat",
+     "project": "master-thesis",
+     "context": "本文確認。代表系列を被覆率で選ぶ。系列は独立に扱い、同時に同じ状態にいた関係は基準にない。読み取り実験なし",
+     "url": "https://doi.org/10.5220/0002300400620069"
+    },
+    {
+     "at": "2026-12-26T17:21:21Z",
+     "source": "chat",
+     "project": "storyline-person-selection",
+     "context": "代表系列を被覆率で選ぶ。人物選択の先行研究",
+     "url": "https://doi.org/10.5220/0002300400620069"
+    }
+   ],
+   "title": "Summarizing Sets of Categorical Sequences - Selecting and Visualizing Representative Sequences",
+   "authors": [
+    "A. Gabadinho",
+    "G. Ritschard",
+    "M. Studer",
+    "Nicolas S. Müller"
+   ],
+   "year": 2009,
+   "venue": "International Conference on Knowledge Discovery and Information Retrieval",
+   "abstract": "This paper is concerned with the summarization of a set of categorical sequence data. More specifically, the problem studied is the determination of the smallest possible number of representative sequences that ensure a given coverage of the whole set, i.e. that have together a given percentage of sequences in their neighborhood. The goal is to yield a representative set that exhibits the key features of the whole sequence data set and permits easy sounded interpretation. We propose an heuristic for determining the representative set that first builds a list of candidates using a representativeness score and then eliminates redundancy. We propose also a visualization tool for rendering the results and quality measures for evaluating them. The proposed tools have been implemented in TraMineR our R package for mining and visualizing sequence data and we demonstrate their efficiency on a real world example from social sciences. The methods are nonetheless by no way limited to social science data and should prove useful in many other domains.",
+   "tldr": "An heuristic for determining the representative set that first builds a list of candidates using a representativeness score and then eliminates redundancy is proposed and also a visualization tool for rendering the results and quality measures for evaluating them are proposed.",
+   "citationCount": 3,
+   "pdf": "https://doi.org/10.5220/0002300400620069",
+   "url": "https://www.semanticscholar.org/paper/7190d6d016078b0378745b2f231e8ee0de79c341",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "7190d6d016078b0378745b2f231e8ee0de79c341",
+    "doi": "10.5220/0002300400620069"
+   },
+   "key": "doi:10.5220/0002300400620069",
+   "verified": true,
+   "firstSeen": "2026-12-25T18:01:25Z",
+   "lastSeen": "2026-12-26T17:21:21Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:57:57Z",
+     "source": "chat",
+     "project": null,
+     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
+     "url": "https://doi.org/10.1109/BigData.2013.6691715"
+    },
+    {
+     "at": "2026-12-25T17:30:12Z",
+     "source": "chat",
+     "project": "master-thesis",
+     "context": "利用者が選んだ焦点ノードの周辺をStorylineで示す。人物選択案の最近接",
+     "url": null
+    },
+    {
+     "at": "2026-12-25T17:46:52Z",
+     "source": "chat",
+     "project": "master-thesis",
+     "context": "本文確認。焦点ノードは利用者が選び、文脈はグラフ距離の関連度で推薦。移動の類似は不使用",
+     "url": "https://doi.org/10.1109/bigdata.2013.6691715"
+    },
+    {
+     "at": "2026-12-26T17:21:21Z",
+     "source": "chat",
+     "project": "storyline-person-selection",
+     "context": "焦点の人物からの関連度で表示人物を選ぶ Storyline。人物選択の先行研究",
+     "url": "https://doi.org/10.1109/bigdata.2013.6691715"
+    }
+   ],
+   "title": "Egocentric storylines for visual analysis of large dynamic graphs",
+   "authors": [
+    "C. Muelder",
+    "Tarik Crnovrsanin",
+    "Arnaud Sallaberry",
+    "K. Ma"
+   ],
+   "year": 2013,
+   "venue": "BigData Congress [Services Society]",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 20,
+   "pdf": "https://hal-lirmm.ccsd.cnrs.fr/lirmm-01275387v1/file/muelder_al_2013.pdf",
+   "url": "https://www.semanticscholar.org/paper/a7ae1e446dc0fa122f826efe60178c6afd383873",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "a7ae1e446dc0fa122f826efe60178c6afd383873",
+    "doi": "10.1109/bigdata.2013.6691715"
+   },
+   "key": "doi:10.1109/bigdata.2013.6691715",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:57:57Z",
+   "lastSeen": "2026-12-26T17:21:21Z",
+   "matchedByTitle": true
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-26T17:21:21Z",
+     "source": "chat",
+     "project": "storyline-person-selection",
+     "context": "線を K 本選ぶ先行研究。網羅度と線の交わりを目的に入れる。本文確認",
+     "url": "https://www.erichorvitz.com/trains_of_thought.pdf"
+    }
+   ],
+   "title": "Trains of thought: generating information maps",
+   "authors": [
+    "Dafna Shahaf",
+    "Carlos Guestrin",
+    "E. Horvitz"
+   ],
+   "year": 2012,
+   "venue": "The Web Conference",
+   "abstract": null,
+   "tldr": "This work proposes a methodology for creating structured summaries of information, which is able to produce maps which help users acquire knowledge efficiently and integrates user interaction into the framework, allowing users to alter the maps to better reflect their interests.",
+   "citationCount": 148,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/fd1d40a9428fa25d651bbe875d2e8dc1a69143e0",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "fd1d40a9428fa25d651bbe875d2e8dc1a69143e0",
+    "doi": "10.1145/2187836.2187957"
+   },
+   "key": "doi:10.1145/2187836.2187957",
+   "verified": true,
+   "firstSeen": "2026-12-26T17:21:21Z",
+   "lastSeen": "2026-12-26T17:21:21Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-26T17:21:21Z",
+     "source": "chat",
+     "project": "storyline-person-selection",
+     "context": "動的ネットワークを重要度で絞って描く。人物選択の近接研究",
+     "url": null
+    }
+   ],
+   "title": "EgoNetCloud: Event-based egocentric dynamic network visualization",
+   "authors": [
+    "Qingsong Liu",
+    "Y. Hu",
+    "Lei Shi",
+    "Xinzhu Mu",
+    "Yutao Zhang",
+    "Jie Tang"
+   ],
+   "year": 2015,
+   "venue": "IEEE Conference on Visual Analytics Science and Technology",
+   "abstract": "Event-based egocentric dynamic networks are an important class of networks widely seen in many domains. In this paper, we present a visual analytics approach for these networks by combining data-driven network simplifications with a novel visualization design - EgoNetCloud. In particular, an integrated data processing pipeline is proposed to prune, compress and filter the networks into smaller but salient abstractions. To accommodate the simplified network into the visual design, we introduce a constrained graph layout algorithm on the dynamic network. Through a real-life case study as well as conversations with the domain expert, we demonstrate the effectiveness of the EgoNetCloud design and system in completing analysis tasks on event-based dynamic networks. The user study comparing EgoNetCloud with a working system on academic search confirms the effectiveness and convenience of our visual analytics based approach.",
+   "tldr": null,
+   "citationCount": 35,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/ed22e7a19400dbf3c47861c57596ec159f1ac4bf",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "ed22e7a19400dbf3c47861c57596ec159f1ac4bf",
+    "doi": "10.1109/vast.2015.7347632"
+   },
+   "key": "doi:10.1109/vast.2015.7347632",
+   "verified": true,
+   "firstSeen": "2026-12-26T17:21:21Z",
+   "lastSeen": "2026-12-26T17:21:21Z"
   },
   {
    "refs": [
@@ -1896,238 +2402,6 @@
   {
    "refs": [
     {
-     "at": "2026-09-29T20:50:20Z",
-     "source": "chat",
-     "project": null,
-     "context": "ストーリーライン可視化の最新サーベイ（CGF 2026）として紹介",
-     "url": null
-    },
-    {
-     "at": "2026-09-29T21:07:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の最新サーベイ（2026）。文献全体の地図として",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-01T15:59:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査の土台（EuroVis 2026 STAR、53本を分類）",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-02T10:10:42Z",
-     "source": "chat",
-     "project": "Storyline可視化",
-     "context": "セッション用語・階層・粒度の整理に使ったサーベイ",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-02T14:27:42Z",
-     "source": "chat",
-     "project": "Storyline研究",
-     "context": "Storylineサーベイ。Stratilineを安定性の例として紹介",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-03T08:15:55Z",
-     "source": "chat",
-     "project": null,
-     "context": "起案者から受け取った総説PDF。手法の分類の元",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-03T11:13:51Z",
-     "source": "chat",
-     "project": null,
-     "context": "近さが social な関係も表すと書く。Spacing と Proximity の目的の区別",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-03T12:23:52Z",
-     "source": "chat",
-     "project": null,
-     "context": "序論の下書きで、交差最小化の前提が未検証である根拠に引用",
-     "url": null
-    },
-    {
-     "at": "2026-12-04T03:44:16Z",
-     "source": "chat",
-     "project": null,
-     "context": "storylineの最適化手法の整理（サーベイ）",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-05T15:39:08Z",
-     "source": "chat",
-     "project": null,
-     "context": "Codex紹介：近接とコンテナ・イベント表現を別符号化として整理したサーベイ",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-05T19:34:47Z",
-     "source": "chat",
-     "project": null,
-     "context": "既存研究ボード：storyline描画の3段の手順",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-05T21:17:38Z",
-     "source": "chat",
-     "project": null,
-     "context": "EuroVis 2026 の Storyline の論文はこの総説のみ",
-     "url": null
-    },
-    {
-     "at": "2026-12-06T04:53:40Z",
-     "source": "chat",
-     "project": "Storyline AI",
-     "context": "間隔を目的にした研究は2件のみ、近接の原理",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-09T07:13:31Z",
-     "source": "chat",
-     "project": null,
-     "context": "修論の課題案で関連研究サーベイとして引用",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-09T07:24:58Z",
-     "source": "chat",
-     "project": "修士論文",
-     "context": "差分表[1]：最適化の目的の分類に粒度間の一貫性がないことを本文で確認",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-11T06:50:02Z",
-     "source": "chat",
-     "project": null,
-     "context": "第1章：読みやすさの前提が未検証と書く総説",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-11T07:09:57Z",
-     "source": "chat",
-     "project": null,
-     "context": "第1章：総説の正式な題名（S. Di Bartolomeo ほか、CGF 2026）",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-11T08:50:52Z",
-     "source": "chat",
-     "project": null,
-     "context": "修論の文献事例一覧（時間軸の横幅・近接の設計）の元の総説",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-11T10:11:01Z",
-     "source": "chat",
-     "project": null,
-     "context": "修論1.4既存研究の紹介順の根拠としたサーベイ",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-17T11:13:52Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline のサーベイ。場所の符号化の分類を確かめた",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-18T23:02:50Z",
-     "source": "chat",
-     "project": "storyline-vlm",
-     "context": "文献担当の定期調査（12-11）の候補",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-23T03:58:55Z",
-     "source": "chat",
-     "project": null,
-     "context": "新規性の確認：最適化の目的の分類に粒度間の一貫性が無いこと",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-23T22:06:40Z",
-     "source": "chat",
-     "project": null,
-     "context": "交差・wiggle の少なさの効果は未検証と明記",
-     "url": null
-    },
-    {
-     "at": "2026-12-25T17:29:10Z",
-     "source": "chat",
-     "project": "storyline-line-motion-meaning",
-     "context": "新規性の確認：評価の節と結論を読み直し。交差・wiggle の効果は未検証と明記",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-25T17:30:12Z",
-     "source": "chat",
-     "project": "master-thesis",
-     "context": "2026年のサーベイ。人物数による煩雑さを扱う手法は少数との記述",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-25T17:39:59Z",
-     "source": "chat",
-     "project": "master-thesis",
-     "context": "5章と6章を本文確認。人物選択は課題に挙がらず、対話操作と規模が未解決と記述",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-25T17:58:35Z",
-     "source": "chat",
-     "project": "storyline-line-motion-meaning",
-     "context": "4.4 節：利用者実験で使われる課題の種類。結論：利用者の課題に基づく評価が今後の課題",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-25T20:30:02Z",
-     "source": "chat",
-     "project": null,
-     "context": "藤田先生への答え方：交差・wiggle の削減が理解を助けるかは未検証という結論を根拠に使用（本文確認）",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    },
-    {
-     "at": "2026-12-25T20:31:19Z",
-     "source": "chat",
-     "project": "storyline-line-motion-meaning",
-     "context": "本文確認（3.1.2 節）。wiggle は総数と総高さで定義。少ないほど読みやすいと仮定されていると記述",
-     "url": "https://doi.org/10.1111/cgf.70499"
-    }
-   ],
-   "title": "The\n Story(line)\n So Far: A Survey on Storyline Visualization",
-   "authors": [
-    "S. Di Bartolomeo",
-    "A. Dobler",
-    "V. Filipov",
-    "M. Nöllenburg",
-    "H. Ehlers"
-   ],
-   "year": 2026,
-   "venue": "Computer graphics forum (Print)",
-   "abstract": "\n Storyline visualizations model narratives as temporal networks, using x‐monotone lines to represent entities and their interactions over time. This technique offers an intuitive way to reveal structural patterns over time, such as character co‐occurrence and narrative flow. Storylines represent a visualization approach with growing interest from the visualization community and applications in diverse contexts. Researchers have developed various layout algorithms and formalized a set of optimization objectives with the goal of automating their generation and balancing their readability, graph aesthetics, and efficiency. These methods vary in their algorithmic formulations and implementations as well as the visual elements they support, such as labels, grouping, or continuity preservation across time. This state‐of‐the‐art report maps the current landscape of storyline visualization approaches, with a specific focus on the visual structures, optimization objectives, and the characteristic of the layout algorithms that generate these.",
-   "tldr": "This state‐of‐the‐art report maps the current landscape of storyline visualization approaches, with a specific focus on the visual structures, optimization objectives, and the characteristic of the layout algorithms that generate these.",
-   "citationCount": 1,
-   "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/cgf.70499",
-   "url": "https://www.semanticscholar.org/paper/584c01df65dc14b6a7f9f3ecfd72e5d9417e89db",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "584c01df65dc14b6a7f9f3ecfd72e5d9417e89db",
-    "doi": "10.1111/cgf.70499"
-   },
-   "key": "doi:10.1111/cgf.70499",
-   "verified": true,
-   "firstSeen": "2026-09-29T20:50:20Z",
-   "lastSeen": "2026-12-25T20:31:19Z"
-  },
-  {
-   "refs": [
-    {
      "at": "2026-12-25T20:28:43Z",
      "source": "chat",
      "project": "storyline-line-motion-meaning",
@@ -2510,40 +2784,6 @@
      "at": "2026-12-25T19:42:26Z",
      "source": "chat",
      "project": "master-thesis",
-     "context": "新規性審査で発見。動的ネットワークの関心度。人物選択の比較手法の候補。要約のみ",
-     "url": "https://doi.org/10.1109/tvcg.2013.109"
-    }
-   ],
-   "title": "A Modular Degree-of-Interest Specification for the Visual Analysis of Large Dynamic Networks",
-   "authors": [
-    "J. Abello",
-    "S. Hadlak",
-    "H. Schumann",
-    "Hans-Jörg Schulz"
-   ],
-   "year": 2014,
-   "venue": "IEEE Transactions on Visualization and Computer Graphics",
-   "abstract": null,
-   "tldr": null,
-   "citationCount": 40,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/9b4bdab7a4d4a04032a0eeb7fd402a1703ed57fc",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "9b4bdab7a4d4a04032a0eeb7fd402a1703ed57fc",
-    "doi": "10.1109/tvcg.2013.109"
-   },
-   "key": "doi:10.1109/tvcg.2013.109",
-   "verified": true,
-   "firstSeen": "2026-12-25T19:42:26Z",
-   "lastSeen": "2026-12-25T19:42:26Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-25T19:42:26Z",
-     "source": "chat",
-     "project": "master-thesis",
      "context": "新規性審査で発見。サンプリングは群の構造を強める。部分集合が全体を代表する前提への反証。要約のみ",
      "url": "https://arxiv.org/abs/1504.03097"
     }
@@ -2604,42 +2844,6 @@
     "arxiv": "2607.25121"
    },
    "key": "arxiv:2607.25121",
-   "verified": true,
-   "firstSeen": "2026-12-25T19:42:26Z",
-   "lastSeen": "2026-12-25T19:42:26Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-25T19:42:26Z",
-     "source": "chat",
-     "project": "master-thesis",
-     "context": "新規性審査で発見。知覚モデルを目的に入れた標本の選択。選択手法の目的関数の先行例。要旨のみ",
-     "url": "https://arxiv.org/abs/2504.20369"
-    }
-   ],
-   "title": "Perception-Augmented Databases for Effective Visual Analytics",
-   "authors": [
-    "Zafeiria Moumoulidou",
-    "Hamza Elhamdadi",
-    "Redwan Ahmed Rizvee",
-    "Ke Yang",
-    "Subrata Mitra",
-    "Cindy Xiong Bearfield",
-    "Alexandra Meliou"
-   ],
-   "year": 2025,
-   "venue": "arXiv",
-   "abstract": "Analysts often use sampling in visual exploration to overcome the computational and perceptual bottlenecks of working with massive datasets. Yet, existing sampling methods optimize for statistical or geometric data properties, without explicit consideration for how humans perceive a visualization. We propose perception-augmented databases: a database framework that stores perceptual models of data as precomputed metadata and exposes a new query operator---perception-aware sampling---that selects subsets optimized for how humans visually perceive the result. We make the following contributions: (1) We introduce perception-augmented databases and design PAwS, a perception-aware sampling operator for scatterplot visualizations that leverages saliency maps---a computer vision tool for predicting areas of visual attention---combined with density and coverage objectives. (2) We design ApproPAwS: a fast approximate visualization method that works directly over a perception-aware compressed synopsis of the data, achieving up to 100x speed-ups with minimal loss in visual fidelity, and without accessing the underlying data at query time. (3) We contribute a perceptual similarity metric that evaluates the quality of a sample by comparing its saliency map to that of the original dataset, a novel evaluation methodology, applicable to any sampling method for scatterplots. (4) Our extensive experimental evaluation over datasets up to 3.5M points demonstrates that our methods consistently outperform five state-of-the-art sampling algorithms. A user study confirms that PAwS samples are preferred by humans, validating our quantitative findings.",
-   "tldr": null,
-   "citationCount": null,
-   "pdf": "https://arxiv.org/pdf/2504.20369",
-   "url": "https://arxiv.org/abs/2504.20369",
-   "metaSource": "arxiv",
-   "ids": {
-    "arxiv": "2504.20369"
-   },
-   "key": "arxiv:2504.20369",
    "verified": true,
    "firstSeen": "2026-12-25T19:42:26Z",
    "lastSeen": "2026-12-25T19:42:26Z"
@@ -3630,48 +3834,6 @@
      "at": "2026-12-25T18:01:25Z",
      "source": "chat",
      "project": "master-thesis",
-     "context": "状態系列から被覆率を満たす代表系列を選ぶ（TraMineR）。代表選択案の最近接。要旨のみ",
-     "url": null
-    },
-    {
-     "at": "2026-12-25T18:02:18Z",
-     "source": "chat",
-     "project": "master-thesis",
-     "context": "本文確認。代表系列を被覆率で選ぶ。系列は独立に扱い、同時に同じ状態にいた関係は基準にない。読み取り実験なし",
-     "url": "https://doi.org/10.5220/0002300400620069"
-    }
-   ],
-   "title": "Summarizing Sets of Categorical Sequences - Selecting and Visualizing Representative Sequences",
-   "authors": [
-    "A. Gabadinho",
-    "G. Ritschard",
-    "M. Studer",
-    "Nicolas S. Müller"
-   ],
-   "year": 2009,
-   "venue": "International Conference on Knowledge Discovery and Information Retrieval",
-   "abstract": "This paper is concerned with the summarization of a set of categorical sequence data. More specifically, the problem studied is the determination of the smallest possible number of representative sequences that ensure a given coverage of the whole set, i.e. that have together a given percentage of sequences in their neighborhood. The goal is to yield a representative set that exhibits the key features of the whole sequence data set and permits easy sounded interpretation. We propose an heuristic for determining the representative set that first builds a list of candidates using a representativeness score and then eliminates redundancy. We propose also a visualization tool for rendering the results and quality measures for evaluating them. The proposed tools have been implemented in TraMineR our R package for mining and visualizing sequence data and we demonstrate their efficiency on a real world example from social sciences. The methods are nonetheless by no way limited to social science data and should prove useful in many other domains.",
-   "tldr": "An heuristic for determining the representative set that first builds a list of candidates using a representativeness score and then eliminates redundancy is proposed and also a visualization tool for rendering the results and quality measures for evaluating them are proposed.",
-   "citationCount": 3,
-   "pdf": "https://doi.org/10.5220/0002300400620069",
-   "url": "https://www.semanticscholar.org/paper/7190d6d016078b0378745b2f231e8ee0de79c341",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "7190d6d016078b0378745b2f231e8ee0de79c341",
-    "doi": "10.5220/0002300400620069"
-   },
-   "key": "doi:10.5220/0002300400620069",
-   "verified": true,
-   "firstSeen": "2026-12-25T18:01:25Z",
-   "lastSeen": "2026-12-25T18:02:18Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-25T18:01:25Z",
-     "source": "chat",
-     "project": "master-thesis",
      "context": "軌跡群の代表軌跡を示して煩雑さを減らす。代表選択の先行研究。要旨のみ",
      "url": "https://arxiv.org/abs/1501.01822"
     }
@@ -3832,55 +3994,6 @@
    ],
    "firstSeen": "2026-12-11T08:50:53Z",
    "lastSeen": "2026-12-25T17:58:35Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-03T11:57:57Z",
-     "source": "chat",
-     "project": null,
-     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
-     "url": "https://doi.org/10.1109/BigData.2013.6691715"
-    },
-    {
-     "at": "2026-12-25T17:30:12Z",
-     "source": "chat",
-     "project": "master-thesis",
-     "context": "利用者が選んだ焦点ノードの周辺をStorylineで示す。人物選択案の最近接",
-     "url": null
-    },
-    {
-     "at": "2026-12-25T17:46:52Z",
-     "source": "chat",
-     "project": "master-thesis",
-     "context": "本文確認。焦点ノードは利用者が選び、文脈はグラフ距離の関連度で推薦。移動の類似は不使用",
-     "url": "https://doi.org/10.1109/bigdata.2013.6691715"
-    }
-   ],
-   "title": "Egocentric storylines for visual analysis of large dynamic graphs",
-   "authors": [
-    "C. Muelder",
-    "Tarik Crnovrsanin",
-    "Arnaud Sallaberry",
-    "K. Ma"
-   ],
-   "year": 2013,
-   "venue": "BigData Congress [Services Society]",
-   "abstract": null,
-   "tldr": null,
-   "citationCount": 20,
-   "pdf": "https://hal-lirmm.ccsd.cnrs.fr/lirmm-01275387v1/file/muelder_al_2013.pdf",
-   "url": "https://www.semanticscholar.org/paper/a7ae1e446dc0fa122f826efe60178c6afd383873",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "a7ae1e446dc0fa122f826efe60178c6afd383873",
-    "doi": "10.1109/bigdata.2013.6691715"
-   },
-   "key": "doi:10.1109/bigdata.2013.6691715",
-   "verified": true,
-   "firstSeen": "2026-12-03T11:57:57Z",
-   "lastSeen": "2026-12-25T17:46:52Z",
-   "matchedByTitle": true
   },
   {
    "refs": [
