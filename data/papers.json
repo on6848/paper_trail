@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T12:27:04+00:00",
+ "updated": "2026-12-26T15:48:28+00:00",
  "papers": [
   {
    "refs": [
@@ -79,6 +79,13 @@
      "project": "storyline-interval-repair",
      "context": "場所の粒度の切り替えを今後の課題と明記。論文 B の動機の根拠",
      "url": "https://inria.hal.science/hal-03752409v1/document"
+    },
+    {
+     "at": "2026-12-26T15:47:35Z",
+     "source": "chat",
+     "project": "文豪の Storyline",
+     "context": "文豪92人の Storyline の問題点（縦の位置から地理は読めない点）",
+     "url": "https://doi.org/10.1109/tvcg.2022.3209480"
     }
    ],
    "title": "Geo-Storylines: Integrating Maps into Storyline Visualizations",
@@ -103,7 +110,541 @@
    "key": "doi:10.1109/tvcg.2022.3209480",
    "verified": true,
    "firstSeen": "2026-09-29T21:07:13Z",
-   "lastSeen": "2026-12-26T12:25:36Z"
+   "lastSeen": "2026-12-26T15:47:35Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-01T15:59:25Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（安定性を目的に含む階層型）",
+     "url": "https://doi.org/10.1016/j.cag.2025.104166"
+    },
+    {
+     "at": "2026-12-02T14:27:42Z",
+     "source": "chat",
+     "project": "Storyline研究",
+     "context": "原典確認：卒研の配置一貫性（anchor）との違いを比べた",
+     "url": "https://doi.org/10.1016/j.cag.2025.104166"
+    },
+    {
+     "at": "2026-12-11T08:50:53Z",
+     "source": "chat",
+     "project": null,
+     "context": "場所の並びを類似度で決める事例（総説経由）",
+     "url": "https://doi.org/10.1016/j.cag.2025.104166"
+    },
+    {
+     "at": "2026-12-17T11:13:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "場所を固定した行に置く Storyline の先行研究",
+     "url": "https://doi.org/10.1016/j.cag.2025.104166"
+    },
+    {
+     "at": "2026-12-23T03:58:55Z",
+     "source": "chat",
+     "project": null,
+     "context": "新規性の確認：絞り込み時の配置の安定性（総説の記述で確認）",
+     "url": "https://doi.org/10.1016/j.cag.2025.104166"
+    },
+    {
+     "at": "2026-12-25T17:39:59Z",
+     "source": "chat",
+     "project": "master-thesis",
+     "context": "サーベイ3.1節。フィルタや選択の変更時にレイアウトの変化を抑える安定性の目的",
+     "url": "https://doi.org/10.1016/j.cag.2025.104166"
+    },
+    {
+     "at": "2026-12-25T17:46:52Z",
+     "source": "chat",
+     "project": "master-thesis",
+     "context": "本文未入手（出版社版とSSRN版は取得不可）。内容はサーベイの記述のみ",
+     "url": "https://doi.org/10.1016/j.cag.2025.104166"
+    },
+    {
+     "at": "2026-12-25T19:42:26Z",
+     "source": "chat",
+     "project": "master-thesis",
+     "context": "新規性審査：人物のsignificanceを計算し操作で更新。本文は未入手のまま。新規性の判定の最大の留保",
+     "url": "https://doi.org/10.1016/j.cag.2025.104166"
+    },
+    {
+     "at": "2026-12-25T21:02:48Z",
+     "source": "chat",
+     "project": "storyline-line-motion-meaning",
+     "context": "要旨と検索結果のみ確認。場所を y 軸に割り当て、順序は人の移動から決める。地理の順かは未確認",
+     "url": "https://doi.org/10.1016/j.cag.2025.104166"
+    },
+    {
+     "at": "2026-12-25T21:07:45Z",
+     "source": "chat",
+     "project": "storyline-line-motion-meaning",
+     "context": "PDFで本文確認。y 軸の場所には固有の順序がないと述べ、人の移動から求めた論理的な距離で並べる。地理の順ではない",
+     "url": "https://doi.org/10.1016/j.cag.2025.104166"
+    },
+    {
+     "at": "2026-12-26T15:47:35Z",
+     "source": "chat",
+     "project": "文豪の Storyline",
+     "context": "文豪92人の Storyline の問題点（y 軸の場所の順に固有の意味がない点）",
+     "url": "https://doi.org/10.1016/j.cag.2025.104166"
+    }
+   ],
+   "title": "Stratiline: A visualization system based on stratified storyline",
+   "authors": [
+    "Mingdong Zhang",
+    "Li Chen",
+    "Junhai Yong"
+   ],
+   "year": 2025,
+   "venue": "Computers & graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 3,
+   "pdf": "https://doi.org/10.2139/ssrn.4835629",
+   "url": "https://www.semanticscholar.org/paper/b267a69dd8fc5e3e534560808af6c3dc357d22d0",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "b267a69dd8fc5e3e534560808af6c3dc357d22d0",
+    "doi": "10.1016/j.cag.2025.104166"
+   },
+   "key": "doi:10.1016/j.cag.2025.104166",
+   "verified": true,
+   "firstSeen": "2026-12-01T15:59:25Z",
+   "lastSeen": "2026-12-26T15:47:35Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-01T15:59:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（波打ちの3指標をLP/QPで比較）",
+     "url": "https://arxiv.org/abs/2508.19802"
+    },
+    {
+     "at": "2026-12-02T18:21:25Z",
+     "source": "chat",
+     "project": "Storyline研究",
+     "context": "時間軸可変の案：最も近い先行研究。縦の動きの量をLP/QPで最小化、線の引き方も提案（本文未読）",
+     "url": "https://arxiv.org/abs/2508.19802"
+    },
+    {
+     "at": "2026-12-02T21:15:00Z",
+     "source": "chat",
+     "project": null,
+     "context": "揺れ最小化で線が直線＋角になる傾向の比較先",
+     "url": "https://arxiv.org/abs/2508.19802"
+    },
+    {
+     "at": "2026-12-03T08:01:56Z",
+     "source": "chat",
+     "project": null,
+     "context": "NarratiViz。並び固定でwiggle最適、HiGHSで無料",
+     "url": "https://arxiv.org/abs/2508.19802"
+    },
+    {
+     "at": "2026-12-05T15:39:08Z",
+     "source": "chat",
+     "project": null,
+     "context": "Codex指摘：NarratiVizの主論文。復帰位置を揺れ最小化に組み込む参考",
+     "url": "https://arxiv.org/abs/2508.19802"
+    },
+    {
+     "at": "2026-12-06T04:53:40Z",
+     "source": "chat",
+     "project": "Storyline AI",
+     "context": "時刻の幅を移動量と曲率半径から決める方法",
+     "url": "https://arxiv.org/abs/2508.19802"
+    },
+    {
+     "at": "2026-12-09T07:24:58Z",
+     "source": "chat",
+     "project": "修士論文",
+     "context": "差分表[9]：揺れの最適化。一つの図の質のみ",
+     "url": "https://arxiv.org/abs/2508.19802"
+    },
+    {
+     "at": "2026-12-11T06:50:02Z",
+     "source": "chat",
+     "project": null,
+     "context": "第1章の既存研究：NarratiViz",
+     "url": "https://arxiv.org/abs/2508.19802"
+    },
+    {
+     "at": "2026-12-11T08:50:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "time step 間の横幅の LP と (Δ,Δ')-nice の間隔の事例",
+     "url": "https://arxiv.org/abs/2508.19802"
+    },
+    {
+     "at": "2026-12-11T10:11:01Z",
+     "source": "chat",
+     "project": null,
+     "context": "修論1.4既存研究：原典で結論の利用者評価の欠如を確認",
+     "url": "https://arxiv.org/abs/2508.19802"
+    },
+    {
+     "at": "2026-12-18T23:02:50Z",
+     "source": "chat",
+     "project": "storyline-vlm",
+     "context": "文献担当の定期調査（12-14）の候補",
+     "url": "https://arxiv.org/abs/2508.19802"
+    },
+    {
+     "at": "2026-12-20T01:40:27Z",
+     "source": "chat",
+     "project": "storyline",
+     "context": "人の行を固定する案の新規性の点検で、最も近い先行研究として出た",
+     "url": "https://doi.org/10.4230/lipics.gd.2025.39"
+    },
+    {
+     "at": "2026-12-21T20:39:07Z",
+     "source": "chat",
+     "project": null,
+     "context": "解説ページの図3で線の不要な歪みを直した際、wiggle 最小化の根拠として引用",
+     "url": "https://arxiv.org/abs/2508.19802"
+    },
+    {
+     "at": "2026-12-25T20:31:19Z",
+     "source": "chat",
+     "project": "storyline-line-motion-meaning",
+     "context": "本文確認。wiggle の 3 指標は全ての上下動を区別せず合計する。読みやすさへの効果の利用者評価はないと明記",
+     "url": "https://arxiv.org/abs/2508.19802"
+    },
+    {
+     "at": "2026-12-26T15:47:35Z",
+     "source": "chat",
+     "project": "文豪の Storyline",
+     "context": "文豪92人の Storyline の問題点（上下動の量と読みやすさの関係は未評価）",
+     "url": "https://arxiv.org/abs/2508.19802"
+    }
+   ],
+   "title": "Optimizing Wiggle in Storylines",
+   "authors": [
+    "A. Dobler",
+    "Tim Hegemann",
+    "M. Nöllenburg",
+    "A. Wolff"
+   ],
+   "year": 2025,
+   "venue": "International Symposium Graph Drawing and Network Visualization",
+   "abstract": "A storyline visualization shows interactions between characters over time. Each character is represented by an x-monotone curve. Time is mapped to the x-axis, and groups of characters that interact at a particular point $t$ in time must be ordered consecutively in the y-dimension at $x=t$. The predominant objective in storyline optimization so far has been the minimization of crossings between (blocks of) characters. Building on this work, we investigate another important, but less studied quality criterion, namely the minimization of wiggle, i.e., the amount of vertical movement of the characters over time. Given a storyline instance together with an ordering of the characters at any point in time, we show that wiggle count minimization is NP-complete. In contrast, we provide algorithms based on mathematical programming to solve linear wiggle height minimization and quadratic wiggle height minimization efficiently. Finally, we introduce a new method for routing character curves that focuses on keeping distances between neighboring curves constant as long as they run in parallel. We have implemented our algorithms, and we conduct a case study that explores the differences between the three optimization objectives. We use existing benchmark data, but we also present a new use case for storylines, namely the visualization of rolling stock schedules in railway operation.",
+   "tldr": "This work investigates another important, but less studied quality criterion, namely the minimization of wiggle, i.e., the amount of vertical movement of the characters over time, and shows that wiggle count minimization is NP-complete.",
+   "citationCount": 3,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/56f0f9257d2e5cb699cdedd10e2dbd461f19e902",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "arxiv": "2508.19802",
+    "s2": "56f0f9257d2e5cb699cdedd10e2dbd461f19e902",
+    "doi": "10.48550/arxiv.2508.19802"
+   },
+   "key": "arxiv:2508.19802",
+   "verified": true,
+   "firstSeen": "2026-12-01T15:59:13Z",
+   "lastSeen": "2026-12-26T15:47:35Z",
+   "matchedByTitle": true
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-02T12:12:18Z",
+     "source": "chat",
+     "project": "storyline-vlm-reading",
+     "context": "近くの線があると線の追跡が崩れる。束の中の間隔の効き目の予想",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-03T06:43:12Z",
+     "source": "chat",
+     "project": null,
+     "context": "交差なしでも近い線へ乗り移る誤り。線の間隔とAIの読み取りの根拠",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-03T11:22:42Z",
+     "source": "chat",
+     "project": null,
+     "context": "横の相対（前後の time frame）には線をたどる必要。VLM はそこが弱い根拠",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-03T11:26:32Z",
+     "source": "chat",
+     "project": null,
+     "context": "本文で確認: 線の追跡は符号化器から崩れ、指示でも安定しない",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-03T12:23:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "序論の下書きで、隣の線へ乗り移る誤りとして引用",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-03T13:38:28Z",
+     "source": "chat",
+     "project": null,
+     "context": "pilot2 の画像と数値の差を視覚の損失と言い切れない根拠（隣の線への乗り移り）",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-03T13:48:02Z",
+     "source": "chat",
+     "project": null,
+     "context": "急所1: 画像の誤りが線の追跡の失敗か意味の取り違えかの切り分け",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-05T09:20:35Z",
+     "source": "chat",
+     "project": null,
+     "context": "近くの線へ乗り移る。色の近い線が誤りを増やす仕組みの候補",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-05T12:00:15Z",
+     "source": "chat",
+     "project": null,
+     "context": "色・近い線で線の追跡が崩れるか（色の関連研究）",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-05T12:11:28Z",
+     "source": "chat",
+     "project": "Storyline 近さの読み",
+     "context": "色ではなく近くの似た線が線の追跡を誤らせる根拠",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-05T19:34:47Z",
+     "source": "chat",
+     "project": null,
+     "context": "既存研究ボード：線の追跡と隣の線への乗り移り",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-09T12:23:01Z",
+     "source": "chat",
+     "project": null,
+     "context": "教授宛てメール：VLMの線の追跡の失敗を示す先行研究として引用",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-11T04:44:39Z",
+     "source": "chat",
+     "project": null,
+     "context": "近い線への乗り移り。Storyline の読みすぎ・黒線の確かめに関わる",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-11T05:05:18Z",
+     "source": "chat",
+     "project": null,
+     "context": "黒線でyesを取りこぼした結果と、線の追跡の失敗との関係（PROBE-TRACE の根拠）",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-11T05:31:34Z",
+     "source": "chat",
+     "project": null,
+     "context": "名前を各時刻に置くと白黒の見落としが消えた（線の特定が詰まり所）との対応",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-11T06:40:30Z",
+     "source": "chat",
+     "project": null,
+     "context": "近くの線へ乗り移る追跡誤り（線の追跡の段階）",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-11T08:47:45Z",
+     "source": "chat",
+     "project": null,
+     "context": "修論概要本の省略監査：線たどりの誤りの型の全列挙",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-11T09:34:00Z",
+     "source": "chat",
+     "project": null,
+     "context": "Ullman・Jolicoeur の二次確認元として引用一覧を確認",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-18T23:02:50Z",
+     "source": "chat",
+     "project": "storyline-vlm",
+     "context": "文献担当の定期調査（12-11）の候補",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-25T19:42:26Z",
+     "source": "chat",
+     "project": "master-thesis",
+     "context": "新規性審査で再確認。近くの線2本で100%→28%、解像度2倍でも回復せず。人物数の劣化の主張は漸進的",
+     "url": "https://arxiv.org/abs/2605.15672"
+    },
+    {
+     "at": "2026-12-26T15:47:35Z",
+     "source": "chat",
+     "project": "文豪の Storyline",
+     "context": "文豪92人の Storyline の読み取りの問題点（近くの線で追跡が崩れる根拠）",
+     "url": "https://arxiv.org/abs/2605.15672"
+    }
+   ],
+   "title": "VLMs Trace Without Tracking: Diagnosing Failures in Visual Path Following",
+   "authors": [
+    "Hyesoo Hong",
+    "Minsoo Kim",
+    "Wonje Jeung",
+    "Sangyeon Yoon",
+    "Dongjae Jeon",
+    "Albert No"
+   ],
+   "year": 2026,
+   "venue": "arXiv.org",
+   "abstract": "Vision-language models (VLMs) perform strongly on multimodal benchmarks, yet their ability to reliably follow continuous visual structure remains unclear. We focus on path following, a basic operation that requires following a selected path through successive visual continuations. Before considering complex factors such as crossings or overlaps, we first test whether current VLMs can robustly follow a simple continuous line under controlled settings that remove such confounds. Across frontier models, we find that tracing is already fragile, with this vulnerability manifesting as unstable path preservation in the presence of other nearby paths. Analysis of internal representations shows that information needed to determine the correct path continuation becomes weaker, with this degradation already emerging in the visual encoding stage. Common remedies do not resolve this weakness: model scaling provides limited improvement, additional reasoning provides uneven gains at substantial cost, and explicit tracing instructions fail to stabilize performance. The same path-preservation failures and sensitivity to nearby paths persist in visually richer and more realistic settings, suggesting that current VLMs lack a robust mechanism for following a selected path.",
+   "tldr": "This work tests whether current VLMs can robustly follow a simple continuous line under controlled settings that remove such confounds, and finds that tracing is already fragile, with this vulnerability manifesting as unstable path preservation in the presence of other nearby paths.",
+   "citationCount": 2,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/8da14db068281c65704a4d0c17d1cd7d2b8a3c6b",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "8da14db068281c65704a4d0c17d1cd7d2b8a3c6b",
+    "arxiv": "2605.15672",
+    "doi": "10.48550/arxiv.2605.15672"
+   },
+   "key": "arxiv:2605.15672",
+   "verified": true,
+   "firstSeen": "2026-12-02T12:12:18Z",
+   "lastSeen": "2026-12-26T15:47:35Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-01T15:59:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（多目的最適化と公平性。αの重み付けに近い）",
+     "url": "https://doi.org/10.1109/tvcg.2025.3634228"
+    },
+    {
+     "at": "2026-12-02T10:10:42Z",
+     "source": "chat",
+     "project": "Storyline可視化",
+     "context": "陣営(faction)を最適化に組み込む例。複数基準の比較",
+     "url": "https://doi.org/10.1109/tvcg.2025.3634228"
+    },
+    {
+     "at": "2026-12-03T08:01:56Z",
+     "source": "chat",
+     "project": null,
+     "context": "交差を厳密に最小化するILP。無料解法で基準にできるか",
+     "url": "https://doi.org/10.1109/tvcg.2025.3634228"
+    },
+    {
+     "at": "2026-12-03T10:37:06Z",
+     "source": "chat",
+     "project": null,
+     "context": "交差最小モードで線の高さをどう決めるか本文を読みたい（PDF依頼中）",
+     "url": "https://doi.org/10.1109/tvcg.2025.3634228"
+    },
+    {
+     "at": "2026-12-03T12:23:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "序論の下書きで、基準手法の1つとして引用",
+     "url": "https://doi.org/10.1109/tvcg.2025.3634228"
+    },
+    {
+     "at": "2026-12-04T03:44:16Z",
+     "source": "chat",
+     "project": null,
+     "context": "storylineの最適化手法の整理（多目的最適化）",
+     "url": "https://doi.org/10.1109/tvcg.2025.3634228"
+    },
+    {
+     "at": "2026-12-09T07:13:31Z",
+     "source": "chat",
+     "project": null,
+     "context": "修論の課題案で多目的最適化の関連研究として引用",
+     "url": "https://doi.org/10.1109/tvcg.2025.3634228"
+    },
+    {
+     "at": "2026-12-09T07:24:58Z",
+     "source": "chat",
+     "project": "修士論文",
+     "context": "差分表[10]：目的を切り替える多目的最適化。粒度間の項はない",
+     "url": "https://doi.org/10.1109/tvcg.2025.3634228"
+    },
+    {
+     "at": "2026-12-11T08:50:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "縦に隣り合う人物を等間隔とする事例（総説経由）",
+     "url": "https://doi.org/10.1109/tvcg.2025.3634228"
+    },
+    {
+     "at": "2026-12-20T00:10:28Z",
+     "source": "chat",
+     "project": "storyline-vlm",
+     "context": "文献担当の定期調査（2026-12-20）の候補",
+     "url": "https://doi.org/10.1109/TVCG.2025.3634228"
+    },
+    {
+     "at": "2026-12-25T17:39:59Z",
+     "source": "chat",
+     "project": "master-thesis",
+     "context": "サーベイ3.1節。focus modeで特定の人物群を優先する最適化。人物選択案の近接研究",
+     "url": null
+    },
+    {
+     "at": "2026-12-25T17:46:52Z",
+     "source": "chat",
+     "project": "master-thesis",
+     "context": "技術報告版で本文確認。焦点群は入力で与える。人物13〜46人。全員を描き、選択や絞り込みはなし",
+     "url": "https://doi.org/10.1109/tvcg.2025.3634228"
+    },
+    {
+     "at": "2026-12-26T15:47:35Z",
+     "source": "chat",
+     "project": "文豪の Storyline",
+     "context": "文豪92人の Storyline の問題点（既存研究の人物数13〜46人との比較）",
+     "url": "https://doi.org/10.1109/tvcg.2025.3634228"
+    }
+   ],
+   "title": "F2Stories: A Modular Framework for Multi-Objective Optimization of Storylines with a Focus on Fairness",
+   "authors": [
+    "Tommaso Piselli",
+    "G. Liotta",
+    "F. Montecchiani",
+    "M. Nöllenburg",
+    "Sara Di Bartolomeo"
+   ],
+   "year": 2025,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": "Storyline visualizations represent character interactions over time. When these characters belong to different groups, a new research question emerges: how can we balance optimization of readability across the groups while preserving the overall narrative structure of the story? Traditional algorithms that optimize global readability metrics (like minimizing crossings) can introduce quality biases between the different groups based on their cardinality and other aspects of the data. Visual consequences of these biases are: making characters of minority groups disproportionately harder to follow, and visually deprioritizing important characters when their curves become entangled with numerous secondary characters. We present F2Stories, a modular framework that addresses these challenges in storylines by offering three complementary optimization modes: (1) fairnessMode ensures that no group bears a disproportionate burden of visualization complexity regardless of their representation in the story; (2) focusMode allows prioritizing a group of characters while maintaining good readability for secondary characters; and (3) standardMode globally optimizes classical aesthetic metrics. Our approach is based on Mixed Integer Linear Programming (MILP), offering optimality guarantees, precise balancing of competing metrics through weighted objectives, and the flexibility to incorporate complex fairness concepts as additional constraints without the need to redesign the entire algorithm. We conducted an extensive experimental analysis to demonstrate how F2Stories enables more fair or focus group-prioritized storyline visualizations while maintaining adherence to established layout constraints. Our evaluation includes comprehensive results from a detailed case study that shows the effectiveness of our approach in real-world narrative contexts. An open access copy of this paper and all supplemental materials are available at osf.io/e2qvy.",
+   "tldr": "F2Stories is presented, a modular framework that addresses challenges in storylines by offering three complementary optimization modes: fairnessMode ensures that no group bears a disproportionate burden of visualization complexity regardless of their representation in the story; focusMode allows prioritizing a group of characters while maintaining good readability for secondary characters; and standardMode globally optimizes classical aesthetic metrics.",
+   "citationCount": 2,
+   "pdf": "https://ieeexplore.ieee.org/ielx8/2945/11373125/11262781.pdf?arnumber=11262781",
+   "url": "https://www.semanticscholar.org/paper/f46788476ecc0b299626af86fe25464fb3c9ff34",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "f46788476ecc0b299626af86fe25464fb3c9ff34",
+    "doi": "10.1109/tvcg.2025.3634228"
+   },
+   "key": "doi:10.1109/tvcg.2025.3634228",
+   "verified": true,
+   "firstSeen": "2026-12-01T15:59:13Z",
+   "lastSeen": "2026-12-26T15:47:35Z",
+   "matchedByTitle": true
   },
   {
    "refs": [
@@ -439,102 +980,6 @@
    "verified": true,
    "firstSeen": "2026-12-26T00:02:56Z",
    "lastSeen": "2026-12-26T00:02:56Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-01T15:59:25Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（安定性を目的に含む階層型）",
-     "url": "https://doi.org/10.1016/j.cag.2025.104166"
-    },
-    {
-     "at": "2026-12-02T14:27:42Z",
-     "source": "chat",
-     "project": "Storyline研究",
-     "context": "原典確認：卒研の配置一貫性（anchor）との違いを比べた",
-     "url": "https://doi.org/10.1016/j.cag.2025.104166"
-    },
-    {
-     "at": "2026-12-11T08:50:53Z",
-     "source": "chat",
-     "project": null,
-     "context": "場所の並びを類似度で決める事例（総説経由）",
-     "url": "https://doi.org/10.1016/j.cag.2025.104166"
-    },
-    {
-     "at": "2026-12-17T11:13:52Z",
-     "source": "chat",
-     "project": null,
-     "context": "場所を固定した行に置く Storyline の先行研究",
-     "url": "https://doi.org/10.1016/j.cag.2025.104166"
-    },
-    {
-     "at": "2026-12-23T03:58:55Z",
-     "source": "chat",
-     "project": null,
-     "context": "新規性の確認：絞り込み時の配置の安定性（総説の記述で確認）",
-     "url": "https://doi.org/10.1016/j.cag.2025.104166"
-    },
-    {
-     "at": "2026-12-25T17:39:59Z",
-     "source": "chat",
-     "project": "master-thesis",
-     "context": "サーベイ3.1節。フィルタや選択の変更時にレイアウトの変化を抑える安定性の目的",
-     "url": "https://doi.org/10.1016/j.cag.2025.104166"
-    },
-    {
-     "at": "2026-12-25T17:46:52Z",
-     "source": "chat",
-     "project": "master-thesis",
-     "context": "本文未入手（出版社版とSSRN版は取得不可）。内容はサーベイの記述のみ",
-     "url": "https://doi.org/10.1016/j.cag.2025.104166"
-    },
-    {
-     "at": "2026-12-25T19:42:26Z",
-     "source": "chat",
-     "project": "master-thesis",
-     "context": "新規性審査：人物のsignificanceを計算し操作で更新。本文は未入手のまま。新規性の判定の最大の留保",
-     "url": "https://doi.org/10.1016/j.cag.2025.104166"
-    },
-    {
-     "at": "2026-12-25T21:02:48Z",
-     "source": "chat",
-     "project": "storyline-line-motion-meaning",
-     "context": "要旨と検索結果のみ確認。場所を y 軸に割り当て、順序は人の移動から決める。地理の順かは未確認",
-     "url": "https://doi.org/10.1016/j.cag.2025.104166"
-    },
-    {
-     "at": "2026-12-25T21:07:45Z",
-     "source": "chat",
-     "project": "storyline-line-motion-meaning",
-     "context": "PDFで本文確認。y 軸の場所には固有の順序がないと述べ、人の移動から求めた論理的な距離で並べる。地理の順ではない",
-     "url": "https://doi.org/10.1016/j.cag.2025.104166"
-    }
-   ],
-   "title": "Stratiline: A visualization system based on stratified storyline",
-   "authors": [
-    "Mingdong Zhang",
-    "Li Chen",
-    "Junhai Yong"
-   ],
-   "year": 2025,
-   "venue": "Computers & graphics",
-   "abstract": null,
-   "tldr": null,
-   "citationCount": 3,
-   "pdf": "https://doi.org/10.2139/ssrn.4835629",
-   "url": "https://www.semanticscholar.org/paper/b267a69dd8fc5e3e534560808af6c3dc357d22d0",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "b267a69dd8fc5e3e534560808af6c3dc357d22d0",
-    "doi": "10.1016/j.cag.2025.104166"
-   },
-   "key": "doi:10.1016/j.cag.2025.104166",
-   "verified": true,
-   "firstSeen": "2026-12-01T15:59:25Z",
-   "lastSeen": "2026-12-25T21:07:45Z"
   },
   {
    "refs": [
@@ -1717,133 +2162,6 @@
      "at": "2026-12-01T15:59:13Z",
      "source": "chat",
      "project": null,
-     "context": "Storyline可視化の網羅調査（波打ちの3指標をLP/QPで比較）",
-     "url": "https://arxiv.org/abs/2508.19802"
-    },
-    {
-     "at": "2026-12-02T18:21:25Z",
-     "source": "chat",
-     "project": "Storyline研究",
-     "context": "時間軸可変の案：最も近い先行研究。縦の動きの量をLP/QPで最小化、線の引き方も提案（本文未読）",
-     "url": "https://arxiv.org/abs/2508.19802"
-    },
-    {
-     "at": "2026-12-02T21:15:00Z",
-     "source": "chat",
-     "project": null,
-     "context": "揺れ最小化で線が直線＋角になる傾向の比較先",
-     "url": "https://arxiv.org/abs/2508.19802"
-    },
-    {
-     "at": "2026-12-03T08:01:56Z",
-     "source": "chat",
-     "project": null,
-     "context": "NarratiViz。並び固定でwiggle最適、HiGHSで無料",
-     "url": "https://arxiv.org/abs/2508.19802"
-    },
-    {
-     "at": "2026-12-05T15:39:08Z",
-     "source": "chat",
-     "project": null,
-     "context": "Codex指摘：NarratiVizの主論文。復帰位置を揺れ最小化に組み込む参考",
-     "url": "https://arxiv.org/abs/2508.19802"
-    },
-    {
-     "at": "2026-12-06T04:53:40Z",
-     "source": "chat",
-     "project": "Storyline AI",
-     "context": "時刻の幅を移動量と曲率半径から決める方法",
-     "url": "https://arxiv.org/abs/2508.19802"
-    },
-    {
-     "at": "2026-12-09T07:24:58Z",
-     "source": "chat",
-     "project": "修士論文",
-     "context": "差分表[9]：揺れの最適化。一つの図の質のみ",
-     "url": "https://arxiv.org/abs/2508.19802"
-    },
-    {
-     "at": "2026-12-11T06:50:02Z",
-     "source": "chat",
-     "project": null,
-     "context": "第1章の既存研究：NarratiViz",
-     "url": "https://arxiv.org/abs/2508.19802"
-    },
-    {
-     "at": "2026-12-11T08:50:52Z",
-     "source": "chat",
-     "project": null,
-     "context": "time step 間の横幅の LP と (Δ,Δ')-nice の間隔の事例",
-     "url": "https://arxiv.org/abs/2508.19802"
-    },
-    {
-     "at": "2026-12-11T10:11:01Z",
-     "source": "chat",
-     "project": null,
-     "context": "修論1.4既存研究：原典で結論の利用者評価の欠如を確認",
-     "url": "https://arxiv.org/abs/2508.19802"
-    },
-    {
-     "at": "2026-12-18T23:02:50Z",
-     "source": "chat",
-     "project": "storyline-vlm",
-     "context": "文献担当の定期調査（12-14）の候補",
-     "url": "https://arxiv.org/abs/2508.19802"
-    },
-    {
-     "at": "2026-12-20T01:40:27Z",
-     "source": "chat",
-     "project": "storyline",
-     "context": "人の行を固定する案の新規性の点検で、最も近い先行研究として出た",
-     "url": "https://doi.org/10.4230/lipics.gd.2025.39"
-    },
-    {
-     "at": "2026-12-21T20:39:07Z",
-     "source": "chat",
-     "project": null,
-     "context": "解説ページの図3で線の不要な歪みを直した際、wiggle 最小化の根拠として引用",
-     "url": "https://arxiv.org/abs/2508.19802"
-    },
-    {
-     "at": "2026-12-25T20:31:19Z",
-     "source": "chat",
-     "project": "storyline-line-motion-meaning",
-     "context": "本文確認。wiggle の 3 指標は全ての上下動を区別せず合計する。読みやすさへの効果の利用者評価はないと明記",
-     "url": "https://arxiv.org/abs/2508.19802"
-    }
-   ],
-   "title": "Optimizing Wiggle in Storylines",
-   "authors": [
-    "A. Dobler",
-    "Tim Hegemann",
-    "M. Nöllenburg",
-    "A. Wolff"
-   ],
-   "year": 2025,
-   "venue": "International Symposium Graph Drawing and Network Visualization",
-   "abstract": "A storyline visualization shows interactions between characters over time. Each character is represented by an x-monotone curve. Time is mapped to the x-axis, and groups of characters that interact at a particular point $t$ in time must be ordered consecutively in the y-dimension at $x=t$. The predominant objective in storyline optimization so far has been the minimization of crossings between (blocks of) characters. Building on this work, we investigate another important, but less studied quality criterion, namely the minimization of wiggle, i.e., the amount of vertical movement of the characters over time. Given a storyline instance together with an ordering of the characters at any point in time, we show that wiggle count minimization is NP-complete. In contrast, we provide algorithms based on mathematical programming to solve linear wiggle height minimization and quadratic wiggle height minimization efficiently. Finally, we introduce a new method for routing character curves that focuses on keeping distances between neighboring curves constant as long as they run in parallel. We have implemented our algorithms, and we conduct a case study that explores the differences between the three optimization objectives. We use existing benchmark data, but we also present a new use case for storylines, namely the visualization of rolling stock schedules in railway operation.",
-   "tldr": "This work investigates another important, but less studied quality criterion, namely the minimization of wiggle, i.e., the amount of vertical movement of the characters over time, and shows that wiggle count minimization is NP-complete.",
-   "citationCount": 3,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/56f0f9257d2e5cb699cdedd10e2dbd461f19e902",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "arxiv": "2508.19802",
-    "s2": "56f0f9257d2e5cb699cdedd10e2dbd461f19e902",
-    "doi": "10.48550/arxiv.2508.19802"
-   },
-   "key": "arxiv:2508.19802",
-   "verified": true,
-   "firstSeen": "2026-12-01T15:59:13Z",
-   "lastSeen": "2026-12-25T20:31:19Z",
-   "matchedByTitle": true
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-01T15:59:13Z",
-     "source": "chat",
-     "project": null,
      "context": "Storyline可視化の網羅調査（波打ち最小化）",
      "url": null
     },
@@ -2060,176 +2378,6 @@
    "verified": true,
    "firstSeen": "2026-12-25T20:18:53Z",
    "lastSeen": "2026-12-25T20:18:53Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-02T12:12:18Z",
-     "source": "chat",
-     "project": "storyline-vlm-reading",
-     "context": "近くの線があると線の追跡が崩れる。束の中の間隔の効き目の予想",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-03T06:43:12Z",
-     "source": "chat",
-     "project": null,
-     "context": "交差なしでも近い線へ乗り移る誤り。線の間隔とAIの読み取りの根拠",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-03T11:22:42Z",
-     "source": "chat",
-     "project": null,
-     "context": "横の相対（前後の time frame）には線をたどる必要。VLM はそこが弱い根拠",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-03T11:26:32Z",
-     "source": "chat",
-     "project": null,
-     "context": "本文で確認: 線の追跡は符号化器から崩れ、指示でも安定しない",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-03T12:23:52Z",
-     "source": "chat",
-     "project": null,
-     "context": "序論の下書きで、隣の線へ乗り移る誤りとして引用",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-03T13:38:28Z",
-     "source": "chat",
-     "project": null,
-     "context": "pilot2 の画像と数値の差を視覚の損失と言い切れない根拠（隣の線への乗り移り）",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-03T13:48:02Z",
-     "source": "chat",
-     "project": null,
-     "context": "急所1: 画像の誤りが線の追跡の失敗か意味の取り違えかの切り分け",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-05T09:20:35Z",
-     "source": "chat",
-     "project": null,
-     "context": "近くの線へ乗り移る。色の近い線が誤りを増やす仕組みの候補",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-05T12:00:15Z",
-     "source": "chat",
-     "project": null,
-     "context": "色・近い線で線の追跡が崩れるか（色の関連研究）",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-05T12:11:28Z",
-     "source": "chat",
-     "project": "Storyline 近さの読み",
-     "context": "色ではなく近くの似た線が線の追跡を誤らせる根拠",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-05T19:34:47Z",
-     "source": "chat",
-     "project": null,
-     "context": "既存研究ボード：線の追跡と隣の線への乗り移り",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-09T12:23:01Z",
-     "source": "chat",
-     "project": null,
-     "context": "教授宛てメール：VLMの線の追跡の失敗を示す先行研究として引用",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-11T04:44:39Z",
-     "source": "chat",
-     "project": null,
-     "context": "近い線への乗り移り。Storyline の読みすぎ・黒線の確かめに関わる",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-11T05:05:18Z",
-     "source": "chat",
-     "project": null,
-     "context": "黒線でyesを取りこぼした結果と、線の追跡の失敗との関係（PROBE-TRACE の根拠）",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-11T05:31:34Z",
-     "source": "chat",
-     "project": null,
-     "context": "名前を各時刻に置くと白黒の見落としが消えた（線の特定が詰まり所）との対応",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-11T06:40:30Z",
-     "source": "chat",
-     "project": null,
-     "context": "近くの線へ乗り移る追跡誤り（線の追跡の段階）",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-11T08:47:45Z",
-     "source": "chat",
-     "project": null,
-     "context": "修論概要本の省略監査：線たどりの誤りの型の全列挙",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-11T09:34:00Z",
-     "source": "chat",
-     "project": null,
-     "context": "Ullman・Jolicoeur の二次確認元として引用一覧を確認",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-18T23:02:50Z",
-     "source": "chat",
-     "project": "storyline-vlm",
-     "context": "文献担当の定期調査（12-11）の候補",
-     "url": "https://arxiv.org/abs/2605.15672"
-    },
-    {
-     "at": "2026-12-25T19:42:26Z",
-     "source": "chat",
-     "project": "master-thesis",
-     "context": "新規性審査で再確認。近くの線2本で100%→28%、解像度2倍でも回復せず。人物数の劣化の主張は漸進的",
-     "url": "https://arxiv.org/abs/2605.15672"
-    }
-   ],
-   "title": "VLMs Trace Without Tracking: Diagnosing Failures in Visual Path Following",
-   "authors": [
-    "Hyesoo Hong",
-    "Minsoo Kim",
-    "Wonje Jeung",
-    "Sangyeon Yoon",
-    "Dongjae Jeon",
-    "Albert No"
-   ],
-   "year": 2026,
-   "venue": "arXiv.org",
-   "abstract": "Vision-language models (VLMs) perform strongly on multimodal benchmarks, yet their ability to reliably follow continuous visual structure remains unclear. We focus on path following, a basic operation that requires following a selected path through successive visual continuations. Before considering complex factors such as crossings or overlaps, we first test whether current VLMs can robustly follow a simple continuous line under controlled settings that remove such confounds. Across frontier models, we find that tracing is already fragile, with this vulnerability manifesting as unstable path preservation in the presence of other nearby paths. Analysis of internal representations shows that information needed to determine the correct path continuation becomes weaker, with this degradation already emerging in the visual encoding stage. Common remedies do not resolve this weakness: model scaling provides limited improvement, additional reasoning provides uneven gains at substantial cost, and explicit tracing instructions fail to stabilize performance. The same path-preservation failures and sensitivity to nearby paths persist in visually richer and more realistic settings, suggesting that current VLMs lack a robust mechanism for following a selected path.",
-   "tldr": "This work tests whether current VLMs can robustly follow a simple continuous line under controlled settings that remove such confounds, and finds that tracing is already fragile, with this vulnerability manifesting as unstable path preservation in the presence of other nearby paths.",
-   "citationCount": 1,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/8da14db068281c65704a4d0c17d1cd7d2b8a3c6b",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "8da14db068281c65704a4d0c17d1cd7d2b8a3c6b",
-    "arxiv": "2605.15672",
-    "doi": "10.48550/arxiv.2605.15672"
-   },
-   "key": "arxiv:2605.15672",
-   "verified": true,
-   "firstSeen": "2026-12-02T12:12:18Z",
-   "lastSeen": "2026-12-25T19:42:26Z"
   },
   {
    "refs": [
@@ -3677,119 +3825,6 @@
    ],
    "firstSeen": "2026-12-11T08:50:53Z",
    "lastSeen": "2026-12-25T17:58:35Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-01T15:59:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（多目的最適化と公平性。αの重み付けに近い）",
-     "url": "https://doi.org/10.1109/tvcg.2025.3634228"
-    },
-    {
-     "at": "2026-12-02T10:10:42Z",
-     "source": "chat",
-     "project": "Storyline可視化",
-     "context": "陣営(faction)を最適化に組み込む例。複数基準の比較",
-     "url": "https://doi.org/10.1109/tvcg.2025.3634228"
-    },
-    {
-     "at": "2026-12-03T08:01:56Z",
-     "source": "chat",
-     "project": null,
-     "context": "交差を厳密に最小化するILP。無料解法で基準にできるか",
-     "url": "https://doi.org/10.1109/tvcg.2025.3634228"
-    },
-    {
-     "at": "2026-12-03T10:37:06Z",
-     "source": "chat",
-     "project": null,
-     "context": "交差最小モードで線の高さをどう決めるか本文を読みたい（PDF依頼中）",
-     "url": "https://doi.org/10.1109/tvcg.2025.3634228"
-    },
-    {
-     "at": "2026-12-03T12:23:52Z",
-     "source": "chat",
-     "project": null,
-     "context": "序論の下書きで、基準手法の1つとして引用",
-     "url": "https://doi.org/10.1109/tvcg.2025.3634228"
-    },
-    {
-     "at": "2026-12-04T03:44:16Z",
-     "source": "chat",
-     "project": null,
-     "context": "storylineの最適化手法の整理（多目的最適化）",
-     "url": "https://doi.org/10.1109/tvcg.2025.3634228"
-    },
-    {
-     "at": "2026-12-09T07:13:31Z",
-     "source": "chat",
-     "project": null,
-     "context": "修論の課題案で多目的最適化の関連研究として引用",
-     "url": "https://doi.org/10.1109/tvcg.2025.3634228"
-    },
-    {
-     "at": "2026-12-09T07:24:58Z",
-     "source": "chat",
-     "project": "修士論文",
-     "context": "差分表[10]：目的を切り替える多目的最適化。粒度間の項はない",
-     "url": "https://doi.org/10.1109/tvcg.2025.3634228"
-    },
-    {
-     "at": "2026-12-11T08:50:52Z",
-     "source": "chat",
-     "project": null,
-     "context": "縦に隣り合う人物を等間隔とする事例（総説経由）",
-     "url": "https://doi.org/10.1109/tvcg.2025.3634228"
-    },
-    {
-     "at": "2026-12-20T00:10:28Z",
-     "source": "chat",
-     "project": "storyline-vlm",
-     "context": "文献担当の定期調査（2026-12-20）の候補",
-     "url": "https://doi.org/10.1109/TVCG.2025.3634228"
-    },
-    {
-     "at": "2026-12-25T17:39:59Z",
-     "source": "chat",
-     "project": "master-thesis",
-     "context": "サーベイ3.1節。focus modeで特定の人物群を優先する最適化。人物選択案の近接研究",
-     "url": null
-    },
-    {
-     "at": "2026-12-25T17:46:52Z",
-     "source": "chat",
-     "project": "master-thesis",
-     "context": "技術報告版で本文確認。焦点群は入力で与える。人物13〜46人。全員を描き、選択や絞り込みはなし",
-     "url": "https://doi.org/10.1109/tvcg.2025.3634228"
-    }
-   ],
-   "title": "F2Stories: A Modular Framework for Multi-Objective Optimization of Storylines with a Focus on Fairness",
-   "authors": [
-    "Tommaso Piselli",
-    "G. Liotta",
-    "F. Montecchiani",
-    "M. Nöllenburg",
-    "Sara Di Bartolomeo"
-   ],
-   "year": 2025,
-   "venue": "IEEE Transactions on Visualization and Computer Graphics",
-   "abstract": "Storyline visualizations represent character interactions over time. When these characters belong to different groups, a new research question emerges: how can we balance optimization of readability across the groups while preserving the overall narrative structure of the story? Traditional algorithms that optimize global readability metrics (like minimizing crossings) can introduce quality biases between the different groups based on their cardinality and other aspects of the data. Visual consequences of these biases are: making characters of minority groups disproportionately harder to follow, and visually deprioritizing important characters when their curves become entangled with numerous secondary characters. We present F2Stories, a modular framework that addresses these challenges in storylines by offering three complementary optimization modes: (1) fairnessMode ensures that no group bears a disproportionate burden of visualization complexity regardless of their representation in the story; (2) focusMode allows prioritizing a group of characters while maintaining good readability for secondary characters; and (3) standardMode globally optimizes classical aesthetic metrics. Our approach is based on Mixed Integer Linear Programming (MILP), offering optimality guarantees, precise balancing of competing metrics through weighted objectives, and the flexibility to incorporate complex fairness concepts as additional constraints without the need to redesign the entire algorithm. We conducted an extensive experimental analysis to demonstrate how F2Stories enables more fair or focus group-prioritized storyline visualizations while maintaining adherence to established layout constraints. Our evaluation includes comprehensive results from a detailed case study that shows the effectiveness of our approach in real-world narrative contexts. An open access copy of this paper and all supplemental materials are available at osf.io/e2qvy.",
-   "tldr": "F2Stories is presented, a modular framework that addresses challenges in storylines by offering three complementary optimization modes: fairnessMode ensures that no group bears a disproportionate burden of visualization complexity regardless of their representation in the story; focusMode allows prioritizing a group of characters while maintaining good readability for secondary characters; and standardMode globally optimizes classical aesthetic metrics.",
-   "citationCount": 2,
-   "pdf": "https://ieeexplore.ieee.org/ielx8/2945/11373125/11262781.pdf?arnumber=11262781",
-   "url": "https://www.semanticscholar.org/paper/f46788476ecc0b299626af86fe25464fb3c9ff34",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "f46788476ecc0b299626af86fe25464fb3c9ff34",
-    "doi": "10.1109/tvcg.2025.3634228"
-   },
-   "key": "doi:10.1109/tvcg.2025.3634228",
-   "verified": true,
-   "firstSeen": "2026-12-01T15:59:13Z",
-   "lastSeen": "2026-12-25T17:46:52Z",
-   "matchedByTitle": true
   },
   {
    "refs": [
