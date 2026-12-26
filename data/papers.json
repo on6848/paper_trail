@@ -1,6 +1,45 @@
 {
- "updated": "2026-12-26T19:26:11+00:00",
+ "updated": "2026-12-26T19:27:25+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-26T19:25:43Z",
+     "source": "chat",
+     "project": "storyline-interval-repair",
+     "context": "treemap の空間的な安定性の利用者実験。本文は未確認",
+     "url": "https://doi.org/10.1109/tvcg.2012.108"
+    },
+    {
+     "at": "2026-12-26T19:26:56Z",
+     "source": "chat",
+     "project": "storyline-interval-repair",
+     "context": "本文を確認。30 人、位置を固定すると選択が最速。論文 B で引用",
+     "url": "https://doi.org/10.1109/tvcg.2012.108"
+    }
+   ],
+   "title": "Enhanced Spatial Stability with Hilbert and Moore Treemaps",
+   "authors": [
+    "Susanne Tak",
+    "A. Cockburn"
+   ],
+   "year": 2013,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 64,
+   "pdf": "https://publications.tno.nl/publication/101111/1nYAEU/tak-2012-enhanced.pdf",
+   "url": "https://www.semanticscholar.org/paper/b1d5ac2d568a99e6db3799a75af65f174d0a37b0",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "b1d5ac2d568a99e6db3799a75af65f174d0a37b0",
+    "doi": "10.1109/tvcg.2012.108"
+   },
+   "key": "doi:10.1109/tvcg.2012.108",
+   "verified": true,
+   "firstSeen": "2026-12-26T19:25:43Z",
+   "lastSeen": "2026-12-26T19:26:56Z"
+  },
   {
    "refs": [
     {
@@ -33,38 +72,6 @@
     "doi": "10.20380/gi2020.22"
    },
    "key": "doi:10.20380/gi2020.22",
-   "verified": true,
-   "firstSeen": "2026-12-26T19:25:43Z",
-   "lastSeen": "2026-12-26T19:25:43Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-26T19:25:43Z",
-     "source": "chat",
-     "project": "storyline-interval-repair",
-     "context": "treemap の空間的な安定性の利用者実験。本文は未確認",
-     "url": "https://doi.org/10.1109/tvcg.2012.108"
-    }
-   ],
-   "title": "Enhanced Spatial Stability with Hilbert and Moore Treemaps",
-   "authors": [
-    "Susanne Tak",
-    "A. Cockburn"
-   ],
-   "year": 2013,
-   "venue": "IEEE Transactions on Visualization and Computer Graphics",
-   "abstract": null,
-   "tldr": null,
-   "citationCount": 64,
-   "pdf": "https://publications.tno.nl/publication/101111/1nYAEU/tak-2012-enhanced.pdf",
-   "url": "https://www.semanticscholar.org/paper/b1d5ac2d568a99e6db3799a75af65f174d0a37b0",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "b1d5ac2d568a99e6db3799a75af65f174d0a37b0",
-    "doi": "10.1109/tvcg.2012.108"
-   },
-   "key": "doi:10.1109/tvcg.2012.108",
    "verified": true,
    "firstSeen": "2026-12-26T19:25:43Z",
    "lastSeen": "2026-12-26T19:25:43Z"
