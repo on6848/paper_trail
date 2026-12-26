@@ -1,6 +1,116 @@
 {
- "updated": "2026-12-26T15:48:28+00:00",
+ "updated": "2026-12-26T15:54:28+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-01T15:59:25Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（安定性を目的に含む階層型）",
+     "url": "https://doi.org/10.1016/j.cag.2025.104166"
+    },
+    {
+     "at": "2026-12-02T14:27:42Z",
+     "source": "chat",
+     "project": "Storyline研究",
+     "context": "原典確認：卒研の配置一貫性（anchor）との違いを比べた",
+     "url": "https://doi.org/10.1016/j.cag.2025.104166"
+    },
+    {
+     "at": "2026-12-11T08:50:53Z",
+     "source": "chat",
+     "project": null,
+     "context": "場所の並びを類似度で決める事例（総説経由）",
+     "url": "https://doi.org/10.1016/j.cag.2025.104166"
+    },
+    {
+     "at": "2026-12-17T11:13:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "場所を固定した行に置く Storyline の先行研究",
+     "url": "https://doi.org/10.1016/j.cag.2025.104166"
+    },
+    {
+     "at": "2026-12-23T03:58:55Z",
+     "source": "chat",
+     "project": null,
+     "context": "新規性の確認：絞り込み時の配置の安定性（総説の記述で確認）",
+     "url": "https://doi.org/10.1016/j.cag.2025.104166"
+    },
+    {
+     "at": "2026-12-25T17:39:59Z",
+     "source": "chat",
+     "project": "master-thesis",
+     "context": "サーベイ3.1節。フィルタや選択の変更時にレイアウトの変化を抑える安定性の目的",
+     "url": "https://doi.org/10.1016/j.cag.2025.104166"
+    },
+    {
+     "at": "2026-12-25T17:46:52Z",
+     "source": "chat",
+     "project": "master-thesis",
+     "context": "本文未入手（出版社版とSSRN版は取得不可）。内容はサーベイの記述のみ",
+     "url": "https://doi.org/10.1016/j.cag.2025.104166"
+    },
+    {
+     "at": "2026-12-25T19:42:26Z",
+     "source": "chat",
+     "project": "master-thesis",
+     "context": "新規性審査：人物のsignificanceを計算し操作で更新。本文は未入手のまま。新規性の判定の最大の留保",
+     "url": "https://doi.org/10.1016/j.cag.2025.104166"
+    },
+    {
+     "at": "2026-12-25T21:02:48Z",
+     "source": "chat",
+     "project": "storyline-line-motion-meaning",
+     "context": "要旨と検索結果のみ確認。場所を y 軸に割り当て、順序は人の移動から決める。地理の順かは未確認",
+     "url": "https://doi.org/10.1016/j.cag.2025.104166"
+    },
+    {
+     "at": "2026-12-25T21:07:45Z",
+     "source": "chat",
+     "project": "storyline-line-motion-meaning",
+     "context": "PDFで本文確認。y 軸の場所には固有の順序がないと述べ、人の移動から求めた論理的な距離で並べる。地理の順ではない",
+     "url": "https://doi.org/10.1016/j.cag.2025.104166"
+    },
+    {
+     "at": "2026-12-26T15:47:35Z",
+     "source": "chat",
+     "project": "文豪の Storyline",
+     "context": "文豪92人の Storyline の問題点（y 軸の場所の順に固有の意味がない点）",
+     "url": "https://doi.org/10.1016/j.cag.2025.104166"
+    },
+    {
+     "at": "2026-12-26T15:53:46Z",
+     "source": "chat",
+     "project": "storyline-person-selection",
+     "context": "査読前の版の本文で確認。人物の非表示はなく、指定した人数まで線を統合する圧縮がある（5.4.4節）",
+     "url": "https://doi.org/10.1016/j.cag.2025.104166"
+    }
+   ],
+   "title": "Stratiline: A visualization system based on stratified storyline",
+   "authors": [
+    "Mingdong Zhang",
+    "Li Chen",
+    "Junhai Yong"
+   ],
+   "year": 2025,
+   "venue": "Computers & graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 3,
+   "pdf": "https://doi.org/10.2139/ssrn.4835629",
+   "url": "https://www.semanticscholar.org/paper/b267a69dd8fc5e3e534560808af6c3dc357d22d0",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "b267a69dd8fc5e3e534560808af6c3dc357d22d0",
+    "doi": "10.1016/j.cag.2025.104166"
+   },
+   "key": "doi:10.1016/j.cag.2025.104166",
+   "verified": true,
+   "firstSeen": "2026-12-01T15:59:25Z",
+   "lastSeen": "2026-12-26T15:53:46Z"
+  },
   {
    "refs": [
     {
@@ -110,109 +220,6 @@
    "key": "doi:10.1109/tvcg.2022.3209480",
    "verified": true,
    "firstSeen": "2026-09-29T21:07:13Z",
-   "lastSeen": "2026-12-26T15:47:35Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-01T15:59:25Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（安定性を目的に含む階層型）",
-     "url": "https://doi.org/10.1016/j.cag.2025.104166"
-    },
-    {
-     "at": "2026-12-02T14:27:42Z",
-     "source": "chat",
-     "project": "Storyline研究",
-     "context": "原典確認：卒研の配置一貫性（anchor）との違いを比べた",
-     "url": "https://doi.org/10.1016/j.cag.2025.104166"
-    },
-    {
-     "at": "2026-12-11T08:50:53Z",
-     "source": "chat",
-     "project": null,
-     "context": "場所の並びを類似度で決める事例（総説経由）",
-     "url": "https://doi.org/10.1016/j.cag.2025.104166"
-    },
-    {
-     "at": "2026-12-17T11:13:52Z",
-     "source": "chat",
-     "project": null,
-     "context": "場所を固定した行に置く Storyline の先行研究",
-     "url": "https://doi.org/10.1016/j.cag.2025.104166"
-    },
-    {
-     "at": "2026-12-23T03:58:55Z",
-     "source": "chat",
-     "project": null,
-     "context": "新規性の確認：絞り込み時の配置の安定性（総説の記述で確認）",
-     "url": "https://doi.org/10.1016/j.cag.2025.104166"
-    },
-    {
-     "at": "2026-12-25T17:39:59Z",
-     "source": "chat",
-     "project": "master-thesis",
-     "context": "サーベイ3.1節。フィルタや選択の変更時にレイアウトの変化を抑える安定性の目的",
-     "url": "https://doi.org/10.1016/j.cag.2025.104166"
-    },
-    {
-     "at": "2026-12-25T17:46:52Z",
-     "source": "chat",
-     "project": "master-thesis",
-     "context": "本文未入手（出版社版とSSRN版は取得不可）。内容はサーベイの記述のみ",
-     "url": "https://doi.org/10.1016/j.cag.2025.104166"
-    },
-    {
-     "at": "2026-12-25T19:42:26Z",
-     "source": "chat",
-     "project": "master-thesis",
-     "context": "新規性審査：人物のsignificanceを計算し操作で更新。本文は未入手のまま。新規性の判定の最大の留保",
-     "url": "https://doi.org/10.1016/j.cag.2025.104166"
-    },
-    {
-     "at": "2026-12-25T21:02:48Z",
-     "source": "chat",
-     "project": "storyline-line-motion-meaning",
-     "context": "要旨と検索結果のみ確認。場所を y 軸に割り当て、順序は人の移動から決める。地理の順かは未確認",
-     "url": "https://doi.org/10.1016/j.cag.2025.104166"
-    },
-    {
-     "at": "2026-12-25T21:07:45Z",
-     "source": "chat",
-     "project": "storyline-line-motion-meaning",
-     "context": "PDFで本文確認。y 軸の場所には固有の順序がないと述べ、人の移動から求めた論理的な距離で並べる。地理の順ではない",
-     "url": "https://doi.org/10.1016/j.cag.2025.104166"
-    },
-    {
-     "at": "2026-12-26T15:47:35Z",
-     "source": "chat",
-     "project": "文豪の Storyline",
-     "context": "文豪92人の Storyline の問題点（y 軸の場所の順に固有の意味がない点）",
-     "url": "https://doi.org/10.1016/j.cag.2025.104166"
-    }
-   ],
-   "title": "Stratiline: A visualization system based on stratified storyline",
-   "authors": [
-    "Mingdong Zhang",
-    "Li Chen",
-    "Junhai Yong"
-   ],
-   "year": 2025,
-   "venue": "Computers & graphics",
-   "abstract": null,
-   "tldr": null,
-   "citationCount": 3,
-   "pdf": "https://doi.org/10.2139/ssrn.4835629",
-   "url": "https://www.semanticscholar.org/paper/b267a69dd8fc5e3e534560808af6c3dc357d22d0",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "b267a69dd8fc5e3e534560808af6c3dc357d22d0",
-    "doi": "10.1016/j.cag.2025.104166"
-   },
-   "key": "doi:10.1016/j.cag.2025.104166",
-   "verified": true,
-   "firstSeen": "2026-12-01T15:59:25Z",
    "lastSeen": "2026-12-26T15:47:35Z"
   },
   {
