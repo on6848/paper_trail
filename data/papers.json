@@ -1,6 +1,169 @@
 {
- "updated": "2026-12-26T22:03:28+00:00",
+ "updated": "2026-12-26T22:13:16+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-25T20:28:43Z",
+     "source": "chat",
+     "project": "storyline-line-motion-meaning",
+     "context": "検索結果の要約のみ確認。情報・課題・変化の 3 種の忠実さ。Storyline への適用の有無は未確認",
+     "url": "https://arxiv.org/abs/1701.00921"
+    },
+    {
+     "at": "2026-12-25T20:31:19Z",
+     "source": "chat",
+     "project": "storyline-line-motion-meaning",
+     "context": "本文確認。変化の忠実さ＝図の変化がデータの変化と整合すること。例は MDS・束ね・行列で Storyline はない",
+     "url": "https://arxiv.org/abs/1701.00921"
+    },
+    {
+     "at": "2026-12-26T19:18:39Z",
+     "source": "chat",
+     "project": null,
+     "context": "変化の忠実さの定義を再確認（動きの同時性の新規性審査）",
+     "url": "https://arxiv.org/abs/1701.00921"
+    },
+    {
+     "at": "2026-12-26T22:11:37Z",
+     "source": "chat",
+     "project": null,
+     "context": "審査 A3 の先例。図の変化とデータの変化の一致（change faithfulness）",
+     "url": "https://arxiv.org/abs/1701.00921"
+    }
+   ],
+   "title": "Towards Faithful Graph Visualizations",
+   "authors": [
+    "Quan Hoang Nguyen",
+    "Peter Eades"
+   ],
+   "year": 2017,
+   "venue": "arXiv",
+   "abstract": "Readability criteria have been addressed as a measurement of the quality of graph visualizations. In this paper, we argue that readability criteria are necessary but not sufficient. We propose a new kind of criteria, namely faithfulness, to evaluate the quality of graph layouts. We introduce a general model for quantify faithfulness, and contrast it with the well established readability criteria. We show examples of common visualization techniques, such as multidimensional scaling, edge bundling and several other visualization metaphors for the study of faithfulness.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/1701.00921",
+   "url": "https://arxiv.org/abs/1701.00921",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "1701.00921"
+   },
+   "key": "arxiv:1701.00921",
+   "verified": true,
+   "firstSeen": "2026-12-25T20:28:43Z",
+   "lastSeen": "2026-12-26T22:11:37Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-23T17:18:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "藤田先生への相談スライド[9]：時間変化するツリーマップの安定性の指標",
+     "url": "https://arxiv.org/abs/1906.06014"
+    },
+    {
+     "at": "2026-12-25T15:20:32Z",
+     "source": "chat",
+     "project": "storyline-interval-repair",
+     "context": "論文 B の 2.2 節。14 手法を品質と安定性で比較。草稿の説明の修正案あり",
+     "url": "https://arxiv.org/abs/1906.06014"
+    },
+    {
+     "at": "2026-12-26T12:25:36Z",
+     "source": "chat",
+     "project": "storyline-interval-repair",
+     "context": "基準の treemap を差し引く安定性の指標。新規性の審査で確認",
+     "url": "https://arxiv.org/abs/1906.06014"
+    },
+    {
+     "at": "2026-12-26T22:11:37Z",
+     "source": "chat",
+     "project": null,
+     "context": "審査 A6 の先例。必要な最小の変化を引いて配置の不安定さを測る",
+     "url": "https://doi.org/10.1111/cgf.13989"
+    }
+   ],
+   "title": "Quantitative Comparison of Time‐Dependent Treemaps",
+   "authors": [
+    "E. F. Vernier",
+    "M. Sondag",
+    "J. Comba",
+    "B. Speckmann",
+    "A. Telea",
+    "K. Verbeek"
+   ],
+   "year": 2019,
+   "venue": "Computer graphics forum (Print)",
+   "abstract": "Rectangular treemaps are often the method of choice to visualize large hierarchical datasets. Nowadays such datasets are available over time, hence there is a need for (a) treemaps that can handle time‐dependent data, and (b) corresponding quality criteria that cover both a treemap's visual quality and its stability over time. In recent years a wide variety of (stable) treemapping algorithms has been proposed, with various advantages and limitations. We aim to provide insights to researchers and practitioners to allow them to make an informed choice when selecting a treemapping algorithm for specific applications and data. To this end, we perform an extensive quantitative evaluation of rectangular treemaps for time‐dependent data. As part of this evaluation we propose a novel classification scheme for time‐dependent datasets. Specifically, we observe that the performance of treemapping algorithms depends on the characteristics of the datasets used. We identify four potential representative features that characterize time‐dependent hierarchical datasets and classify all datasets used in our experiments accordingly. We experimentally test the validity of this classification on more than 2000 datasets, and analyze the relative performance of 14 state‐of‐the‐art rectangular treemapping algorithms across varying features. Finally, we visually summarize our results with respect to both visual quality and stability to aid users in making an informed choice among treemapping algorithms. All datasets, metrics, and algorithms are openly available to facilitate reuse and further comparative studies.",
+   "tldr": "It is observed that the performance of treemapping algorithms depends on the characteristics of the datasets used, and a novel classification scheme for time‐dependent datasets is proposed, which identifies four potential representative features that characterize time-dependent hierarchical datasets.",
+   "citationCount": 27,
+   "pdf": "https://research.rug.nl/en/publications/95d7dfd5-84c3-4f9e-a011-518b72a7c65c",
+   "url": "https://www.semanticscholar.org/paper/18819ae035a54cea7c74591b71197051375e2afc",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "arxiv": "1906.06014",
+    "s2": "18819ae035a54cea7c74591b71197051375e2afc",
+    "doi": "10.1111/cgf.13989"
+   },
+   "key": "arxiv:1906.06014",
+   "verified": true,
+   "firstSeen": "2026-12-23T17:18:13Z",
+   "lastSeen": "2026-12-26T22:11:37Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-01T15:59:25Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（大規模な空間時系列）",
+     "url": null
+    },
+    {
+     "at": "2026-12-11T08:50:59Z",
+     "source": "chat",
+     "project": null,
+     "context": "総説 Table 2 の Limit Whitespace の行の文献",
+     "url": "https://doi.org/10.1109/tvcg.2023.3327162"
+    },
+    {
+     "at": "2026-12-26T22:11:37Z",
+     "source": "chat",
+     "project": null,
+     "context": "審査 A4・A5 の追加候補。空間の距離を考える Storyline",
+     "url": null
+    }
+   ],
+   "title": "Visualizing Large-Scale Spatial Time Series with GeoChron",
+   "authors": [
+    "Zikun Deng",
+    "Shifu Chen",
+    "Tobias Schreck",
+    "Da-Zhen Deng",
+    "Tan Tang",
+    "Ming-Liang Xu",
+    "Di Weng",
+    "Ying-Cai Wu"
+   ],
+   "year": 2023,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": "In geo-related fields such as urban informatics, atmospheric science, and geography, large-scale spatial time (ST) series (i.e., geo-referred time series) are collected for monitoring and understanding important spatiotemporal phenomena. ST series visualization is an effective means of understanding the data and reviewing spatiotemporal phenomena, which is a prerequisite for in-depth data analysis. However, visualizing these series is challenging due to their large scales, inherent dynamics, and spatiotemporal nature. In this study, we introduce the notion of patterns of evolution in ST series. Each evolution pattern is characterized by 1) a set of ST series that are close in space and 2) a time period when the trends of these ST series are correlated. We then leverage Storyline techniques by considering an analogy between evolution patterns and sessions, and finally design a novel visualization called GeoChron, which is capable of visualizing large-scale ST series in an evolution pattern-aware and narrative-preserving manner. GeoChron includes a mining framework to extract evolution patterns and two-level visualizations to enhance its visual scalability. We evaluate GeoChron with two case studies, an informal user study, an ablation study, parameter analysis, and running time analysis.",
+   "tldr": null,
+   "citationCount": 26,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/60dfaa4fee65fede6b20d138de5b3622ce845550",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "60dfaa4fee65fede6b20d138de5b3622ce845550",
+    "doi": "10.1109/tvcg.2023.3327162"
+   },
+   "key": "doi:10.1109/tvcg.2023.3327162",
+   "verified": true,
+   "firstSeen": "2026-12-01T15:59:25Z",
+   "lastSeen": "2026-12-26T22:11:37Z"
+  },
   {
    "refs": [
     {
@@ -1249,51 +1412,6 @@
   {
    "refs": [
     {
-     "at": "2026-12-25T20:28:43Z",
-     "source": "chat",
-     "project": "storyline-line-motion-meaning",
-     "context": "検索結果の要約のみ確認。情報・課題・変化の 3 種の忠実さ。Storyline への適用の有無は未確認",
-     "url": "https://arxiv.org/abs/1701.00921"
-    },
-    {
-     "at": "2026-12-25T20:31:19Z",
-     "source": "chat",
-     "project": "storyline-line-motion-meaning",
-     "context": "本文確認。変化の忠実さ＝図の変化がデータの変化と整合すること。例は MDS・束ね・行列で Storyline はない",
-     "url": "https://arxiv.org/abs/1701.00921"
-    },
-    {
-     "at": "2026-12-26T19:18:39Z",
-     "source": "chat",
-     "project": null,
-     "context": "変化の忠実さの定義を再確認（動きの同時性の新規性審査）",
-     "url": "https://arxiv.org/abs/1701.00921"
-    }
-   ],
-   "title": "Towards Faithful Graph Visualizations",
-   "authors": [
-    "Quan Hoang Nguyen",
-    "Peter Eades"
-   ],
-   "year": 2017,
-   "venue": "arXiv",
-   "abstract": "Readability criteria have been addressed as a measurement of the quality of graph visualizations. In this paper, we argue that readability criteria are necessary but not sufficient. We propose a new kind of criteria, namely faithfulness, to evaluate the quality of graph layouts. We introduce a general model for quantify faithfulness, and contrast it with the well established readability criteria. We show examples of common visualization techniques, such as multidimensional scaling, edge bundling and several other visualization metaphors for the study of faithfulness.",
-   "tldr": null,
-   "citationCount": null,
-   "pdf": "https://arxiv.org/pdf/1701.00921",
-   "url": "https://arxiv.org/abs/1701.00921",
-   "metaSource": "arxiv",
-   "ids": {
-    "arxiv": "1701.00921"
-   },
-   "key": "arxiv:1701.00921",
-   "verified": true,
-   "firstSeen": "2026-12-25T20:28:43Z",
-   "lastSeen": "2026-12-26T19:18:39Z"
-  },
-  {
-   "refs": [
-    {
      "at": "2026-12-01T15:59:13Z",
      "source": "chat",
      "project": null,
@@ -2535,57 +2653,6 @@
    "firstSeen": "2026-12-01T15:59:13Z",
    "lastSeen": "2026-12-26T15:47:35Z",
    "matchedByTitle": true
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-23T17:18:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "藤田先生への相談スライド[9]：時間変化するツリーマップの安定性の指標",
-     "url": "https://arxiv.org/abs/1906.06014"
-    },
-    {
-     "at": "2026-12-25T15:20:32Z",
-     "source": "chat",
-     "project": "storyline-interval-repair",
-     "context": "論文 B の 2.2 節。14 手法を品質と安定性で比較。草稿の説明の修正案あり",
-     "url": "https://arxiv.org/abs/1906.06014"
-    },
-    {
-     "at": "2026-12-26T12:25:36Z",
-     "source": "chat",
-     "project": "storyline-interval-repair",
-     "context": "基準の treemap を差し引く安定性の指標。新規性の審査で確認",
-     "url": "https://arxiv.org/abs/1906.06014"
-    }
-   ],
-   "title": "Quantitative Comparison of Time‐Dependent Treemaps",
-   "authors": [
-    "E. F. Vernier",
-    "M. Sondag",
-    "J. Comba",
-    "B. Speckmann",
-    "A. Telea",
-    "K. Verbeek"
-   ],
-   "year": 2019,
-   "venue": "Computer graphics forum (Print)",
-   "abstract": "Rectangular treemaps are often the method of choice to visualize large hierarchical datasets. Nowadays such datasets are available over time, hence there is a need for (a) treemaps that can handle time‐dependent data, and (b) corresponding quality criteria that cover both a treemap's visual quality and its stability over time. In recent years a wide variety of (stable) treemapping algorithms has been proposed, with various advantages and limitations. We aim to provide insights to researchers and practitioners to allow them to make an informed choice when selecting a treemapping algorithm for specific applications and data. To this end, we perform an extensive quantitative evaluation of rectangular treemaps for time‐dependent data. As part of this evaluation we propose a novel classification scheme for time‐dependent datasets. Specifically, we observe that the performance of treemapping algorithms depends on the characteristics of the datasets used. We identify four potential representative features that characterize time‐dependent hierarchical datasets and classify all datasets used in our experiments accordingly. We experimentally test the validity of this classification on more than 2000 datasets, and analyze the relative performance of 14 state‐of‐the‐art rectangular treemapping algorithms across varying features. Finally, we visually summarize our results with respect to both visual quality and stability to aid users in making an informed choice among treemapping algorithms. All datasets, metrics, and algorithms are openly available to facilitate reuse and further comparative studies.",
-   "tldr": "It is observed that the performance of treemapping algorithms depends on the characteristics of the datasets used, and a novel classification scheme for time‐dependent datasets is proposed, which identifies four potential representative features that characterize time-dependent hierarchical datasets.",
-   "citationCount": 27,
-   "pdf": "https://research.rug.nl/en/publications/95d7dfd5-84c3-4f9e-a011-518b72a7c65c",
-   "url": "https://www.semanticscholar.org/paper/18819ae035a54cea7c74591b71197051375e2afc",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "arxiv": "1906.06014",
-    "s2": "18819ae035a54cea7c74591b71197051375e2afc",
-    "doi": "10.1111/cgf.13989"
-   },
-   "key": "arxiv:1906.06014",
-   "verified": true,
-   "firstSeen": "2026-12-23T17:18:13Z",
-   "lastSeen": "2026-12-26T12:25:36Z"
   },
   {
    "refs": [
@@ -13456,52 +13523,6 @@
    "key": "doi:10.1109/cscwd.2014.6846815",
    "verified": true,
    "firstSeen": "2026-09-29T21:11:08Z",
-   "lastSeen": "2026-12-11T08:50:59Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-01T15:59:25Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（大規模な空間時系列）",
-     "url": null
-    },
-    {
-     "at": "2026-12-11T08:50:59Z",
-     "source": "chat",
-     "project": null,
-     "context": "総説 Table 2 の Limit Whitespace の行の文献",
-     "url": "https://doi.org/10.1109/tvcg.2023.3327162"
-    }
-   ],
-   "title": "Visualizing Large-Scale Spatial Time Series with GeoChron",
-   "authors": [
-    "Zikun Deng",
-    "Shifu Chen",
-    "Tobias Schreck",
-    "Da-Zhen Deng",
-    "Tan Tang",
-    "Ming-Liang Xu",
-    "Di Weng",
-    "Ying-Cai Wu"
-   ],
-   "year": 2023,
-   "venue": "IEEE Transactions on Visualization and Computer Graphics",
-   "abstract": "In geo-related fields such as urban informatics, atmospheric science, and geography, large-scale spatial time (ST) series (i.e., geo-referred time series) are collected for monitoring and understanding important spatiotemporal phenomena. ST series visualization is an effective means of understanding the data and reviewing spatiotemporal phenomena, which is a prerequisite for in-depth data analysis. However, visualizing these series is challenging due to their large scales, inherent dynamics, and spatiotemporal nature. In this study, we introduce the notion of patterns of evolution in ST series. Each evolution pattern is characterized by 1) a set of ST series that are close in space and 2) a time period when the trends of these ST series are correlated. We then leverage Storyline techniques by considering an analogy between evolution patterns and sessions, and finally design a novel visualization called GeoChron, which is capable of visualizing large-scale ST series in an evolution pattern-aware and narrative-preserving manner. GeoChron includes a mining framework to extract evolution patterns and two-level visualizations to enhance its visual scalability. We evaluate GeoChron with two case studies, an informal user study, an ablation study, parameter analysis, and running time analysis.",
-   "tldr": null,
-   "citationCount": 26,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/60dfaa4fee65fede6b20d138de5b3622ce845550",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "60dfaa4fee65fede6b20d138de5b3622ce845550",
-    "doi": "10.1109/tvcg.2023.3327162"
-   },
-   "key": "doi:10.1109/tvcg.2023.3327162",
-   "verified": true,
-   "firstSeen": "2026-12-01T15:59:25Z",
    "lastSeen": "2026-12-11T08:50:59Z"
   },
   {
