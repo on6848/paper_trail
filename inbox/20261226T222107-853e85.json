@@ -1,0 +1,38 @@
+[
+ {
+  "url": "10.1111/j.1467-8659.2011.01955.x",
+  "title": "Visualizing the evolution of community structures in dynamic social networks",
+  "context": "コミュニティを行に割り当てる配置を本文（4章・6章）で確認",
+  "project": "",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-26T22:20:54Z"
+ },
+ {
+  "url": "10.1016/j.cag.2025.104166",
+  "title": "Stratiline: A visualization system based on stratified storyline",
+  "context": "場所を行に並べる固定の方法の例として確認",
+  "project": "",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-26T22:20:54Z"
+ },
+ {
+  "url": "2508.06772",
+  "title": "Story Ribbons: Reimagining Storyline Visualizations with Large Language Models",
+  "context": "縦軸に場所を固定、重要度や感情に切り替える例として確認",
+  "project": "",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-26T22:20:54Z"
+ },
+ {
+  "url": "10.1109/iv51561.2020.00046",
+  "title": "Integrated Spatio-temporal Storyline Visualization with Low Crossover",
+  "context": "緯度と経度の2本の縦軸を使い、高さの固定ではないことを確認",
+  "project": "",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-26T22:20:54Z"
+ }
+]
