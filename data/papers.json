@@ -1,6 +1,223 @@
 {
- "updated": "2026-12-26T17:32:46+00:00",
+ "updated": "2026-12-26T17:36:31+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-25T20:18:53Z",
+     "source": "chat",
+     "project": "storyline-line-motion-meaning",
+     "context": "本文確認。値を正しく読めても、軸の切り詰めによる主観的な効果の大きさは残る。理解と印象の分離の先例",
+     "url": "https://arxiv.org/abs/1907.02035"
+    },
+    {
+     "at": "2026-12-26T17:34:57Z",
+     "source": "chat",
+     "project": null,
+     "context": "事実と印象を分けた試行の結果との対応。軸の切り詰めの先行研究",
+     "url": null
+    }
+   ],
+   "title": "Truncating the Y-Axis: Threat or Menace?",
+   "authors": [
+    "Michael Correll",
+    "E. Bertini",
+    "S. Franconeri"
+   ],
+   "year": 2019,
+   "venue": "International Conference on Human Factors in Computing Systems",
+   "abstract": "Bar charts with y-axes that don't begin at zero can visually exaggerate effect sizes. However, advice for whether or not to truncate the y-axis can be equivocal for other visualization types. In this paper we present examples of visualizations where this y-axis truncation can be beneficial as well as harmful, depending on the communicative and analytic intent. We also present the results of a series of crowd-sourced experiments in which we examine how y-axis truncation impacts subjective effect size across visualization types, and we explore alternative designs that more directly alert viewers to this truncation. We find that the subjective impact of axis truncation is persistent across visualizations designs, even for designs with explicit visual cues that indicate truncation has taken place. We suggest that designers consider the scale of the meaningful effect sizes and variation they intend to communicate, regardless of the visual encoding.",
+   "tldr": "It is found that the subjective impact of axis truncation is persistent across visualizations designs, even for designs with explicit visual cues that indicate truncation has taken place.",
+   "citationCount": 74,
+   "pdf": "https://arxiv.org/pdf/1907.02035",
+   "url": "https://www.semanticscholar.org/paper/fd42fa909cf63268e46d675b8bae8b190218b831",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "arxiv": "1907.02035",
+    "doi": "10.1145/3313831.3376222",
+    "s2": "fd42fa909cf63268e46d675b8bae8b190218b831"
+   },
+   "key": "arxiv:1907.02035",
+   "verified": true,
+   "firstSeen": "2026-12-25T20:18:53Z",
+   "lastSeen": "2026-12-26T17:34:57Z",
+   "matchedByTitle": true
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-26T17:34:57Z",
+     "source": "chat",
+     "project": null,
+     "context": "設問の妥当性の検討。本文確認。自由記述・順位・評定の比較、自由記述が基準",
+     "url": "https://arxiv.org/abs/2507.17024"
+    }
+   ],
+   "title": "Write, Rank, or Rate: Comparing Methods for Studying Visualization Affordances",
+   "authors": [
+    "Chase Stokes",
+    "Kylie Lin",
+    "Cindy Xiong Bearfield"
+   ],
+   "year": 2025,
+   "venue": "arXiv",
+   "abstract": "A growing body of work on visualization affordances highlights how specific design choices shape reader takeaways from information visualizations. However, mapping the relationship between design choices and reader conclusions often requires labor-intensive crowdsourced studies, generating large corpora of free-response text for analysis. To address this challenge, we explored alternative scalable research methodologies to assess chart affordances. We test four elicitation methods from human-subject studies: free response, visualization ranking, conclusion ranking, and salience rating, and compare their effectiveness in eliciting reader interpretations of line charts, dot plots, and heatmaps. Overall, we find that while no method fully replicates affordances observed in free-response conclusions, combinations of ranking and rating methods can serve as an effective proxy at a broad scale. The two ranking methodologies were influenced by participant bias towards certain chart types and the comparison of suggested conclusions. Rating conclusion salience could not capture the specific variations between chart types observed in the other methods. To supplement this work, we present a case study with GPT-4o, exploring the use of large language models (LLMs) to elicit human-like chart interpretations. This aligns with recent academic interest in leveraging LLMs as proxies for human participants to improve data collection and analysis efficiency. GPT-4o performed best as a human proxy for the salience rating methodology but suffered from severe constraints in other areas. Overall, the discrepancies in affordances we found between various elicitation methodologies, including GPT-4o, highlight the importance of intentionally selecting and combining methods and evaluating trade-offs.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2507.17024",
+   "url": "https://arxiv.org/abs/2507.17024",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2507.17024"
+   },
+   "key": "arxiv:2507.17024",
+   "verified": true,
+   "firstSeen": "2026-12-26T17:34:57Z",
+   "lastSeen": "2026-12-26T17:34:57Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-26T17:34:57Z",
+     "source": "chat",
+     "project": null,
+     "context": "設問の妥当性の検討。本文確認。手がかりを与えない問いの設計と予備調査",
+     "url": "https://arxiv.org/abs/2402.15605"
+    }
+   ],
+   "title": "Do You See What I See? A Qualitative Study Eliciting High-Level Visualization Comprehension",
+   "authors": [
+    "Ghulam Jilani Quadri",
+    "Arran Zeyu Wang",
+    "Zhehao Wang",
+    "Jennifer Adorno",
+    "P. Rosen",
+    "D. Szafir"
+   ],
+   "year": 2024,
+   "venue": "International Conference on Human Factors in Computing Systems",
+   "abstract": "Designers often create visualizations to achieve specific high-level analytical or communication goals. These goals require people to naturally extract complex, contextualized, and interconnected patterns in data. While limited prior work has studied general high-level interpretation, prevailing perceptual studies of visualization effectiveness primarily focus on isolated, predefined, low-level tasks, such as estimating statistical quantities. This study more holistically explores visualization interpretation to examine the alignment between designers’ communicative goals and what their audience sees in a visualization, which we refer to as their comprehension. We found that statistics people effectively estimate from visualizations in classical graphical perception studies may differ from the patterns people intuitively comprehend in a visualization. We conducted a qualitative study on three types of visualizations—line graphs, bar graphs, and scatterplots—to investigate the high-level patterns people naturally draw from a visualization. Participants described a series of graphs using natural language and think-aloud protocols. We found that comprehension varies with a range of factors, including graph complexity and data distribution. Specifically, 1) a visualization’s stated objective often does not align with people’s comprehension, 2) results from traditional experiments may not predict the knowledge people build with a graph, and 3) chart type alone is insufficient to predict the information people extract from a graph. Our study confirms the importance of defining visualization effectiveness from multiple perspectives to assess and inform visualization practices.",
+   "tldr": "This study more holistically explores visualization interpretation to examine the alignment between designers’ communicative goals and what their audience sees in a visualization, which is referred to as people’s comprehension.",
+   "citationCount": 64,
+   "pdf": "https://arxiv.org/pdf/2402.15605",
+   "url": "https://www.semanticscholar.org/paper/45ef570d60808fc4b0e679a7478fa79bc6a1349e",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "45ef570d60808fc4b0e679a7478fa79bc6a1349e",
+    "arxiv": "2402.15605",
+    "doi": "10.1145/3613904.3642813"
+   },
+   "key": "arxiv:2402.15605",
+   "verified": true,
+   "firstSeen": "2026-12-26T17:34:57Z",
+   "lastSeen": "2026-12-26T17:34:57Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-26T17:34:57Z",
+     "source": "chat",
+     "project": null,
+     "context": "設問の妥当性の検討。本文確認。理解を6水準に分けた設問、版を伏せた分類",
+     "url": "https://arxiv.org/abs/2009.01747"
+    }
+   ],
+   "title": "How to evaluate data visualizations across different levels of understanding",
+   "authors": [
+    "Alyxander Burns",
+    "Cindy Xiong",
+    "S. Franconeri",
+    "A. Cairo",
+    "N. Mahyar"
+   ],
+   "year": 2020,
+   "venue": "Workshop on Beyond Time and Errors: Novel Evaluation Methods for Visualization",
+   "abstract": "Understanding a visualization is a multi-level process. A reader must extract and extrapolate from numeric facts, understand how those facts apply to both the context of the data and other potential contexts, and draw or evaluate conclusions from the data. A well-designed visualization should support each of these levels of understanding. We diagnose levels of understanding of visualized data by adapting Bloom’s taxonomy, a common framework from the education literature. We describe each level of the framework and provide examples for how it can be applied to evaluate the efficacy of data visualizations along six levels of knowledge acquisition - knowledge, comprehension, application, analysis, synthesis, and evaluation. We present three case studies showing that this framework expands on existing methods to comprehensively measure how a visualization design facilitates a viewer’s understanding of visualizations. Although Bloom’s original taxonomy suggests a strong hierarchical structure for some domains, we found few examples of dependent relationships between performance at different levels for our three case studies. If this level-independence holds across new tested visualizations, the taxonomy could serve to inspire more targeted evaluations of levels of understanding that are relevant to a communication goal.",
+   "tldr": "This work diagnoses levels of understanding of visualized data by adapting Bloom’s taxonomy, a common framework from the education literature, and presents three case studies showing that this framework expands on existing methods to comprehensively measure how a visualization design facilitates a viewer's understanding ofVisualizations.",
+   "citationCount": 76,
+   "pdf": "https://arxiv.org/pdf/2009.01747",
+   "url": "https://www.semanticscholar.org/paper/0c8063936e7636c3264139b3900b5d9f2fda1816",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "0c8063936e7636c3264139b3900b5d9f2fda1816",
+    "arxiv": "2009.01747",
+    "doi": "10.1109/beliv51497.2020.00010"
+   },
+   "key": "arxiv:2009.01747",
+   "verified": true,
+   "firstSeen": "2026-12-26T17:34:57Z",
+   "lastSeen": "2026-12-26T17:34:57Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-26T17:34:57Z",
+     "source": "chat",
+     "project": null,
+     "context": "設問の妥当性の検討。本文確認。正解のない問いは言い換えと選択肢の順で不安定",
+     "url": "https://arxiv.org/abs/2607.05554"
+    }
+   ],
+   "title": "Prompt Robustness Is Task-Dependent: Comparing Objective and Belief-Style Questions in LLM Evaluation",
+   "authors": [
+    "Sadia Kamal",
+    "Arefa Patwary",
+    "Anthony Marchiafava",
+    "Sagnik Ray Choudhury",
+    "Atriya Sen"
+   ],
+   "year": 2026,
+   "venue": "arXiv",
+   "abstract": "Survey-style evaluations of large language models often treat a prompted response as a measure of a model's values or beliefs. This assumption is particularly fragile when responses are read as evidence of political values, social attitudes, or beliefs. We ask whether prompt robustness differs between objective questions with fixed answers and subjective questions that ask for opinions or values. We evaluate four instruction-tuned model families on three objective datasets (MMLU, ARC, and CulturalBench) and three subjective datasets (Political Compass Test, ValueBench, and World Values Survey). For each question/statement, we apply multiple types of prompt changes, such as variations in wording, framing, and format, and measure whether the model gives the same answer across variants. Using a binomial generalized estimating equation, we find significant effects of model, dataset, prompt category, and their interactions. The dataset type effect is also significant, and the interaction between dataset type and prompt category is large. These results show that prompt robustness depends on the question type, the prompt change, and the model.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2607.05554",
+   "url": "https://arxiv.org/abs/2607.05554",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2607.05554"
+   },
+   "key": "arxiv:2607.05554",
+   "verified": true,
+   "firstSeen": "2026-12-26T17:34:57Z",
+   "lastSeen": "2026-12-26T17:34:57Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-26T17:34:57Z",
+     "source": "chat",
+     "project": null,
+     "context": "設問の妥当性の検討。本文確認。誤解を招く図の実験の設問と参加者間計画",
+     "url": null
+    }
+   ],
+   "title": "How Deceptive are Deceptive Visualizations?: An Empirical Analysis of Common Distortion Techniques",
+   "authors": [
+    "Anshul Vikram Pandey",
+    "K. Rall",
+    "Margaret L. Satterthwaite",
+    "O. Nov",
+    "E. Bertini"
+   ],
+   "year": 2015,
+   "venue": "International Conference on Human Factors in Computing Systems",
+   "abstract": null,
+   "tldr": "An in-depth analysis of what deception means in the context of data visualization, and categorize deceptive visualizations based on the type of deception they lead to, and formalize why deception occurs with those distortions.",
+   "citationCount": 203,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/acc395bf1ffb02141c10870fc2fed82bef0bdf45",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "acc395bf1ffb02141c10870fc2fed82bef0bdf45",
+    "doi": "10.1145/2702123.2702608"
+   },
+   "key": "doi:10.1145/2702123.2702608",
+   "verified": true,
+   "firstSeen": "2026-12-26T17:34:57Z",
+   "lastSeen": "2026-12-26T17:34:57Z"
+  },
   {
    "refs": [
     {
@@ -2839,39 +3056,6 @@
    "key": "arxiv:0810.4431",
    "verified": true,
    "firstSeen": "2026-12-23T22:06:40Z",
-   "lastSeen": "2026-12-25T20:18:53Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-25T20:18:53Z",
-     "source": "chat",
-     "project": "storyline-line-motion-meaning",
-     "context": "本文確認。値を正しく読めても、軸の切り詰めによる主観的な効果の大きさは残る。理解と印象の分離の先例",
-     "url": "https://arxiv.org/abs/1907.02035"
-    }
-   ],
-   "title": "Truncating the Y-Axis: Threat or Menace?",
-   "authors": [
-    "Michael Correll",
-    "Enrico Bertini",
-    "Steven Franconeri"
-   ],
-   "year": 2019,
-   "venue": "arXiv",
-   "abstract": "Bar charts with y-axes that don't begin at zero can visually exaggerate effect sizes. However, advice for whether or not to truncate the y-axis can be equivocal for other visualization types. In this paper we present examples of visualizations where this y-axis truncation can be beneficial as well as harmful, depending on the communicative and analytic intent. We also present the results of a series of crowd-sourced experiments in which we examine how y-axis truncation impacts subjective effect size across visualization types, and we explore alternative designs that more directly alert viewers to this truncation. We find that the subjective impact of axis truncation is persistent across visualizations designs, even for designs with explicit visual cues that indicate truncation has taken place. We suggest that designers consider the scale of the meaningful effect sizes and variation they intend to communicate, regardless of the visual encoding.",
-   "tldr": null,
-   "citationCount": null,
-   "pdf": "https://arxiv.org/pdf/1907.02035",
-   "url": "https://arxiv.org/abs/1907.02035",
-   "metaSource": "arxiv",
-   "ids": {
-    "arxiv": "1907.02035",
-    "doi": "10.1145/3313831.3376222"
-   },
-   "key": "arxiv:1907.02035",
-   "verified": true,
-   "firstSeen": "2026-12-25T20:18:53Z",
    "lastSeen": "2026-12-25T20:18:53Z"
   },
   {
