@@ -1,6 +1,355 @@
 {
- "updated": "2026-12-26T21:47:48+00:00",
+ "updated": "2026-12-26T21:58:12+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T21:07:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Arendt & Pirrung 2017。縦位置の意味づけに関する研究",
+     "url": null
+    },
+    {
+     "at": "2026-12-01T15:59:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（縦軸の意味づけ）",
+     "url": "https://doi.org/10.1109/vast.2017.8585487"
+    },
+    {
+     "at": "2026-12-03T08:01:56Z",
+     "source": "chat",
+     "project": null,
+     "context": "SVEN（Arendt & Pirrung 2017）。無料で動く基準の候補",
+     "url": "https://doi.org/10.1109/vast.2017.8585487"
+    },
+    {
+     "at": "2026-12-03T08:20:28Z",
+     "source": "chat",
+     "project": null,
+     "context": "SVENの論文。起案者からPDF。線の間隔などは未記載",
+     "url": "https://doi.org/10.1109/vast.2017.8585487"
+    },
+    {
+     "at": "2026-12-03T10:37:06Z",
+     "source": "chat",
+     "project": null,
+     "context": "SVENを論文5.1節どおりに作り直し、1段目144本で動かした",
+     "url": "https://doi.org/10.1109/vast.2017.8585487"
+    },
+    {
+     "at": "2026-12-03T12:23:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "序論の下書きで、縦位置の影響とSVENの出典として引用",
+     "url": "https://doi.org/10.1109/vast.2017.8585487"
+    },
+    {
+     "at": "2026-12-11T08:50:59Z",
+     "source": "chat",
+     "project": null,
+     "context": "総説 Table 2 の Limit Whitespace の行の文献",
+     "url": "https://doi.org/10.1109/vast.2017.8585487"
+    },
+    {
+     "at": "2026-12-17T11:13:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "場所の高さを一定にする Storyline の先行研究（利用者実験あり）",
+     "url": "https://doi.org/10.1109/vast.2017.8585487"
+    },
+    {
+     "at": "2026-12-19T12:18:51Z",
+     "source": "chat",
+     "project": null,
+     "context": "著者のコードで配置を再現し、提案手法と比較",
+     "url": "https://doi.org/10.1109/vast.2017.8585487"
+    },
+    {
+     "at": "2026-12-22T00:05:13Z",
+     "source": "chat",
+     "project": "storyline-vlm",
+     "context": "文献担当の定期調査（2026-12-22）の候補",
+     "url": "https://doi.org/10.1109/VAST.2017.8585487](https://doi.org/10.1109/VAST.2017.8585487"
+    },
+    {
+     "at": "2026-12-23T04:21:40Z",
+     "source": "chat",
+     "project": null,
+     "context": "藤田先生への相談スライド：縦の位置を固定する先行研究として追加",
+     "url": "https://doi.org/10.1109/vast.2017.8585487"
+    },
+    {
+     "at": "2026-12-24T00:03:14Z",
+     "source": "chat",
+     "project": null,
+     "context": "利用者実験の課題の作り方と、除外した設問の基準を参照",
+     "url": "https://doi.org/10.1109/vast.2017.8585487"
+    },
+    {
+     "at": "2026-12-25T03:02:21Z",
+     "source": "chat",
+     "project": null,
+     "context": "修士論文の残作業の整理：y 座標の決め方と読者での実験の参考",
+     "url": "https://doi.org/10.1109/vast.2017.8585487"
+    },
+    {
+     "at": "2026-12-25T14:25:47Z",
+     "source": "chat",
+     "project": "storyline-line-motion-meaning",
+     "context": "地理順の配置との比較対象。地方が南北逆に並ぶ傾向を確認",
+     "url": "https://doi.org/10.1109/vast.2017.8585487"
+    },
+    {
+     "at": "2026-12-25T14:57:01Z",
+     "source": "chat",
+     "project": "storyline-interval-repair",
+     "context": "論文 B の図 2 (b) と配置一貫度の比較対象（0.67）",
+     "url": "https://doi.org/10.1109/vast.2017.8585487"
+    },
+    {
+     "at": "2026-12-25T17:29:10Z",
+     "source": "chat",
+     "project": "storyline-line-motion-meaning",
+     "context": "新規性の確認：最も近い先行研究。配置間の成績差を示すが場面ごとの誤読は未確認",
+     "url": "https://doi.org/10.1109/vast.2017.8585487"
+    },
+    {
+     "at": "2026-12-25T20:28:30Z",
+     "source": "chat",
+     "project": null,
+     "context": "藤田先生からの想定質問：配置の違いが読み取りに効くことの先行研究として挙げた",
+     "url": "https://doi.org/10.1109/vast.2017.8585487"
+    },
+    {
+     "at": "2026-12-25T20:30:02Z",
+     "source": "chat",
+     "project": null,
+     "context": "藤田先生への答え方：配置で成績が変わった先行研究として引用（本文未確認）",
+     "url": "https://doi.org/10.1109/vast.2017.8585487"
+    },
+    {
+     "at": "2026-12-25T20:39:26Z",
+     "source": "chat",
+     "project": "storyline-line-motion-meaning",
+     "context": "PDFで本文確認。直線が一定の状態を意味するという利用者の思い込みと誤解を報告。y に一貫した意味を持たせるよう推奨",
+     "url": "https://doi.org/10.1109/vast.2017.8585487"
+    },
+    {
+     "at": "2026-12-26T19:18:39Z",
+     "source": "chat",
+     "project": null,
+     "context": "利用者の思い込みによる誤読に合わせて場所の y を固定する提案（新規性審査、本文確認）",
+     "url": "https://doi.org/10.1109/vast.2017.8585487"
+    },
+    {
+     "at": "2026-12-26T21:47:19Z",
+     "source": "chat",
+     "project": null,
+     "context": "場所ごとの y 座標の範囲の呼び方と、概観の課題の設問を確認中（本文は未確認）",
+     "url": "https://doi.org/10.1109/vast.2017.8585487"
+    },
+    {
+     "at": "2026-12-26T21:57:28Z",
+     "source": "chat",
+     "project": null,
+     "context": "実験の配置は場所ごとに y 座標を1つ固定、範囲の固定は未評価（別作業の本文確認）",
+     "url": "https://doi.org/10.1109/vast.2017.8585487"
+    }
+   ],
+   "title": "The “y” of it Matters, Even for Storyline Visualization",
+   "authors": [
+    "Dustin Arendt",
+    "M. Pirrung"
+   ],
+   "year": 2017,
+   "venue": "IEEE Conference on Visual Analytics Science and Technology",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 25,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/b25f098e7c1411d99797f0e558cb1c906c0bdd59",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "b25f098e7c1411d99797f0e558cb1c906c0bdd59",
+    "doi": "10.1109/vast.2017.8585487"
+   },
+   "key": "doi:10.1109/vast.2017.8585487",
+   "verified": true,
+   "firstSeen": "2026-09-29T21:07:13Z",
+   "lastSeen": "2026-12-26T21:57:28Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T21:07:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "TVCG 2022。地図とstorylineの統合",
+     "url": null
+    },
+    {
+     "at": "2026-09-29T21:12:24Z",
+     "source": "chat",
+     "project": null,
+     "context": "要約:storylineに地図情報を統合。新規性:時間と場所を1つのビューで扱う設計の選択肢を整理し提示",
+     "url": null
+    },
+    {
+     "at": "2026-09-30T03:52:35Z",
+     "source": "chat",
+     "project": null,
+     "context": "たぐり×storyline。劇場の位置と地域の粒度を扱う案の先行研究",
+     "url": "https://doi.org/10.1109/tvcg.2022.3209480"
+    },
+    {
+     "at": "2026-12-01T15:59:25Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（地図との統合）",
+     "url": "https://doi.org/10.1109/tvcg.2022.3209480"
+    },
+    {
+     "at": "2026-12-09T07:24:58Z",
+     "source": "chat",
+     "project": "修士論文",
+     "context": "差分表[14]：地理を扱うが地理の粒度は扱わない",
+     "url": "https://doi.org/10.1109/tvcg.2022.3209480"
+    },
+    {
+     "at": "2026-12-17T11:13:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "地図を組み込む Storyline。場所の扱いの関連研究",
+     "url": null
+    },
+    {
+     "at": "2026-12-20T01:40:27Z",
+     "source": "chat",
+     "project": "storyline",
+     "context": "複数粒度の場所を扱う案の新規性の点検で出た",
+     "url": "https://doi.org/10.1109/tvcg.2022.3209480"
+    },
+    {
+     "at": "2026-12-25T14:25:47Z",
+     "source": "chat",
+     "project": "storyline-line-motion-meaning",
+     "context": "草稿 2 章で引用。地理を扱う次の課題の関連研究、本文は未確認",
+     "url": null
+    },
+    {
+     "at": "2026-12-25T21:02:48Z",
+     "source": "chat",
+     "project": "storyline-line-motion-meaning",
+     "context": "要約のみ確認。Storyline は地理的な方向や範囲を伝えないと問題を述べ、地図の統合で対処。水準 3〜4 の問題設定の先例",
+     "url": "https://doi.org/10.1109/tvcg.2022.3209480"
+    },
+    {
+     "at": "2026-12-25T21:07:45Z",
+     "source": "chat",
+     "project": "storyline-line-motion-meaning",
+     "context": "PDFで本文確認。y 軸に空間を縮める設計は距離を示せるが横方向の方角と隣接が分からないと述べ、地図を選ぶ",
+     "url": "https://doi.org/10.1109/tvcg.2022.3209480"
+    },
+    {
+     "at": "2026-12-26T12:25:36Z",
+     "source": "chat",
+     "project": "storyline-interval-repair",
+     "context": "場所の粒度の切り替えを今後の課題と明記。論文 B の動機の根拠",
+     "url": "https://inria.hal.science/hal-03752409v1/document"
+    },
+    {
+     "at": "2026-12-26T15:47:35Z",
+     "source": "chat",
+     "project": "文豪の Storyline",
+     "context": "文豪92人の Storyline の問題点（縦の位置から地理は読めない点）",
+     "url": "https://doi.org/10.1109/tvcg.2022.3209480"
+    },
+    {
+     "at": "2026-12-26T21:57:28Z",
+     "source": "chat",
+     "project": null,
+     "context": "「はじめに」第4段落で、粒度の切り替えが今後の課題とされる根拠として引用",
+     "url": null
+    }
+   ],
+   "title": "Geo-Storylines: Integrating Maps into Storyline Visualizations",
+   "authors": [
+    "G. Hulstein",
+    "Vanessa Peña-Araya",
+    "A. Bezerianos"
+   ],
+   "year": 2022,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": "Storyline visualizations are a powerful way to compactly visualize how the relationships between people evolve over time. Real-world relationships often also involve space, for example the cities that two political rivals visited together or alone over the years. By default, Storyline visualizations only show implicitly geospatial co-occurrence between people (drawn as lines), by bringing their lines together. Even the few designs that do explicitly show geographic locations only do so in abstract ways (e.g., annotations) and do not communicate geospatial information, such as the direction or extent of their political campains. We introduce Geo-Storylines, a collection of visualisation designs that integrate geospatial context into Storyline visualizations, using different strategies for compositing time and space. Our contribution is twofold. First, we present the results of a sketching workshop with 11 participants, that we used to derive a design space for integrating maps into Storylines. Second, by analyzing the strengths and weaknesses of the potential designs of the design space in terms of legibility and ability to scale to multiple relationships, we extract the three most promising: Time Glyphs, Coordinated Views, and Map Glyphs. We compare these three techniques first in a controlled study with 18 participants, under five different geospatial tasks and two maps of different complexity. We additionally collected informal feedback about their usefulness from domain experts in data journalism. Our results indicate that, as expected, detailed performance depends on the task. Nevertheless, Coordinated Views remain a highly effective and preferred technique across the board.",
+   "tldr": null,
+   "citationCount": 22,
+   "pdf": "https://inria.hal.science/hal-03752409v1/document",
+   "url": "https://www.semanticscholar.org/paper/11e484c15e81f9ec16fb025ea180afefd7d06e1d",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "11e484c15e81f9ec16fb025ea180afefd7d06e1d",
+    "doi": "10.1109/tvcg.2022.3209480"
+   },
+   "key": "doi:10.1109/tvcg.2022.3209480",
+   "verified": true,
+   "firstSeen": "2026-09-29T21:07:13Z",
+   "lastSeen": "2026-12-26T21:57:28Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-20T00:29:26Z",
+     "source": "chat",
+     "project": null,
+     "context": "並置・重ね合わせなど比較の見方の分類",
+     "url": null
+    },
+    {
+     "at": "2026-12-25T15:20:32Z",
+     "source": "chat",
+     "project": "storyline-interval-repair",
+     "context": "論文 B の 2.2 節。プレプリントで確認、一部支持（規範は述べない）",
+     "url": null
+    },
+    {
+     "at": "2026-12-26T21:57:28Z",
+     "source": "chat",
+     "project": null,
+     "context": "「はじめに」第4段落で、似た配置にすると比較しやすいことの根拠として引用",
+     "url": "https://doi.org/10.1177/1473871611416549"
+    }
+   ],
+   "title": "Visual comparison for information visualization",
+   "authors": [
+    "Michael Gleicher",
+    "D. Albers",
+    "R. Walker",
+    "Ilir Jusufi",
+    "C. Hansen",
+    "Jonathan C. Roberts"
+   ],
+   "year": 2011,
+   "venue": "Information Visualization",
+   "abstract": null,
+   "tldr": "This paper proposes a general taxonomy of visual designs for comparison that groups designs into three basic categories, which can be combined, and provides a survey of work in information visualization related to comparison.",
+   "citationCount": 688,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/a5e3cf9f7bfdbc227673a6d8f4d59112f1b5bb3a",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "a5e3cf9f7bfdbc227673a6d8f4d59112f1b5bb3a",
+    "doi": "10.1177/1473871611416549"
+   },
+   "key": "doi:10.1177/1473871611416549",
+   "verified": true,
+   "firstSeen": "2026-12-20T00:29:26Z",
+   "lastSeen": "2026-12-26T21:57:28Z"
+  },
   {
    "refs": [
     {
@@ -314,179 +663,6 @@
    "key": "doi:10.1111/cgf.70499",
    "verified": true,
    "firstSeen": "2026-09-29T20:50:20Z",
-   "lastSeen": "2026-12-26T21:47:19Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-09-29T21:07:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Arendt & Pirrung 2017。縦位置の意味づけに関する研究",
-     "url": null
-    },
-    {
-     "at": "2026-12-01T15:59:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（縦軸の意味づけ）",
-     "url": "https://doi.org/10.1109/vast.2017.8585487"
-    },
-    {
-     "at": "2026-12-03T08:01:56Z",
-     "source": "chat",
-     "project": null,
-     "context": "SVEN（Arendt & Pirrung 2017）。無料で動く基準の候補",
-     "url": "https://doi.org/10.1109/vast.2017.8585487"
-    },
-    {
-     "at": "2026-12-03T08:20:28Z",
-     "source": "chat",
-     "project": null,
-     "context": "SVENの論文。起案者からPDF。線の間隔などは未記載",
-     "url": "https://doi.org/10.1109/vast.2017.8585487"
-    },
-    {
-     "at": "2026-12-03T10:37:06Z",
-     "source": "chat",
-     "project": null,
-     "context": "SVENを論文5.1節どおりに作り直し、1段目144本で動かした",
-     "url": "https://doi.org/10.1109/vast.2017.8585487"
-    },
-    {
-     "at": "2026-12-03T12:23:52Z",
-     "source": "chat",
-     "project": null,
-     "context": "序論の下書きで、縦位置の影響とSVENの出典として引用",
-     "url": "https://doi.org/10.1109/vast.2017.8585487"
-    },
-    {
-     "at": "2026-12-11T08:50:59Z",
-     "source": "chat",
-     "project": null,
-     "context": "総説 Table 2 の Limit Whitespace の行の文献",
-     "url": "https://doi.org/10.1109/vast.2017.8585487"
-    },
-    {
-     "at": "2026-12-17T11:13:52Z",
-     "source": "chat",
-     "project": null,
-     "context": "場所の高さを一定にする Storyline の先行研究（利用者実験あり）",
-     "url": "https://doi.org/10.1109/vast.2017.8585487"
-    },
-    {
-     "at": "2026-12-19T12:18:51Z",
-     "source": "chat",
-     "project": null,
-     "context": "著者のコードで配置を再現し、提案手法と比較",
-     "url": "https://doi.org/10.1109/vast.2017.8585487"
-    },
-    {
-     "at": "2026-12-22T00:05:13Z",
-     "source": "chat",
-     "project": "storyline-vlm",
-     "context": "文献担当の定期調査（2026-12-22）の候補",
-     "url": "https://doi.org/10.1109/VAST.2017.8585487](https://doi.org/10.1109/VAST.2017.8585487"
-    },
-    {
-     "at": "2026-12-23T04:21:40Z",
-     "source": "chat",
-     "project": null,
-     "context": "藤田先生への相談スライド：縦の位置を固定する先行研究として追加",
-     "url": "https://doi.org/10.1109/vast.2017.8585487"
-    },
-    {
-     "at": "2026-12-24T00:03:14Z",
-     "source": "chat",
-     "project": null,
-     "context": "利用者実験の課題の作り方と、除外した設問の基準を参照",
-     "url": "https://doi.org/10.1109/vast.2017.8585487"
-    },
-    {
-     "at": "2026-12-25T03:02:21Z",
-     "source": "chat",
-     "project": null,
-     "context": "修士論文の残作業の整理：y 座標の決め方と読者での実験の参考",
-     "url": "https://doi.org/10.1109/vast.2017.8585487"
-    },
-    {
-     "at": "2026-12-25T14:25:47Z",
-     "source": "chat",
-     "project": "storyline-line-motion-meaning",
-     "context": "地理順の配置との比較対象。地方が南北逆に並ぶ傾向を確認",
-     "url": "https://doi.org/10.1109/vast.2017.8585487"
-    },
-    {
-     "at": "2026-12-25T14:57:01Z",
-     "source": "chat",
-     "project": "storyline-interval-repair",
-     "context": "論文 B の図 2 (b) と配置一貫度の比較対象（0.67）",
-     "url": "https://doi.org/10.1109/vast.2017.8585487"
-    },
-    {
-     "at": "2026-12-25T17:29:10Z",
-     "source": "chat",
-     "project": "storyline-line-motion-meaning",
-     "context": "新規性の確認：最も近い先行研究。配置間の成績差を示すが場面ごとの誤読は未確認",
-     "url": "https://doi.org/10.1109/vast.2017.8585487"
-    },
-    {
-     "at": "2026-12-25T20:28:30Z",
-     "source": "chat",
-     "project": null,
-     "context": "藤田先生からの想定質問：配置の違いが読み取りに効くことの先行研究として挙げた",
-     "url": "https://doi.org/10.1109/vast.2017.8585487"
-    },
-    {
-     "at": "2026-12-25T20:30:02Z",
-     "source": "chat",
-     "project": null,
-     "context": "藤田先生への答え方：配置で成績が変わった先行研究として引用（本文未確認）",
-     "url": "https://doi.org/10.1109/vast.2017.8585487"
-    },
-    {
-     "at": "2026-12-25T20:39:26Z",
-     "source": "chat",
-     "project": "storyline-line-motion-meaning",
-     "context": "PDFで本文確認。直線が一定の状態を意味するという利用者の思い込みと誤解を報告。y に一貫した意味を持たせるよう推奨",
-     "url": "https://doi.org/10.1109/vast.2017.8585487"
-    },
-    {
-     "at": "2026-12-26T19:18:39Z",
-     "source": "chat",
-     "project": null,
-     "context": "利用者の思い込みによる誤読に合わせて場所の y を固定する提案（新規性審査、本文確認）",
-     "url": "https://doi.org/10.1109/vast.2017.8585487"
-    },
-    {
-     "at": "2026-12-26T21:47:19Z",
-     "source": "chat",
-     "project": null,
-     "context": "場所ごとの y 座標の範囲の呼び方と、概観の課題の設問を確認中（本文は未確認）",
-     "url": "https://doi.org/10.1109/vast.2017.8585487"
-    }
-   ],
-   "title": "The “y” of it Matters, Even for Storyline Visualization",
-   "authors": [
-    "Dustin Arendt",
-    "M. Pirrung"
-   ],
-   "year": 2017,
-   "venue": "IEEE Conference on Visual Analytics Science and Technology",
-   "abstract": null,
-   "tldr": null,
-   "citationCount": 25,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/b25f098e7c1411d99797f0e558cb1c906c0bdd59",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "b25f098e7c1411d99797f0e558cb1c906c0bdd59",
-    "doi": "10.1109/vast.2017.8585487"
-   },
-   "key": "doi:10.1109/vast.2017.8585487",
-   "verified": true,
-   "firstSeen": "2026-09-29T21:07:13Z",
    "lastSeen": "2026-12-26T21:47:19Z"
   },
   {
@@ -1945,117 +2121,6 @@
    "verified": true,
    "firstSeen": "2026-12-26T17:21:21Z",
    "lastSeen": "2026-12-26T17:21:21Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-09-29T21:07:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "TVCG 2022。地図とstorylineの統合",
-     "url": null
-    },
-    {
-     "at": "2026-09-29T21:12:24Z",
-     "source": "chat",
-     "project": null,
-     "context": "要約:storylineに地図情報を統合。新規性:時間と場所を1つのビューで扱う設計の選択肢を整理し提示",
-     "url": null
-    },
-    {
-     "at": "2026-09-30T03:52:35Z",
-     "source": "chat",
-     "project": null,
-     "context": "たぐり×storyline。劇場の位置と地域の粒度を扱う案の先行研究",
-     "url": "https://doi.org/10.1109/tvcg.2022.3209480"
-    },
-    {
-     "at": "2026-12-01T15:59:25Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（地図との統合）",
-     "url": "https://doi.org/10.1109/tvcg.2022.3209480"
-    },
-    {
-     "at": "2026-12-09T07:24:58Z",
-     "source": "chat",
-     "project": "修士論文",
-     "context": "差分表[14]：地理を扱うが地理の粒度は扱わない",
-     "url": "https://doi.org/10.1109/tvcg.2022.3209480"
-    },
-    {
-     "at": "2026-12-17T11:13:52Z",
-     "source": "chat",
-     "project": null,
-     "context": "地図を組み込む Storyline。場所の扱いの関連研究",
-     "url": null
-    },
-    {
-     "at": "2026-12-20T01:40:27Z",
-     "source": "chat",
-     "project": "storyline",
-     "context": "複数粒度の場所を扱う案の新規性の点検で出た",
-     "url": "https://doi.org/10.1109/tvcg.2022.3209480"
-    },
-    {
-     "at": "2026-12-25T14:25:47Z",
-     "source": "chat",
-     "project": "storyline-line-motion-meaning",
-     "context": "草稿 2 章で引用。地理を扱う次の課題の関連研究、本文は未確認",
-     "url": null
-    },
-    {
-     "at": "2026-12-25T21:02:48Z",
-     "source": "chat",
-     "project": "storyline-line-motion-meaning",
-     "context": "要約のみ確認。Storyline は地理的な方向や範囲を伝えないと問題を述べ、地図の統合で対処。水準 3〜4 の問題設定の先例",
-     "url": "https://doi.org/10.1109/tvcg.2022.3209480"
-    },
-    {
-     "at": "2026-12-25T21:07:45Z",
-     "source": "chat",
-     "project": "storyline-line-motion-meaning",
-     "context": "PDFで本文確認。y 軸に空間を縮める設計は距離を示せるが横方向の方角と隣接が分からないと述べ、地図を選ぶ",
-     "url": "https://doi.org/10.1109/tvcg.2022.3209480"
-    },
-    {
-     "at": "2026-12-26T12:25:36Z",
-     "source": "chat",
-     "project": "storyline-interval-repair",
-     "context": "場所の粒度の切り替えを今後の課題と明記。論文 B の動機の根拠",
-     "url": "https://inria.hal.science/hal-03752409v1/document"
-    },
-    {
-     "at": "2026-12-26T15:47:35Z",
-     "source": "chat",
-     "project": "文豪の Storyline",
-     "context": "文豪92人の Storyline の問題点（縦の位置から地理は読めない点）",
-     "url": "https://doi.org/10.1109/tvcg.2022.3209480"
-    }
-   ],
-   "title": "Geo-Storylines: Integrating Maps into Storyline Visualizations",
-   "authors": [
-    "G. Hulstein",
-    "Vanessa Peña-Araya",
-    "A. Bezerianos"
-   ],
-   "year": 2022,
-   "venue": "IEEE Transactions on Visualization and Computer Graphics",
-   "abstract": "Storyline visualizations are a powerful way to compactly visualize how the relationships between people evolve over time. Real-world relationships often also involve space, for example the cities that two political rivals visited together or alone over the years. By default, Storyline visualizations only show implicitly geospatial co-occurrence between people (drawn as lines), by bringing their lines together. Even the few designs that do explicitly show geographic locations only do so in abstract ways (e.g., annotations) and do not communicate geospatial information, such as the direction or extent of their political campains. We introduce Geo-Storylines, a collection of visualisation designs that integrate geospatial context into Storyline visualizations, using different strategies for compositing time and space. Our contribution is twofold. First, we present the results of a sketching workshop with 11 participants, that we used to derive a design space for integrating maps into Storylines. Second, by analyzing the strengths and weaknesses of the potential designs of the design space in terms of legibility and ability to scale to multiple relationships, we extract the three most promising: Time Glyphs, Coordinated Views, and Map Glyphs. We compare these three techniques first in a controlled study with 18 participants, under five different geospatial tasks and two maps of different complexity. We additionally collected informal feedback about their usefulness from domain experts in data journalism. Our results indicate that, as expected, detailed performance depends on the task. Nevertheless, Coordinated Views remain a highly effective and preferred technique across the board.",
-   "tldr": null,
-   "citationCount": 22,
-   "pdf": "https://inria.hal.science/hal-03752409v1/document",
-   "url": "https://www.semanticscholar.org/paper/11e484c15e81f9ec16fb025ea180afefd7d06e1d",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "11e484c15e81f9ec16fb025ea180afefd7d06e1d",
-    "doi": "10.1109/tvcg.2022.3209480"
-   },
-   "key": "doi:10.1109/tvcg.2022.3209480",
-   "verified": true,
-   "firstSeen": "2026-09-29T21:07:13Z",
-   "lastSeen": "2026-12-26T15:47:35Z"
   },
   {
    "refs": [
@@ -5646,50 +5711,6 @@
    "firstSeen": "2026-12-03T11:54:26Z",
    "lastSeen": "2026-12-25T15:20:32Z",
    "matchedByTitle": true
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-20T00:29:26Z",
-     "source": "chat",
-     "project": null,
-     "context": "並置・重ね合わせなど比較の見方の分類",
-     "url": null
-    },
-    {
-     "at": "2026-12-25T15:20:32Z",
-     "source": "chat",
-     "project": "storyline-interval-repair",
-     "context": "論文 B の 2.2 節。プレプリントで確認、一部支持（規範は述べない）",
-     "url": null
-    }
-   ],
-   "title": "Visual comparison for information visualization",
-   "authors": [
-    "Michael Gleicher",
-    "D. Albers",
-    "R. Walker",
-    "Ilir Jusufi",
-    "C. Hansen",
-    "Jonathan C. Roberts"
-   ],
-   "year": 2011,
-   "venue": "Information Visualization",
-   "abstract": null,
-   "tldr": "This paper proposes a general taxonomy of visual designs for comparison that groups designs into three basic categories, which can be combined, and provides a survey of work in information visualization related to comparison.",
-   "citationCount": 688,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/a5e3cf9f7bfdbc227673a6d8f4d59112f1b5bb3a",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "a5e3cf9f7bfdbc227673a6d8f4d59112f1b5bb3a",
-    "doi": "10.1177/1473871611416549"
-   },
-   "key": "doi:10.1177/1473871611416549",
-   "verified": true,
-   "firstSeen": "2026-12-20T00:29:26Z",
-   "lastSeen": "2026-12-25T15:20:32Z"
   },
   {
    "refs": [
