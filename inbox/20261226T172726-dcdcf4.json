@@ -1,0 +1,33 @@
+[
+ {
+  "url": "https://idl.uw.edu/papers/surprise-maps",
+  "title": "Surprise! Bayesian Weighting for De-Biasing Thematic Maps",
+  "context": "予想からのずれ（意外さ）で地図の値を重み付け。人物選択に意外性を入れる先例。要旨のみ",
+  "project": "storyline-person-selection",
+  "tags": [
+   "可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-26T17:27:13Z"
+ },
+ {
+  "url": "2307.15138",
+  "title": "Taken By Surprise? Evaluating how Bayesian Surprise & Suppression Influences Peoples' Takeaways in Map Visualizations",
+  "context": "意外さを示す地図を300人で評価。意外性の評価実験の先例。本文確認",
+  "project": "storyline-person-selection",
+  "tags": [
+   "可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-26T17:27:13Z"
+ },
+ {
+  "url": "10.15195/v8.a3",
+  "title": "Using Sequence Analysis to Quantify How Strongly Life Courses Are Linked",
+  "context": "無作為な組と比べて結びつきを測る。意外さの基準の作り方の参考",
+  "project": "storyline-person-selection",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-26T17:27:13Z"
+ }
+]
