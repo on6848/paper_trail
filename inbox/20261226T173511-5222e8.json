@@ -1,0 +1,74 @@
+[
+ {
+  "url": "2507.17024",
+  "title": "Write, Rank, or Rate: Comparing Methods for Studying Visualization Affordances",
+  "context": "設問の妥当性の検討。本文確認。自由記述・順位・評定の比較、自由記述が基準",
+  "project": "",
+  "tags": [
+   "可視化の評価",
+   "可視化",
+   "LLM"
+  ],
+  "source": "chat",
+  "at": "2026-12-26T17:34:57Z"
+ },
+ {
+  "url": "2402.15605",
+  "title": "Do You See What I See? A Qualitative Study Eliciting High-Level Visualization Comprehension",
+  "context": "設問の妥当性の検討。本文確認。手がかりを与えない問いの設計と予備調査",
+  "project": "",
+  "tags": [
+   "可視化の評価",
+   "可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-26T17:34:57Z"
+ },
+ {
+  "url": "2009.01747",
+  "title": "How to evaluate data visualizations across different levels of understanding",
+  "context": "設問の妥当性の検討。本文確認。理解を6水準に分けた設問、版を伏せた分類",
+  "project": "",
+  "tags": [
+   "可視化の評価",
+   "可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-26T17:34:57Z"
+ },
+ {
+  "url": "2607.05554",
+  "title": "Prompt Robustness Is Task-Dependent: Comparing Objective and Belief-Style Questions in LLM Evaluation",
+  "context": "設問の妥当性の検討。本文確認。正解のない問いは言い換えと選択肢の順で不安定",
+  "project": "",
+  "tags": [
+   "LLM"
+  ],
+  "source": "chat",
+  "at": "2026-12-26T17:34:57Z"
+ },
+ {
+  "url": "",
+  "title": "How Deceptive are Deceptive Visualizations?: An Empirical Analysis of Common Distortion Techniques",
+  "context": "設問の妥当性の検討。本文確認。誤解を招く図の実験の設問と参加者間計画",
+  "project": "",
+  "tags": [
+   "可視化の評価",
+   "可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-26T17:34:57Z"
+ },
+ {
+  "url": "",
+  "title": "Truncating the Y-Axis: Threat or Menace?",
+  "context": "事実と印象を分けた試行の結果との対応。軸の切り詰めの先行研究",
+  "project": "",
+  "tags": [
+   "可視化の評価",
+   "可視化"
+  ],
+  "source": "chat",
+  "at": "2026-12-26T17:34:57Z"
+ }
+]
