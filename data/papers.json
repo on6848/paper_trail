@@ -1,6 +1,414 @@
 {
- "updated": "2026-12-26T00:03:59+00:00",
+ "updated": "2026-12-26T12:27:04+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T21:07:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "TVCG 2022。地図とstorylineの統合",
+     "url": null
+    },
+    {
+     "at": "2026-09-29T21:12:24Z",
+     "source": "chat",
+     "project": null,
+     "context": "要約:storylineに地図情報を統合。新規性:時間と場所を1つのビューで扱う設計の選択肢を整理し提示",
+     "url": null
+    },
+    {
+     "at": "2026-09-30T03:52:35Z",
+     "source": "chat",
+     "project": null,
+     "context": "たぐり×storyline。劇場の位置と地域の粒度を扱う案の先行研究",
+     "url": "https://doi.org/10.1109/tvcg.2022.3209480"
+    },
+    {
+     "at": "2026-12-01T15:59:25Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（地図との統合）",
+     "url": "https://doi.org/10.1109/tvcg.2022.3209480"
+    },
+    {
+     "at": "2026-12-09T07:24:58Z",
+     "source": "chat",
+     "project": "修士論文",
+     "context": "差分表[14]：地理を扱うが地理の粒度は扱わない",
+     "url": "https://doi.org/10.1109/tvcg.2022.3209480"
+    },
+    {
+     "at": "2026-12-17T11:13:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "地図を組み込む Storyline。場所の扱いの関連研究",
+     "url": null
+    },
+    {
+     "at": "2026-12-20T01:40:27Z",
+     "source": "chat",
+     "project": "storyline",
+     "context": "複数粒度の場所を扱う案の新規性の点検で出た",
+     "url": "https://doi.org/10.1109/tvcg.2022.3209480"
+    },
+    {
+     "at": "2026-12-25T14:25:47Z",
+     "source": "chat",
+     "project": "storyline-line-motion-meaning",
+     "context": "草稿 2 章で引用。地理を扱う次の課題の関連研究、本文は未確認",
+     "url": null
+    },
+    {
+     "at": "2026-12-25T21:02:48Z",
+     "source": "chat",
+     "project": "storyline-line-motion-meaning",
+     "context": "要約のみ確認。Storyline は地理的な方向や範囲を伝えないと問題を述べ、地図の統合で対処。水準 3〜4 の問題設定の先例",
+     "url": "https://doi.org/10.1109/tvcg.2022.3209480"
+    },
+    {
+     "at": "2026-12-25T21:07:45Z",
+     "source": "chat",
+     "project": "storyline-line-motion-meaning",
+     "context": "PDFで本文確認。y 軸に空間を縮める設計は距離を示せるが横方向の方角と隣接が分からないと述べ、地図を選ぶ",
+     "url": "https://doi.org/10.1109/tvcg.2022.3209480"
+    },
+    {
+     "at": "2026-12-26T12:25:36Z",
+     "source": "chat",
+     "project": "storyline-interval-repair",
+     "context": "場所の粒度の切り替えを今後の課題と明記。論文 B の動機の根拠",
+     "url": "https://inria.hal.science/hal-03752409v1/document"
+    }
+   ],
+   "title": "Geo-Storylines: Integrating Maps into Storyline Visualizations",
+   "authors": [
+    "G. Hulstein",
+    "Vanessa Peña-Araya",
+    "A. Bezerianos"
+   ],
+   "year": 2022,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": "Storyline visualizations are a powerful way to compactly visualize how the relationships between people evolve over time. Real-world relationships often also involve space, for example the cities that two political rivals visited together or alone over the years. By default, Storyline visualizations only show implicitly geospatial co-occurrence between people (drawn as lines), by bringing their lines together. Even the few designs that do explicitly show geographic locations only do so in abstract ways (e.g., annotations) and do not communicate geospatial information, such as the direction or extent of their political campains. We introduce Geo-Storylines, a collection of visualisation designs that integrate geospatial context into Storyline visualizations, using different strategies for compositing time and space. Our contribution is twofold. First, we present the results of a sketching workshop with 11 participants, that we used to derive a design space for integrating maps into Storylines. Second, by analyzing the strengths and weaknesses of the potential designs of the design space in terms of legibility and ability to scale to multiple relationships, we extract the three most promising: Time Glyphs, Coordinated Views, and Map Glyphs. We compare these three techniques first in a controlled study with 18 participants, under five different geospatial tasks and two maps of different complexity. We additionally collected informal feedback about their usefulness from domain experts in data journalism. Our results indicate that, as expected, detailed performance depends on the task. Nevertheless, Coordinated Views remain a highly effective and preferred technique across the board.",
+   "tldr": null,
+   "citationCount": 22,
+   "pdf": "https://inria.hal.science/hal-03752409v1/document",
+   "url": "https://www.semanticscholar.org/paper/11e484c15e81f9ec16fb025ea180afefd7d06e1d",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "11e484c15e81f9ec16fb025ea180afefd7d06e1d",
+    "doi": "10.1109/tvcg.2022.3209480"
+   },
+   "key": "doi:10.1109/tvcg.2022.3209480",
+   "verified": true,
+   "firstSeen": "2026-09-29T21:07:13Z",
+   "lastSeen": "2026-12-26T12:25:36Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:57:57Z",
+     "source": "chat",
+     "project": null,
+     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
+     "url": "https://doi.org/10.1109/IV51561.2020.00046"
+    },
+    {
+     "at": "2026-12-03T12:15:09Z",
+     "source": "chat",
+     "project": null,
+     "context": "起案者のPDFで本文確認。線は場所(緯度経度)で人物でない。交差のみmedian法。人の評価なし",
+     "url": "https://doi.org/10.1109/IV51561.2020.00046"
+    },
+    {
+     "at": "2026-12-17T11:23:15Z",
+     "source": "chat",
+     "project": null,
+     "context": "場所の縦の位置を一定にする図。階層と粒度は扱わないと本文で確認",
+     "url": null
+    },
+    {
+     "at": "2026-12-25T21:02:48Z",
+     "source": "chat",
+     "project": "storyline-line-motion-meaning",
+     "context": "本文確認。緯度と経度の 2 軸で場所を線として描く storygraph。空間の規則的な順序を保つと主張。人の線の Storyline ではない",
+     "url": "https://doi.org/10.1109/iv51561.2020.00046"
+    },
+    {
+     "at": "2026-12-26T12:25:36Z",
+     "source": "chat",
+     "project": "storyline-interval-repair",
+     "context": "緯度を縦軸に置く Storyline。縦軸の意味の水準の先例",
+     "url": null
+    }
+   ],
+   "title": "Integrated Spatio-temporal Storyline Visualization with Low Crossover",
+   "authors": [
+    "Xi He",
+    "Ying Zhu"
+   ],
+   "year": 2020,
+   "venue": "International Conference on Information Visualisation",
+   "abstract": "A story is a chain of events. Each event has multiple dimensions, including time, location, characters, actions, and context. Storyline visualizations attempt to visually present the many dimensions of a story’s events and their relationships. Integrating the temporal and spatial dimension in a single visualization view is often desirable but highly challenging. One of the main reasons is that spatial data is inherently 2D while temporal data is inherently 1D. We propose a storyline visualization technique that integrate both time and location information in a single view. We have developed a timeline-based visualization method that maintains regular ordering of temporal and spatial dimensions. We also developed a heuristic method to reduce excessive line crossovers for large data sets. Through case studies, we show that this visualization method provide a good balance in integrating temporal and spatial dimensions.",
+   "tldr": null,
+   "citationCount": 2,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/f5e9ad095163be37d5c6550e255c4b9835da72d7",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "f5e9ad095163be37d5c6550e255c4b9835da72d7",
+    "doi": "10.1109/iv51561.2020.00046"
+   },
+   "key": "doi:10.1109/iv51561.2020.00046",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:57:57Z",
+   "lastSeen": "2026-12-26T12:25:36Z",
+   "matchedByTitle": true
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-23T17:18:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "藤田先生への相談スライド[9]：時間変化するツリーマップの安定性の指標",
+     "url": "https://arxiv.org/abs/1906.06014"
+    },
+    {
+     "at": "2026-12-25T15:20:32Z",
+     "source": "chat",
+     "project": "storyline-interval-repair",
+     "context": "論文 B の 2.2 節。14 手法を品質と安定性で比較。草稿の説明の修正案あり",
+     "url": "https://arxiv.org/abs/1906.06014"
+    },
+    {
+     "at": "2026-12-26T12:25:36Z",
+     "source": "chat",
+     "project": "storyline-interval-repair",
+     "context": "基準の treemap を差し引く安定性の指標。新規性の審査で確認",
+     "url": "https://arxiv.org/abs/1906.06014"
+    }
+   ],
+   "title": "Quantitative Comparison of Time‐Dependent Treemaps",
+   "authors": [
+    "E. F. Vernier",
+    "M. Sondag",
+    "J. Comba",
+    "B. Speckmann",
+    "A. Telea",
+    "K. Verbeek"
+   ],
+   "year": 2019,
+   "venue": "Computer graphics forum (Print)",
+   "abstract": "Rectangular treemaps are often the method of choice to visualize large hierarchical datasets. Nowadays such datasets are available over time, hence there is a need for (a) treemaps that can handle time‐dependent data, and (b) corresponding quality criteria that cover both a treemap's visual quality and its stability over time. In recent years a wide variety of (stable) treemapping algorithms has been proposed, with various advantages and limitations. We aim to provide insights to researchers and practitioners to allow them to make an informed choice when selecting a treemapping algorithm for specific applications and data. To this end, we perform an extensive quantitative evaluation of rectangular treemaps for time‐dependent data. As part of this evaluation we propose a novel classification scheme for time‐dependent datasets. Specifically, we observe that the performance of treemapping algorithms depends on the characteristics of the datasets used. We identify four potential representative features that characterize time‐dependent hierarchical datasets and classify all datasets used in our experiments accordingly. We experimentally test the validity of this classification on more than 2000 datasets, and analyze the relative performance of 14 state‐of‐the‐art rectangular treemapping algorithms across varying features. Finally, we visually summarize our results with respect to both visual quality and stability to aid users in making an informed choice among treemapping algorithms. All datasets, metrics, and algorithms are openly available to facilitate reuse and further comparative studies.",
+   "tldr": "It is observed that the performance of treemapping algorithms depends on the characteristics of the datasets used, and a novel classification scheme for time‐dependent datasets is proposed, which identifies four potential representative features that characterize time-dependent hierarchical datasets.",
+   "citationCount": 27,
+   "pdf": "https://research.rug.nl/en/publications/95d7dfd5-84c3-4f9e-a011-518b72a7c65c",
+   "url": "https://www.semanticscholar.org/paper/18819ae035a54cea7c74591b71197051375e2afc",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "arxiv": "1906.06014",
+    "s2": "18819ae035a54cea7c74591b71197051375e2afc",
+    "doi": "10.1111/cgf.13989"
+   },
+   "key": "arxiv:1906.06014",
+   "verified": true,
+   "firstSeen": "2026-12-23T17:18:13Z",
+   "lastSeen": "2026-12-26T12:25:36Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-23T03:58:55Z",
+     "source": "chat",
+     "project": null,
+     "context": "新規性の確認：粗い図と細かい図の並びの一致を測る最も近い先行研究",
+     "url": "https://arxiv.org/abs/2612.07283"
+    },
+    {
+     "at": "2026-12-23T04:21:40Z",
+     "source": "chat",
+     "project": null,
+     "context": "新規性の審査で「新規」とされた粒度間の指標に近い研究",
+     "url": "https://arxiv.org/abs/2612.07283"
+    },
+    {
+     "at": "2026-12-26T12:25:36Z",
+     "source": "chat",
+     "project": "storyline-interval-repair",
+     "context": "粗い図と細かい図の一貫性の指標。配置一貫度の近い先例",
+     "url": "https://arxiv.org/abs/2612.07283"
+    }
+   ],
+   "title": "Quality Metrics for Lattice Drawings and Their Consistency Across Scaled Views",
+   "authors": [
+    "Marcel Nöhre",
+    "Anurag Sharma",
+    "G. Stumme"
+   ],
+   "year": 2026,
+   "venue": "arXiv",
+   "abstract": "Concept lattices are a powerful tool for data analysis in Formal Concept Analysis. Drawing readable line diagrams of concept lattices requires balancing competing criteria, making the search for good layouts challenging. Yet existing graph-drawing metrics do not account for the structural constraints of lattices. We introduce 14 lattice-specific quality metrics in four families, covering edge crossings, layering, slopes, and visual clearance, and use them to benchmark eight drawing algorithms. Building on this, we address a follow-up problem: real-world data often yield concept lattices too large for a readable line diagram. Scale-measures address this by providing coarser views whose formal concepts are also concepts of the full lattice. When moving from coarser to finer views, readers keep the relative positions of shared concepts as a reference. Preserving their left-to-right order across views helps readers recognize familiar concepts in the finer views. To measure how well drawing algorithms preserve this order, we introduce order consistency and evaluate it against a permutation-based null model. DimDraw performs best overall on the 14 lattice-specific quality metrics, closely followed by DimFlux, which improves visual clearance at the cost of less consistent slopes. On the scaled views, DimDraw again performs best overall, while DimFlux ranks first on order consistency, though not significantly ahead of DimDraw and Sugiyama.",
+   "tldr": "This work introduces 14 lattice-specific quality metrics in four families, covering edge crossings, layering, slopes, and visual clearance, and uses them to benchmark eight drawing algorithms to measure how well drawing algorithms preserve order consistency against a permutation-based null model.",
+   "citationCount": 0,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/a974bf775d1ab22c548b1035fa53ca134cc9a6d4",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "a974bf775d1ab22c548b1035fa53ca134cc9a6d4",
+    "arxiv": "2612.07283"
+   },
+   "key": "arxiv:2612.07283",
+   "verified": true,
+   "firstSeen": "2026-12-23T03:58:55Z",
+   "lastSeen": "2026-12-26T12:25:36Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-01T15:59:33Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（ゲームへの応用）",
+     "url": null
+    },
+    {
+     "at": "2026-12-26T12:25:36Z",
+     "source": "chat",
+     "project": "storyline-interval-repair",
+     "context": "場所を y 軸に固定し、7 か所と 17 か所の 2 粒度で描く",
+     "url": null
+    }
+   ],
+   "title": "Visualizing the Spatio-Temporal Evolution of Gameplay using Storyline Visualization: A Study with League of Legends",
+   "authors": [
+    "G. Wallner",
+    "Letian Wang",
+    "C. Dormann"
+   ],
+   "year": 2023,
+   "venue": "Proc. ACM Hum. Comput. Interact.",
+   "abstract": "Players increasingly adopt a data-driven approach to review and improve their gaming skills. In the wake of this, spatio-temporal visualizations gained popularity but remain challenging to design. Storyline visualizations are unique in the way they integrate time and location information into a single view to show how entity relationships develop over time. We adopt the storyline visualization technique to summarize gameplay for the purpose of post-play review. We demonstrate the method by applying it to League of Legends matches and evaluated it with 39 players of the game in a task-based online study using the triad framework for spatio-temporal queries by Peuquet. Results indicate that players responded positively to the approach and could, by and large, solve tasks well but that time-based tasks proved most challenging and least efficient to solve. Based on our findings, we reflect on possibilities for enhancing the design of storyline visualizations for game-related data analysis.",
+   "tldr": "This work adopts the storyline visualization technique to summarize gameplay for the purpose of post-play review and reflects on possibilities for enhancing the design of storyline visualizations for game-related data analysis.",
+   "citationCount": 16,
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3611058",
+   "url": "https://www.semanticscholar.org/paper/63d61de40d2e005639ce096c9e672ffd2d4a6c8e",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "63d61de40d2e005639ce096c9e672ffd2d4a6c8e",
+    "doi": "10.1145/3611058"
+   },
+   "key": "doi:10.1145/3611058",
+   "verified": true,
+   "firstSeen": "2026-12-01T15:59:33Z",
+   "lastSeen": "2026-12-26T12:25:36Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-26T12:25:36Z",
+     "source": "chat",
+     "project": "storyline-interval-repair",
+     "context": "避けられない変化との差で安定性を測る。論文 B の分解の先例",
+     "url": null
+    }
+   ],
+   "title": "Quantitative Comparison of Dynamic Treemaps for Software Evolution Visualization",
+   "authors": [
+    "Eduardo Faccin Vernier",
+    "A. Telea",
+    "J. Comba"
+   ],
+   "year": 2018,
+   "venue": "IEEE Working Conference on Software Visualization",
+   "abstract": "Dynamic treemaps are one of the methods of choice for displaying large hierarchies that change over time, such as those encoding the structure of evolving software systems. While quality criteria (and algorithms that optimize for them) are known for static trees, far less has been studied for treemapping dynamic trees. We address this gap by proposing a methodology and associated quality metrics to measure the quality of dynamic treemaps for the specific use-case and context of software evolution visualization. We apply our methodology on a benchmark containing a wide range of real-world software repositories and 12 well-known treemap algorithms. Based on our findings, we discuss the observed advantages and limitations of various treemapping algorithms for visualizing software structure evolution, and propose ways for users to choose the most suitable treemap algorithm based on the targeted criteria of interest.",
+   "tldr": null,
+   "citationCount": 16,
+   "pdf": "https://pure.rug.nl/ws/files/181266980/Quantitative_Comparison_of_Dynamic_Treemaps_for_Software_Evolution_Visualization.pdf",
+   "url": "https://www.semanticscholar.org/paper/788bb1cbdab3defdcc5e1a3235c7bdc6e621dbcc",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "788bb1cbdab3defdcc5e1a3235c7bdc6e621dbcc",
+    "doi": "10.1109/vissoft.2018.00018"
+   },
+   "key": "doi:10.1109/vissoft.2018.00018",
+   "verified": true,
+   "firstSeen": "2026-12-26T12:25:36Z",
+   "lastSeen": "2026-12-26T12:25:36Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-26T12:25:36Z",
+     "source": "chat",
+     "project": "storyline-interval-repair",
+     "context": "階層の部分木を 1 次元で連続に並べる。配置手法の近い先例",
+     "url": null
+    }
+   ],
+   "title": "Visual Analysis of Spatio‐temporal Phenomena with 1D Projections",
+   "authors": [
+    "M. Franke",
+    "Henry Martin",
+    "S. Koch",
+    "K. Kurzhals"
+   ],
+   "year": 2021,
+   "venue": "Computer graphics forum (Print)",
+   "abstract": "It is crucial to visually extrapolate the characteristics of their evolution to understand critical spatio‐temporal events such as earthquakes, fires, or the spreading of a disease. Animations embedded in the spatial context can be helpful for understanding details, but have proven to be less effective for overview and comparison tasks. We present an interactive approach for the exploration of spatio‐temporal data, based on a set of neighborhood‐preserving 1D projections which help identify patterns and support the comparison of numerous time steps and multivariate data. An important objective of the proposed approach is the visual description of local neighborhoods in the 1D projection to reveal patterns of similarity and propagation. As this locality cannot generally be guaranteed, we provide a selection of different projection techniques, as well as a hierarchical approach, to support the analysis of different data characteristics. In addition, we offer an interactive exploration technique to reorganize and improve the mapping locally to users' foci of interest. We demonstrate the usefulness of our approach with different real‐world application scenarios and discuss the feedback we received from domain and visualization experts.",
+   "tldr": "An interactive approach for the exploration of spatio‐temporal data is presented, based on a set of neighborhood‐preserving 1D projections which help identify patterns and support the comparison of numerous time steps and multivariate data.",
+   "citationCount": 15,
+   "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/cgf.14311",
+   "url": "https://www.semanticscholar.org/paper/c4c15df218501c917be7f18f00c14c63fda68bc7",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "c4c15df218501c917be7f18f00c14c63fda68bc7",
+    "doi": "10.1111/cgf.14311"
+   },
+   "key": "doi:10.1111/cgf.14311",
+   "verified": true,
+   "firstSeen": "2026-12-26T12:25:36Z",
+   "lastSeen": "2026-12-26T12:25:36Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-26T12:25:36Z",
+     "source": "chat",
+     "project": "storyline-interval-repair",
+     "context": "安定性と解の質のトレードオフの枠組み。新規性の審査で参照",
+     "url": "https://arxiv.org/abs/1704.08000"
+    }
+   ],
+   "title": "A Framework for Algorithm Stability",
+   "authors": [
+    "Wouter Meulemans",
+    "B. Speckmann",
+    "K. Verbeek",
+    "Jules Wulms"
+   ],
+   "year": 2017,
+   "venue": "Latin American Symposium on Theoretical Informatics",
+   "abstract": "We say that an algorithm is stable if small changes in the input result in small changes in the output. This kind of algorithm stability is particularly relevant when analyzing and visualizing time-varying data. Stability in general plays an important role in a wide variety of areas, such as numerical analysis, machine learning, and topology, but is poorly understood in the context of (combinatorial) algorithms.",
+   "tldr": "Stability in general plays an important role in a wide variety of areas, such as numerical analysis, machine learning, and topology, but is poorly understood in the context of (combinatorial) algorithms.",
+   "citationCount": 11,
+   "pdf": "https://pure.tue.nl/ws/files/107752151/stablemst_2018.pdf",
+   "url": "https://www.semanticscholar.org/paper/502cd2794e1e1fa2bc896bc46fb05bfc0ba63b75",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "502cd2794e1e1fa2bc896bc46fb05bfc0ba63b75",
+    "arxiv": "1704.08000",
+    "doi": "10.48550/arxiv.1704.08000"
+   },
+   "key": "arxiv:1704.08000",
+   "verified": true,
+   "firstSeen": "2026-12-26T12:25:36Z",
+   "lastSeen": "2026-12-26T12:25:36Z"
+  },
   {
    "refs": [
     {
@@ -126,103 +534,6 @@
    "key": "doi:10.1016/j.cag.2025.104166",
    "verified": true,
    "firstSeen": "2026-12-01T15:59:25Z",
-   "lastSeen": "2026-12-25T21:07:45Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-09-29T21:07:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "TVCG 2022。地図とstorylineの統合",
-     "url": null
-    },
-    {
-     "at": "2026-09-29T21:12:24Z",
-     "source": "chat",
-     "project": null,
-     "context": "要約:storylineに地図情報を統合。新規性:時間と場所を1つのビューで扱う設計の選択肢を整理し提示",
-     "url": null
-    },
-    {
-     "at": "2026-09-30T03:52:35Z",
-     "source": "chat",
-     "project": null,
-     "context": "たぐり×storyline。劇場の位置と地域の粒度を扱う案の先行研究",
-     "url": "https://doi.org/10.1109/tvcg.2022.3209480"
-    },
-    {
-     "at": "2026-12-01T15:59:25Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（地図との統合）",
-     "url": "https://doi.org/10.1109/tvcg.2022.3209480"
-    },
-    {
-     "at": "2026-12-09T07:24:58Z",
-     "source": "chat",
-     "project": "修士論文",
-     "context": "差分表[14]：地理を扱うが地理の粒度は扱わない",
-     "url": "https://doi.org/10.1109/tvcg.2022.3209480"
-    },
-    {
-     "at": "2026-12-17T11:13:52Z",
-     "source": "chat",
-     "project": null,
-     "context": "地図を組み込む Storyline。場所の扱いの関連研究",
-     "url": null
-    },
-    {
-     "at": "2026-12-20T01:40:27Z",
-     "source": "chat",
-     "project": "storyline",
-     "context": "複数粒度の場所を扱う案の新規性の点検で出た",
-     "url": "https://doi.org/10.1109/tvcg.2022.3209480"
-    },
-    {
-     "at": "2026-12-25T14:25:47Z",
-     "source": "chat",
-     "project": "storyline-line-motion-meaning",
-     "context": "草稿 2 章で引用。地理を扱う次の課題の関連研究、本文は未確認",
-     "url": null
-    },
-    {
-     "at": "2026-12-25T21:02:48Z",
-     "source": "chat",
-     "project": "storyline-line-motion-meaning",
-     "context": "要約のみ確認。Storyline は地理的な方向や範囲を伝えないと問題を述べ、地図の統合で対処。水準 3〜4 の問題設定の先例",
-     "url": "https://doi.org/10.1109/tvcg.2022.3209480"
-    },
-    {
-     "at": "2026-12-25T21:07:45Z",
-     "source": "chat",
-     "project": "storyline-line-motion-meaning",
-     "context": "PDFで本文確認。y 軸に空間を縮める設計は距離を示せるが横方向の方角と隣接が分からないと述べ、地図を選ぶ",
-     "url": "https://doi.org/10.1109/tvcg.2022.3209480"
-    }
-   ],
-   "title": "Geo-Storylines: Integrating Maps into Storyline Visualizations",
-   "authors": [
-    "G. Hulstein",
-    "Vanessa Peña-Araya",
-    "A. Bezerianos"
-   ],
-   "year": 2022,
-   "venue": "IEEE Transactions on Visualization and Computer Graphics",
-   "abstract": "Storyline visualizations are a powerful way to compactly visualize how the relationships between people evolve over time. Real-world relationships often also involve space, for example the cities that two political rivals visited together or alone over the years. By default, Storyline visualizations only show implicitly geospatial co-occurrence between people (drawn as lines), by bringing their lines together. Even the few designs that do explicitly show geographic locations only do so in abstract ways (e.g., annotations) and do not communicate geospatial information, such as the direction or extent of their political campains. We introduce Geo-Storylines, a collection of visualisation designs that integrate geospatial context into Storyline visualizations, using different strategies for compositing time and space. Our contribution is twofold. First, we present the results of a sketching workshop with 11 participants, that we used to derive a design space for integrating maps into Storylines. Second, by analyzing the strengths and weaknesses of the potential designs of the design space in terms of legibility and ability to scale to multiple relationships, we extract the three most promising: Time Glyphs, Coordinated Views, and Map Glyphs. We compare these three techniques first in a controlled study with 18 participants, under five different geospatial tasks and two maps of different complexity. We additionally collected informal feedback about their usefulness from domain experts in data journalism. Our results indicate that, as expected, detailed performance depends on the task. Nevertheless, Coordinated Views remain a highly effective and preferred technique across the board.",
-   "tldr": null,
-   "citationCount": 22,
-   "pdf": "https://inria.hal.science/hal-03752409v1/document",
-   "url": "https://www.semanticscholar.org/paper/11e484c15e81f9ec16fb025ea180afefd7d06e1d",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "11e484c15e81f9ec16fb025ea180afefd7d06e1d",
-    "doi": "10.1109/tvcg.2022.3209480"
-   },
-   "key": "doi:10.1109/tvcg.2022.3209480",
-   "verified": true,
-   "firstSeen": "2026-09-29T21:07:13Z",
    "lastSeen": "2026-12-25T21:07:45Z"
   },
   {
@@ -424,60 +735,6 @@
    "key": "arxiv:2508.06772",
    "verified": true,
    "firstSeen": "2026-09-29T21:07:13Z",
-   "lastSeen": "2026-12-25T21:02:48Z",
-   "matchedByTitle": true
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-03T11:57:57Z",
-     "source": "chat",
-     "project": null,
-     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
-     "url": "https://doi.org/10.1109/IV51561.2020.00046"
-    },
-    {
-     "at": "2026-12-03T12:15:09Z",
-     "source": "chat",
-     "project": null,
-     "context": "起案者のPDFで本文確認。線は場所(緯度経度)で人物でない。交差のみmedian法。人の評価なし",
-     "url": "https://doi.org/10.1109/IV51561.2020.00046"
-    },
-    {
-     "at": "2026-12-17T11:23:15Z",
-     "source": "chat",
-     "project": null,
-     "context": "場所の縦の位置を一定にする図。階層と粒度は扱わないと本文で確認",
-     "url": null
-    },
-    {
-     "at": "2026-12-25T21:02:48Z",
-     "source": "chat",
-     "project": "storyline-line-motion-meaning",
-     "context": "本文確認。緯度と経度の 2 軸で場所を線として描く storygraph。空間の規則的な順序を保つと主張。人の線の Storyline ではない",
-     "url": "https://doi.org/10.1109/iv51561.2020.00046"
-    }
-   ],
-   "title": "Integrated Spatio-temporal Storyline Visualization with Low Crossover",
-   "authors": [
-    "Xi He",
-    "Ying Zhu"
-   ],
-   "year": 2020,
-   "venue": "International Conference on Information Visualisation",
-   "abstract": "A story is a chain of events. Each event has multiple dimensions, including time, location, characters, actions, and context. Storyline visualizations attempt to visually present the many dimensions of a story’s events and their relationships. Integrating the temporal and spatial dimension in a single visualization view is often desirable but highly challenging. One of the main reasons is that spatial data is inherently 2D while temporal data is inherently 1D. We propose a storyline visualization technique that integrate both time and location information in a single view. We have developed a timeline-based visualization method that maintains regular ordering of temporal and spatial dimensions. We also developed a heuristic method to reduce excessive line crossovers for large data sets. Through case studies, we show that this visualization method provide a good balance in integrating temporal and spatial dimensions.",
-   "tldr": null,
-   "citationCount": 2,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/f5e9ad095163be37d5c6550e255c4b9835da72d7",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "f5e9ad095163be37d5c6550e255c4b9835da72d7",
-    "doi": "10.1109/iv51561.2020.00046"
-   },
-   "key": "doi:10.1109/iv51561.2020.00046",
-   "verified": true,
-   "firstSeen": "2026-12-03T11:57:57Z",
    "lastSeen": "2026-12-25T21:02:48Z",
    "matchedByTitle": true
   },
@@ -4648,50 +4905,6 @@
   {
    "refs": [
     {
-     "at": "2026-12-23T17:18:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "藤田先生への相談スライド[9]：時間変化するツリーマップの安定性の指標",
-     "url": "https://arxiv.org/abs/1906.06014"
-    },
-    {
-     "at": "2026-12-25T15:20:32Z",
-     "source": "chat",
-     "project": "storyline-interval-repair",
-     "context": "論文 B の 2.2 節。14 手法を品質と安定性で比較。草稿の説明の修正案あり",
-     "url": "https://arxiv.org/abs/1906.06014"
-    }
-   ],
-   "title": "Quantitative Comparison of Time‐Dependent Treemaps",
-   "authors": [
-    "E. F. Vernier",
-    "M. Sondag",
-    "J. Comba",
-    "B. Speckmann",
-    "A. Telea",
-    "K. Verbeek"
-   ],
-   "year": 2019,
-   "venue": "Computer graphics forum (Print)",
-   "abstract": "Rectangular treemaps are often the method of choice to visualize large hierarchical datasets. Nowadays such datasets are available over time, hence there is a need for (a) treemaps that can handle time‐dependent data, and (b) corresponding quality criteria that cover both a treemap's visual quality and its stability over time. In recent years a wide variety of (stable) treemapping algorithms has been proposed, with various advantages and limitations. We aim to provide insights to researchers and practitioners to allow them to make an informed choice when selecting a treemapping algorithm for specific applications and data. To this end, we perform an extensive quantitative evaluation of rectangular treemaps for time‐dependent data. As part of this evaluation we propose a novel classification scheme for time‐dependent datasets. Specifically, we observe that the performance of treemapping algorithms depends on the characteristics of the datasets used. We identify four potential representative features that characterize time‐dependent hierarchical datasets and classify all datasets used in our experiments accordingly. We experimentally test the validity of this classification on more than 2000 datasets, and analyze the relative performance of 14 state‐of‐the‐art rectangular treemapping algorithms across varying features. Finally, we visually summarize our results with respect to both visual quality and stability to aid users in making an informed choice among treemapping algorithms. All datasets, metrics, and algorithms are openly available to facilitate reuse and further comparative studies.",
-   "tldr": "It is observed that the performance of treemapping algorithms depends on the characteristics of the datasets used, and a novel classification scheme for time‐dependent datasets is proposed, which identifies four potential representative features that characterize time-dependent hierarchical datasets.",
-   "citationCount": 27,
-   "pdf": "https://research.rug.nl/en/publications/95d7dfd5-84c3-4f9e-a011-518b72a7c65c",
-   "url": "https://www.semanticscholar.org/paper/18819ae035a54cea7c74591b71197051375e2afc",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "arxiv": "1906.06014",
-    "s2": "18819ae035a54cea7c74591b71197051375e2afc",
-    "doi": "10.1111/cgf.13989"
-   },
-   "key": "arxiv:1906.06014",
-   "verified": true,
-   "firstSeen": "2026-12-23T17:18:13Z",
-   "lastSeen": "2026-12-25T15:20:32Z"
-  },
-  {
-   "refs": [
-    {
      "at": "2026-12-20T00:29:26Z",
      "source": "chat",
      "project": null,
@@ -5548,46 +5761,6 @@
    "verified": true,
    "firstSeen": "2026-12-23T22:06:40Z",
    "lastSeen": "2026-12-23T22:06:40Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-23T03:58:55Z",
-     "source": "chat",
-     "project": null,
-     "context": "新規性の確認：粗い図と細かい図の並びの一致を測る最も近い先行研究",
-     "url": "https://arxiv.org/abs/2612.07283"
-    },
-    {
-     "at": "2026-12-23T04:21:40Z",
-     "source": "chat",
-     "project": null,
-     "context": "新規性の審査で「新規」とされた粒度間の指標に近い研究",
-     "url": "https://arxiv.org/abs/2612.07283"
-    }
-   ],
-   "title": "Quality Metrics for Lattice Drawings and Their Consistency Across Scaled Views",
-   "authors": [
-    "Marcel Nöhre",
-    "Anurag Sharma",
-    "G. Stumme"
-   ],
-   "year": 2026,
-   "venue": "arXiv",
-   "abstract": "Concept lattices are a powerful tool for data analysis in Formal Concept Analysis. Drawing readable line diagrams of concept lattices requires balancing competing criteria, making the search for good layouts challenging. Yet existing graph-drawing metrics do not account for the structural constraints of lattices. We introduce 14 lattice-specific quality metrics in four families, covering edge crossings, layering, slopes, and visual clearance, and use them to benchmark eight drawing algorithms. Building on this, we address a follow-up problem: real-world data often yield concept lattices too large for a readable line diagram. Scale-measures address this by providing coarser views whose formal concepts are also concepts of the full lattice. When moving from coarser to finer views, readers keep the relative positions of shared concepts as a reference. Preserving their left-to-right order across views helps readers recognize familiar concepts in the finer views. To measure how well drawing algorithms preserve this order, we introduce order consistency and evaluate it against a permutation-based null model. DimDraw performs best overall on the 14 lattice-specific quality metrics, closely followed by DimFlux, which improves visual clearance at the cost of less consistent slopes. On the scaled views, DimDraw again performs best overall, while DimFlux ranks first on order consistency, though not significantly ahead of DimDraw and Sugiyama.",
-   "tldr": "This work introduces 14 lattice-specific quality metrics in four families, covering edge crossings, layering, slopes, and visual clearance, and uses them to benchmark eight drawing algorithms to measure how well drawing algorithms preserve order consistency against a permutation-based null model.",
-   "citationCount": 0,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/a974bf775d1ab22c548b1035fa53ca134cc9a6d4",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "a974bf775d1ab22c548b1035fa53ca134cc9a6d4",
-    "arxiv": "2612.07283"
-   },
-   "key": "arxiv:2612.07283",
-   "verified": true,
-   "firstSeen": "2026-12-23T03:58:55Z",
-   "lastSeen": "2026-12-23T04:21:40Z"
   },
   {
    "refs": [
@@ -28754,40 +28927,6 @@
    "verified": true,
    "firstSeen": "2026-09-29T21:07:13Z",
    "lastSeen": "2026-12-01T16:00:51Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-01T15:59:33Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（ゲームへの応用）",
-     "url": null
-    }
-   ],
-   "title": "Visualizing the Spatio-Temporal Evolution of Gameplay using Storyline Visualization: A Study with League of Legends",
-   "authors": [
-    "G. Wallner",
-    "Letian Wang",
-    "C. Dormann"
-   ],
-   "year": 2023,
-   "venue": "Proc. ACM Hum. Comput. Interact.",
-   "abstract": "Players increasingly adopt a data-driven approach to review and improve their gaming skills. In the wake of this, spatio-temporal visualizations gained popularity but remain challenging to design. Storyline visualizations are unique in the way they integrate time and location information into a single view to show how entity relationships develop over time. We adopt the storyline visualization technique to summarize gameplay for the purpose of post-play review. We demonstrate the method by applying it to League of Legends matches and evaluated it with 39 players of the game in a task-based online study using the triad framework for spatio-temporal queries by Peuquet. Results indicate that players responded positively to the approach and could, by and large, solve tasks well but that time-based tasks proved most challenging and least efficient to solve. Based on our findings, we reflect on possibilities for enhancing the design of storyline visualizations for game-related data analysis.",
-   "tldr": "This work adopts the storyline visualization technique to summarize gameplay for the purpose of post-play review and reflects on possibilities for enhancing the design of storyline visualizations for game-related data analysis.",
-   "citationCount": 16,
-   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3611058",
-   "url": "https://www.semanticscholar.org/paper/63d61de40d2e005639ce096c9e672ffd2d4a6c8e",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "63d61de40d2e005639ce096c9e672ffd2d4a6c8e",
-    "doi": "10.1145/3611058"
-   },
-   "key": "doi:10.1145/3611058",
-   "verified": true,
-   "firstSeen": "2026-12-01T15:59:33Z",
-   "lastSeen": "2026-12-01T15:59:33Z"
   },
   {
    "refs": [
