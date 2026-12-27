@@ -1,6 +1,359 @@
 {
- "updated": "2026-12-27T00:15:01+00:00",
+ "updated": "2026-12-27T01:27:22+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-01T15:59:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（波打ちの3指標をLP/QPで比較）",
+     "url": "https://arxiv.org/abs/2508.19802"
+    },
+    {
+     "at": "2026-12-02T18:21:25Z",
+     "source": "chat",
+     "project": "Storyline研究",
+     "context": "時間軸可変の案：最も近い先行研究。縦の動きの量をLP/QPで最小化、線の引き方も提案（本文未読）",
+     "url": "https://arxiv.org/abs/2508.19802"
+    },
+    {
+     "at": "2026-12-02T21:15:00Z",
+     "source": "chat",
+     "project": null,
+     "context": "揺れ最小化で線が直線＋角になる傾向の比較先",
+     "url": "https://arxiv.org/abs/2508.19802"
+    },
+    {
+     "at": "2026-12-03T08:01:56Z",
+     "source": "chat",
+     "project": null,
+     "context": "NarratiViz。並び固定でwiggle最適、HiGHSで無料",
+     "url": "https://arxiv.org/abs/2508.19802"
+    },
+    {
+     "at": "2026-12-05T15:39:08Z",
+     "source": "chat",
+     "project": null,
+     "context": "Codex指摘：NarratiVizの主論文。復帰位置を揺れ最小化に組み込む参考",
+     "url": "https://arxiv.org/abs/2508.19802"
+    },
+    {
+     "at": "2026-12-06T04:53:40Z",
+     "source": "chat",
+     "project": "Storyline AI",
+     "context": "時刻の幅を移動量と曲率半径から決める方法",
+     "url": "https://arxiv.org/abs/2508.19802"
+    },
+    {
+     "at": "2026-12-09T07:24:58Z",
+     "source": "chat",
+     "project": "修士論文",
+     "context": "差分表[9]：揺れの最適化。一つの図の質のみ",
+     "url": "https://arxiv.org/abs/2508.19802"
+    },
+    {
+     "at": "2026-12-11T06:50:02Z",
+     "source": "chat",
+     "project": null,
+     "context": "第1章の既存研究：NarratiViz",
+     "url": "https://arxiv.org/abs/2508.19802"
+    },
+    {
+     "at": "2026-12-11T08:50:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "time step 間の横幅の LP と (Δ,Δ')-nice の間隔の事例",
+     "url": "https://arxiv.org/abs/2508.19802"
+    },
+    {
+     "at": "2026-12-11T10:11:01Z",
+     "source": "chat",
+     "project": null,
+     "context": "修論1.4既存研究：原典で結論の利用者評価の欠如を確認",
+     "url": "https://arxiv.org/abs/2508.19802"
+    },
+    {
+     "at": "2026-12-18T23:02:50Z",
+     "source": "chat",
+     "project": "storyline-vlm",
+     "context": "文献担当の定期調査（12-14）の候補",
+     "url": "https://arxiv.org/abs/2508.19802"
+    },
+    {
+     "at": "2026-12-20T01:40:27Z",
+     "source": "chat",
+     "project": "storyline",
+     "context": "人の行を固定する案の新規性の点検で、最も近い先行研究として出た",
+     "url": "https://doi.org/10.4230/lipics.gd.2025.39"
+    },
+    {
+     "at": "2026-12-21T20:39:07Z",
+     "source": "chat",
+     "project": null,
+     "context": "解説ページの図3で線の不要な歪みを直した際、wiggle 最小化の根拠として引用",
+     "url": "https://arxiv.org/abs/2508.19802"
+    },
+    {
+     "at": "2026-12-25T20:31:19Z",
+     "source": "chat",
+     "project": "storyline-line-motion-meaning",
+     "context": "本文確認。wiggle の 3 指標は全ての上下動を区別せず合計する。読みやすさへの効果の利用者評価はないと明記",
+     "url": "https://arxiv.org/abs/2508.19802"
+    },
+    {
+     "at": "2026-12-26T15:47:35Z",
+     "source": "chat",
+     "project": "文豪の Storyline",
+     "context": "文豪92人の Storyline の問題点（上下動の量と読みやすさの関係は未評価）",
+     "url": "https://arxiv.org/abs/2508.19802"
+    },
+    {
+     "at": "2026-12-26T19:18:39Z",
+     "source": "chat",
+     "project": null,
+     "context": "平行に動く線の間隔を保つ描き方と、横位置が時刻を大まかにしか表さない記述を本文で確認",
+     "url": "https://arxiv.org/abs/2508.19802"
+    },
+    {
+     "at": "2026-12-26T23:22:10Z",
+     "source": "chat",
+     "project": null,
+     "context": "代償の指標に wiggle を加えるかの検討",
+     "url": "https://arxiv.org/abs/2508.19802"
+    },
+    {
+     "at": "2026-12-27T01:25:54Z",
+     "source": "chat",
+     "project": null,
+     "context": "入力と記号の定義の書き方（文章か箇条書きか）の確認",
+     "url": "https://arxiv.org/abs/2508.19802"
+    }
+   ],
+   "title": "Optimizing Wiggle in Storylines",
+   "authors": [
+    "A. Dobler",
+    "Tim Hegemann",
+    "M. Nöllenburg",
+    "A. Wolff"
+   ],
+   "year": 2025,
+   "venue": "International Symposium Graph Drawing and Network Visualization",
+   "abstract": "A storyline visualization shows interactions between characters over time. Each character is represented by an x-monotone curve. Time is mapped to the x-axis, and groups of characters that interact at a particular point $t$ in time must be ordered consecutively in the y-dimension at $x=t$. The predominant objective in storyline optimization so far has been the minimization of crossings between (blocks of) characters. Building on this work, we investigate another important, but less studied quality criterion, namely the minimization of wiggle, i.e., the amount of vertical movement of the characters over time. Given a storyline instance together with an ordering of the characters at any point in time, we show that wiggle count minimization is NP-complete. In contrast, we provide algorithms based on mathematical programming to solve linear wiggle height minimization and quadratic wiggle height minimization efficiently. Finally, we introduce a new method for routing character curves that focuses on keeping distances between neighboring curves constant as long as they run in parallel. We have implemented our algorithms, and we conduct a case study that explores the differences between the three optimization objectives. We use existing benchmark data, but we also present a new use case for storylines, namely the visualization of rolling stock schedules in railway operation.",
+   "tldr": "This work investigates another important, but less studied quality criterion, namely the minimization of wiggle, i.e., the amount of vertical movement of the characters over time, and shows that wiggle count minimization is NP-complete.",
+   "citationCount": 3,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/56f0f9257d2e5cb699cdedd10e2dbd461f19e902",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "arxiv": "2508.19802",
+    "s2": "56f0f9257d2e5cb699cdedd10e2dbd461f19e902",
+    "doi": "10.48550/arxiv.2508.19802"
+   },
+   "key": "arxiv:2508.19802",
+   "verified": true,
+   "firstSeen": "2026-12-01T15:59:13Z",
+   "lastSeen": "2026-12-27T01:25:54Z",
+   "matchedByTitle": true
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:58:11Z",
+     "source": "chat",
+     "project": null,
+     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
+     "url": "https://arxiv.org/abs/2603.08340"
+    },
+    {
+     "at": "2026-12-25T19:42:26Z",
+     "source": "chat",
+     "project": "master-thesis",
+     "context": "新規性審査で発見。部分的なStorylineに欠けた人物を挿入する問題。要旨のみ",
+     "url": "https://arxiv.org/abs/2603.08340"
+    },
+    {
+     "at": "2026-12-27T01:25:54Z",
+     "source": "chat",
+     "project": null,
+     "context": "入力と記号の定義の書き方の確認",
+     "url": "https://arxiv.org/abs/2603.08340"
+    }
+   ],
+   "title": "On the Complexity of Extending Storylines",
+   "authors": [
+    "Alexander Dobler",
+    "Siddharth Gupta",
+    "Philipp Kindermann",
+    "Fabrizio Montecchiani",
+    "Martin Nöllenburg"
+   ],
+   "year": 2026,
+   "venue": "arXiv",
+   "abstract": "Storyline layouts visualize temporal interactions by drawing each character as an x-monotone curve and enforcing that the participants of every meeting form a contiguous vertical group. We study a drawing extension variant in which a layout of a sub-storyline is fixed and has to be extended by inserting $k$ missing characters while adhering to all meeting constraints. We consider two optimization objectives: minimizing the number of additional crossings introduced to complete the storyline, and minimizing the maximum number of crossings incurred by any single character. For both variants, we analyze the parameterized complexity with respect to the natural parameter $k$ representing the size of the missing information, as well as additional structural parameters such as the number of characters $σ$ per time instant and the number of meetings $μ$ involving missing characters. We contribute a broad collection of results, most of them tight, drawing a nearly complete picture of the complexity landscape of these extension problems.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2603.08340",
+   "url": "https://arxiv.org/abs/2603.08340",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2603.08340"
+   },
+   "key": "arxiv:2603.08340",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:58:11Z",
+   "lastSeen": "2026-12-27T01:25:54Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T20:50:20Z",
+     "source": "chat",
+     "project": null,
+     "context": "縦線の長さを間の人数で数えるコスト定義の先行例",
+     "url": null
+    },
+    {
+     "at": "2026-09-29T21:07:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Kostitsyna et al. GD 2015。交差最小化の理論的研究",
+     "url": null
+    },
+    {
+     "at": "2026-12-01T15:59:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（交差最小化の理論）",
+     "url": null
+    },
+    {
+     "at": "2026-12-04T03:44:16Z",
+     "source": "chat",
+     "project": null,
+     "context": "交差最小化がNP困難である根拠",
+     "url": null
+    },
+    {
+     "at": "2026-12-09T07:24:58Z",
+     "source": "chat",
+     "project": "修士論文",
+     "context": "差分表[5]：交差最小化の難しさの根拠",
+     "url": "https://arxiv.org/abs/1509.00442"
+    },
+    {
+     "at": "2026-12-11T08:50:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "δ_group・δ_separate の定義の事例",
+     "url": "https://arxiv.org/abs/1509.00442"
+    },
+    {
+     "at": "2026-12-27T01:25:54Z",
+     "source": "chat",
+     "project": null,
+     "context": "入力と記号の定義の書き方の確認",
+     "url": "https://arxiv.org/abs/1509.00442"
+    }
+   ],
+   "title": "On Minimizing Crossings in Storyline Visualizations",
+   "authors": [
+    "I. Kostitsyna",
+    "M. Nöllenburg",
+    "Valentin Polishchuk",
+    "André Schulz",
+    "Darren Strash"
+   ],
+   "year": 2015,
+   "venue": "International Symposium Graph Drawing and Network Visualization",
+   "abstract": "In a storyline visualization, we visualize a collection of interacting characters e.g., in a movie, play, etc. by x-monotone curves that converge for each interaction, and diverge otherwise. Given a storyline with n characters, we show tight lower and upper bounds on the number of crossings required in any storyline visualization for a restricted case. In particular, we show that if 1 each meeting consists of exactly two characters and 2 the meetings can be modeled as a tree, then we can always find a storyline visualization with $$On\\log n$$ crossings. Furthermore, we show that there exist storylines in this restricted case that require $$\\varOmega n\\log n$$ crossings. Lastly, we show that, in the general case, minimizing the number of crossings in a storyline visualization is fixed-parameter tractable, when parameterized on the number of characters k. Our algorithm runs in time $$Ok!^2k\\log k + k!^2m$$, where m is the number of meetings.",
+   "tldr": "This work shows tight lower and upper bounds on the number of crossings required in any storyline visualization for a restricted case, and shows that, in the general case, minimizing theNumber of crossings in a storyline visualization is fixed-parameter tractable, when parameterized on thenumber of characters k.",
+   "citationCount": 29,
+   "pdf": "https://link.springer.com/content/pdf/10.1007/978-3-319-27261-0_16.pdf",
+   "url": "https://www.semanticscholar.org/paper/106e7ffc2ebe1decc52a01fca9e1d9b864e762b4",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "106e7ffc2ebe1decc52a01fca9e1d9b864e762b4",
+    "arxiv": "1509.00442",
+    "doi": "10.1007/978-3-319-27261-0_16"
+   },
+   "key": "arxiv:1509.00442",
+   "verified": true,
+   "firstSeen": "2026-09-29T20:50:20Z",
+   "lastSeen": "2026-12-27T01:25:54Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-09-29T21:07:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "GD 2017。SATによるブロック交差の最適化",
+     "url": "https://arxiv.org/abs/1709.01055"
+    },
+    {
+     "at": "2026-09-29T21:17:08Z",
+     "source": "chat",
+     "project": null,
+     "context": "要約:ブロック交差が少ないレイアウトを計算。新規性:SATやILPによる厳密解法を実装し比較",
+     "url": "https://arxiv.org/abs/1709.01055"
+    },
+    {
+     "at": "2026-12-01T15:59:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（ブロック交差）",
+     "url": null
+    },
+    {
+     "at": "2026-12-02T10:10:42Z",
+     "source": "chat",
+     "project": "Storyline可視化",
+     "context": "交差削減法の比較候補（ブロック交差）",
+     "url": "https://arxiv.org/abs/1709.01055"
+    },
+    {
+     "at": "2026-12-11T08:50:52Z",
+     "source": "chat",
+     "project": null,
+     "context": "出来事の順序のみを表す図と contiguous block の事例",
+     "url": "https://arxiv.org/abs/1709.01055"
+    },
+    {
+     "at": "2026-12-27T01:25:54Z",
+     "source": "chat",
+     "project": null,
+     "context": "入力と記号の定義の書き方の確認",
+     "url": "https://arxiv.org/abs/1709.01055"
+    }
+   ],
+   "title": "Computing Storyline Visualizations with Few Block Crossings",
+   "authors": [
+    "T. V. van Dijk",
+    "Fabian Lipp",
+    "Peter Markfelder",
+    "A. Wolff"
+   ],
+   "year": 2017,
+   "venue": "International Symposium Graph Drawing and Network Visualization",
+   "abstract": "Storyline visualizations show the structure of a story, by depicting the interactions of the characters over time. Each character is represented by an x-monotone curve from left to right, and a meeting is represented by having the curves of the participating characters run close together for some time. There have been various approaches to drawing storyline visualizations in an automated way. In order to keep the visual complexity low, rather than minimizing pairwise crossings of curves, we count block crossings, that is, pairs of intersecting bundles of lines. \nPartly inspired by the ILP-based approach of Gronemann et al. [GD 2016] for minimizing the number of pairwise crossings, we model the problem as a satisfiability problem (since the straightforward ILP formulation becomes more complicated and harder to solve). Having restricted ourselves to a decision problem, we can apply powerful SAT solvers to find optimal drawings in reasonable time. We compare this SAT-based approach with two exact algorithms for block crossing minimization, using both the benchmark instances of Gronemann et al. and random instances. We show that the SAT approach is suitable for real-world instances and identify cases where the other algorithms are preferable.",
+   "tldr": "This paper compares this SAT-based approach with two exact algorithms for block crossing minimization, using both the benchmark instances of Gronemann et al. and random instances, and shows that the SAT approach is suitable for real-world instances and identifies cases where the other algorithms are preferable.",
+   "citationCount": 20,
+   "pdf": "https://arxiv.org/pdf/1709.01055",
+   "url": "https://www.semanticscholar.org/paper/1cd1d5c9e13b8ed3079b7b467f22ccc45e556738",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "arxiv": "1709.01055",
+    "s2": "1cd1d5c9e13b8ed3079b7b467f22ccc45e556738",
+    "doi": "10.1007/978-3-319-73915-1_29"
+   },
+   "key": "arxiv:1709.01055",
+   "verified": true,
+   "firstSeen": "2026-09-29T21:07:13Z",
+   "lastSeen": "2026-12-27T01:25:54Z",
+   "matchedByTitle": true
+  },
   {
    "refs": [
     {
@@ -981,154 +1334,6 @@
    "verified": true,
    "firstSeen": "2026-09-29T20:50:20Z",
    "lastSeen": "2026-12-26T23:22:10Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-01T15:59:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（波打ちの3指標をLP/QPで比較）",
-     "url": "https://arxiv.org/abs/2508.19802"
-    },
-    {
-     "at": "2026-12-02T18:21:25Z",
-     "source": "chat",
-     "project": "Storyline研究",
-     "context": "時間軸可変の案：最も近い先行研究。縦の動きの量をLP/QPで最小化、線の引き方も提案（本文未読）",
-     "url": "https://arxiv.org/abs/2508.19802"
-    },
-    {
-     "at": "2026-12-02T21:15:00Z",
-     "source": "chat",
-     "project": null,
-     "context": "揺れ最小化で線が直線＋角になる傾向の比較先",
-     "url": "https://arxiv.org/abs/2508.19802"
-    },
-    {
-     "at": "2026-12-03T08:01:56Z",
-     "source": "chat",
-     "project": null,
-     "context": "NarratiViz。並び固定でwiggle最適、HiGHSで無料",
-     "url": "https://arxiv.org/abs/2508.19802"
-    },
-    {
-     "at": "2026-12-05T15:39:08Z",
-     "source": "chat",
-     "project": null,
-     "context": "Codex指摘：NarratiVizの主論文。復帰位置を揺れ最小化に組み込む参考",
-     "url": "https://arxiv.org/abs/2508.19802"
-    },
-    {
-     "at": "2026-12-06T04:53:40Z",
-     "source": "chat",
-     "project": "Storyline AI",
-     "context": "時刻の幅を移動量と曲率半径から決める方法",
-     "url": "https://arxiv.org/abs/2508.19802"
-    },
-    {
-     "at": "2026-12-09T07:24:58Z",
-     "source": "chat",
-     "project": "修士論文",
-     "context": "差分表[9]：揺れの最適化。一つの図の質のみ",
-     "url": "https://arxiv.org/abs/2508.19802"
-    },
-    {
-     "at": "2026-12-11T06:50:02Z",
-     "source": "chat",
-     "project": null,
-     "context": "第1章の既存研究：NarratiViz",
-     "url": "https://arxiv.org/abs/2508.19802"
-    },
-    {
-     "at": "2026-12-11T08:50:52Z",
-     "source": "chat",
-     "project": null,
-     "context": "time step 間の横幅の LP と (Δ,Δ')-nice の間隔の事例",
-     "url": "https://arxiv.org/abs/2508.19802"
-    },
-    {
-     "at": "2026-12-11T10:11:01Z",
-     "source": "chat",
-     "project": null,
-     "context": "修論1.4既存研究：原典で結論の利用者評価の欠如を確認",
-     "url": "https://arxiv.org/abs/2508.19802"
-    },
-    {
-     "at": "2026-12-18T23:02:50Z",
-     "source": "chat",
-     "project": "storyline-vlm",
-     "context": "文献担当の定期調査（12-14）の候補",
-     "url": "https://arxiv.org/abs/2508.19802"
-    },
-    {
-     "at": "2026-12-20T01:40:27Z",
-     "source": "chat",
-     "project": "storyline",
-     "context": "人の行を固定する案の新規性の点検で、最も近い先行研究として出た",
-     "url": "https://doi.org/10.4230/lipics.gd.2025.39"
-    },
-    {
-     "at": "2026-12-21T20:39:07Z",
-     "source": "chat",
-     "project": null,
-     "context": "解説ページの図3で線の不要な歪みを直した際、wiggle 最小化の根拠として引用",
-     "url": "https://arxiv.org/abs/2508.19802"
-    },
-    {
-     "at": "2026-12-25T20:31:19Z",
-     "source": "chat",
-     "project": "storyline-line-motion-meaning",
-     "context": "本文確認。wiggle の 3 指標は全ての上下動を区別せず合計する。読みやすさへの効果の利用者評価はないと明記",
-     "url": "https://arxiv.org/abs/2508.19802"
-    },
-    {
-     "at": "2026-12-26T15:47:35Z",
-     "source": "chat",
-     "project": "文豪の Storyline",
-     "context": "文豪92人の Storyline の問題点（上下動の量と読みやすさの関係は未評価）",
-     "url": "https://arxiv.org/abs/2508.19802"
-    },
-    {
-     "at": "2026-12-26T19:18:39Z",
-     "source": "chat",
-     "project": null,
-     "context": "平行に動く線の間隔を保つ描き方と、横位置が時刻を大まかにしか表さない記述を本文で確認",
-     "url": "https://arxiv.org/abs/2508.19802"
-    },
-    {
-     "at": "2026-12-26T23:22:10Z",
-     "source": "chat",
-     "project": null,
-     "context": "代償の指標に wiggle を加えるかの検討",
-     "url": "https://arxiv.org/abs/2508.19802"
-    }
-   ],
-   "title": "Optimizing Wiggle in Storylines",
-   "authors": [
-    "A. Dobler",
-    "Tim Hegemann",
-    "M. Nöllenburg",
-    "A. Wolff"
-   ],
-   "year": 2025,
-   "venue": "International Symposium Graph Drawing and Network Visualization",
-   "abstract": "A storyline visualization shows interactions between characters over time. Each character is represented by an x-monotone curve. Time is mapped to the x-axis, and groups of characters that interact at a particular point $t$ in time must be ordered consecutively in the y-dimension at $x=t$. The predominant objective in storyline optimization so far has been the minimization of crossings between (blocks of) characters. Building on this work, we investigate another important, but less studied quality criterion, namely the minimization of wiggle, i.e., the amount of vertical movement of the characters over time. Given a storyline instance together with an ordering of the characters at any point in time, we show that wiggle count minimization is NP-complete. In contrast, we provide algorithms based on mathematical programming to solve linear wiggle height minimization and quadratic wiggle height minimization efficiently. Finally, we introduce a new method for routing character curves that focuses on keeping distances between neighboring curves constant as long as they run in parallel. We have implemented our algorithms, and we conduct a case study that explores the differences between the three optimization objectives. We use existing benchmark data, but we also present a new use case for storylines, namely the visualization of rolling stock schedules in railway operation.",
-   "tldr": "This work investigates another important, but less studied quality criterion, namely the minimization of wiggle, i.e., the amount of vertical movement of the characters over time, and shows that wiggle count minimization is NP-complete.",
-   "citationCount": 3,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/56f0f9257d2e5cb699cdedd10e2dbd461f19e902",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "arxiv": "2508.19802",
-    "s2": "56f0f9257d2e5cb699cdedd10e2dbd461f19e902",
-    "doi": "10.48550/arxiv.2508.19802"
-   },
-   "key": "arxiv:2508.19802",
-   "verified": true,
-   "firstSeen": "2026-12-01T15:59:13Z",
-   "lastSeen": "2026-12-26T23:22:10Z",
-   "matchedByTitle": true
   },
   {
    "refs": [
@@ -4436,47 +4641,6 @@
    "key": "arxiv:2604.10999",
    "verified": true,
    "firstSeen": "2026-12-02T12:12:18Z",
-   "lastSeen": "2026-12-25T19:42:26Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-03T11:58:11Z",
-     "source": "chat",
-     "project": null,
-     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
-     "url": "https://arxiv.org/abs/2603.08340"
-    },
-    {
-     "at": "2026-12-25T19:42:26Z",
-     "source": "chat",
-     "project": "master-thesis",
-     "context": "新規性審査で発見。部分的なStorylineに欠けた人物を挿入する問題。要旨のみ",
-     "url": "https://arxiv.org/abs/2603.08340"
-    }
-   ],
-   "title": "On the Complexity of Extending Storylines",
-   "authors": [
-    "Alexander Dobler",
-    "Siddharth Gupta",
-    "Philipp Kindermann",
-    "Fabrizio Montecchiani",
-    "Martin Nöllenburg"
-   ],
-   "year": 2026,
-   "venue": "arXiv",
-   "abstract": "Storyline layouts visualize temporal interactions by drawing each character as an x-monotone curve and enforcing that the participants of every meeting form a contiguous vertical group. We study a drawing extension variant in which a layout of a sub-storyline is fixed and has to be extended by inserting $k$ missing characters while adhering to all meeting constraints. We consider two optimization objectives: minimizing the number of additional crossings introduced to complete the storyline, and minimizing the maximum number of crossings incurred by any single character. For both variants, we analyze the parameterized complexity with respect to the natural parameter $k$ representing the size of the missing information, as well as additional structural parameters such as the number of characters $σ$ per time instant and the number of meetings $μ$ involving missing characters. We contribute a broad collection of results, most of them tight, drawing a nearly complete picture of the complexity landscape of these extension problems.",
-   "tldr": null,
-   "citationCount": null,
-   "pdf": "https://arxiv.org/pdf/2603.08340",
-   "url": "https://arxiv.org/abs/2603.08340",
-   "metaSource": "arxiv",
-   "ids": {
-    "arxiv": "2603.08340"
-   },
-   "key": "arxiv:2603.08340",
-   "verified": true,
-   "firstSeen": "2026-12-03T11:58:11Z",
    "lastSeen": "2026-12-25T19:42:26Z"
   },
   {
@@ -14685,78 +14849,6 @@
   {
    "refs": [
     {
-     "at": "2026-09-29T20:50:20Z",
-     "source": "chat",
-     "project": null,
-     "context": "縦線の長さを間の人数で数えるコスト定義の先行例",
-     "url": null
-    },
-    {
-     "at": "2026-09-29T21:07:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Kostitsyna et al. GD 2015。交差最小化の理論的研究",
-     "url": null
-    },
-    {
-     "at": "2026-12-01T15:59:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（交差最小化の理論）",
-     "url": null
-    },
-    {
-     "at": "2026-12-04T03:44:16Z",
-     "source": "chat",
-     "project": null,
-     "context": "交差最小化がNP困難である根拠",
-     "url": null
-    },
-    {
-     "at": "2026-12-09T07:24:58Z",
-     "source": "chat",
-     "project": "修士論文",
-     "context": "差分表[5]：交差最小化の難しさの根拠",
-     "url": "https://arxiv.org/abs/1509.00442"
-    },
-    {
-     "at": "2026-12-11T08:50:52Z",
-     "source": "chat",
-     "project": null,
-     "context": "δ_group・δ_separate の定義の事例",
-     "url": "https://arxiv.org/abs/1509.00442"
-    }
-   ],
-   "title": "On Minimizing Crossings in Storyline Visualizations",
-   "authors": [
-    "I. Kostitsyna",
-    "M. Nöllenburg",
-    "Valentin Polishchuk",
-    "André Schulz",
-    "Darren Strash"
-   ],
-   "year": 2015,
-   "venue": "International Symposium Graph Drawing and Network Visualization",
-   "abstract": "In a storyline visualization, we visualize a collection of interacting characters e.g., in a movie, play, etc. by x-monotone curves that converge for each interaction, and diverge otherwise. Given a storyline with n characters, we show tight lower and upper bounds on the number of crossings required in any storyline visualization for a restricted case. In particular, we show that if 1 each meeting consists of exactly two characters and 2 the meetings can be modeled as a tree, then we can always find a storyline visualization with $$On\\log n$$ crossings. Furthermore, we show that there exist storylines in this restricted case that require $$\\varOmega n\\log n$$ crossings. Lastly, we show that, in the general case, minimizing the number of crossings in a storyline visualization is fixed-parameter tractable, when parameterized on the number of characters k. Our algorithm runs in time $$Ok!^2k\\log k + k!^2m$$, where m is the number of meetings.",
-   "tldr": "This work shows tight lower and upper bounds on the number of crossings required in any storyline visualization for a restricted case, and shows that, in the general case, minimizing theNumber of crossings in a storyline visualization is fixed-parameter tractable, when parameterized on thenumber of characters k.",
-   "citationCount": 29,
-   "pdf": "https://link.springer.com/content/pdf/10.1007/978-3-319-27261-0_16.pdf",
-   "url": "https://www.semanticscholar.org/paper/106e7ffc2ebe1decc52a01fca9e1d9b864e762b4",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "106e7ffc2ebe1decc52a01fca9e1d9b864e762b4",
-    "arxiv": "1509.00442",
-    "doi": "10.1007/978-3-319-27261-0_16"
-   },
-   "key": "arxiv:1509.00442",
-   "verified": true,
-   "firstSeen": "2026-09-29T20:50:20Z",
-   "lastSeen": "2026-12-11T08:50:52Z"
-  },
-  {
-   "refs": [
-    {
      "at": "2026-09-29T21:07:13Z",
      "source": "chat",
      "project": null,
@@ -14884,70 +14976,6 @@
     "doi": "10.1007/978-3-319-50106-2_30"
    },
    "key": "arxiv:1609.00321",
-   "verified": true,
-   "firstSeen": "2026-09-29T21:07:13Z",
-   "lastSeen": "2026-12-11T08:50:52Z",
-   "matchedByTitle": true
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-09-29T21:07:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "GD 2017。SATによるブロック交差の最適化",
-     "url": "https://arxiv.org/abs/1709.01055"
-    },
-    {
-     "at": "2026-09-29T21:17:08Z",
-     "source": "chat",
-     "project": null,
-     "context": "要約:ブロック交差が少ないレイアウトを計算。新規性:SATやILPによる厳密解法を実装し比較",
-     "url": "https://arxiv.org/abs/1709.01055"
-    },
-    {
-     "at": "2026-12-01T15:59:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（ブロック交差）",
-     "url": null
-    },
-    {
-     "at": "2026-12-02T10:10:42Z",
-     "source": "chat",
-     "project": "Storyline可視化",
-     "context": "交差削減法の比較候補（ブロック交差）",
-     "url": "https://arxiv.org/abs/1709.01055"
-    },
-    {
-     "at": "2026-12-11T08:50:52Z",
-     "source": "chat",
-     "project": null,
-     "context": "出来事の順序のみを表す図と contiguous block の事例",
-     "url": "https://arxiv.org/abs/1709.01055"
-    }
-   ],
-   "title": "Computing Storyline Visualizations with Few Block Crossings",
-   "authors": [
-    "T. V. van Dijk",
-    "Fabian Lipp",
-    "Peter Markfelder",
-    "A. Wolff"
-   ],
-   "year": 2017,
-   "venue": "International Symposium Graph Drawing and Network Visualization",
-   "abstract": "Storyline visualizations show the structure of a story, by depicting the interactions of the characters over time. Each character is represented by an x-monotone curve from left to right, and a meeting is represented by having the curves of the participating characters run close together for some time. There have been various approaches to drawing storyline visualizations in an automated way. In order to keep the visual complexity low, rather than minimizing pairwise crossings of curves, we count block crossings, that is, pairs of intersecting bundles of lines. \nPartly inspired by the ILP-based approach of Gronemann et al. [GD 2016] for minimizing the number of pairwise crossings, we model the problem as a satisfiability problem (since the straightforward ILP formulation becomes more complicated and harder to solve). Having restricted ourselves to a decision problem, we can apply powerful SAT solvers to find optimal drawings in reasonable time. We compare this SAT-based approach with two exact algorithms for block crossing minimization, using both the benchmark instances of Gronemann et al. and random instances. We show that the SAT approach is suitable for real-world instances and identify cases where the other algorithms are preferable.",
-   "tldr": "This paper compares this SAT-based approach with two exact algorithms for block crossing minimization, using both the benchmark instances of Gronemann et al. and random instances, and shows that the SAT approach is suitable for real-world instances and identifies cases where the other algorithms are preferable.",
-   "citationCount": 20,
-   "pdf": "https://arxiv.org/pdf/1709.01055",
-   "url": "https://www.semanticscholar.org/paper/1cd1d5c9e13b8ed3079b7b467f22ccc45e556738",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "arxiv": "1709.01055",
-    "s2": "1cd1d5c9e13b8ed3079b7b467f22ccc45e556738",
-    "doi": "10.1007/978-3-319-73915-1_29"
-   },
-   "key": "arxiv:1709.01055",
    "verified": true,
    "firstSeen": "2026-09-29T21:07:13Z",
    "lastSeen": "2026-12-11T08:50:52Z",
