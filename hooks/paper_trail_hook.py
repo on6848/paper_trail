@@ -110,7 +110,8 @@ def seen_filter(session, urls):
     """同じセッションで同じ論文を二度送らない"""
     d = STATE / "seen"
     d.mkdir(parents=True, exist_ok=True)
-    f = d / f"{re.sub(r'[^\w-]', '_', session or 'nosession')}.txt"
+    name = re.sub(r"[^\w-]", "_", session or "nosession")  # Python 3.11 以前は f 文字列の式にバックスラッシュを書けない
+    f = d / f"{name}.txt"
     seen = set(f.read_text(encoding="utf-8").split()) if f.exists() else set()
     new, keys = [], []
     for u in urls:
