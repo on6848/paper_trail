@@ -1,6 +1,218 @@
 {
- "updated": "2026-12-27T11:41:07+00:00",
+ "updated": "2026-12-27T12:54:35+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-23T17:18:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "藤田先生への相談スライド[9]：時間変化するツリーマップの安定性の指標",
+     "url": "https://arxiv.org/abs/1906.06014"
+    },
+    {
+     "at": "2026-12-25T15:20:32Z",
+     "source": "chat",
+     "project": "storyline-interval-repair",
+     "context": "論文 B の 2.2 節。14 手法を品質と安定性で比較。草稿の説明の修正案あり",
+     "url": "https://arxiv.org/abs/1906.06014"
+    },
+    {
+     "at": "2026-12-26T12:25:36Z",
+     "source": "chat",
+     "project": "storyline-interval-repair",
+     "context": "基準の treemap を差し引く安定性の指標。新規性の審査で確認",
+     "url": "https://arxiv.org/abs/1906.06014"
+    },
+    {
+     "at": "2026-12-26T22:11:37Z",
+     "source": "chat",
+     "project": null,
+     "context": "審査 A6 の先例。必要な最小の変化を引いて配置の不安定さを測る",
+     "url": "https://doi.org/10.1111/cgf.13989"
+    },
+    {
+     "at": "2026-12-27T01:31:55Z",
+     "source": "chat",
+     "project": null,
+     "context": "評価指標を提案する論文の章立ての確認（3章の構成の検討）",
+     "url": "https://arxiv.org/abs/1906.06014"
+    },
+    {
+     "at": "2026-12-27T03:11:04Z",
+     "source": "chat",
+     "project": null,
+     "context": "草稿 第 3 版 考察で引用（最小の変化を引く測り方）",
+     "url": "https://arxiv.org/abs/1906.06014"
+    },
+    {
+     "at": "2026-12-27T12:53:37Z",
+     "source": "chat",
+     "project": null,
+     "context": "一貫度を差で分ける根拠。安定性を比より差で定義",
+     "url": "https://arxiv.org/abs/1906.06014"
+    }
+   ],
+   "title": "Quantitative Comparison of Time‐Dependent Treemaps",
+   "authors": [
+    "E. F. Vernier",
+    "M. Sondag",
+    "J. Comba",
+    "B. Speckmann",
+    "A. Telea",
+    "K. Verbeek"
+   ],
+   "year": 2019,
+   "venue": "Computer graphics forum (Print)",
+   "abstract": "Rectangular treemaps are often the method of choice to visualize large hierarchical datasets. Nowadays such datasets are available over time, hence there is a need for (a) treemaps that can handle time‐dependent data, and (b) corresponding quality criteria that cover both a treemap's visual quality and its stability over time. In recent years a wide variety of (stable) treemapping algorithms has been proposed, with various advantages and limitations. We aim to provide insights to researchers and practitioners to allow them to make an informed choice when selecting a treemapping algorithm for specific applications and data. To this end, we perform an extensive quantitative evaluation of rectangular treemaps for time‐dependent data. As part of this evaluation we propose a novel classification scheme for time‐dependent datasets. Specifically, we observe that the performance of treemapping algorithms depends on the characteristics of the datasets used. We identify four potential representative features that characterize time‐dependent hierarchical datasets and classify all datasets used in our experiments accordingly. We experimentally test the validity of this classification on more than 2000 datasets, and analyze the relative performance of 14 state‐of‐the‐art rectangular treemapping algorithms across varying features. Finally, we visually summarize our results with respect to both visual quality and stability to aid users in making an informed choice among treemapping algorithms. All datasets, metrics, and algorithms are openly available to facilitate reuse and further comparative studies.",
+   "tldr": "It is observed that the performance of treemapping algorithms depends on the characteristics of the datasets used, and a novel classification scheme for time‐dependent datasets is proposed, which identifies four potential representative features that characterize time-dependent hierarchical datasets.",
+   "citationCount": 27,
+   "pdf": "https://research.rug.nl/en/publications/95d7dfd5-84c3-4f9e-a011-518b72a7c65c",
+   "url": "https://www.semanticscholar.org/paper/18819ae035a54cea7c74591b71197051375e2afc",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "arxiv": "1906.06014",
+    "s2": "18819ae035a54cea7c74591b71197051375e2afc",
+    "doi": "10.1111/cgf.13989"
+   },
+   "key": "arxiv:1906.06014",
+   "verified": true,
+   "firstSeen": "2026-12-23T17:18:13Z",
+   "lastSeen": "2026-12-27T12:53:37Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-27T12:53:37Z",
+     "source": "chat",
+     "project": null,
+     "context": "2つの指標の差を1つの成分とする分け方の先例",
+     "url": "https://doi.org/10.1111/j.1466-8238.2009.00490.x"
+    }
+   ],
+   "title": "Partitioning the turnover and nestedness components of beta diversity",
+   "authors": [
+    "A. Baselga"
+   ],
+   "year": 2010,
+   "venue": null,
+   "abstract": null,
+   "tldr": "Assigning the different beta-diversity patterns to their respective biological phenomena is essential for analysing the causality of the processes underlying biodiversity, crucial for the understanding of central biogeographic, ecological and conservation issues.",
+   "citationCount": 3979,
+   "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1466-8238.2009.00490.x",
+   "url": "https://www.semanticscholar.org/paper/9d4b9d70728b9190c9a8779f84adc233be89f6a9",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "9d4b9d70728b9190c9a8779f84adc233be89f6a9",
+    "doi": "10.1111/j.1466-8238.2009.00490.x"
+   },
+   "key": "doi:10.1111/j.1466-8238.2009.00490.x",
+   "verified": true,
+   "firstSeen": "2026-12-27T12:53:37Z",
+   "lastSeen": "2026-12-27T12:53:37Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-27T12:53:37Z",
+     "source": "chat",
+     "project": null,
+     "context": "差で分けるときは分母をそろえる必要があるという批判",
+     "url": null
+    }
+   ],
+   "title": "Measuring fractions of beta diversity and their relationships to nestedness: a theoretical and empirical comparison of novel approaches",
+   "authors": [
+    "J. Carvalho",
+    "P. Cardoso",
+    "P. Borges",
+    "D. Schmera",
+    "J. Podani"
+   ],
+   "year": 2013,
+   "venue": null,
+   "abstract": null,
+   "tldr": "The partitioning of β cc into two additive fractions, β -3 plus β rich, refl ects the species replacement and species loss processes across the simulated gradients in an ecologically and mathematically meaningful way, whilst the other two methods lack mathematical consistency and prove conceptually self-contradictory.",
+   "citationCount": 205,
+   "pdf": "https://real.mtak.hu/9115/1/CarvalhoJC_etal_SchmeraD_Oikos_kezirat.pdf",
+   "url": "https://www.semanticscholar.org/paper/2fe7ad46ddc6d8eade8f322841d7b9a96595964e",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "2fe7ad46ddc6d8eade8f322841d7b9a96595964e",
+    "doi": "10.1111/j.1600-0706.2012.20980.x"
+   },
+   "key": "doi:10.1111/j.1600-0706.2012.20980.x",
+   "verified": true,
+   "firstSeen": "2026-12-27T12:53:37Z",
+   "lastSeen": "2026-12-27T12:53:37Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-27T12:53:37Z",
+     "source": "chat",
+     "project": null,
+     "context": "1つの値にまとめず、不一致を2つの成分に分けて示す先例",
+     "url": "https://doi.org/10.1080/01431161.2011.552923"
+    }
+   ],
+   "title": "Death to Kappa: birth of quantity disagreement and allocation disagreement for accuracy assessment",
+   "authors": [
+    "R. Pontius",
+    "M. Millones"
+   ],
+   "year": 2011,
+   "venue": null,
+   "abstract": "The family of Kappa indices of agreement claim to compare a map's observed classification accuracy relative to the expected accuracy of baseline maps that can have two types of randomness: (1) random distribution of the quantity of each category and (2) random spatial allocation of the categories. Use of the Kappa indices has become part of the culture in remote sensing and other fields. This article examines five different Kappa indices, some of which were derived by the first author in 2000. We expose the indices' properties mathematically and illustrate their limitations graphically, with emphasis on Kappa's use of randomness as a baseline, and the often-ignored conversion from an observed sample matrix to the estimated population matrix. This article concludes that these Kappa indices are useless, misleading and/or flawed for the practical applications in remote sensing that we have seen. After more than a decade of working with these indices, we recommend that the profession abandon the use of Kappa indices for purposes of accuracy assessment and map comparison, and instead summarize the cross-tabulation matrix with two much simpler summary parameters: quantity disagreement and allocation disagreement. This article shows how to compute these two parameters using examples taken from peer-reviewed literature.",
+   "tldr": null,
+   "citationCount": 2090,
+   "pdf": "https://commons.clarku.edu/context/faculty_geography/article/1759/viewcontent/GeogFacWorks_Pontius_DeathtoKappa_2010.pdf",
+   "url": "https://www.semanticscholar.org/paper/48d8418745a8847a2a3584f88d9d1f18f06957ad",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "48d8418745a8847a2a3584f88d9d1f18f06957ad",
+    "doi": "10.1080/01431161.2011.552923"
+   },
+   "key": "doi:10.1080/01431161.2011.552923",
+   "verified": true,
+   "firstSeen": "2026-12-27T12:53:37Z",
+   "lastSeen": "2026-12-27T12:53:37Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-27T12:53:37Z",
+     "source": "chat",
+     "project": null,
+     "context": "粗い・細かいの正誤4パターンと全階層で正しい割合の先例",
+     "url": "https://arxiv.org/abs/2406.11608"
+    }
+   ],
+   "title": "Visually Consistent Hierarchical Image Classification",
+   "authors": [
+    "Seulki Park",
+    "Youren Zhang",
+    "Stella X. Yu",
+    "Sara Beery",
+    "Jonathan Huang"
+   ],
+   "year": 2024,
+   "venue": "arXiv",
+   "abstract": "Hierarchical classification predicts labels across multiple levels of a taxonomy, e.g., from coarse-level 'Bird' to mid-level 'Hummingbird' to fine-level 'Green hermit', allowing flexible recognition under varying visual conditions. It is commonly framed as multiple single-level tasks, but each level may rely on different visual cues: Distinguishing 'Bird' from 'Plant' relies on global features like feathers or leaves, while separating 'Anna's hummingbird' from 'Green hermit' requires local details such as head coloration. Prior methods improve accuracy using external semantic supervision, but such statistical learning criteria fail to ensure consistent visual grounding at test time, resulting in incorrect hierarchical classification. We propose, for the first time, to enforce internal visual consistency by aligning fine-to-coarse predictions through intra-image segmentation. Our method outperforms zero-shot CLIP and state-of-the-art baselines on hierarchical classification benchmarks, achieving both higher accuracy and more consistent predictions. It also improves internal image segmentation without requiring pixel-level annotations.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2406.11608",
+   "url": "https://arxiv.org/abs/2406.11608",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2406.11608"
+   },
+   "key": "arxiv:2406.11608",
+   "verified": true,
+   "firstSeen": "2026-12-27T12:53:37Z",
+   "lastSeen": "2026-12-27T12:53:37Z"
+  },
   {
    "refs": [
     {
@@ -563,78 +775,6 @@
    "key": "arxiv:2107.07859",
    "verified": true,
    "firstSeen": "2026-12-27T01:59:17Z",
-   "lastSeen": "2026-12-27T03:11:04Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-23T17:18:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "藤田先生への相談スライド[9]：時間変化するツリーマップの安定性の指標",
-     "url": "https://arxiv.org/abs/1906.06014"
-    },
-    {
-     "at": "2026-12-25T15:20:32Z",
-     "source": "chat",
-     "project": "storyline-interval-repair",
-     "context": "論文 B の 2.2 節。14 手法を品質と安定性で比較。草稿の説明の修正案あり",
-     "url": "https://arxiv.org/abs/1906.06014"
-    },
-    {
-     "at": "2026-12-26T12:25:36Z",
-     "source": "chat",
-     "project": "storyline-interval-repair",
-     "context": "基準の treemap を差し引く安定性の指標。新規性の審査で確認",
-     "url": "https://arxiv.org/abs/1906.06014"
-    },
-    {
-     "at": "2026-12-26T22:11:37Z",
-     "source": "chat",
-     "project": null,
-     "context": "審査 A6 の先例。必要な最小の変化を引いて配置の不安定さを測る",
-     "url": "https://doi.org/10.1111/cgf.13989"
-    },
-    {
-     "at": "2026-12-27T01:31:55Z",
-     "source": "chat",
-     "project": null,
-     "context": "評価指標を提案する論文の章立ての確認（3章の構成の検討）",
-     "url": "https://arxiv.org/abs/1906.06014"
-    },
-    {
-     "at": "2026-12-27T03:11:04Z",
-     "source": "chat",
-     "project": null,
-     "context": "草稿 第 3 版 考察で引用（最小の変化を引く測り方）",
-     "url": "https://arxiv.org/abs/1906.06014"
-    }
-   ],
-   "title": "Quantitative Comparison of Time‐Dependent Treemaps",
-   "authors": [
-    "E. F. Vernier",
-    "M. Sondag",
-    "J. Comba",
-    "B. Speckmann",
-    "A. Telea",
-    "K. Verbeek"
-   ],
-   "year": 2019,
-   "venue": "Computer graphics forum (Print)",
-   "abstract": "Rectangular treemaps are often the method of choice to visualize large hierarchical datasets. Nowadays such datasets are available over time, hence there is a need for (a) treemaps that can handle time‐dependent data, and (b) corresponding quality criteria that cover both a treemap's visual quality and its stability over time. In recent years a wide variety of (stable) treemapping algorithms has been proposed, with various advantages and limitations. We aim to provide insights to researchers and practitioners to allow them to make an informed choice when selecting a treemapping algorithm for specific applications and data. To this end, we perform an extensive quantitative evaluation of rectangular treemaps for time‐dependent data. As part of this evaluation we propose a novel classification scheme for time‐dependent datasets. Specifically, we observe that the performance of treemapping algorithms depends on the characteristics of the datasets used. We identify four potential representative features that characterize time‐dependent hierarchical datasets and classify all datasets used in our experiments accordingly. We experimentally test the validity of this classification on more than 2000 datasets, and analyze the relative performance of 14 state‐of‐the‐art rectangular treemapping algorithms across varying features. Finally, we visually summarize our results with respect to both visual quality and stability to aid users in making an informed choice among treemapping algorithms. All datasets, metrics, and algorithms are openly available to facilitate reuse and further comparative studies.",
-   "tldr": "It is observed that the performance of treemapping algorithms depends on the characteristics of the datasets used, and a novel classification scheme for time‐dependent datasets is proposed, which identifies four potential representative features that characterize time-dependent hierarchical datasets.",
-   "citationCount": 27,
-   "pdf": "https://research.rug.nl/en/publications/95d7dfd5-84c3-4f9e-a011-518b72a7c65c",
-   "url": "https://www.semanticscholar.org/paper/18819ae035a54cea7c74591b71197051375e2afc",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "arxiv": "1906.06014",
-    "s2": "18819ae035a54cea7c74591b71197051375e2afc",
-    "doi": "10.1111/cgf.13989"
-   },
-   "key": "arxiv:1906.06014",
-   "verified": true,
-   "firstSeen": "2026-12-23T17:18:13Z",
    "lastSeen": "2026-12-27T03:11:04Z"
   },
   {
