@@ -1,6 +1,81 @@
 {
- "updated": "2026-12-27T01:55:09+00:00",
+ "updated": "2026-12-27T01:58:44+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-27T01:53:21Z",
+     "source": "chat",
+     "project": null,
+     "context": "同時埋め込みを y 座標の一致のみに緩める先行研究。緩和の仕方の根拠候補",
+     "url": "https://jgaa.info/index.php/jgaa/article/view/paper193"
+    },
+    {
+     "at": "2026-12-27T01:57:53Z",
+     "source": "chat",
+     "project": null,
+     "context": "y 座標のみの一致への緩和を、場所の区間の共有に当てはめる試し計算",
+     "url": "https://doi.org/10.7155/jgaa.00193"
+    }
+   ],
+   "title": "Matched Drawings of Planar Graphs",
+   "authors": [
+    "Emilio Di Giacomo",
+    "Walter Didimo",
+    "Marc van Kreveld",
+    "Giuseppe Liotta",
+    "Bettina Speckmann"
+   ],
+   "year": 2009,
+   "venue": "Journal of Graph Algorithms and Applications",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 4,
+   "pdf": null,
+   "url": "https://doi.org/10.7155/jgaa.00193",
+   "metaSource": "crossref",
+   "ids": {
+    "doi": "10.7155/jgaa.00193"
+   },
+   "key": "doi:10.7155/jgaa.00193",
+   "verified": true,
+   "firstSeen": "2026-12-27T01:53:21Z",
+   "lastSeen": "2026-12-27T01:57:53Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-27T01:57:53Z",
+     "source": "chat",
+     "project": null,
+     "context": "図の間の距離に許容値を設け、安定性と品質を釣り合わせる緩め方の先行研究（要約のみ確認）",
+     "url": "https://doi.org/10.1007/978-3-540-31843-9_24"
+    }
+   ],
+   "title": "Dynamic Graph Drawing of Sequences of Orthogonal and Hierarchical Graphs",
+   "authors": [
+    "Carsten Görg",
+    "Peter Birke",
+    "Mathias Pohl",
+    "S. Diehl"
+   ],
+   "year": 2004,
+   "venue": "International Symposium Graph Drawing and Network Visualization",
+   "abstract": null,
+   "tldr": "Two novel algorithms for drawing sequences of orthogonal and hierarchical graphs while preserving the mental map are introduced and can be parameterized to trade layout quality for dynamic stability.",
+   "citationCount": 13,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/b71feaf77b8c9341564e906819fc45367ff67123",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "b71feaf77b8c9341564e906819fc45367ff67123",
+    "doi": "10.1007/978-3-540-31843-9_24"
+   },
+   "key": "doi:10.1007/978-3-540-31843-9_24",
+   "verified": true,
+   "firstSeen": "2026-12-27T01:57:53Z",
+   "lastSeen": "2026-12-27T01:57:53Z"
+  },
   {
    "refs": [
     {
@@ -39,40 +114,6 @@
    "key": "doi:10.1109/tvcg.2017.2744198",
    "verified": true,
    "firstSeen": "2026-12-25T15:20:32Z",
-   "lastSeen": "2026-12-27T01:53:21Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-27T01:53:21Z",
-     "source": "chat",
-     "project": null,
-     "context": "同時埋め込みを y 座標の一致のみに緩める先行研究。緩和の仕方の根拠候補",
-     "url": "https://jgaa.info/index.php/jgaa/article/view/paper193"
-    }
-   ],
-   "title": "Matched Drawings of Planar Graphs",
-   "authors": [
-    "Emilio Di Giacomo",
-    "Walter Didimo",
-    "Marc van Kreveld",
-    "Giuseppe Liotta",
-    "Bettina Speckmann"
-   ],
-   "year": 2009,
-   "venue": "Journal of Graph Algorithms and Applications",
-   "abstract": null,
-   "tldr": null,
-   "citationCount": 4,
-   "pdf": null,
-   "url": "https://doi.org/10.7155/jgaa.00193",
-   "metaSource": "crossref",
-   "ids": {
-    "doi": "10.7155/jgaa.00193"
-   },
-   "key": "doi:10.7155/jgaa.00193",
-   "verified": true,
-   "firstSeen": "2026-12-27T01:53:21Z",
    "lastSeen": "2026-12-27T01:53:21Z"
   },
   {
