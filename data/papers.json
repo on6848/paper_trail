@@ -1,6 +1,197 @@
 {
- "updated": "2026-12-27T03:13:14+00:00",
+ "updated": "2026-12-27T09:56:49+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-18T23:02:51Z",
+     "source": "chat",
+     "project": "storyline-vlm",
+     "context": "文献担当の定期調査（12-16）の候補",
+     "url": "https://arxiv.org/abs/2611.06272"
+    },
+    {
+     "at": "2026-12-25T18:01:25Z",
+     "source": "chat",
+     "project": "master-thesis",
+     "context": "VLMを読み手の代理に使う妥当性の関連研究。題目のみ確認",
+     "url": "https://arxiv.org/abs/2611.06272"
+    },
+    {
+     "at": "2026-12-25T19:33:04Z",
+     "source": "chat",
+     "project": "storyline-line-motion-meaning",
+     "context": "AI の結果を新規性として使えるかの検討。人と LLM の一致の関連研究。題目のみ確認",
+     "url": "https://arxiv.org/abs/2611.06272"
+    },
+    {
+     "at": "2026-12-27T09:55:32Z",
+     "source": "chat",
+     "project": null,
+     "context": "QwenをVLM-as-a-Judgeに使う相談。人の好みのばらつきが消える点（要旨で確認）",
+     "url": "https://arxiv.org/abs/2611.06272"
+    }
+   ],
+   "title": "Evaluating Human-LLM Alignment on Visualization Preference",
+   "authors": [
+    "Tanmay Bakshi",
+    "Chenglong Wang",
+    "Simra Shahid"
+   ],
+   "year": 2026,
+   "venue": "arXiv",
+   "abstract": "There are often multiple valid visualizations, spanning different chart types, visual encodings, and aesthetic choices, that can all support a user's goal of analyzing a dataset. Determining which of these candidate visualizations is most appropriate, however, remains challenging. Prior work has leveraged expert-curated taxonomies to guide visualization design and subsequent quality evaluation, a practical evaluation model must also account for human-centric factors. Latest visualization tools integrate Large Language Models (LLMs) to generate and refine visualizations, using LLM-as-a-judge to provide design feedback. Without a deeper understanding of whether, and in what ways, human and LLM perceptions of visualizations align, there is a real risk of deploying low-quality agents that do not reflect human judgment. We study this question through a pilot experiment - we formulate the problem as a preference task over curated chart pairs and compare the judgments of state-of-the-art vision models with those of a panel of human annotators. We establish a cautionary tale: such judges risk filtering out informative, compelling displays. We find that frontier models collapse human subjectivity, a rich signal that reveals contrasting design choices, into near-deterministic verdicts.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2611.06272",
+   "url": "https://arxiv.org/abs/2611.06272",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2611.06272"
+   },
+   "key": "arxiv:2611.06272",
+   "verified": true,
+   "firstSeen": "2026-12-18T23:02:51Z",
+   "lastSeen": "2026-12-27T09:55:32Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-21T00:05:49Z",
+     "source": "chat",
+     "project": "storyline-vlm",
+     "context": "文献担当の定期調査（2026-12-21）の候補",
+     "url": "https://arxiv.org/abs/2510.22373"
+    },
+    {
+     "at": "2026-12-27T09:55:32Z",
+     "source": "chat",
+     "project": null,
+     "context": "QwenをVLM-as-a-Judgeに使う相談。GPT-5と専門家の相関0.428（要旨で確認）",
+     "url": "https://arxiv.org/abs/2510.22373"
+    }
+   ],
+   "title": "VisJudge-Bench: Aesthetics and Quality Assessment of Visualizations",
+   "authors": [
+    "Yupeng Xie",
+    "Zhiyang Zhang",
+    "Yifan Wu",
+    "Sirong Lu",
+    "Jiayi Zhang",
+    "Zhaoyang Yu",
+    "Jinlin Wang",
+    "Sirui Hong",
+    "Bang Liu",
+    "Chenglin Wu",
+    "Yuyu Luo"
+   ],
+   "year": 2025,
+   "venue": "arXiv",
+   "abstract": "Visualization, a domain-specific yet widely used form of imagery, is an effective way to turn complex datasets into intuitive insights, and its value depends on whether data are faithfully represented, clearly communicated, and aesthetically designed. However, evaluating visualization quality is challenging: unlike natural images, it requires simultaneous judgment across data encoding accuracy, information expressiveness, and visual aesthetics. Although multimodal large language models (MLLMs) have shown promising performance in aesthetic assessment of natural images, no systematic benchmark exists for measuring their capabilities in evaluating visualizations. To address this, we propose VisJudge-Bench, the first comprehensive benchmark for evaluating MLLMs' performance in assessing visualization aesthetics and quality. It contains 3,090 expert-annotated samples from real-world scenarios, covering single visualizations, multiple visualizations, and dashboards across 32 chart types. Systematic testing on this benchmark reveals that even the most advanced MLLMs (such as GPT-5) still exhibit significant gaps compared to human experts in judgment, with a Mean Absolute Error (MAE) of 0.553 and a correlation with human ratings of only 0.428. To address this issue, we propose VisJudge, a model specifically designed for visualization aesthetics and quality assessment. Experimental results demonstrate that VisJudge significantly narrows the gap with human judgment, reducing the MAE to 0.421 (a 23.9% reduction) and increasing the consistency with human experts to 0.687 (a 60.5% improvement) compared to GPT-5. The benchmark is available at https://github.com/HKUSTDial/VisJudgeBench.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2510.22373",
+   "url": "https://arxiv.org/abs/2510.22373",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2510.22373"
+   },
+   "key": "arxiv:2510.22373",
+   "verified": true,
+   "firstSeen": "2026-12-21T00:05:49Z",
+   "lastSeen": "2026-12-27T09:55:32Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-20T00:10:28Z",
+     "source": "chat",
+     "project": "storyline-vlm",
+     "context": "文献担当の定期調査（2026-12-20）の候補",
+     "url": "https://arxiv.org/abs/2505.08468"
+    },
+    {
+     "at": "2026-12-27T09:55:32Z",
+     "source": "chat",
+     "project": null,
+     "context": "QwenをVLM-as-a-Judgeに使う相談。位置バイアスの根拠（要旨で確認）",
+     "url": "https://arxiv.org/abs/2505.08468"
+    }
+   ],
+   "title": "Judging the Judges: Can Large Vision-Language Models Fairly Evaluate Chart Comprehension and Reasoning?",
+   "authors": [
+    "Md Tahmid Rahman Laskar",
+    "Mohammed Saidul Islam",
+    "Ridwan Mahbub",
+    "Ahmed Masry",
+    "Mizanur Rahman",
+    "Amran Bhuiyan",
+    "Mir Tafseer Nayeem",
+    "Shafiq R. Joty",
+    "Enamul Hoque",
+    "J. Huang"
+   ],
+   "year": 2025,
+   "venue": "Annual Meeting of the Association for Computational Linguistics",
+   "abstract": "Charts are ubiquitous as they help people understand and reason with data. Recently, various downstream tasks, such as chart question answering, chart2text, and fact-checking, have emerged. Large Vision-Language Models (LVLMs) show promise in tackling these tasks, but their evaluation is costly and time-consuming, limiting real-world deployment. While using LVLMs as judges to assess the chart comprehension capabilities of other LVLMs could streamline evaluation processes, challenges like proprietary datasets, restricted access to powerful models, and evaluation costs hinder their adoption in industrial settings. To this end, we present a comprehensive evaluation of 13 open-source LVLMs as judges for diverse chart comprehension and reasoning tasks. We design both pairwise and pointwise evaluation tasks covering criteria like factual correctness, informativeness, and relevancy. Additionally, we analyze LVLM judges based on format adherence, positional consistency, length bias, and instruction-following. We focus on cost-effective LVLMs (<10B parameters) suitable for both research and commercial use, following a standardized evaluation protocol and rubric to measure the LVLM judge's accuracy. Experimental results reveal notable variability: while some open LVLM judges achieve GPT-4-level evaluation performance (about 80% agreement with GPT-4 judgments), others struggle (below ~10% agreement). Our findings highlight that state-of-the-art open-source LVLMs can serve as cost-effective automatic evaluators for chart-related tasks, though biases such as positional preference and length bias persist.",
+   "tldr": "It is highlighted that state-of-the-art open-source LVLMs can serve as cost-effective automatic evaluators for chart-related tasks, though biases such as positional preference and length bias persist.",
+   "citationCount": 18,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/7fe8d5f9a8a707e53c6088a06f6bdbe426e8dec9",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "7fe8d5f9a8a707e53c6088a06f6bdbe426e8dec9",
+    "arxiv": "2505.08468",
+    "doi": "10.48550/arxiv.2505.08468"
+   },
+   "key": "arxiv:2505.08468",
+   "verified": true,
+   "firstSeen": "2026-12-20T00:10:28Z",
+   "lastSeen": "2026-12-27T09:55:32Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-19T00:05:35Z",
+     "source": "chat",
+     "project": "storyline-vlm",
+     "context": "文献担当の定期調査（2026-12-19）の候補",
+     "url": "https://arxiv.org/abs/2604.25235"
+    },
+    {
+     "at": "2026-12-27T09:55:32Z",
+     "source": "chat",
+     "project": null,
+     "context": "QwenをVLM-as-a-Judgeに使う相談。点数でなく比較で聞く根拠（要旨で確認）",
+     "url": "https://arxiv.org/abs/2604.25235"
+    }
+   ],
+   "title": "VLM Judges Can Rank but Cannot Score: Task-Dependent Uncertainty in Multimodal Evaluation",
+   "authors": [
+    "Divake Kumar",
+    "Sina Tayebati",
+    "Devashri Naik",
+    "R. Krishnan",
+    "A. Trivedi"
+   ],
+   "year": 2026,
+   "venue": "arXiv.org",
+   "abstract": "Vision-language models (VLMs) are increasingly used as automated judges for multimodal systems, yet their scores provide no indication of reliability. We study this problem through conformal prediction, a distribution-free framework that converts a judge's point score into a calibrated prediction interval using only score-token log-probabilities, with no retraining. We present the first systematic analysis of conformal prediction for VLM-as-a-Judge across 3 judges and 14 visual task categories. Our results show that evaluation uncertainty is strongly task-dependent: intervals cover ~40% of the score range for aesthetics and natural images but expand to ~70% for chart and mathematical reasoning, yielding a quantitative reliability map for multimodal evaluation. We further identify a failure mode not captured by standard evaluation metrics, ranking-scoring decoupling, where judges achieve high ranking correlation while producing wide, uninformative intervals, correctly ordering responses but failing to assign reliable absolute scores. Finally, we show that interval width is driven primarily by task difficulty and annotation quality, i.e., the same judge and method yield 4.5x narrower intervals on a clean, multi-annotator captioning benchmark. Code: https://github.com/divake/VLM-Judge-Uncertainty",
+   "tldr": "This work presents the first systematic analysis of conformal prediction for VLM-as-a-Judge across 3 judges and 14 visual task categories, and identifies a failure mode not captured by standard evaluation metrics, ranking-scoring decoupling, where judges achieve high ranking correlation while producing wide, uninformative intervals.",
+   "citationCount": 11,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/bcaff7cec363f3454ec4bb5949a737516865f84c",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "arxiv": "2604.25235",
+    "s2": "bcaff7cec363f3454ec4bb5949a737516865f84c",
+    "doi": "10.48550/arxiv.2604.25235"
+   },
+   "key": "arxiv:2604.25235",
+   "verified": true,
+   "firstSeen": "2026-12-19T00:05:35Z",
+   "lastSeen": "2026-12-27T09:55:32Z"
+  },
   {
    "refs": [
     {
@@ -5993,52 +6184,6 @@
   {
    "refs": [
     {
-     "at": "2026-12-18T23:02:51Z",
-     "source": "chat",
-     "project": "storyline-vlm",
-     "context": "文献担当の定期調査（12-16）の候補",
-     "url": "https://arxiv.org/abs/2611.06272"
-    },
-    {
-     "at": "2026-12-25T18:01:25Z",
-     "source": "chat",
-     "project": "master-thesis",
-     "context": "VLMを読み手の代理に使う妥当性の関連研究。題目のみ確認",
-     "url": "https://arxiv.org/abs/2611.06272"
-    },
-    {
-     "at": "2026-12-25T19:33:04Z",
-     "source": "chat",
-     "project": "storyline-line-motion-meaning",
-     "context": "AI の結果を新規性として使えるかの検討。人と LLM の一致の関連研究。題目のみ確認",
-     "url": "https://arxiv.org/abs/2611.06272"
-    }
-   ],
-   "title": "Evaluating Human-LLM Alignment on Visualization Preference",
-   "authors": [
-    "Tanmay Bakshi",
-    "Chenglong Wang",
-    "Simra Shahid"
-   ],
-   "year": 2026,
-   "venue": "arXiv",
-   "abstract": "There are often multiple valid visualizations, spanning different chart types, visual encodings, and aesthetic choices, that can all support a user's goal of analyzing a dataset. Determining which of these candidate visualizations is most appropriate, however, remains challenging. Prior work has leveraged expert-curated taxonomies to guide visualization design and subsequent quality evaluation, a practical evaluation model must also account for human-centric factors. Latest visualization tools integrate Large Language Models (LLMs) to generate and refine visualizations, using LLM-as-a-judge to provide design feedback. Without a deeper understanding of whether, and in what ways, human and LLM perceptions of visualizations align, there is a real risk of deploying low-quality agents that do not reflect human judgment. We study this question through a pilot experiment - we formulate the problem as a preference task over curated chart pairs and compare the judgments of state-of-the-art vision models with those of a panel of human annotators. We establish a cautionary tale: such judges risk filtering out informative, compelling displays. We find that frontier models collapse human subjectivity, a rich signal that reveals contrasting design choices, into near-deterministic verdicts.",
-   "tldr": null,
-   "citationCount": null,
-   "pdf": "https://arxiv.org/pdf/2611.06272",
-   "url": "https://arxiv.org/abs/2611.06272",
-   "metaSource": "arxiv",
-   "ids": {
-    "arxiv": "2611.06272"
-   },
-   "key": "arxiv:2611.06272",
-   "verified": true,
-   "firstSeen": "2026-12-18T23:02:51Z",
-   "lastSeen": "2026-12-25T19:33:04Z"
-  },
-  {
-   "refs": [
-    {
      "at": "2026-12-19T00:05:35Z",
      "source": "chat",
      "project": "storyline-vlm",
@@ -8623,46 +8768,6 @@
      "source": "chat",
      "project": "storyline-vlm",
      "context": "文献担当の定期調査（2026-12-21）の候補",
-     "url": "https://arxiv.org/abs/2510.22373"
-    }
-   ],
-   "title": "VisJudge-Bench: Aesthetics and Quality Assessment of Visualizations",
-   "authors": [
-    "Yupeng Xie",
-    "Zhiyang Zhang",
-    "Yifan Wu",
-    "Sirong Lu",
-    "Jiayi Zhang",
-    "Zhaoyang Yu",
-    "Jinlin Wang",
-    "Sirui Hong",
-    "Bang Liu",
-    "Chenglin Wu",
-    "Yuyu Luo"
-   ],
-   "year": 2025,
-   "venue": "arXiv",
-   "abstract": "Visualization, a domain-specific yet widely used form of imagery, is an effective way to turn complex datasets into intuitive insights, and its value depends on whether data are faithfully represented, clearly communicated, and aesthetically designed. However, evaluating visualization quality is challenging: unlike natural images, it requires simultaneous judgment across data encoding accuracy, information expressiveness, and visual aesthetics. Although multimodal large language models (MLLMs) have shown promising performance in aesthetic assessment of natural images, no systematic benchmark exists for measuring their capabilities in evaluating visualizations. To address this, we propose VisJudge-Bench, the first comprehensive benchmark for evaluating MLLMs' performance in assessing visualization aesthetics and quality. It contains 3,090 expert-annotated samples from real-world scenarios, covering single visualizations, multiple visualizations, and dashboards across 32 chart types. Systematic testing on this benchmark reveals that even the most advanced MLLMs (such as GPT-5) still exhibit significant gaps compared to human experts in judgment, with a Mean Absolute Error (MAE) of 0.553 and a correlation with human ratings of only 0.428. To address this issue, we propose VisJudge, a model specifically designed for visualization aesthetics and quality assessment. Experimental results demonstrate that VisJudge significantly narrows the gap with human judgment, reducing the MAE to 0.421 (a 23.9% reduction) and increasing the consistency with human experts to 0.687 (a 60.5% improvement) compared to GPT-5. The benchmark is available at https://github.com/HKUSTDial/VisJudgeBench.",
-   "tldr": null,
-   "citationCount": null,
-   "pdf": "https://arxiv.org/pdf/2510.22373",
-   "url": "https://arxiv.org/abs/2510.22373",
-   "metaSource": "arxiv",
-   "ids": {
-    "arxiv": "2510.22373"
-   },
-   "key": "arxiv:2510.22373",
-   "verified": true,
-   "firstSeen": "2026-12-21T00:05:49Z",
-   "lastSeen": "2026-12-21T00:05:49Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-21T00:05:49Z",
-     "source": "chat",
-     "project": "storyline-vlm",
-     "context": "文献担当の定期調査（2026-12-21）の候補",
      "url": "https://arxiv.org/abs/2609.26210"
     }
    ],
@@ -8985,47 +9090,6 @@
   {
    "refs": [
     {
-     "at": "2026-12-20T00:10:28Z",
-     "source": "chat",
-     "project": "storyline-vlm",
-     "context": "文献担当の定期調査（2026-12-20）の候補",
-     "url": "https://arxiv.org/abs/2505.08468"
-    }
-   ],
-   "title": "Judging the Judges: Can Large Vision-Language Models Fairly Evaluate Chart Comprehension and Reasoning?",
-   "authors": [
-    "Md Tahmid Rahman Laskar",
-    "Mohammed Saidul Islam",
-    "Ridwan Mahbub",
-    "Ahmed Masry",
-    "Mizanur Rahman",
-    "Amran Bhuiyan",
-    "Mir Tafseer Nayeem",
-    "Shafiq R. Joty",
-    "Enamul Hoque",
-    "J. Huang"
-   ],
-   "year": 2025,
-   "venue": "Annual Meeting of the Association for Computational Linguistics",
-   "abstract": "Charts are ubiquitous as they help people understand and reason with data. Recently, various downstream tasks, such as chart question answering, chart2text, and fact-checking, have emerged. Large Vision-Language Models (LVLMs) show promise in tackling these tasks, but their evaluation is costly and time-consuming, limiting real-world deployment. While using LVLMs as judges to assess the chart comprehension capabilities of other LVLMs could streamline evaluation processes, challenges like proprietary datasets, restricted access to powerful models, and evaluation costs hinder their adoption in industrial settings. To this end, we present a comprehensive evaluation of 13 open-source LVLMs as judges for diverse chart comprehension and reasoning tasks. We design both pairwise and pointwise evaluation tasks covering criteria like factual correctness, informativeness, and relevancy. Additionally, we analyze LVLM judges based on format adherence, positional consistency, length bias, and instruction-following. We focus on cost-effective LVLMs (<10B parameters) suitable for both research and commercial use, following a standardized evaluation protocol and rubric to measure the LVLM judge's accuracy. Experimental results reveal notable variability: while some open LVLM judges achieve GPT-4-level evaluation performance (about 80% agreement with GPT-4 judgments), others struggle (below ~10% agreement). Our findings highlight that state-of-the-art open-source LVLMs can serve as cost-effective automatic evaluators for chart-related tasks, though biases such as positional preference and length bias persist.",
-   "tldr": "It is highlighted that state-of-the-art open-source LVLMs can serve as cost-effective automatic evaluators for chart-related tasks, though biases such as positional preference and length bias persist.",
-   "citationCount": 18,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/7fe8d5f9a8a707e53c6088a06f6bdbe426e8dec9",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "7fe8d5f9a8a707e53c6088a06f6bdbe426e8dec9",
-    "arxiv": "2505.08468",
-    "doi": "10.48550/arxiv.2505.08468"
-   },
-   "key": "arxiv:2505.08468",
-   "verified": true,
-   "firstSeen": "2026-12-20T00:10:28Z",
-   "lastSeen": "2026-12-20T00:10:28Z"
-  },
-  {
-   "refs": [
-    {
      "at": "2026-12-19T00:05:35Z",
      "source": "chat",
      "project": "storyline-vlm",
@@ -9124,40 +9188,6 @@
     "doi": "10.48550/arxiv.2604.17768"
    },
    "key": "arxiv:2604.17768",
-   "verified": true,
-   "firstSeen": "2026-12-19T00:05:35Z",
-   "lastSeen": "2026-12-19T00:05:35Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-19T00:05:35Z",
-     "source": "chat",
-     "project": "storyline-vlm",
-     "context": "文献担当の定期調査（2026-12-19）の候補",
-     "url": "https://arxiv.org/abs/2604.25235"
-    }
-   ],
-   "title": "VLM Judges Can Rank but Cannot Score: Task-Dependent Uncertainty in Multimodal Evaluation",
-   "authors": [
-    "Divake Kumar",
-    "Sina Tayebati",
-    "Devashri Naik",
-    "Ranganath Krishnan",
-    "Amit Ranjan Trivedi"
-   ],
-   "year": 2026,
-   "venue": "arXiv",
-   "abstract": "Vision-language models (VLMs) are increasingly used as automated judges for multimodal systems, yet their scores provide no indication of reliability. We study this problem through conformal prediction, a distribution-free framework that converts a judge's point score into a calibrated prediction interval using only score-token log-probabilities, with no retraining. We present the first systematic analysis of conformal prediction for VLM-as-a-Judge across 3 judges and 14 visual task categories. Our results show that evaluation uncertainty is strongly task-dependent: intervals cover ~40% of the score range for aesthetics and natural images but expand to ~70% for chart and mathematical reasoning, yielding a quantitative reliability map for multimodal evaluation. We further identify a failure mode not captured by standard evaluation metrics, ranking-scoring decoupling, where judges achieve high ranking correlation while producing wide, uninformative intervals, correctly ordering responses but failing to assign reliable absolute scores. Finally, we show that interval width is driven primarily by task difficulty and annotation quality, i.e., the same judge and method yield 4.5x narrower intervals on a clean, multi-annotator captioning benchmark. Code: https://github.com/divake/VLM-Judge-Uncertainty",
-   "tldr": null,
-   "citationCount": null,
-   "pdf": "https://arxiv.org/pdf/2604.25235",
-   "url": "https://arxiv.org/abs/2604.25235",
-   "metaSource": "arxiv",
-   "ids": {
-    "arxiv": "2604.25235"
-   },
-   "key": "arxiv:2604.25235",
    "verified": true,
    "firstSeen": "2026-12-19T00:05:35Z",
    "lastSeen": "2026-12-19T00:05:35Z"
