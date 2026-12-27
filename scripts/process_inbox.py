@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """inbox/ に届いた参照ログを読み、論文メタデータを補完して data/papers.json に統合する。"""
+import http.client
 import json
 import os
 import re
@@ -49,7 +50,7 @@ def http_get(url, headers=None, retries=3, notfound=(400, 404)):
                 time.sleep(4 * (i + 1))  # 429 は少し待てば通ることが多い
                 continue
             raise Temporary(f"HTTP {e.code}: {url}")
-        except (urllib.error.URLError, TimeoutError) as e:
+        except (OSError, http.client.IncompleteRead) as e:  # URLError・タイムアウト・受信途中の切断
             if i < retries - 1:
                 time.sleep(4 * (i + 1))
                 continue
@@ -191,6 +192,7 @@ def crossref(doi):
 
 def from_page(url):
     """出版社ページの citation_doi などのメタタグから識別子を読む"""
+    url = urllib.parse.quote(url, safe="%/:?#[]@!$&'()*+,;=")  # 日本語や空白を含む URL も開けるようにする
     try:
         html = http_get(url, {"Accept": "text/html"}, retries=2,
                         notfound=(400, 401, 403, 404, 410, 451)).decode("utf-8", "replace")[:500000]
@@ -243,6 +245,8 @@ def resolve(e):
         except Temporary as err:
             print(f"  一時エラー: {err}", file=sys.stderr)
             temporary = True
+        except Exception as err:  # 不正な URL や想定外の応答。1件の失敗で全体を止めない
+            print(f"  想定外のエラー: {err!r}", file=sys.stderr)
     if temporary:
         raise Temporary(e.get("url") or e.get("title"))
     raise NotFound(e.get("url") or e.get("title"))
@@ -345,7 +349,12 @@ def normalize(e):
         e["title"], e["url"] = e.get("title") or u, ""
     elif u and not u.lower().startswith("http"):
         ids = extract_ids(u)
-        e["url"] = f"https://arxiv.org/abs/{ids['arxiv']}" if "arxiv" in ids else f"https://doi.org/{ids['doi']}"
+        if "arxiv" in ids:
+            e["url"] = f"https://arxiv.org/abs/{ids['arxiv']}"
+        elif "doi" in ids:
+            e["url"] = f"https://doi.org/{ids['doi']}"
+        else:  # ACL・OpenReview・Semantic Scholar の URL
+            e["url"] = "https://" + u
     return e
 
 
