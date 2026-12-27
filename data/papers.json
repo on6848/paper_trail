@@ -1,6 +1,71 @@
 {
- "updated": "2026-12-26T23:49:24+00:00",
+ "updated": "2026-12-27T00:07:54+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-27T00:07:26Z",
+     "source": "chat",
+     "project": null,
+     "context": "利用者が粗い段階と細かい段階を行き来することを示した実験（18人）",
+     "url": "https://doi.org/10.1145/2882903.2882919"
+    }
+   ],
+   "title": "Dynamic Prefetching of Data Tiles for Interactive Visualization",
+   "authors": [
+    "Leilani Battle",
+    "R. Chang",
+    "M. Stonebraker"
+   ],
+   "year": 2016,
+   "venue": "SIGMOD Conference",
+   "abstract": null,
+   "tldr": "This paper presents ForeCache, a general-purpose tool for exploratory browsing of large datasets, which utilizes a client-server architecture, where the user interacts with a lightweight client-side interface to browse datasets, and the data to be browsed is retrieved from a DBMS running on a back-end server.",
+   "citationCount": 199,
+   "pdf": "https://dl.acm.org/ft_gateway.cfm?id=2882919&type=pdf",
+   "url": "https://www.semanticscholar.org/paper/f53e9e29f978bd09fe3d273c4812a0927d49fe98",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "f53e9e29f978bd09fe3d273c4812a0927d49fe98",
+    "doi": "10.1145/2882903.2882919"
+   },
+   "key": "doi:10.1145/2882903.2882919",
+   "verified": true,
+   "firstSeen": "2026-12-27T00:07:26Z",
+   "lastSeen": "2026-12-27T00:07:26Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-27T00:07:26Z",
+     "source": "chat",
+     "project": null,
+     "context": "探索的な分析の実際の行動を調べた研究として確認",
+     "url": "https://doi.org/10.1111/cgf.13678"
+    }
+   ],
+   "title": "Characterizing Exploratory Visual Analysis: A Literature Review and Evaluation of Analytic Provenance in Tableau",
+   "authors": [
+    "Leilani Battle",
+    "Jeffrey Heer"
+   ],
+   "year": 2019,
+   "venue": "Computer graphics forum (Print)",
+   "abstract": "Supporting exploratory visual analysis (EVA) is a central goal of visualization research, and yet our understanding of the process is arguably vague and piecemeal. We contribute a consistent definition of EVA through review of the relevant literature, and an empirical evaluation of existing assumptions regarding how analysts perform EVA using Tableau, a popular visual analysis tool. We present the results of a study where 27 Tableau users answered various analysis questions across 3 datasets. We measure task performance, identify recurring patterns across participants' analyses, and assess variance from task specificity and dataset. We find striking differences between existing assumptions and the collected data. Participants successfully completed a variety of tasks, with over 80% accuracy across focused tasks with measurably correct answers. The observed cadence of analyses is surprisingly slow compared to popular assumptions from the database community. We find significant overlap in analyses across participants, showing that EVA behaviors can be predictable. Furthermore, we find few structural differences between behavior graphs for open‐ended and more focused exploration tasks.",
+   "tldr": "A consistent definition of EVA is contributed through review of the relevant literature, and an empirical evaluation of existing assumptions regarding how analysts perform EVA using Tableau, a popular visual analysis tool are evaluated.",
+   "citationCount": 160,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/00dac0b2d30ae521eff2f985032efece1728d2cc",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "00dac0b2d30ae521eff2f985032efece1728d2cc",
+    "doi": "10.1111/cgf.13678"
+   },
+   "key": "doi:10.1111/cgf.13678",
+   "verified": true,
+   "firstSeen": "2026-12-27T00:07:26Z",
+   "lastSeen": "2026-12-27T00:07:26Z"
+  },
   {
    "refs": [
     {
