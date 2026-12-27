@@ -1,6 +1,101 @@
 {
- "updated": "2026-12-27T01:27:22+00:00",
+ "updated": "2026-12-27T01:34:18+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-23T03:58:55Z",
+     "source": "chat",
+     "project": null,
+     "context": "新規性の確認：粗い図と細かい図の並びの一致を測る最も近い先行研究",
+     "url": "https://arxiv.org/abs/2612.07283"
+    },
+    {
+     "at": "2026-12-23T04:21:40Z",
+     "source": "chat",
+     "project": null,
+     "context": "新規性の審査で「新規」とされた粒度間の指標に近い研究",
+     "url": "https://arxiv.org/abs/2612.07283"
+    },
+    {
+     "at": "2026-12-26T12:25:36Z",
+     "source": "chat",
+     "project": "storyline-interval-repair",
+     "context": "粗い図と細かい図の一貫性の指標。配置一貫度の近い先例",
+     "url": "https://arxiv.org/abs/2612.07283"
+    },
+    {
+     "at": "2026-12-26T23:25:27Z",
+     "source": "chat",
+     "project": null,
+     "context": "粒度の論文の関連研究の抜け。粗い図と細かい図の間の順序の一貫性の指標",
+     "url": "https://arxiv.org/abs/2612.07283"
+    },
+    {
+     "at": "2026-12-27T01:31:55Z",
+     "source": "chat",
+     "project": null,
+     "context": "評価指標を提案する論文の章立ての確認（3章の構成の検討）",
+     "url": "https://arxiv.org/abs/2612.07283"
+    }
+   ],
+   "title": "Quality Metrics for Lattice Drawings and Their Consistency Across Scaled Views",
+   "authors": [
+    "Marcel Nöhre",
+    "Anurag Sharma",
+    "G. Stumme"
+   ],
+   "year": 2026,
+   "venue": "arXiv",
+   "abstract": "Concept lattices are a powerful tool for data analysis in Formal Concept Analysis. Drawing readable line diagrams of concept lattices requires balancing competing criteria, making the search for good layouts challenging. Yet existing graph-drawing metrics do not account for the structural constraints of lattices. We introduce 14 lattice-specific quality metrics in four families, covering edge crossings, layering, slopes, and visual clearance, and use them to benchmark eight drawing algorithms. Building on this, we address a follow-up problem: real-world data often yield concept lattices too large for a readable line diagram. Scale-measures address this by providing coarser views whose formal concepts are also concepts of the full lattice. When moving from coarser to finer views, readers keep the relative positions of shared concepts as a reference. Preserving their left-to-right order across views helps readers recognize familiar concepts in the finer views. To measure how well drawing algorithms preserve this order, we introduce order consistency and evaluate it against a permutation-based null model. DimDraw performs best overall on the 14 lattice-specific quality metrics, closely followed by DimFlux, which improves visual clearance at the cost of less consistent slopes. On the scaled views, DimDraw again performs best overall, while DimFlux ranks first on order consistency, though not significantly ahead of DimDraw and Sugiyama.",
+   "tldr": "This work introduces 14 lattice-specific quality metrics in four families, covering edge crossings, layering, slopes, and visual clearance, and uses them to benchmark eight drawing algorithms to measure how well drawing algorithms preserve order consistency against a permutation-based null model.",
+   "citationCount": 0,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/a974bf775d1ab22c548b1035fa53ca134cc9a6d4",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "a974bf775d1ab22c548b1035fa53ca134cc9a6d4",
+    "arxiv": "2612.07283"
+   },
+   "key": "arxiv:2612.07283",
+   "verified": true,
+   "firstSeen": "2026-12-23T03:58:55Z",
+   "lastSeen": "2026-12-27T01:31:55Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-27T01:31:55Z",
+     "source": "chat",
+     "project": null,
+     "context": "評価指標を提案する論文の章立ての確認（3章の構成の検討）",
+     "url": "https://arxiv.org/abs/2008.07764"
+    }
+   ],
+   "title": "New Quality Metrics for Dynamic Graph Drawing",
+   "authors": [
+    "Amyra Meidiana",
+    "Seok-Hee Hong",
+    "P. Eades"
+   ],
+   "year": 2020,
+   "venue": "International Symposium Graph Drawing and Network Visualization",
+   "abstract": "In this paper, we present new quality metrics for dynamic graph drawings. Namely, we present a new framework for change faithfulness metrics for dynamic graph drawings, which compare the ground truth change in dynamic graphs and the geometric change in drawings. More specifically, we present two specific instances, cluster change faithfulness metrics and distance change faithfulness metrics. We first validate the effectiveness of our new metrics using deformation experiments. Then we compare various graph drawing algorithms using our metrics. Our experiments confirm that the best cluster (resp. distance) faithful graph drawing algorithms are also cluster (resp. distance) change faithful.",
+   "tldr": "This paper presents a new framework for change faithfulness metrics for dynamic graph drawings, which compare the ground truth change in dynamic graphs and the geometric change in drawings, and validate the effectiveness of these new metrics using deformation experiments.",
+   "citationCount": 13,
+   "pdf": "http://arxiv.org/pdf/2008.07764",
+   "url": "https://www.semanticscholar.org/paper/41538e29435a88a04b1da72d0e843c6e9d11a22e",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "41538e29435a88a04b1da72d0e843c6e9d11a22e",
+    "arxiv": "2008.07764",
+    "doi": "10.48550/arxiv.2008.07764"
+   },
+   "key": "arxiv:2008.07764",
+   "verified": true,
+   "firstSeen": "2026-12-27T01:31:55Z",
+   "lastSeen": "2026-12-27T01:31:55Z"
+  },
   {
    "refs": [
     {
@@ -949,60 +1044,6 @@
    "key": "arxiv:1912.00719",
    "verified": true,
    "firstSeen": "2026-12-25T21:02:48Z",
-   "lastSeen": "2026-12-26T23:25:27Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-23T03:58:55Z",
-     "source": "chat",
-     "project": null,
-     "context": "新規性の確認：粗い図と細かい図の並びの一致を測る最も近い先行研究",
-     "url": "https://arxiv.org/abs/2612.07283"
-    },
-    {
-     "at": "2026-12-23T04:21:40Z",
-     "source": "chat",
-     "project": null,
-     "context": "新規性の審査で「新規」とされた粒度間の指標に近い研究",
-     "url": "https://arxiv.org/abs/2612.07283"
-    },
-    {
-     "at": "2026-12-26T12:25:36Z",
-     "source": "chat",
-     "project": "storyline-interval-repair",
-     "context": "粗い図と細かい図の一貫性の指標。配置一貫度の近い先例",
-     "url": "https://arxiv.org/abs/2612.07283"
-    },
-    {
-     "at": "2026-12-26T23:25:27Z",
-     "source": "chat",
-     "project": null,
-     "context": "粒度の論文の関連研究の抜け。粗い図と細かい図の間の順序の一貫性の指標",
-     "url": "https://arxiv.org/abs/2612.07283"
-    }
-   ],
-   "title": "Quality Metrics for Lattice Drawings and Their Consistency Across Scaled Views",
-   "authors": [
-    "Marcel Nöhre",
-    "Anurag Sharma",
-    "G. Stumme"
-   ],
-   "year": 2026,
-   "venue": "arXiv",
-   "abstract": "Concept lattices are a powerful tool for data analysis in Formal Concept Analysis. Drawing readable line diagrams of concept lattices requires balancing competing criteria, making the search for good layouts challenging. Yet existing graph-drawing metrics do not account for the structural constraints of lattices. We introduce 14 lattice-specific quality metrics in four families, covering edge crossings, layering, slopes, and visual clearance, and use them to benchmark eight drawing algorithms. Building on this, we address a follow-up problem: real-world data often yield concept lattices too large for a readable line diagram. Scale-measures address this by providing coarser views whose formal concepts are also concepts of the full lattice. When moving from coarser to finer views, readers keep the relative positions of shared concepts as a reference. Preserving their left-to-right order across views helps readers recognize familiar concepts in the finer views. To measure how well drawing algorithms preserve this order, we introduce order consistency and evaluate it against a permutation-based null model. DimDraw performs best overall on the 14 lattice-specific quality metrics, closely followed by DimFlux, which improves visual clearance at the cost of less consistent slopes. On the scaled views, DimDraw again performs best overall, while DimFlux ranks first on order consistency, though not significantly ahead of DimDraw and Sugiyama.",
-   "tldr": "This work introduces 14 lattice-specific quality metrics in four families, covering edge crossings, layering, slopes, and visual clearance, and uses them to benchmark eight drawing algorithms to measure how well drawing algorithms preserve order consistency against a permutation-based null model.",
-   "citationCount": 0,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/a974bf775d1ab22c548b1035fa53ca134cc9a6d4",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "a974bf775d1ab22c548b1035fa53ca134cc9a6d4",
-    "arxiv": "2612.07283"
-   },
-   "key": "arxiv:2612.07283",
-   "verified": true,
-   "firstSeen": "2026-12-23T03:58:55Z",
    "lastSeen": "2026-12-26T23:25:27Z"
   },
   {
