@@ -1,6 +1,194 @@
 {
- "updated": "2026-12-27T01:58:44+00:00",
+ "updated": "2026-12-27T02:00:50+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-27T01:31:55Z",
+     "source": "chat",
+     "project": null,
+     "context": "評価指標を提案する論文の章立ての確認（3章の構成の検討）",
+     "url": "https://arxiv.org/abs/2008.07764"
+    },
+    {
+     "at": "2026-12-27T01:59:17Z",
+     "source": "chat",
+     "project": null,
+     "context": "線の動きの論文の審査 A3・A6 に本文を追加",
+     "url": "https://arxiv.org/abs/2008.07764"
+    }
+   ],
+   "title": "New Quality Metrics for Dynamic Graph Drawing",
+   "authors": [
+    "Amyra Meidiana",
+    "Seok-Hee Hong",
+    "P. Eades"
+   ],
+   "year": 2020,
+   "venue": "International Symposium Graph Drawing and Network Visualization",
+   "abstract": "In this paper, we present new quality metrics for dynamic graph drawings. Namely, we present a new framework for change faithfulness metrics for dynamic graph drawings, which compare the ground truth change in dynamic graphs and the geometric change in drawings. More specifically, we present two specific instances, cluster change faithfulness metrics and distance change faithfulness metrics. We first validate the effectiveness of our new metrics using deformation experiments. Then we compare various graph drawing algorithms using our metrics. Our experiments confirm that the best cluster (resp. distance) faithful graph drawing algorithms are also cluster (resp. distance) change faithful.",
+   "tldr": "This paper presents a new framework for change faithfulness metrics for dynamic graph drawings, which compare the ground truth change in dynamic graphs and the geometric change in drawings, and validate the effectiveness of these new metrics using deformation experiments.",
+   "citationCount": 13,
+   "pdf": "http://arxiv.org/pdf/2008.07764",
+   "url": "https://www.semanticscholar.org/paper/41538e29435a88a04b1da72d0e843c6e9d11a22e",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "41538e29435a88a04b1da72d0e843c6e9d11a22e",
+    "arxiv": "2008.07764",
+    "doi": "10.48550/arxiv.2008.07764"
+   },
+   "key": "arxiv:2008.07764",
+   "verified": true,
+   "firstSeen": "2026-12-27T01:31:55Z",
+   "lastSeen": "2026-12-27T01:59:17Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-26T22:11:37Z",
+     "source": "chat",
+     "project": null,
+     "context": "審査 A4・A5 に関わる。本文がなく未確認",
+     "url": null
+    },
+    {
+     "at": "2026-12-27T01:59:17Z",
+     "source": "chat",
+     "project": null,
+     "context": "線の動きの論文の審査 A4・A5 に本文を追加",
+     "url": "https://doi.org/10.1109/tvcg.2008.165"
+    }
+   ],
+   "title": "Spatially Ordered Treemaps",
+   "authors": [
+    "J. Wood",
+    "J. Dykes"
+   ],
+   "year": 2008,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 222,
+   "pdf": "https://openaccess.city.ac.uk/id/eprint/536/1/wood_spatially_2008.pdf",
+   "url": "https://www.semanticscholar.org/paper/06c9e187e9efa35e21192ca1c46d24af28c161e1",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "06c9e187e9efa35e21192ca1c46d24af28c161e1",
+    "doi": "10.1109/tvcg.2008.165"
+   },
+   "key": "doi:10.1109/tvcg.2008.165",
+   "verified": true,
+   "firstSeen": "2026-12-26T22:11:37Z",
+   "lastSeen": "2026-12-27T01:59:17Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-27T01:59:17Z",
+     "source": "chat",
+     "project": null,
+     "context": "線の動きの論文の審査 A4 に本文を追加",
+     "url": "https://doi.org/10.1109/tvcg.2018.2865049"
+    }
+   ],
+   "title": "MotionRugs: Visualizing Collective Trends in Space and Time",
+   "authors": [
+    "Juri F. Buchmüller",
+    "Dominik Jäckle",
+    "Eren Cakmak",
+    "U. Brandes",
+    "D. Keim"
+   ],
+   "year": 2019,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": "Understanding the movement patterns of collectives, such as flocks of birds or fish swarms, is an interesting open research question. The collectives are driven by mutual objectives or react to individual direction changes and external influence factors and stimuli. The challenge in visualizing collective movement data is to show space and time of hundreds of movements at the same time to enable the detection of spatiotemporal patterns. In this paper, we propose MotionRugs, a novel space efficient technique for visualizing moving groups of entities. Building upon established space-partitioning strategies, our approach reduces the spatial dimensions in each time step to a one-dimensional ordered representation of the individual entities. By design, MotionRugs provides an overlap-free, compact overview of the development of group movements over time and thus, enables analysts to visually identify and explore group-specific temporal patterns. We demonstrate the usefulness of our approach in the field of fish swarm analysis and report on initial feedback of domain experts from the field of collective behavior.",
+   "tldr": null,
+   "citationCount": 42,
+   "pdf": "https://kops.uni-konstanz.de/bitstreams/6238ff7a-1096-4aae-8144-4c2cd238c198/download",
+   "url": "https://www.semanticscholar.org/paper/e558825d652d1fc3c9c97726b20ef0ac3230159b",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "e558825d652d1fc3c9c97726b20ef0ac3230159b",
+    "doi": "10.1109/tvcg.2018.2865049"
+   },
+   "key": "doi:10.1109/tvcg.2018.2865049",
+   "verified": true,
+   "firstSeen": "2026-12-27T01:59:17Z",
+   "lastSeen": "2026-12-27T01:59:17Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-27T01:59:17Z",
+     "source": "chat",
+     "project": null,
+     "context": "線の動きの論文の審査 A1 に追加。図のみで近い組を測る",
+     "url": "https://arxiv.org/abs/2107.07859"
+    }
+   ],
+   "title": "Measuring and Explaining the Inter-Cluster Reliability of Multidimensional Projections",
+   "authors": [
+    "Hyeon Jeon",
+    "Hyung-Kwon Ko",
+    "Jaemin Jo",
+    "Youngtaek Kim",
+    "Jinwook Seo"
+   ],
+   "year": 2021,
+   "venue": "arXiv",
+   "abstract": "We propose Steadiness and Cohesiveness, two novel metrics to measure the inter-cluster reliability of multidimensional projection (MDP), specifically how well the inter-cluster structures are preserved between the original high-dimensional space and the low-dimensional projection space. Measuring inter-cluster reliability is crucial as it directly affects how well inter-cluster tasks (e.g., identifying cluster relationships in the original space from a projected view) can be conducted; however, despite the importance of inter-cluster tasks, we found that previous metrics, such as Trustworthiness and Continuity, fail to measure inter-cluster reliability. Our metrics consider two aspects of the inter-cluster reliability: Steadiness measures the extent to which clusters in the projected space form clusters in the original space, and Cohesiveness measures the opposite. They extract random clusters with arbitrary shapes and positions in one space and evaluate how much the clusters are stretched or dispersed in the other space. Furthermore, our metrics can quantify pointwise distortions, allowing for the visualization of inter-cluster reliability in a projection, which we call a reliability map. Through quantitative experiments, we verify that our metrics precisely capture the distortions that harm inter-cluster reliability while previous metrics have difficulty capturing the distortions. A case study also demonstrates that our metrics and the reliability map 1) support users in selecting the proper projection techniques or hyperparameters and 2) prevent misinterpretation while performing inter-cluster tasks, thus allow an adequate identification of inter-cluster structure.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2107.07859",
+   "url": "https://arxiv.org/abs/2107.07859",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2107.07859",
+    "doi": "10.1109/tvcg.2021.3114833"
+   },
+   "key": "arxiv:2107.07859",
+   "verified": true,
+   "firstSeen": "2026-12-27T01:59:17Z",
+   "lastSeen": "2026-12-27T01:59:17Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-27T01:59:17Z",
+     "source": "chat",
+     "project": null,
+     "context": "線の動きの論文の審査 A1 に追加。偽の近傍の指標",
+     "url": "https://arxiv.org/abs/2308.00282"
+    }
+   ],
+   "title": "ZADU: A Python Library for Evaluating the Reliability of Dimensionality Reduction Embeddings",
+   "authors": [
+    "Hyeon Jeon",
+    "Aeri Cho",
+    "Jinhwa Jang",
+    "Soohyun Lee",
+    "Jake Hyun",
+    "Hyung-Kwon Ko",
+    "Jaemin Jo",
+    "Jinwook Seo"
+   ],
+   "year": 2023,
+   "venue": "arXiv",
+   "abstract": "Dimensionality reduction (DR) techniques inherently distort the original structure of input high-dimensional data, producing imperfect low-dimensional embeddings. Diverse distortion measures have thus been proposed to evaluate the reliability of DR embeddings. However, implementing and executing distortion measures in practice has so far been time-consuming and tedious. To address this issue, we present ZADU, a Python library that provides distortion measures. ZADU is not only easy to install and execute but also enables comprehensive evaluation of DR embeddings through three key features. First, the library covers a wide range of distortion measures. Second, it automatically optimizes the execution of distortion measures, substantially reducing the running time required to execute multiple measures. Last, the library informs how individual points contribute to the overall distortions, facilitating the detailed analysis of DR embeddings. By simulating a real-world scenario of optimizing DR embeddings, we verify that our optimization scheme substantially reduces the time required to execute distortion measures. Finally, as an application of ZADU, we present another library called ZADUVis that allows users to easily create distortion visualizations that depict the extent to which each region of an embedding suffers from distortions.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2308.00282",
+   "url": "https://arxiv.org/abs/2308.00282",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2308.00282"
+   },
+   "key": "arxiv:2308.00282",
+   "verified": true,
+   "firstSeen": "2026-12-27T01:59:17Z",
+   "lastSeen": "2026-12-27T01:59:17Z"
+  },
   {
    "refs": [
     {
@@ -72,6 +260,40 @@
     "doi": "10.1007/978-3-540-31843-9_24"
    },
    "key": "doi:10.1007/978-3-540-31843-9_24",
+   "verified": true,
+   "firstSeen": "2026-12-27T01:57:53Z",
+   "lastSeen": "2026-12-27T01:57:53Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-27T01:57:53Z",
+     "source": "chat",
+     "project": null,
+     "context": "制約の違反の数え方（変数による・分解による）の根拠候補。原文は未確認",
+     "url": null
+    }
+   ],
+   "title": "Specific Filtering Algorithms for Over-Constrained Problems",
+   "authors": [
+    "Thierry Petit",
+    "Jean-Charles Régin",
+    "C. Bessiere"
+   ],
+   "year": 2001,
+   "venue": "International Conference on Principles and Practice of Constraint Programming",
+   "abstract": null,
+   "tldr": "This paper presents a paradigm that places no restrictions on the constraint filtering algorithms used by associating specific filtering algorithms with constraints that may be violated in over-constrained problems.",
+   "citationCount": 110,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/7f94c8bbc36c2d9badedb0d1e1b3ae9c11ecd332",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "7f94c8bbc36c2d9badedb0d1e1b3ae9c11ecd332",
+    "doi": "10.1007/3-540-45578-7_31"
+   },
+   "key": "doi:10.1007/3-540-45578-7_31",
    "verified": true,
    "firstSeen": "2026-12-27T01:57:53Z",
    "lastSeen": "2026-12-27T01:57:53Z"
@@ -376,40 +598,6 @@
    "key": "arxiv:2612.07283",
    "verified": true,
    "firstSeen": "2026-12-23T03:58:55Z",
-   "lastSeen": "2026-12-27T01:31:55Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-27T01:31:55Z",
-     "source": "chat",
-     "project": null,
-     "context": "評価指標を提案する論文の章立ての確認（3章の構成の検討）",
-     "url": "https://arxiv.org/abs/2008.07764"
-    }
-   ],
-   "title": "New Quality Metrics for Dynamic Graph Drawing",
-   "authors": [
-    "Amyra Meidiana",
-    "Seok-Hee Hong",
-    "P. Eades"
-   ],
-   "year": 2020,
-   "venue": "International Symposium Graph Drawing and Network Visualization",
-   "abstract": "In this paper, we present new quality metrics for dynamic graph drawings. Namely, we present a new framework for change faithfulness metrics for dynamic graph drawings, which compare the ground truth change in dynamic graphs and the geometric change in drawings. More specifically, we present two specific instances, cluster change faithfulness metrics and distance change faithfulness metrics. We first validate the effectiveness of our new metrics using deformation experiments. Then we compare various graph drawing algorithms using our metrics. Our experiments confirm that the best cluster (resp. distance) faithful graph drawing algorithms are also cluster (resp. distance) change faithful.",
-   "tldr": "This paper presents a new framework for change faithfulness metrics for dynamic graph drawings, which compare the ground truth change in dynamic graphs and the geometric change in drawings, and validate the effectiveness of these new metrics using deformation experiments.",
-   "citationCount": 13,
-   "pdf": "http://arxiv.org/pdf/2008.07764",
-   "url": "https://www.semanticscholar.org/paper/41538e29435a88a04b1da72d0e843c6e9d11a22e",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "41538e29435a88a04b1da72d0e843c6e9d11a22e",
-    "arxiv": "2008.07764",
-    "doi": "10.48550/arxiv.2008.07764"
-   },
-   "key": "arxiv:2008.07764",
-   "verified": true,
-   "firstSeen": "2026-12-27T01:31:55Z",
    "lastSeen": "2026-12-27T01:31:55Z"
   },
   {
@@ -2347,39 +2535,6 @@
    "key": "doi:10.1111/cgf.14311",
    "verified": true,
    "firstSeen": "2026-12-26T12:25:36Z",
-   "lastSeen": "2026-12-26T22:11:37Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-26T22:11:37Z",
-     "source": "chat",
-     "project": null,
-     "context": "審査 A4・A5 に関わる。本文がなく未確認",
-     "url": null
-    }
-   ],
-   "title": "Spatially Ordered Treemaps",
-   "authors": [
-    "J. Wood",
-    "J. Dykes"
-   ],
-   "year": 2008,
-   "venue": "IEEE Transactions on Visualization and Computer Graphics",
-   "abstract": null,
-   "tldr": null,
-   "citationCount": 222,
-   "pdf": "https://openaccess.city.ac.uk/id/eprint/536/1/wood_spatially_2008.pdf",
-   "url": "https://www.semanticscholar.org/paper/06c9e187e9efa35e21192ca1c46d24af28c161e1",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "06c9e187e9efa35e21192ca1c46d24af28c161e1",
-    "doi": "10.1109/tvcg.2008.165"
-   },
-   "key": "doi:10.1109/tvcg.2008.165",
-   "verified": true,
-   "firstSeen": "2026-12-26T22:11:37Z",
    "lastSeen": "2026-12-26T22:11:37Z"
   },
   {
