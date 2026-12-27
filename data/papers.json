@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T02:00:50+00:00",
+ "updated": "2026-12-27T03:13:14+00:00",
  "papers": [
   {
    "refs": [
@@ -15,6 +15,13 @@
      "source": "chat",
      "project": null,
      "context": "線の動きの論文の審査 A3・A6 に本文を追加",
+     "url": "https://arxiv.org/abs/2008.07764"
+    },
+    {
+     "at": "2026-12-27T03:11:04Z",
+     "source": "chat",
+     "project": null,
+     "context": "草稿 第 3 版 2.4 節で引用（変化の忠実さの指標）",
      "url": "https://arxiv.org/abs/2008.07764"
     }
    ],
@@ -40,7 +47,7 @@
    "key": "arxiv:2008.07764",
    "verified": true,
    "firstSeen": "2026-12-27T01:31:55Z",
-   "lastSeen": "2026-12-27T01:59:17Z"
+   "lastSeen": "2026-12-27T03:11:04Z"
   },
   {
    "refs": [
@@ -56,6 +63,13 @@
      "source": "chat",
      "project": null,
      "context": "線の動きの論文の審査 A4・A5 に本文を追加",
+     "url": "https://doi.org/10.1109/tvcg.2008.165"
+    },
+    {
+     "at": "2026-12-27T03:11:04Z",
+     "source": "chat",
+     "project": null,
+     "context": "草稿 第 3 版 2.3 節で引用（地理の位置からのずれ）",
      "url": "https://doi.org/10.1109/tvcg.2008.165"
     }
    ],
@@ -80,7 +94,7 @@
    "key": "doi:10.1109/tvcg.2008.165",
    "verified": true,
    "firstSeen": "2026-12-26T22:11:37Z",
-   "lastSeen": "2026-12-27T01:59:17Z"
+   "lastSeen": "2026-12-27T03:11:04Z"
   },
   {
    "refs": [
@@ -89,6 +103,13 @@
      "source": "chat",
      "project": null,
      "context": "線の動きの論文の審査 A4 に本文を追加",
+     "url": "https://doi.org/10.1109/tvcg.2018.2865049"
+    },
+    {
+     "at": "2026-12-27T03:11:04Z",
+     "source": "chat",
+     "project": null,
+     "context": "草稿 第 3 版 2.3 節で引用（位置を 1 列に並べる図）",
      "url": "https://doi.org/10.1109/tvcg.2018.2865049"
     }
    ],
@@ -115,7 +136,7 @@
    "key": "doi:10.1109/tvcg.2018.2865049",
    "verified": true,
    "firstSeen": "2026-12-27T01:59:17Z",
-   "lastSeen": "2026-12-27T01:59:17Z"
+   "lastSeen": "2026-12-27T03:11:04Z"
   },
   {
    "refs": [
@@ -124,6 +145,13 @@
      "source": "chat",
      "project": null,
      "context": "線の動きの論文の審査 A1 に追加。図のみで近い組を測る",
+     "url": "https://arxiv.org/abs/2107.07859"
+    },
+    {
+     "at": "2026-12-27T03:11:04Z",
+     "source": "chat",
+     "project": null,
+     "context": "草稿 第 3 版 2.4 節で引用（False Groups）",
      "url": "https://arxiv.org/abs/2107.07859"
     }
    ],
@@ -150,7 +178,473 @@
    "key": "arxiv:2107.07859",
    "verified": true,
    "firstSeen": "2026-12-27T01:59:17Z",
-   "lastSeen": "2026-12-27T01:59:17Z"
+   "lastSeen": "2026-12-27T03:11:04Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-23T17:18:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "藤田先生への相談スライド[9]：時間変化するツリーマップの安定性の指標",
+     "url": "https://arxiv.org/abs/1906.06014"
+    },
+    {
+     "at": "2026-12-25T15:20:32Z",
+     "source": "chat",
+     "project": "storyline-interval-repair",
+     "context": "論文 B の 2.2 節。14 手法を品質と安定性で比較。草稿の説明の修正案あり",
+     "url": "https://arxiv.org/abs/1906.06014"
+    },
+    {
+     "at": "2026-12-26T12:25:36Z",
+     "source": "chat",
+     "project": "storyline-interval-repair",
+     "context": "基準の treemap を差し引く安定性の指標。新規性の審査で確認",
+     "url": "https://arxiv.org/abs/1906.06014"
+    },
+    {
+     "at": "2026-12-26T22:11:37Z",
+     "source": "chat",
+     "project": null,
+     "context": "審査 A6 の先例。必要な最小の変化を引いて配置の不安定さを測る",
+     "url": "https://doi.org/10.1111/cgf.13989"
+    },
+    {
+     "at": "2026-12-27T01:31:55Z",
+     "source": "chat",
+     "project": null,
+     "context": "評価指標を提案する論文の章立ての確認（3章の構成の検討）",
+     "url": "https://arxiv.org/abs/1906.06014"
+    },
+    {
+     "at": "2026-12-27T03:11:04Z",
+     "source": "chat",
+     "project": null,
+     "context": "草稿 第 3 版 考察で引用（最小の変化を引く測り方）",
+     "url": "https://arxiv.org/abs/1906.06014"
+    }
+   ],
+   "title": "Quantitative Comparison of Time‐Dependent Treemaps",
+   "authors": [
+    "E. F. Vernier",
+    "M. Sondag",
+    "J. Comba",
+    "B. Speckmann",
+    "A. Telea",
+    "K. Verbeek"
+   ],
+   "year": 2019,
+   "venue": "Computer graphics forum (Print)",
+   "abstract": "Rectangular treemaps are often the method of choice to visualize large hierarchical datasets. Nowadays such datasets are available over time, hence there is a need for (a) treemaps that can handle time‐dependent data, and (b) corresponding quality criteria that cover both a treemap's visual quality and its stability over time. In recent years a wide variety of (stable) treemapping algorithms has been proposed, with various advantages and limitations. We aim to provide insights to researchers and practitioners to allow them to make an informed choice when selecting a treemapping algorithm for specific applications and data. To this end, we perform an extensive quantitative evaluation of rectangular treemaps for time‐dependent data. As part of this evaluation we propose a novel classification scheme for time‐dependent datasets. Specifically, we observe that the performance of treemapping algorithms depends on the characteristics of the datasets used. We identify four potential representative features that characterize time‐dependent hierarchical datasets and classify all datasets used in our experiments accordingly. We experimentally test the validity of this classification on more than 2000 datasets, and analyze the relative performance of 14 state‐of‐the‐art rectangular treemapping algorithms across varying features. Finally, we visually summarize our results with respect to both visual quality and stability to aid users in making an informed choice among treemapping algorithms. All datasets, metrics, and algorithms are openly available to facilitate reuse and further comparative studies.",
+   "tldr": "It is observed that the performance of treemapping algorithms depends on the characteristics of the datasets used, and a novel classification scheme for time‐dependent datasets is proposed, which identifies four potential representative features that characterize time-dependent hierarchical datasets.",
+   "citationCount": 27,
+   "pdf": "https://research.rug.nl/en/publications/95d7dfd5-84c3-4f9e-a011-518b72a7c65c",
+   "url": "https://www.semanticscholar.org/paper/18819ae035a54cea7c74591b71197051375e2afc",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "arxiv": "1906.06014",
+    "s2": "18819ae035a54cea7c74591b71197051375e2afc",
+    "doi": "10.1111/cgf.13989"
+   },
+   "key": "arxiv:1906.06014",
+   "verified": true,
+   "firstSeen": "2026-12-23T17:18:13Z",
+   "lastSeen": "2026-12-27T03:11:04Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:57:57Z",
+     "source": "chat",
+     "project": null,
+     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
+     "url": "https://doi.org/10.1109/IV51561.2020.00046"
+    },
+    {
+     "at": "2026-12-03T12:15:09Z",
+     "source": "chat",
+     "project": null,
+     "context": "起案者のPDFで本文確認。線は場所(緯度経度)で人物でない。交差のみmedian法。人の評価なし",
+     "url": "https://doi.org/10.1109/IV51561.2020.00046"
+    },
+    {
+     "at": "2026-12-17T11:23:15Z",
+     "source": "chat",
+     "project": null,
+     "context": "場所の縦の位置を一定にする図。階層と粒度は扱わないと本文で確認",
+     "url": null
+    },
+    {
+     "at": "2026-12-25T21:02:48Z",
+     "source": "chat",
+     "project": "storyline-line-motion-meaning",
+     "context": "本文確認。緯度と経度の 2 軸で場所を線として描く storygraph。空間の規則的な順序を保つと主張。人の線の Storyline ではない",
+     "url": "https://doi.org/10.1109/iv51561.2020.00046"
+    },
+    {
+     "at": "2026-12-26T12:25:36Z",
+     "source": "chat",
+     "project": "storyline-interval-repair",
+     "context": "緯度を縦軸に置く Storyline。縦軸の意味の水準の先例",
+     "url": null
+    },
+    {
+     "at": "2026-12-26T19:25:22Z",
+     "source": "chat",
+     "project": null,
+     "context": "空間の座標を縦軸に置く先例（論文 A の新規性、本文未確認）",
+     "url": "https://doi.org/10.1109/iv51561.2020.00046"
+    },
+    {
+     "at": "2026-12-26T22:17:47Z",
+     "source": "chat",
+     "project": null,
+     "context": "緯度や経度を縦軸に置く例として（本文未確認）",
+     "url": "https://doi.org/10.1109/iv51561.2020.00046"
+    },
+    {
+     "at": "2026-12-26T22:20:54Z",
+     "source": "chat",
+     "project": null,
+     "context": "緯度と経度の2本の縦軸を使い、高さの固定ではないことを確認",
+     "url": "https://doi.org/10.1109/iv51561.2020.00046"
+    },
+    {
+     "at": "2026-12-27T03:11:04Z",
+     "source": "chat",
+     "project": null,
+     "context": "草稿 第 3 版 2.3 節で引用（緯度と経度の 2 本の縦軸）",
+     "url": "https://doi.org/10.1109/iv51561.2020.00046"
+    }
+   ],
+   "title": "Integrated Spatio-temporal Storyline Visualization with Low Crossover",
+   "authors": [
+    "Xi He",
+    "Ying Zhu"
+   ],
+   "year": 2020,
+   "venue": "International Conference on Information Visualisation",
+   "abstract": "A story is a chain of events. Each event has multiple dimensions, including time, location, characters, actions, and context. Storyline visualizations attempt to visually present the many dimensions of a story’s events and their relationships. Integrating the temporal and spatial dimension in a single visualization view is often desirable but highly challenging. One of the main reasons is that spatial data is inherently 2D while temporal data is inherently 1D. We propose a storyline visualization technique that integrate both time and location information in a single view. We have developed a timeline-based visualization method that maintains regular ordering of temporal and spatial dimensions. We also developed a heuristic method to reduce excessive line crossovers for large data sets. Through case studies, we show that this visualization method provide a good balance in integrating temporal and spatial dimensions.",
+   "tldr": null,
+   "citationCount": 2,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/f5e9ad095163be37d5c6550e255c4b9835da72d7",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "f5e9ad095163be37d5c6550e255c4b9835da72d7",
+    "doi": "10.1109/iv51561.2020.00046"
+   },
+   "key": "doi:10.1109/iv51561.2020.00046",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:57:57Z",
+   "lastSeen": "2026-12-27T03:11:04Z",
+   "matchedByTitle": true
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-25T20:28:43Z",
+     "source": "chat",
+     "project": "storyline-line-motion-meaning",
+     "context": "検索結果の要約のみ確認。情報・課題・変化の 3 種の忠実さ。Storyline への適用の有無は未確認",
+     "url": "https://arxiv.org/abs/1701.00921"
+    },
+    {
+     "at": "2026-12-25T20:31:19Z",
+     "source": "chat",
+     "project": "storyline-line-motion-meaning",
+     "context": "本文確認。変化の忠実さ＝図の変化がデータの変化と整合すること。例は MDS・束ね・行列で Storyline はない",
+     "url": "https://arxiv.org/abs/1701.00921"
+    },
+    {
+     "at": "2026-12-26T19:18:39Z",
+     "source": "chat",
+     "project": null,
+     "context": "変化の忠実さの定義を再確認（動きの同時性の新規性審査）",
+     "url": "https://arxiv.org/abs/1701.00921"
+    },
+    {
+     "at": "2026-12-26T22:11:37Z",
+     "source": "chat",
+     "project": null,
+     "context": "審査 A3 の先例。図の変化とデータの変化の一致（change faithfulness）",
+     "url": "https://arxiv.org/abs/1701.00921"
+    },
+    {
+     "at": "2026-12-27T03:11:04Z",
+     "source": "chat",
+     "project": null,
+     "context": "線の動きの草稿 第 3 版 2.4 節で引用（変化の忠実さ）",
+     "url": "https://arxiv.org/abs/1701.00921"
+    }
+   ],
+   "title": "Towards Faithful Graph Visualizations",
+   "authors": [
+    "Q. Nguyen",
+    "P. Eades",
+    "Seok-Hee Hong"
+   ],
+   "year": 2017,
+   "venue": "arXiv.org",
+   "abstract": "Readability criteria have been addressed as a measurement of the quality of graph visualizations. In this paper, we argue that readability criteria are necessary but not sufficient. We propose a new kind of criteria, namely faithfulness, to evaluate the quality of graph layouts. We introduce a general model for quantify faithfulness, and contrast it with the well established readability criteria. We show examples of common visualization techniques, such as multidimensional scaling, edge bundling and several other visualization metaphors for the study of faithfulness.",
+   "tldr": "It is argued that readability criteria are necessary but not sufficient, and a new kind of criteria, namely faithfulness, is proposed to evaluate the quality of graph layouts.",
+   "citationCount": 13,
+   "pdf": "http://arxiv.org/pdf/1701.00921",
+   "url": "https://www.semanticscholar.org/paper/3ac1755f460535222710be85740d11b2180e4e29",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "arxiv": "1701.00921",
+    "s2": "3ac1755f460535222710be85740d11b2180e4e29",
+    "doi": "10.48550/arxiv.1701.00921"
+   },
+   "key": "arxiv:1701.00921",
+   "verified": true,
+   "firstSeen": "2026-12-25T20:28:43Z",
+   "lastSeen": "2026-12-27T03:11:04Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-26T22:02:31Z",
+     "source": "chat",
+     "project": null,
+     "context": "線の動きの論文の審査。図の上のみの誤ったつながりを減らす先例の候補",
+     "url": "https://arxiv.org/abs/2108.05467"
+    },
+    {
+     "at": "2026-12-27T03:11:04Z",
+     "source": "chat",
+     "project": null,
+     "context": "草稿 第 3 版 2.4 節で引用（存在しない隣接の曖昧さ）",
+     "url": "https://arxiv.org/abs/2108.05467"
+    }
+   ],
+   "title": "Edge-Path Bundling: A Less Ambiguous Edge Bundling Approach",
+   "authors": [
+    "Mark Wallinger",
+    "D. Archambault",
+    "D. Auber",
+    "M. Nöllenburg",
+    "J. Peltonen"
+   ],
+   "year": 2021,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": "Edge bundling techniques cluster edges with similar attributes (i.e. similarity in direction and proximity) together to reduce the visual clutter. All edge bundling techniques to date implicitly or explicitly cluster groups of individual edges, or parts of them, together based on these attributes. These clusters can result in ambiguous connections that do not exist in the data. Confluent drawings of networks do not have these ambiguities, but require the layout to be computed as part of the bundling process. We devise a new bundling method, Edge-Path bundling, to simplify edge clutter while greatly reducing ambiguities compared to previous bundling techniques. Edge-Path bundling takes a layout as input and clusters each edge along a weighted, shortest path to limit its deviation from a straight line. Edge-Path bundling does not incur independent edge ambiguities typically seen in all edge bundling methods, and the level of bundling can be tuned through shortest path distances, Euclidean distances, and combinations of the two. Also, directed edge bundling naturally emerges from the model. Through metric evaluations, we demonstrate the advantages of Edge-Path bundling over other techniques.",
+   "tldr": "This work devise a new bundling method, Edge- path bundling, to simplify edge clutter while greatly reducing ambiguities compared to previous bundling techniques, and demonstrates the advantages of Edge-Path bundling over other techniques.",
+   "citationCount": 31,
+   "pdf": "https://arxiv.org/pdf/2108.05467",
+   "url": "https://www.semanticscholar.org/paper/523ae8a0841eb59d643dd0e3436f4ceb912f0e51",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "523ae8a0841eb59d643dd0e3436f4ceb912f0e51",
+    "arxiv": "2108.05467",
+    "doi": "10.1109/tvcg.2021.3114795"
+   },
+   "key": "arxiv:2108.05467",
+   "verified": true,
+   "firstSeen": "2026-12-26T22:02:31Z",
+   "lastSeen": "2026-12-27T03:11:04Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-01T15:59:33Z",
+     "source": "chat",
+     "project": null,
+     "context": "Storyline可視化の網羅調査（ゲームへの応用）",
+     "url": null
+    },
+    {
+     "at": "2026-12-26T12:25:36Z",
+     "source": "chat",
+     "project": "storyline-interval-repair",
+     "context": "場所を y 軸に固定し、7 か所と 17 か所の 2 粒度で描く",
+     "url": null
+    },
+    {
+     "at": "2026-12-26T19:22:49Z",
+     "source": "chat",
+     "project": "storyline-interval-repair",
+     "context": "y 座標に一貫した意味を持たせない理由（交差と wiggle）の出典。論文 B の 1 章で引用",
+     "url": "https://doi.org/10.1145/3611058"
+    },
+    {
+     "at": "2026-12-26T19:25:22Z",
+     "source": "chat",
+     "project": null,
+     "context": "場所を地理的な近さの順に並べる難しさを述べる先例（論文 A の新規性、共有された内容）",
+     "url": "https://doi.org/10.1145/3611058"
+    },
+    {
+     "at": "2026-12-26T21:47:19Z",
+     "source": "chat",
+     "project": null,
+     "context": "場所を y 軸上で固定すると交差を解消する柔軟性が下がるとの指摘を確認",
+     "url": "https://doi.org/10.1145/3611058"
+    },
+    {
+     "at": "2026-12-27T03:11:04Z",
+     "source": "chat",
+     "project": null,
+     "context": "草稿 第 3 版 2.3 節で引用（場所の y 座標の固定と地図の向き）",
+     "url": "https://doi.org/10.1145/3611058"
+    }
+   ],
+   "title": "Visualizing the Spatio-Temporal Evolution of Gameplay using Storyline Visualization: A Study with League of Legends",
+   "authors": [
+    "G. Wallner",
+    "Letian Wang",
+    "C. Dormann"
+   ],
+   "year": 2023,
+   "venue": "Proc. ACM Hum. Comput. Interact.",
+   "abstract": "Players increasingly adopt a data-driven approach to review and improve their gaming skills. In the wake of this, spatio-temporal visualizations gained popularity but remain challenging to design. Storyline visualizations are unique in the way they integrate time and location information into a single view to show how entity relationships develop over time. We adopt the storyline visualization technique to summarize gameplay for the purpose of post-play review. We demonstrate the method by applying it to League of Legends matches and evaluated it with 39 players of the game in a task-based online study using the triad framework for spatio-temporal queries by Peuquet. Results indicate that players responded positively to the approach and could, by and large, solve tasks well but that time-based tasks proved most challenging and least efficient to solve. Based on our findings, we reflect on possibilities for enhancing the design of storyline visualizations for game-related data analysis.",
+   "tldr": "This work adopts the storyline visualization technique to summarize gameplay for the purpose of post-play review and reflects on possibilities for enhancing the design of storyline visualizations for game-related data analysis.",
+   "citationCount": 16,
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3611058",
+   "url": "https://www.semanticscholar.org/paper/63d61de40d2e005639ce096c9e672ffd2d4a6c8e",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "63d61de40d2e005639ce096c9e672ffd2d4a6c8e",
+    "doi": "10.1145/3611058"
+   },
+   "key": "doi:10.1145/3611058",
+   "verified": true,
+   "firstSeen": "2026-12-01T15:59:33Z",
+   "lastSeen": "2026-12-27T03:11:04Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-03T11:50:58Z",
+     "source": "chat",
+     "project": null,
+     "context": "confuser/hallucinator。分け方が図から読み戻せるかの理論的根拠",
+     "url": null
+    },
+    {
+     "at": "2026-12-26T19:18:39Z",
+     "source": "chat",
+     "project": null,
+     "context": "データにない見た目の変化を失敗とする一般原則（新規性審査。検索結果の要約で確認）",
+     "url": "https://doi.org/10.1109/tvcg.2014.2346325"
+    },
+    {
+     "at": "2026-12-27T03:11:04Z",
+     "source": "chat",
+     "project": null,
+     "context": "草稿 第 3 版 2.4 節で引用（データの変化と図の変化の対応）",
+     "url": "https://doi.org/10.1109/tvcg.2014.2346325"
+    }
+   ],
+   "title": "An Algebraic Process for Visualization Design",
+   "authors": [
+    "G. Kindlmann",
+    "C. Scheidegger"
+   ],
+   "year": 2014,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 155,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/847976a5526bbdf2f9995121e1d71de81edae776",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "847976a5526bbdf2f9995121e1d71de81edae776",
+    "doi": "10.1109/tvcg.2014.2346325"
+   },
+   "key": "doi:10.1109/tvcg.2014.2346325",
+   "verified": true,
+   "firstSeen": "2026-12-03T11:50:58Z",
+   "lastSeen": "2026-12-27T03:11:04Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-25T21:02:48Z",
+     "source": "chat",
+     "project": "storyline-line-motion-meaning",
+     "context": "本文確認。空間を 1 次元に射影し距離を保つ。既存の Storyline は順序のみで距離を保たないと指摘。水準 4 の先例",
+     "url": "https://arxiv.org/abs/2302.13199"
+    },
+    {
+     "at": "2026-12-27T03:11:04Z",
+     "source": "chat",
+     "project": null,
+     "context": "草稿 第 3 版 2.4 節で引用（実際にはない重なり）",
+     "url": "https://arxiv.org/abs/2302.13199"
+    }
+   ],
+   "title": "MoReVis: A Visual Summary for Spatiotemporal Moving Regions",
+   "authors": [
+    "Giovani Valdrighi",
+    "Nivan Ferreira",
+    "Jorge Poco"
+   ],
+   "year": 2023,
+   "venue": "arXiv",
+   "abstract": "Spatial and temporal interactions are central and fundamental in many activities in our world. A common problem faced when visualizing this type of data is how to provide an overview that helps users navigate efficiently. Traditional approaches use coordinated views or 3D metaphors like the Space-time cube to tackle this problem. However, they suffer from overplotting and often lack spatial context, hindering data exploration. More recent techniques, such as MotionRugs, propose compact temporal summaries based on 1D projection. While powerful, these techniques do not support the situation for which the spatial extent of the objects and their intersections is relevant, such as the analysis of surveillance videos or tracking weather storms. In this paper, we propose MoReVis, a visual overview of spatiotemporal data that considers the objects' spatial extent and strives to show spatial interactions among these objects by displaying spatial intersections. Like previous techniques, our method involves projecting the spatial coordinates to 1D to produce compact summaries. However, our solution's core consists of performing a layout optimization step that sets the size and positions of the visual marks on the summary to resemble the actual values on the original space. We also provide multiple interactive mechanisms to make interpreting the results more straightforward for the user. We perform an extensive experimental evaluation and usage scenarios. Moreover, we evaluated the usefulness of MoReVis in a study with 9 participants. The results point out the effectiveness and suitability of our method in representing different datasets compared to traditional techniques.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/2302.13199",
+   "url": "https://arxiv.org/abs/2302.13199",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "2302.13199"
+   },
+   "key": "arxiv:2302.13199",
+   "verified": true,
+   "firstSeen": "2026-12-25T21:02:48Z",
+   "lastSeen": "2026-12-27T03:11:04Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-06T05:07:57Z",
+     "source": "chat",
+     "project": "Storyline AI",
+     "context": "Codex：アニメーションでの共通運命（Romat ほか）",
+     "url": "https://doi.org/10.1109/tvcg.2019.2934288"
+    },
+    {
+     "at": "2026-12-27T03:11:04Z",
+     "source": "chat",
+     "project": null,
+     "context": "草稿 第 3 版 2.4 節で引用（動きの同時性）",
+     "url": "https://arxiv.org/abs/1908.00661"
+    }
+   ],
+   "title": "Common Fate for Animated Transitions in Visualization",
+   "authors": [
+    "Amira Chalbi",
+    "Jacob Ritchie",
+    "Deokgun Park",
+    "Jungu Choi",
+    "N. Roussel",
+    "N. Elmqvist",
+    "Fanny Chevalier"
+   ],
+   "year": 2019,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": "The Law of Common Fate from Gestalt psychology states that visual objects moving with the same velocity along parallel trajectories will be perceived by a human observer as grouped. However, the concept of common fate is much broader than mere velocity; in this paper we explore how common fate results from coordinated changes in luminance and size. We present results from a crowdsourced graphical perception study where we asked workers to make perceptual judgments on a series of trials involving four graphical objects under the influence of conflicting static and dynamic visual factors (position, size and luminance) used in conjunction. Our results yield the following rankings for visual grouping: motion > (dynamic luminance, size, luminance); dynamic size > (dynamic luminance, position); and dynamic luminance > size. We also conducted a follow-up experiment to evaluate the three dynamic visual factors in a more ecologically valid setting, using both a Gapminder-like animated scatterplot and a thematic map of election data. The results indicate that in practice the relative grouping strengths of these factors may depend on various parameters including the visualization characteristics and the underlying data. We discuss design implications for animated transitions in data visualization.",
+   "tldr": "This paper presents results from a crowdsourced graphical perception study where workers were asked to make perceptual judgments on a series of trials involving four graphical objects under the influence of conflicting static and dynamic visual factors (position, size and luminance) used in conjunction.",
+   "citationCount": 32,
+   "pdf": "https://arxiv.org/pdf/1908.00661",
+   "url": "https://www.semanticscholar.org/paper/648a5a7856ca59a9a8a82b2cb3cace25aa4ebd94",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "648a5a7856ca59a9a8a82b2cb3cace25aa4ebd94",
+    "arxiv": "1908.00661",
+    "doi": "10.1109/tvcg.2019.2934288"
+   },
+   "key": "arxiv:1908.00661",
+   "verified": true,
+   "firstSeen": "2026-12-06T05:07:57Z",
+   "lastSeen": "2026-12-27T03:11:04Z"
   },
   {
    "refs": [
@@ -598,71 +1092,6 @@
    "key": "arxiv:2612.07283",
    "verified": true,
    "firstSeen": "2026-12-23T03:58:55Z",
-   "lastSeen": "2026-12-27T01:31:55Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-23T17:18:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "藤田先生への相談スライド[9]：時間変化するツリーマップの安定性の指標",
-     "url": "https://arxiv.org/abs/1906.06014"
-    },
-    {
-     "at": "2026-12-25T15:20:32Z",
-     "source": "chat",
-     "project": "storyline-interval-repair",
-     "context": "論文 B の 2.2 節。14 手法を品質と安定性で比較。草稿の説明の修正案あり",
-     "url": "https://arxiv.org/abs/1906.06014"
-    },
-    {
-     "at": "2026-12-26T12:25:36Z",
-     "source": "chat",
-     "project": "storyline-interval-repair",
-     "context": "基準の treemap を差し引く安定性の指標。新規性の審査で確認",
-     "url": "https://arxiv.org/abs/1906.06014"
-    },
-    {
-     "at": "2026-12-26T22:11:37Z",
-     "source": "chat",
-     "project": null,
-     "context": "審査 A6 の先例。必要な最小の変化を引いて配置の不安定さを測る",
-     "url": "https://doi.org/10.1111/cgf.13989"
-    },
-    {
-     "at": "2026-12-27T01:31:55Z",
-     "source": "chat",
-     "project": null,
-     "context": "評価指標を提案する論文の章立ての確認（3章の構成の検討）",
-     "url": "https://arxiv.org/abs/1906.06014"
-    }
-   ],
-   "title": "Quantitative Comparison of Time‐Dependent Treemaps",
-   "authors": [
-    "E. F. Vernier",
-    "M. Sondag",
-    "J. Comba",
-    "B. Speckmann",
-    "A. Telea",
-    "K. Verbeek"
-   ],
-   "year": 2019,
-   "venue": "Computer graphics forum (Print)",
-   "abstract": "Rectangular treemaps are often the method of choice to visualize large hierarchical datasets. Nowadays such datasets are available over time, hence there is a need for (a) treemaps that can handle time‐dependent data, and (b) corresponding quality criteria that cover both a treemap's visual quality and its stability over time. In recent years a wide variety of (stable) treemapping algorithms has been proposed, with various advantages and limitations. We aim to provide insights to researchers and practitioners to allow them to make an informed choice when selecting a treemapping algorithm for specific applications and data. To this end, we perform an extensive quantitative evaluation of rectangular treemaps for time‐dependent data. As part of this evaluation we propose a novel classification scheme for time‐dependent datasets. Specifically, we observe that the performance of treemapping algorithms depends on the characteristics of the datasets used. We identify four potential representative features that characterize time‐dependent hierarchical datasets and classify all datasets used in our experiments accordingly. We experimentally test the validity of this classification on more than 2000 datasets, and analyze the relative performance of 14 state‐of‐the‐art rectangular treemapping algorithms across varying features. Finally, we visually summarize our results with respect to both visual quality and stability to aid users in making an informed choice among treemapping algorithms. All datasets, metrics, and algorithms are openly available to facilitate reuse and further comparative studies.",
-   "tldr": "It is observed that the performance of treemapping algorithms depends on the characteristics of the datasets used, and a novel classification scheme for time‐dependent datasets is proposed, which identifies four potential representative features that characterize time-dependent hierarchical datasets.",
-   "citationCount": 27,
-   "pdf": "https://research.rug.nl/en/publications/95d7dfd5-84c3-4f9e-a011-518b72a7c65c",
-   "url": "https://www.semanticscholar.org/paper/18819ae035a54cea7c74591b71197051375e2afc",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "arxiv": "1906.06014",
-    "s2": "18819ae035a54cea7c74591b71197051375e2afc",
-    "doi": "10.1111/cgf.13989"
-   },
-   "key": "arxiv:1906.06014",
-   "verified": true,
-   "firstSeen": "2026-12-23T17:18:13Z",
    "lastSeen": "2026-12-27T01:31:55Z"
   },
   {
@@ -1948,88 +2377,6 @@
   {
    "refs": [
     {
-     "at": "2026-12-03T11:57:57Z",
-     "source": "chat",
-     "project": null,
-     "context": "storyline研究の網羅調査（S2の被引用・題名検索で追加）",
-     "url": "https://doi.org/10.1109/IV51561.2020.00046"
-    },
-    {
-     "at": "2026-12-03T12:15:09Z",
-     "source": "chat",
-     "project": null,
-     "context": "起案者のPDFで本文確認。線は場所(緯度経度)で人物でない。交差のみmedian法。人の評価なし",
-     "url": "https://doi.org/10.1109/IV51561.2020.00046"
-    },
-    {
-     "at": "2026-12-17T11:23:15Z",
-     "source": "chat",
-     "project": null,
-     "context": "場所の縦の位置を一定にする図。階層と粒度は扱わないと本文で確認",
-     "url": null
-    },
-    {
-     "at": "2026-12-25T21:02:48Z",
-     "source": "chat",
-     "project": "storyline-line-motion-meaning",
-     "context": "本文確認。緯度と経度の 2 軸で場所を線として描く storygraph。空間の規則的な順序を保つと主張。人の線の Storyline ではない",
-     "url": "https://doi.org/10.1109/iv51561.2020.00046"
-    },
-    {
-     "at": "2026-12-26T12:25:36Z",
-     "source": "chat",
-     "project": "storyline-interval-repair",
-     "context": "緯度を縦軸に置く Storyline。縦軸の意味の水準の先例",
-     "url": null
-    },
-    {
-     "at": "2026-12-26T19:25:22Z",
-     "source": "chat",
-     "project": null,
-     "context": "空間の座標を縦軸に置く先例（論文 A の新規性、本文未確認）",
-     "url": "https://doi.org/10.1109/iv51561.2020.00046"
-    },
-    {
-     "at": "2026-12-26T22:17:47Z",
-     "source": "chat",
-     "project": null,
-     "context": "緯度や経度を縦軸に置く例として（本文未確認）",
-     "url": "https://doi.org/10.1109/iv51561.2020.00046"
-    },
-    {
-     "at": "2026-12-26T22:20:54Z",
-     "source": "chat",
-     "project": null,
-     "context": "緯度と経度の2本の縦軸を使い、高さの固定ではないことを確認",
-     "url": "https://doi.org/10.1109/iv51561.2020.00046"
-    }
-   ],
-   "title": "Integrated Spatio-temporal Storyline Visualization with Low Crossover",
-   "authors": [
-    "Xi He",
-    "Ying Zhu"
-   ],
-   "year": 2020,
-   "venue": "International Conference on Information Visualisation",
-   "abstract": "A story is a chain of events. Each event has multiple dimensions, including time, location, characters, actions, and context. Storyline visualizations attempt to visually present the many dimensions of a story’s events and their relationships. Integrating the temporal and spatial dimension in a single visualization view is often desirable but highly challenging. One of the main reasons is that spatial data is inherently 2D while temporal data is inherently 1D. We propose a storyline visualization technique that integrate both time and location information in a single view. We have developed a timeline-based visualization method that maintains regular ordering of temporal and spatial dimensions. We also developed a heuristic method to reduce excessive line crossovers for large data sets. Through case studies, we show that this visualization method provide a good balance in integrating temporal and spatial dimensions.",
-   "tldr": null,
-   "citationCount": 2,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/f5e9ad095163be37d5c6550e255c4b9835da72d7",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "f5e9ad095163be37d5c6550e255c4b9835da72d7",
-    "doi": "10.1109/iv51561.2020.00046"
-   },
-   "key": "doi:10.1109/iv51561.2020.00046",
-   "verified": true,
-   "firstSeen": "2026-12-03T11:57:57Z",
-   "lastSeen": "2026-12-26T22:20:54Z",
-   "matchedByTitle": true
-  },
-  {
-   "refs": [
-    {
      "at": "2026-09-29T21:11:08Z",
      "source": "chat",
      "project": null,
@@ -2390,61 +2737,6 @@
   {
    "refs": [
     {
-     "at": "2026-12-25T20:28:43Z",
-     "source": "chat",
-     "project": "storyline-line-motion-meaning",
-     "context": "検索結果の要約のみ確認。情報・課題・変化の 3 種の忠実さ。Storyline への適用の有無は未確認",
-     "url": "https://arxiv.org/abs/1701.00921"
-    },
-    {
-     "at": "2026-12-25T20:31:19Z",
-     "source": "chat",
-     "project": "storyline-line-motion-meaning",
-     "context": "本文確認。変化の忠実さ＝図の変化がデータの変化と整合すること。例は MDS・束ね・行列で Storyline はない",
-     "url": "https://arxiv.org/abs/1701.00921"
-    },
-    {
-     "at": "2026-12-26T19:18:39Z",
-     "source": "chat",
-     "project": null,
-     "context": "変化の忠実さの定義を再確認（動きの同時性の新規性審査）",
-     "url": "https://arxiv.org/abs/1701.00921"
-    },
-    {
-     "at": "2026-12-26T22:11:37Z",
-     "source": "chat",
-     "project": null,
-     "context": "審査 A3 の先例。図の変化とデータの変化の一致（change faithfulness）",
-     "url": "https://arxiv.org/abs/1701.00921"
-    }
-   ],
-   "title": "Towards Faithful Graph Visualizations",
-   "authors": [
-    "Q. Nguyen",
-    "P. Eades",
-    "Seok-Hee Hong"
-   ],
-   "year": 2017,
-   "venue": "arXiv.org",
-   "abstract": "Readability criteria have been addressed as a measurement of the quality of graph visualizations. In this paper, we argue that readability criteria are necessary but not sufficient. We propose a new kind of criteria, namely faithfulness, to evaluate the quality of graph layouts. We introduce a general model for quantify faithfulness, and contrast it with the well established readability criteria. We show examples of common visualization techniques, such as multidimensional scaling, edge bundling and several other visualization metaphors for the study of faithfulness.",
-   "tldr": "It is argued that readability criteria are necessary but not sufficient, and a new kind of criteria, namely faithfulness, is proposed to evaluate the quality of graph layouts.",
-   "citationCount": 13,
-   "pdf": "http://arxiv.org/pdf/1701.00921",
-   "url": "https://www.semanticscholar.org/paper/3ac1755f460535222710be85740d11b2180e4e29",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "arxiv": "1701.00921",
-    "s2": "3ac1755f460535222710be85740d11b2180e4e29",
-    "doi": "10.48550/arxiv.1701.00921"
-   },
-   "key": "arxiv:1701.00921",
-   "verified": true,
-   "firstSeen": "2026-12-25T20:28:43Z",
-   "lastSeen": "2026-12-26T22:11:37Z"
-  },
-  {
-   "refs": [
-    {
      "at": "2026-12-01T15:59:25Z",
      "source": "chat",
      "project": null,
@@ -2730,42 +3022,6 @@
      "at": "2026-12-26T22:02:31Z",
      "source": "chat",
      "project": null,
-     "context": "線の動きの論文の審査。図の上のみの誤ったつながりを減らす先例の候補",
-     "url": "https://arxiv.org/abs/2108.05467"
-    }
-   ],
-   "title": "Edge-Path Bundling: A Less Ambiguous Edge Bundling Approach",
-   "authors": [
-    "Mark Wallinger",
-    "D. Archambault",
-    "D. Auber",
-    "M. Nöllenburg",
-    "J. Peltonen"
-   ],
-   "year": 2021,
-   "venue": "IEEE Transactions on Visualization and Computer Graphics",
-   "abstract": "Edge bundling techniques cluster edges with similar attributes (i.e. similarity in direction and proximity) together to reduce the visual clutter. All edge bundling techniques to date implicitly or explicitly cluster groups of individual edges, or parts of them, together based on these attributes. These clusters can result in ambiguous connections that do not exist in the data. Confluent drawings of networks do not have these ambiguities, but require the layout to be computed as part of the bundling process. We devise a new bundling method, Edge-Path bundling, to simplify edge clutter while greatly reducing ambiguities compared to previous bundling techniques. Edge-Path bundling takes a layout as input and clusters each edge along a weighted, shortest path to limit its deviation from a straight line. Edge-Path bundling does not incur independent edge ambiguities typically seen in all edge bundling methods, and the level of bundling can be tuned through shortest path distances, Euclidean distances, and combinations of the two. Also, directed edge bundling naturally emerges from the model. Through metric evaluations, we demonstrate the advantages of Edge-Path bundling over other techniques.",
-   "tldr": "This work devise a new bundling method, Edge- path bundling, to simplify edge clutter while greatly reducing ambiguities compared to previous bundling techniques, and demonstrates the advantages of Edge-Path bundling over other techniques.",
-   "citationCount": 31,
-   "pdf": "https://arxiv.org/pdf/2108.05467",
-   "url": "https://www.semanticscholar.org/paper/523ae8a0841eb59d643dd0e3436f4ceb912f0e51",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "523ae8a0841eb59d643dd0e3436f4ceb912f0e51",
-    "arxiv": "2108.05467",
-    "doi": "10.1109/tvcg.2021.3114795"
-   },
-   "key": "arxiv:2108.05467",
-   "verified": true,
-   "firstSeen": "2026-12-26T22:02:31Z",
-   "lastSeen": "2026-12-26T22:02:31Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-26T22:02:31Z",
-     "source": "chat",
-     "project": null,
      "context": "線の動きの論文の審査。データが生む見かけのまとまり",
      "url": "https://arxiv.org/abs/2601.08256"
     }
@@ -2961,68 +3217,6 @@
    "verified": true,
    "firstSeen": "2026-12-20T00:29:26Z",
    "lastSeen": "2026-12-26T21:57:28Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-01T15:59:33Z",
-     "source": "chat",
-     "project": null,
-     "context": "Storyline可視化の網羅調査（ゲームへの応用）",
-     "url": null
-    },
-    {
-     "at": "2026-12-26T12:25:36Z",
-     "source": "chat",
-     "project": "storyline-interval-repair",
-     "context": "場所を y 軸に固定し、7 か所と 17 か所の 2 粒度で描く",
-     "url": null
-    },
-    {
-     "at": "2026-12-26T19:22:49Z",
-     "source": "chat",
-     "project": "storyline-interval-repair",
-     "context": "y 座標に一貫した意味を持たせない理由（交差と wiggle）の出典。論文 B の 1 章で引用",
-     "url": "https://doi.org/10.1145/3611058"
-    },
-    {
-     "at": "2026-12-26T19:25:22Z",
-     "source": "chat",
-     "project": null,
-     "context": "場所を地理的な近さの順に並べる難しさを述べる先例（論文 A の新規性、共有された内容）",
-     "url": "https://doi.org/10.1145/3611058"
-    },
-    {
-     "at": "2026-12-26T21:47:19Z",
-     "source": "chat",
-     "project": null,
-     "context": "場所を y 軸上で固定すると交差を解消する柔軟性が下がるとの指摘を確認",
-     "url": "https://doi.org/10.1145/3611058"
-    }
-   ],
-   "title": "Visualizing the Spatio-Temporal Evolution of Gameplay using Storyline Visualization: A Study with League of Legends",
-   "authors": [
-    "G. Wallner",
-    "Letian Wang",
-    "C. Dormann"
-   ],
-   "year": 2023,
-   "venue": "Proc. ACM Hum. Comput. Interact.",
-   "abstract": "Players increasingly adopt a data-driven approach to review and improve their gaming skills. In the wake of this, spatio-temporal visualizations gained popularity but remain challenging to design. Storyline visualizations are unique in the way they integrate time and location information into a single view to show how entity relationships develop over time. We adopt the storyline visualization technique to summarize gameplay for the purpose of post-play review. We demonstrate the method by applying it to League of Legends matches and evaluated it with 39 players of the game in a task-based online study using the triad framework for spatio-temporal queries by Peuquet. Results indicate that players responded positively to the approach and could, by and large, solve tasks well but that time-based tasks proved most challenging and least efficient to solve. Based on our findings, we reflect on possibilities for enhancing the design of storyline visualizations for game-related data analysis.",
-   "tldr": "This work adopts the storyline visualization technique to summarize gameplay for the purpose of post-play review and reflects on possibilities for enhancing the design of storyline visualizations for game-related data analysis.",
-   "citationCount": 16,
-   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3611058",
-   "url": "https://www.semanticscholar.org/paper/63d61de40d2e005639ce096c9e672ffd2d4a6c8e",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "63d61de40d2e005639ce096c9e672ffd2d4a6c8e",
-    "doi": "10.1145/3611058"
-   },
-   "key": "doi:10.1145/3611058",
-   "verified": true,
-   "firstSeen": "2026-12-01T15:59:33Z",
-   "lastSeen": "2026-12-26T21:47:19Z"
   },
   {
    "refs": [
@@ -3343,46 +3537,6 @@
    "firstSeen": "2026-12-01T15:59:13Z",
    "lastSeen": "2026-12-26T19:18:39Z",
    "matchedByTitle": true
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-03T11:50:58Z",
-     "source": "chat",
-     "project": null,
-     "context": "confuser/hallucinator。分け方が図から読み戻せるかの理論的根拠",
-     "url": null
-    },
-    {
-     "at": "2026-12-26T19:18:39Z",
-     "source": "chat",
-     "project": null,
-     "context": "データにない見た目の変化を失敗とする一般原則（新規性審査。検索結果の要約で確認）",
-     "url": "https://doi.org/10.1109/tvcg.2014.2346325"
-    }
-   ],
-   "title": "An Algebraic Process for Visualization Design",
-   "authors": [
-    "G. Kindlmann",
-    "C. Scheidegger"
-   ],
-   "year": 2014,
-   "venue": "IEEE Transactions on Visualization and Computer Graphics",
-   "abstract": null,
-   "tldr": null,
-   "citationCount": 155,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/847976a5526bbdf2f9995121e1d71de81edae776",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "847976a5526bbdf2f9995121e1d71de81edae776",
-    "doi": "10.1109/tvcg.2014.2346325"
-   },
-   "key": "doi:10.1109/tvcg.2014.2346325",
-   "verified": true,
-   "firstSeen": "2026-12-03T11:50:58Z",
-   "lastSeen": "2026-12-26T19:18:39Z"
   },
   {
    "refs": [
@@ -4557,38 +4711,6 @@
    "verified": true,
    "firstSeen": "2026-12-17T11:26:10Z",
    "lastSeen": "2026-12-25T21:07:45Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-25T21:02:48Z",
-     "source": "chat",
-     "project": "storyline-line-motion-meaning",
-     "context": "本文確認。空間を 1 次元に射影し距離を保つ。既存の Storyline は順序のみで距離を保たないと指摘。水準 4 の先例",
-     "url": "https://arxiv.org/abs/2302.13199"
-    }
-   ],
-   "title": "MoReVis: A Visual Summary for Spatiotemporal Moving Regions",
-   "authors": [
-    "Giovani Valdrighi",
-    "Nivan Ferreira",
-    "Jorge Poco"
-   ],
-   "year": 2023,
-   "venue": "arXiv",
-   "abstract": "Spatial and temporal interactions are central and fundamental in many activities in our world. A common problem faced when visualizing this type of data is how to provide an overview that helps users navigate efficiently. Traditional approaches use coordinated views or 3D metaphors like the Space-time cube to tackle this problem. However, they suffer from overplotting and often lack spatial context, hindering data exploration. More recent techniques, such as MotionRugs, propose compact temporal summaries based on 1D projection. While powerful, these techniques do not support the situation for which the spatial extent of the objects and their intersections is relevant, such as the analysis of surveillance videos or tracking weather storms. In this paper, we propose MoReVis, a visual overview of spatiotemporal data that considers the objects' spatial extent and strives to show spatial interactions among these objects by displaying spatial intersections. Like previous techniques, our method involves projecting the spatial coordinates to 1D to produce compact summaries. However, our solution's core consists of performing a layout optimization step that sets the size and positions of the visual marks on the summary to resemble the actual values on the original space. We also provide multiple interactive mechanisms to make interpreting the results more straightforward for the user. We perform an extensive experimental evaluation and usage scenarios. Moreover, we evaluated the usefulness of MoReVis in a study with 9 participants. The results point out the effectiveness and suitability of our method in representing different datasets compared to traditional techniques.",
-   "tldr": null,
-   "citationCount": null,
-   "pdf": "https://arxiv.org/pdf/2302.13199",
-   "url": "https://arxiv.org/abs/2302.13199",
-   "metaSource": "arxiv",
-   "ids": {
-    "arxiv": "2302.13199"
-   },
-   "key": "arxiv:2302.13199",
-   "verified": true,
-   "firstSeen": "2026-12-25T21:02:48Z",
-   "lastSeen": "2026-12-25T21:02:48Z"
   },
   {
    "refs": [
@@ -18839,44 +18961,6 @@
     "doi": "10.7155/jgaa.00351"
    },
    "key": "doi:10.7155/jgaa.00351",
-   "verified": true,
-   "firstSeen": "2026-12-06T05:07:57Z",
-   "lastSeen": "2026-12-06T05:07:57Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-06T05:07:57Z",
-     "source": "chat",
-     "project": "Storyline AI",
-     "context": "Codex：アニメーションでの共通運命（Romat ほか）",
-     "url": "https://doi.org/10.1109/tvcg.2019.2934288"
-    }
-   ],
-   "title": "Common Fate for Animated Transitions in Visualization",
-   "authors": [
-    "Amira Chalbi",
-    "Jacob Ritchie",
-    "Deokgun Park",
-    "Jungu Choi",
-    "N. Roussel",
-    "N. Elmqvist",
-    "Fanny Chevalier"
-   ],
-   "year": 2019,
-   "venue": "IEEE Transactions on Visualization and Computer Graphics",
-   "abstract": "The Law of Common Fate from Gestalt psychology states that visual objects moving with the same velocity along parallel trajectories will be perceived by a human observer as grouped. However, the concept of common fate is much broader than mere velocity; in this paper we explore how common fate results from coordinated changes in luminance and size. We present results from a crowdsourced graphical perception study where we asked workers to make perceptual judgments on a series of trials involving four graphical objects under the influence of conflicting static and dynamic visual factors (position, size and luminance) used in conjunction. Our results yield the following rankings for visual grouping: motion > (dynamic luminance, size, luminance); dynamic size > (dynamic luminance, position); and dynamic luminance > size. We also conducted a follow-up experiment to evaluate the three dynamic visual factors in a more ecologically valid setting, using both a Gapminder-like animated scatterplot and a thematic map of election data. The results indicate that in practice the relative grouping strengths of these factors may depend on various parameters including the visualization characteristics and the underlying data. We discuss design implications for animated transitions in data visualization.",
-   "tldr": "This paper presents results from a crowdsourced graphical perception study where workers were asked to make perceptual judgments on a series of trials involving four graphical objects under the influence of conflicting static and dynamic visual factors (position, size and luminance) used in conjunction.",
-   "citationCount": 32,
-   "pdf": "https://arxiv.org/pdf/1908.00661",
-   "url": "https://www.semanticscholar.org/paper/648a5a7856ca59a9a8a82b2cb3cace25aa4ebd94",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "648a5a7856ca59a9a8a82b2cb3cace25aa4ebd94",
-    "arxiv": "1908.00661",
-    "doi": "10.1109/tvcg.2019.2934288"
-   },
-   "key": "arxiv:1908.00661",
    "verified": true,
    "firstSeen": "2026-12-06T05:07:57Z",
    "lastSeen": "2026-12-06T05:07:57Z"
