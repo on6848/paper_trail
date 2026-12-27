@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T01:34:18+00:00",
+ "updated": "2026-12-27T01:51:28+00:00",
  "papers": [
   {
    "refs": [
@@ -94,6 +94,71 @@
    "key": "arxiv:2008.07764",
    "verified": true,
    "firstSeen": "2026-12-27T01:31:55Z",
+   "lastSeen": "2026-12-27T01:31:55Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-23T17:18:13Z",
+     "source": "chat",
+     "project": null,
+     "context": "藤田先生への相談スライド[9]：時間変化するツリーマップの安定性の指標",
+     "url": "https://arxiv.org/abs/1906.06014"
+    },
+    {
+     "at": "2026-12-25T15:20:32Z",
+     "source": "chat",
+     "project": "storyline-interval-repair",
+     "context": "論文 B の 2.2 節。14 手法を品質と安定性で比較。草稿の説明の修正案あり",
+     "url": "https://arxiv.org/abs/1906.06014"
+    },
+    {
+     "at": "2026-12-26T12:25:36Z",
+     "source": "chat",
+     "project": "storyline-interval-repair",
+     "context": "基準の treemap を差し引く安定性の指標。新規性の審査で確認",
+     "url": "https://arxiv.org/abs/1906.06014"
+    },
+    {
+     "at": "2026-12-26T22:11:37Z",
+     "source": "chat",
+     "project": null,
+     "context": "審査 A6 の先例。必要な最小の変化を引いて配置の不安定さを測る",
+     "url": "https://doi.org/10.1111/cgf.13989"
+    },
+    {
+     "at": "2026-12-27T01:31:55Z",
+     "source": "chat",
+     "project": null,
+     "context": "評価指標を提案する論文の章立ての確認（3章の構成の検討）",
+     "url": "https://arxiv.org/abs/1906.06014"
+    }
+   ],
+   "title": "Quantitative Comparison of Time‐Dependent Treemaps",
+   "authors": [
+    "E. F. Vernier",
+    "M. Sondag",
+    "J. Comba",
+    "B. Speckmann",
+    "A. Telea",
+    "K. Verbeek"
+   ],
+   "year": 2019,
+   "venue": "Computer graphics forum (Print)",
+   "abstract": "Rectangular treemaps are often the method of choice to visualize large hierarchical datasets. Nowadays such datasets are available over time, hence there is a need for (a) treemaps that can handle time‐dependent data, and (b) corresponding quality criteria that cover both a treemap's visual quality and its stability over time. In recent years a wide variety of (stable) treemapping algorithms has been proposed, with various advantages and limitations. We aim to provide insights to researchers and practitioners to allow them to make an informed choice when selecting a treemapping algorithm for specific applications and data. To this end, we perform an extensive quantitative evaluation of rectangular treemaps for time‐dependent data. As part of this evaluation we propose a novel classification scheme for time‐dependent datasets. Specifically, we observe that the performance of treemapping algorithms depends on the characteristics of the datasets used. We identify four potential representative features that characterize time‐dependent hierarchical datasets and classify all datasets used in our experiments accordingly. We experimentally test the validity of this classification on more than 2000 datasets, and analyze the relative performance of 14 state‐of‐the‐art rectangular treemapping algorithms across varying features. Finally, we visually summarize our results with respect to both visual quality and stability to aid users in making an informed choice among treemapping algorithms. All datasets, metrics, and algorithms are openly available to facilitate reuse and further comparative studies.",
+   "tldr": "It is observed that the performance of treemapping algorithms depends on the characteristics of the datasets used, and a novel classification scheme for time‐dependent datasets is proposed, which identifies four potential representative features that characterize time-dependent hierarchical datasets.",
+   "citationCount": 27,
+   "pdf": "https://research.rug.nl/en/publications/95d7dfd5-84c3-4f9e-a011-518b72a7c65c",
+   "url": "https://www.semanticscholar.org/paper/18819ae035a54cea7c74591b71197051375e2afc",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "arxiv": "1906.06014",
+    "s2": "18819ae035a54cea7c74591b71197051375e2afc",
+    "doi": "10.1111/cgf.13989"
+   },
+   "key": "arxiv:1906.06014",
+   "verified": true,
+   "firstSeen": "2026-12-23T17:18:13Z",
    "lastSeen": "2026-12-27T01:31:55Z"
   },
   {
@@ -1871,64 +1936,6 @@
    "key": "arxiv:1701.00921",
    "verified": true,
    "firstSeen": "2026-12-25T20:28:43Z",
-   "lastSeen": "2026-12-26T22:11:37Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-23T17:18:13Z",
-     "source": "chat",
-     "project": null,
-     "context": "藤田先生への相談スライド[9]：時間変化するツリーマップの安定性の指標",
-     "url": "https://arxiv.org/abs/1906.06014"
-    },
-    {
-     "at": "2026-12-25T15:20:32Z",
-     "source": "chat",
-     "project": "storyline-interval-repair",
-     "context": "論文 B の 2.2 節。14 手法を品質と安定性で比較。草稿の説明の修正案あり",
-     "url": "https://arxiv.org/abs/1906.06014"
-    },
-    {
-     "at": "2026-12-26T12:25:36Z",
-     "source": "chat",
-     "project": "storyline-interval-repair",
-     "context": "基準の treemap を差し引く安定性の指標。新規性の審査で確認",
-     "url": "https://arxiv.org/abs/1906.06014"
-    },
-    {
-     "at": "2026-12-26T22:11:37Z",
-     "source": "chat",
-     "project": null,
-     "context": "審査 A6 の先例。必要な最小の変化を引いて配置の不安定さを測る",
-     "url": "https://doi.org/10.1111/cgf.13989"
-    }
-   ],
-   "title": "Quantitative Comparison of Time‐Dependent Treemaps",
-   "authors": [
-    "E. F. Vernier",
-    "M. Sondag",
-    "J. Comba",
-    "B. Speckmann",
-    "A. Telea",
-    "K. Verbeek"
-   ],
-   "year": 2019,
-   "venue": "Computer graphics forum (Print)",
-   "abstract": "Rectangular treemaps are often the method of choice to visualize large hierarchical datasets. Nowadays such datasets are available over time, hence there is a need for (a) treemaps that can handle time‐dependent data, and (b) corresponding quality criteria that cover both a treemap's visual quality and its stability over time. In recent years a wide variety of (stable) treemapping algorithms has been proposed, with various advantages and limitations. We aim to provide insights to researchers and practitioners to allow them to make an informed choice when selecting a treemapping algorithm for specific applications and data. To this end, we perform an extensive quantitative evaluation of rectangular treemaps for time‐dependent data. As part of this evaluation we propose a novel classification scheme for time‐dependent datasets. Specifically, we observe that the performance of treemapping algorithms depends on the characteristics of the datasets used. We identify four potential representative features that characterize time‐dependent hierarchical datasets and classify all datasets used in our experiments accordingly. We experimentally test the validity of this classification on more than 2000 datasets, and analyze the relative performance of 14 state‐of‐the‐art rectangular treemapping algorithms across varying features. Finally, we visually summarize our results with respect to both visual quality and stability to aid users in making an informed choice among treemapping algorithms. All datasets, metrics, and algorithms are openly available to facilitate reuse and further comparative studies.",
-   "tldr": "It is observed that the performance of treemapping algorithms depends on the characteristics of the datasets used, and a novel classification scheme for time‐dependent datasets is proposed, which identifies four potential representative features that characterize time-dependent hierarchical datasets.",
-   "citationCount": 27,
-   "pdf": "https://research.rug.nl/en/publications/95d7dfd5-84c3-4f9e-a011-518b72a7c65c",
-   "url": "https://www.semanticscholar.org/paper/18819ae035a54cea7c74591b71197051375e2afc",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "arxiv": "1906.06014",
-    "s2": "18819ae035a54cea7c74591b71197051375e2afc",
-    "doi": "10.1111/cgf.13989"
-   },
-   "key": "arxiv:1906.06014",
-   "verified": true,
-   "firstSeen": "2026-12-23T17:18:13Z",
    "lastSeen": "2026-12-26T22:11:37Z"
   },
   {
