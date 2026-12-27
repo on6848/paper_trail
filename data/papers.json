@@ -1,6 +1,281 @@
 {
- "updated": "2026-12-27T01:51:28+00:00",
+ "updated": "2026-12-27T01:55:09+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-25T15:20:32Z",
+     "source": "chat",
+     "project": "storyline-interval-repair",
+     "context": "論文 B の 2.2 節。本文確認、支持（同じ項目は同じ符号化）",
+     "url": null
+    },
+    {
+     "at": "2026-12-27T01:53:21Z",
+     "source": "chat",
+     "project": null,
+     "context": "複数の図の一貫性の制約。違反の段階や重みは定めていない",
+     "url": null
+    }
+   ],
+   "title": "Keeping Multiple Views Consistent: Constraints, Validations, and Exceptions in Visualization Authoring",
+   "authors": [
+    "Zening Qu",
+    "Jessica Hullman"
+   ],
+   "year": 2019,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": "Visualizations often appear in multiples, either in a single display (e.g., small multiples, dashboard) or across time or space (e.g., slideshow, set of dashboards). However, existing visualization design guidelines typically focus on single rather than multiple views. Solely following these guidelines can lead to effective yet inconsistent views (e.g., the same field has different axes domains across charts), making interpretation slow and error-prone. Moreover, little is known how consistency balances with other design considerations, making it difficult to incorporate consistency mechanisms in visualization authoring software. We present a wizard-of-oz study in which we observed how Tableau users achieve and sacrifice consistency in an exploration-to-presentation visualization design scenario. We extend (from our prior work) a set of encoding-specific constraints defining consistency across multiple views. Using the constraints as a checklist in our study, we observed cases where participants spontaneously maintained consistent encodings and warned cases where consistency was overlooked. In response to the warnings, participants either revised views for consistency or stated why they thought consistency should be overwritten. We categorize participants' actions and responses as constraint validations and exceptions, depicting the relative importance of consistency and other design considerations under various circumstances (e.g., data cardinality, available encoding resources, chart layout). We discuss automatic consistency checking as a constraint-satisfaction problem and provide design implications for communicating inconsistencies to users.",
+   "tldr": "A wizard-of-oz study in which it is observed how Tableau users achieve and sacrifice consistency in an exploration-to-presentation visualization design scenario, and extends a set of encoding-specific constraints defining consistency across multiple views.",
+   "citationCount": 123,
+   "pdf": "https://doi.org/10.31219/osf.io/zm4ub",
+   "url": "https://www.semanticscholar.org/paper/5cd41d1c31395310c349923869792a5705502d9c",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "5cd41d1c31395310c349923869792a5705502d9c",
+    "doi": "10.1109/tvcg.2017.2744198"
+   },
+   "key": "doi:10.1109/tvcg.2017.2744198",
+   "verified": true,
+   "firstSeen": "2026-12-25T15:20:32Z",
+   "lastSeen": "2026-12-27T01:53:21Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-27T01:53:21Z",
+     "source": "chat",
+     "project": null,
+     "context": "同時埋め込みを y 座標の一致のみに緩める先行研究。緩和の仕方の根拠候補",
+     "url": "https://jgaa.info/index.php/jgaa/article/view/paper193"
+    }
+   ],
+   "title": "Matched Drawings of Planar Graphs",
+   "authors": [
+    "Emilio Di Giacomo",
+    "Walter Didimo",
+    "Marc van Kreveld",
+    "Giuseppe Liotta",
+    "Bettina Speckmann"
+   ],
+   "year": 2009,
+   "venue": "Journal of Graph Algorithms and Applications",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 4,
+   "pdf": null,
+   "url": "https://doi.org/10.7155/jgaa.00193",
+   "metaSource": "crossref",
+   "ids": {
+    "doi": "10.7155/jgaa.00193"
+   },
+   "key": "doi:10.7155/jgaa.00193",
+   "verified": true,
+   "firstSeen": "2026-12-27T01:53:21Z",
+   "lastSeen": "2026-12-27T01:53:21Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-27T01:53:21Z",
+     "source": "chat",
+     "project": null,
+     "context": "一部の頂点のみ位置を共有する緩和。共有する個数で程度を表す",
+     "url": "https://www.cs.ubc.ca/~will/papers/partialsge.pdf"
+    }
+   ],
+   "title": "Column Planarity and Partial Simultaneous Geometric Embedding",
+   "authors": [
+    "W. Evans",
+    "V. Kusters",
+    "Maria Saumell",
+    "B. Speckmann"
+   ],
+   "year": 2014,
+   "venue": "International Symposium Graph Drawing and Network Visualization",
+   "abstract": null,
+   "tldr": "The notion of column planarity of a subset R of the vertices of a graph G is introduced and it is shown how to use column planar subsets to construct k-PSGEs in which k vertices are still mapped to the same point.",
+   "citationCount": 11,
+   "pdf": "https://link.springer.com/content/pdf/10.1007/978-3-662-45803-7_22.pdf",
+   "url": "https://www.semanticscholar.org/paper/ce2a3ff44f8f780e38333fe0ee93ba0ea71c8f19",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "ce2a3ff44f8f780e38333fe0ee93ba0ea71c8f19",
+    "doi": "10.1007/978-3-662-45803-7_22"
+   },
+   "key": "doi:10.1007/978-3-662-45803-7_22",
+   "verified": true,
+   "firstSeen": "2026-12-27T01:53:21Z",
+   "lastSeen": "2026-12-27T01:53:21Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-27T01:53:21Z",
+     "source": "chat",
+     "project": null,
+     "context": "位置の一致を近い位置まで緩める先行研究",
+     "url": "https://doi.org/10.1007/978-3-540-77537-9_27"
+    }
+   ],
+   "title": "Constrained Simultaneous and Near-Simultaneous Embeddings",
+   "authors": [
+    "Fabrizio Frati",
+    "Michael Kaufmann",
+    "Stephen G. Kobourov"
+   ],
+   "year": null,
+   "venue": "Lecture Notes in Computer Science",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 4,
+   "pdf": null,
+   "url": "https://doi.org/10.1007/978-3-540-77537-9_27",
+   "metaSource": "crossref",
+   "ids": {
+    "doi": "10.1007/978-3-540-77537-9_27"
+   },
+   "key": "doi:10.1007/978-3-540-77537-9_27",
+   "verified": true,
+   "firstSeen": "2026-12-27T01:53:21Z",
+   "lastSeen": "2026-12-27T01:53:21Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-27T01:53:21Z",
+     "source": "chat",
+     "project": null,
+     "context": "同時埋め込みの変種の総説。何を緩めるかの分類",
+     "url": "https://arxiv.org/abs/1204.5853"
+    }
+   ],
+   "title": "Simultaneous Embedding of Planar Graphs",
+   "authors": [
+    "Thomas Bläsius",
+    "Stephen G. Kobourov",
+    "Ignaz Rutter"
+   ],
+   "year": 2012,
+   "venue": "arXiv",
+   "abstract": "Simultaneous embedding is concerned with simultaneously representing a series of graphs sharing some or all vertices. This forms the basis for the visualization of dynamic graphs and thus is an important field of research. Recently there has been a great deal of work investigating simultaneous embedding problems both from a theoretical and a practical point of view. We survey recent work on this topic.",
+   "tldr": null,
+   "citationCount": null,
+   "pdf": "https://arxiv.org/pdf/1204.5853",
+   "url": "https://arxiv.org/abs/1204.5853",
+   "metaSource": "arxiv",
+   "ids": {
+    "arxiv": "1204.5853"
+   },
+   "key": "arxiv:1204.5853",
+   "verified": true,
+   "firstSeen": "2026-12-27T01:53:21Z",
+   "lastSeen": "2026-12-27T01:53:21Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-27T01:53:21Z",
+     "source": "chat",
+     "project": null,
+     "context": "配置の安定性を許容値で緩め、品質と釣り合わせる先行研究",
+     "url": null
+    }
+   ],
+   "title": "Dynamic Graph Drawing of Sequences of Orthogonal and Hierarchical Graphs",
+   "authors": [
+    "Carsten Görg",
+    "Peter Birke",
+    "Mathias Pohl",
+    "S. Diehl"
+   ],
+   "year": 2004,
+   "venue": null,
+   "abstract": null,
+   "tldr": "Two novel algorithms for drawing sequences of orthogonal and hierarchical graphs while preserving the mental map are introduced and can be parameterized to trade layout quality for dynamic stability.",
+   "citationCount": 71,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/8273bc0b79b13e6127330db15ecf3dc00dd4421e",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "8273bc0b79b13e6127330db15ecf3dc00dd4421e"
+   },
+   "key": "s2:8273bc0b79b13e6127330db15ecf3dc00dd4421e",
+   "verified": true,
+   "firstSeen": "2026-12-27T01:53:21Z",
+   "lastSeen": "2026-12-27T01:53:21Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-27T01:53:21Z",
+     "source": "chat",
+     "project": null,
+     "context": "制約違反の測り方（変数の数、分解した制約の数）の総説",
+     "url": "https://www.andrew.cmu.edu/user/vanhoeve/papers/overconstrained_chapter.pdf"
+    }
+   ],
+   "title": "INFORMEDQX: Informed Conflict Detection for Over-Constrained Problems",
+   "authors": [
+    "Viet-Man Le",
+    "A. Felfernig",
+    "T. Tran",
+    "Mathias Uta"
+   ],
+   "year": 2024,
+   "venue": "AAAI Conference on Artificial Intelligence",
+   "abstract": "Conflict detection is relevant in various application scenarios, ranging from interactive decision-making to the diagnosis of faulty knowledge bases. Conflicts can be regarded as sets of constraints that cause an inconsistency. In many scenarios (e.g., constraint-based configuration), conflicts are repeatedly determined for the same or similar sets of constraints. This misses out on the valuable opportunity for leveraging knowledge reuse and related potential performance improvements, which are extremely important, specifically interactive constraint-based applications. In this paper, we show how to integrate knowledge reuse concepts into non-instructive conflict detection. We introduce the InformedQX algorithm, which is a reuse-aware variant of QuickXPlain. The results of a related performance analysis with the Linux-2.6.3.33 configuration knowledge base show significant improvements in terms of runtime performance compared to QuickXPlain.",
+   "tldr": "The InformedQX algorithm is introduced, which is a reuse-aware variant of QuickXPlain, which is a reuse-aware variant of QuickXPlain in terms of runtime performance compared to QuickXPlain.",
+   "citationCount": 1,
+   "pdf": "https://ojs.aaai.org/index.php/AAAI/article/download/28932/29772",
+   "url": "https://www.semanticscholar.org/paper/c259280ce493f897927bce75850235a155dcc579",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "c259280ce493f897927bce75850235a155dcc579",
+    "doi": "10.1609/aaai.v38i9.28932"
+   },
+   "key": "doi:10.1609/aaai.v38i9.28932",
+   "verified": true,
+   "firstSeen": "2026-12-27T01:53:21Z",
+   "lastSeen": "2026-12-27T01:53:21Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-27T01:50:07Z",
+     "source": "chat",
+     "project": null,
+     "context": "共有制約の緩和段階を数える指標の根拠候補（制約を弱めて距離を測る枠組み）",
+     "url": null
+    }
+   ],
+   "title": "Partial Constraint Satisfaction",
+   "authors": [
+    "Eugene C. Freuder",
+    "R. Wallace"
+   ],
+   "year": 1989,
+   "venue": "International Joint Conference on Artificial Intelligence",
+   "abstract": null,
+   "tldr": "A general model of partial constraint satisfaction is proposed and standard backtracking and local consistency techniques for solving constraint satisfaction problems can be adapted to cope with, and take advantage of, the differences between partial and complete constraint satisfaction.",
+   "citationCount": 941,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/3fbcab58bf4ed5be10a735a3c0cf9e30356634d7",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "3fbcab58bf4ed5be10a735a3c0cf9e30356634d7",
+    "doi": "10.1016/0004-3702(92)90004-h"
+   },
+   "key": "doi:10.1016/0004-3702(92)90004-h",
+   "verified": true,
+   "firstSeen": "2026-12-27T01:50:07Z",
+   "lastSeen": "2026-12-27T01:50:07Z"
+  },
   {
    "refs": [
     {
@@ -7202,39 +7477,6 @@
     "doi": "10.1109/tvcg.2017.2745140"
    },
    "key": "doi:10.1109/tvcg.2017.2745140",
-   "verified": true,
-   "firstSeen": "2026-12-25T15:20:32Z",
-   "lastSeen": "2026-12-25T15:20:32Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-25T15:20:32Z",
-     "source": "chat",
-     "project": "storyline-interval-repair",
-     "context": "論文 B の 2.2 節。本文確認、支持（同じ項目は同じ符号化）",
-     "url": null
-    }
-   ],
-   "title": "Keeping Multiple Views Consistent: Constraints, Validations, and Exceptions in Visualization Authoring",
-   "authors": [
-    "Zening Qu",
-    "Jessica Hullman"
-   ],
-   "year": 2019,
-   "venue": "IEEE Transactions on Visualization and Computer Graphics",
-   "abstract": "Visualizations often appear in multiples, either in a single display (e.g., small multiples, dashboard) or across time or space (e.g., slideshow, set of dashboards). However, existing visualization design guidelines typically focus on single rather than multiple views. Solely following these guidelines can lead to effective yet inconsistent views (e.g., the same field has different axes domains across charts), making interpretation slow and error-prone. Moreover, little is known how consistency balances with other design considerations, making it difficult to incorporate consistency mechanisms in visualization authoring software. We present a wizard-of-oz study in which we observed how Tableau users achieve and sacrifice consistency in an exploration-to-presentation visualization design scenario. We extend (from our prior work) a set of encoding-specific constraints defining consistency across multiple views. Using the constraints as a checklist in our study, we observed cases where participants spontaneously maintained consistent encodings and warned cases where consistency was overlooked. In response to the warnings, participants either revised views for consistency or stated why they thought consistency should be overwritten. We categorize participants' actions and responses as constraint validations and exceptions, depicting the relative importance of consistency and other design considerations under various circumstances (e.g., data cardinality, available encoding resources, chart layout). We discuss automatic consistency checking as a constraint-satisfaction problem and provide design implications for communicating inconsistencies to users.",
-   "tldr": "A wizard-of-oz study in which it is observed how Tableau users achieve and sacrifice consistency in an exploration-to-presentation visualization design scenario, and extends a set of encoding-specific constraints defining consistency across multiple views.",
-   "citationCount": 123,
-   "pdf": "https://doi.org/10.31219/osf.io/zm4ub",
-   "url": "https://www.semanticscholar.org/paper/5cd41d1c31395310c349923869792a5705502d9c",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "5cd41d1c31395310c349923869792a5705502d9c",
-    "doi": "10.1109/tvcg.2017.2744198"
-   },
-   "key": "doi:10.1109/tvcg.2017.2744198",
    "verified": true,
    "firstSeen": "2026-12-25T15:20:32Z",
    "lastSeen": "2026-12-25T15:20:32Z"
