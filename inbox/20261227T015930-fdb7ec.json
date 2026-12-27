@@ -1,0 +1,47 @@
+[
+ {
+  "url": "10.1109/TVCG.2008.165",
+  "title": "Spatially Ordered Treemaps",
+  "context": "線の動きの論文の審査 A4・A5 に本文を追加",
+  "project": "",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-27T01:59:17Z"
+ },
+ {
+  "url": "10.1109/TVCG.2018.2865049",
+  "title": "MotionRugs: Visualizing Collective Trends in Space and Time",
+  "context": "線の動きの論文の審査 A4 に本文を追加",
+  "project": "",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-27T01:59:17Z"
+ },
+ {
+  "url": "2008.07764",
+  "title": "New Quality Metrics for Dynamic Graph Drawing",
+  "context": "線の動きの論文の審査 A3・A6 に本文を追加",
+  "project": "",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-27T01:59:17Z"
+ },
+ {
+  "url": "2107.07859",
+  "title": "Measuring and Explaining the Inter-Cluster Reliability of Multidimensional Projections",
+  "context": "線の動きの論文の審査 A1 に追加。図のみで近い組を測る",
+  "project": "",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-27T01:59:17Z"
+ },
+ {
+  "url": "2308.00282",
+  "title": "ZADU: A Python Library for Evaluating the Reliability of Dimensionality Reduction Embeddings",
+  "context": "線の動きの論文の審査 A1 に追加。偽の近傍の指標",
+  "project": "",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-27T01:59:17Z"
+ }
+]
