@@ -1,0 +1,65 @@
+[
+ {
+  "url": "https://jgaa.info/index.php/jgaa/article/view/paper193",
+  "title": "Matched Drawings of Planar Graphs",
+  "context": "同時埋め込みを y 座標の一致のみに緩める先行研究。緩和の仕方の根拠候補",
+  "project": "",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-27T01:53:21Z"
+ },
+ {
+  "url": "https://www.cs.ubc.ca/~will/papers/partialsge.pdf",
+  "title": "Column Planarity and Partial Simultaneous Geometric Embedding",
+  "context": "一部の頂点のみ位置を共有する緩和。共有する個数で程度を表す",
+  "project": "",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-27T01:53:21Z"
+ },
+ {
+  "url": "10.1007/978-3-540-77537-9_27",
+  "title": "Constrained Simultaneous and Near-Simultaneous Embeddings",
+  "context": "位置の一致を近い位置まで緩める先行研究",
+  "project": "",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-27T01:53:21Z"
+ },
+ {
+  "url": "1204.5853",
+  "title": "Simultaneous Embedding of Planar Graphs",
+  "context": "同時埋め込みの変種の総説。何を緩めるかの分類",
+  "project": "",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-27T01:53:21Z"
+ },
+ {
+  "url": "",
+  "title": "Dynamic Graph Drawing of Sequences of Orthogonal and Hierarchical Graphs",
+  "context": "配置の安定性を許容値で緩め、品質と釣り合わせる先行研究",
+  "project": "",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-27T01:53:21Z"
+ },
+ {
+  "url": "",
+  "title": "Keeping Multiple Views Consistent: Constraints, Validations, and Exceptions in Visualization Authoring",
+  "context": "複数の図の一貫性の制約。違反の段階や重みは定めていない",
+  "project": "",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-27T01:53:21Z"
+ },
+ {
+  "url": "https://www.andrew.cmu.edu/user/vanhoeve/papers/overconstrained_chapter.pdf",
+  "title": "Over-Constrained Problems",
+  "context": "制約違反の測り方（変数の数、分解した制約の数）の総説",
+  "project": "",
+  "tags": [],
+  "source": "chat",
+  "at": "2026-12-27T01:53:21Z"
+ }
+]
