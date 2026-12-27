@@ -1,0 +1,50 @@
+[
+ {
+  "url": "2510.22373",
+  "title": "VisJudge-Bench: Aesthetics and Quality Assessment of Visualizations",
+  "context": "QwenをVLM-as-a-Judgeに使う相談。GPT-5と専門家の相関0.428（要旨で確認）",
+  "project": "",
+  "tags": [
+   "VLM",
+   "可視化の評価"
+  ],
+  "source": "chat",
+  "at": "2026-12-27T09:55:32Z"
+ },
+ {
+  "url": "2604.25235",
+  "title": "VLM Judges Can Rank but Cannot Score: Task-Dependent Uncertainty in Multimodal Evaluation",
+  "context": "QwenをVLM-as-a-Judgeに使う相談。点数でなく比較で聞く根拠（要旨で確認）",
+  "project": "",
+  "tags": [
+   "VLM",
+   "VLM評価"
+  ],
+  "source": "chat",
+  "at": "2026-12-27T09:55:32Z"
+ },
+ {
+  "url": "2505.08468",
+  "title": "Judging the Judges: Can Large Vision-Language Models Fairly Evaluate Chart Comprehension and Reasoning?",
+  "context": "QwenをVLM-as-a-Judgeに使う相談。位置バイアスの根拠（要旨で確認）",
+  "project": "",
+  "tags": [
+   "VLM評価",
+   "チャート読解"
+  ],
+  "source": "chat",
+  "at": "2026-12-27T09:55:32Z"
+ },
+ {
+  "url": "2611.06272",
+  "title": "Evaluating Human-LLM Alignment on Visualization Preference",
+  "context": "QwenをVLM-as-a-Judgeに使う相談。人の好みのばらつきが消える点（要旨で確認）",
+  "project": "",
+  "tags": [
+   "VLM",
+   "可視化の評価"
+  ],
+  "source": "chat",
+  "at": "2026-12-27T09:55:32Z"
+ }
+]
