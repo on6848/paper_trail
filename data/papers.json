@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-28T13:00:50+00:00",
+ "updated": "2026-12-28T13:01:22+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-25T15:20:32Z",
+     "source": "chat",
+     "project": "storyline-interval-repair",
+     "context": "論文 B の 2.1 節。著者公開版で本文確認、支持",
+     "url": "https://doi.org/10.1109/tvcg.2008.166"
+    },
+    {
+     "at": "2026-12-28T13:00:24Z",
+     "source": "chat",
+     "project": null,
+     "context": "下端を y = 0 に置く慣例とその理由の確認",
+     "url": "https://leebyron.com/streamgraph/stackedgraphs_byron_wattenberg.pdf"
+    }
+   ],
+   "title": "Stacked Graphs – Geometry & Aesthetics",
+   "authors": [
+    "L. Byron",
+    "M. Wattenberg"
+   ],
+   "year": 2008,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": null,
+   "tldr": null,
+   "citationCount": 434,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/29a1b10bae922ccb6a2d3f40958bcc1b70c5fbc1",
+   "metaSource": "semanticscholar",
+   "ids": {
+    "s2": "29a1b10bae922ccb6a2d3f40958bcc1b70c5fbc1",
+    "doi": "10.1109/tvcg.2008.166"
+   },
+   "key": "doi:10.1109/tvcg.2008.166",
+   "verified": true,
+   "firstSeen": "2026-12-25T15:20:32Z",
+   "lastSeen": "2026-12-28T13:00:24Z",
+   "matchedByTitle": true
+  },
   {
    "refs": [
     {
@@ -7922,38 +7962,6 @@
     "doi": "10.1111/cgf.12804"
    },
    "key": "doi:10.1111/cgf.12804",
-   "verified": true,
-   "firstSeen": "2026-12-25T15:20:32Z",
-   "lastSeen": "2026-12-25T15:20:32Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-25T15:20:32Z",
-     "source": "chat",
-     "project": "storyline-interval-repair",
-     "context": "論文 B の 2.1 節。著者公開版で本文確認、支持",
-     "url": "https://doi.org/10.1109/tvcg.2008.166"
-    }
-   ],
-   "title": "Stacked Graphs – Geometry & Aesthetics",
-   "authors": [
-    "L. Byron",
-    "M. Wattenberg"
-   ],
-   "year": 2008,
-   "venue": "IEEE Transactions on Visualization and Computer Graphics",
-   "abstract": null,
-   "tldr": null,
-   "citationCount": 433,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/29a1b10bae922ccb6a2d3f40958bcc1b70c5fbc1",
-   "metaSource": "semanticscholar",
-   "ids": {
-    "s2": "29a1b10bae922ccb6a2d3f40958bcc1b70c5fbc1",
-    "doi": "10.1109/tvcg.2008.166"
-   },
-   "key": "doi:10.1109/tvcg.2008.166",
    "verified": true,
    "firstSeen": "2026-12-25T15:20:32Z",
    "lastSeen": "2026-12-25T15:20:32Z"
