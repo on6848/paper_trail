@@ -1,6 +1,45 @@
 {
- "updated": "2026-12-28T13:01:22+00:00",
+ "updated": "2026-12-28T14:00:55+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-28T13:00:02Z",
+     "source": "chat",
+     "project": null,
+     "context": "図どうしの差を測る前に平行移動などで位置合わせをする先行例",
+     "url": "https://jgaa.info/index.php/jgaa/article/download/paper25/2938"
+    },
+    {
+     "at": "2026-12-28T14:00:10Z",
+     "source": "chat",
+     "project": null,
+     "context": "3.3節の対応率の根拠（nearest neighbor between、pp.54-55）として引用",
+     "url": "https://www.semanticscholar.org/paper/6699c602334fa99a56a51ecbb6c202b7accf8d01"
+    }
+   ],
+   "title": "Journal of Graph Algorithms and Applications Difference Metrics for Interactive Orthogonal Graph Drawing Algorithms",
+   "authors": [
+    "Stina S. Bridgeman",
+    "R. Tamassia"
+   ],
+   "year": null,
+   "venue": null,
+   "abstract": null,
+   "tldr": "This paper introduces a framework for defining and validating metrics to measure the difference between two drawings of the same graph, and gives a preliminary experimental analysis of several simple metrics.",
+   "citationCount": 78,
+   "pdf": "",
+   "url": "https://www.semanticscholar.org/paper/6699c602334fa99a56a51ecbb6c202b7accf8d01",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "6699c602334fa99a56a51ecbb6c202b7accf8d01"
+   },
+   "key": "s2:6699c602334fa99a56a51ecbb6c202b7accf8d01",
+   "verified": true,
+   "firstSeen": "2026-12-28T13:00:02Z",
+   "lastSeen": "2026-12-28T14:00:10Z"
+  },
   {
    "refs": [
     {
@@ -202,38 +241,6 @@
    "firstSeen": "2026-12-01T15:59:13Z",
    "lastSeen": "2026-12-28T13:00:02Z",
    "matchedByTitle": true
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-28T13:00:02Z",
-     "source": "chat",
-     "project": null,
-     "context": "図どうしの差を測る前に平行移動などで位置合わせをする先行例",
-     "url": "https://jgaa.info/index.php/jgaa/article/download/paper25/2938"
-    }
-   ],
-   "title": "Journal of Graph Algorithms and Applications Difference Metrics for Interactive Orthogonal Graph Drawing Algorithms",
-   "authors": [
-    "Stina S. Bridgeman",
-    "R. Tamassia"
-   ],
-   "year": null,
-   "venue": null,
-   "abstract": null,
-   "tldr": "This paper introduces a framework for defining and validating metrics to measure the difference between two drawings of the same graph, and gives a preliminary experimental analysis of several simple metrics.",
-   "citationCount": 78,
-   "pdf": "",
-   "url": "https://www.semanticscholar.org/paper/6699c602334fa99a56a51ecbb6c202b7accf8d01",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "6699c602334fa99a56a51ecbb6c202b7accf8d01"
-   },
-   "key": "s2:6699c602334fa99a56a51ecbb6c202b7accf8d01",
-   "verified": true,
-   "firstSeen": "2026-12-28T13:00:02Z",
-   "lastSeen": "2026-12-28T13:00:02Z"
   },
   {
    "refs": [
