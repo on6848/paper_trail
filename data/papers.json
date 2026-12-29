@@ -1,6 +1,40 @@
 {
- "updated": "2026-12-28T14:22:30+00:00",
+ "updated": "2026-12-29T01:39:48+00:00",
  "papers": [
+  {
+   "refs": [
+    {
+     "at": "2026-12-28T14:21:33Z",
+     "source": "chat",
+     "project": null,
+     "context": "3.1節の根拠候補。並べる向きと構造の軸が直交すると比較が速く正確",
+     "url": null
+    }
+   ],
+   "title": "Spatial alignment facilitates visual comparison.",
+   "authors": [
+    "Bryan J. Matlen",
+    "D. Gentner",
+    "S. Franconeri"
+   ],
+   "year": 2020,
+   "venue": "Journal of Experimental Psychology: Human Perception and Performance",
+   "abstract": "Humans have a uniquely sophisticated ability to see past superficial features and to understand the relational structure of the world around us. This ability often requires that we compare structures, finding commonalities and differences across visual depictions that are arranged in space, such as maps, graphs, or diagrams. Although such visual comparison of relational structures is ubiquitous in classrooms, textbooks, and news media, surprisingly little is known about how to facilitate this process. Here we suggest a new principle of spatial alignment, whereby visual comparison is substantially more efficient when visuals are placed perpendicular to their structural axes, such that the matching components of the visuals are in direct alignment. In four experiments, this direct alignment led to faster and more accurate comparison than other placements of the same patterns. We discuss the spatial alignment principle in connection to broader work on relational comparison and describe its implications for design and instruction. (PsycInfo Database Record (c) 2020 APA, all rights reserved).",
+   "tldr": "A new principle of spatial alignment is suggested, whereby visual comparison is substantially more efficient when visuals are placed perpendicular to their structural axes, such that the matching components of the visuals are in direct alignment.",
+   "citationCount": 32,
+   "pdf": "https://doi.org/10.1037/xhp0000726",
+   "url": "https://www.semanticscholar.org/paper/2f3eff09dc6a56209fd66b4a96a9f6f9d50d9611",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "2f3eff09dc6a56209fd66b4a96a9f6f9d50d9611",
+    "doi": "10.1037/xhp0000726"
+   },
+   "key": "doi:10.1037/xhp0000726",
+   "verified": true,
+   "firstSeen": "2026-12-28T14:21:33Z",
+   "lastSeen": "2026-12-28T14:21:33Z"
+  },
   {
    "refs": [
     {
