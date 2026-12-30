@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T23:19:53+00:00",
+ "updated": "2026-12-30T23:28:51+00:00",
  "papers": [
   {
    "refs": [
@@ -33,6 +33,53 @@
    "key": "doi:10.1037/xhp0000726",
    "verified": true,
    "firstSeen": "2026-12-28T14:21:33Z",
+   "lastSeen": "2026-12-28T14:21:33Z"
+  },
+  {
+   "refs": [
+    {
+     "at": "2026-12-25T15:20:32Z",
+     "source": "chat",
+     "project": "storyline-interval-repair",
+     "context": "論文 B の 2.2 節。本文確認、支持（同じ項目は同じ符号化）",
+     "url": null
+    },
+    {
+     "at": "2026-12-27T01:53:21Z",
+     "source": "chat",
+     "project": null,
+     "context": "複数の図の一貫性の制約。違反の段階や重みは定めていない",
+     "url": null
+    },
+    {
+     "at": "2026-12-28T14:21:33Z",
+     "source": "chat",
+     "project": null,
+     "context": "3.1節の根拠候補。同じ名義尺度の軸を図の間で同一にする制約 C1.2",
+     "url": null
+    }
+   ],
+   "title": "Keeping Multiple Views Consistent: Constraints, Validations, and Exceptions in Visualization Authoring",
+   "authors": [
+    "Zening Qu",
+    "Jessica Hullman"
+   ],
+   "year": 2019,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "abstract": "Visualizations often appear in multiples, either in a single display (e.g., small multiples, dashboard) or across time or space (e.g., slideshow, set of dashboards). However, existing visualization design guidelines typically focus on single rather than multiple views. Solely following these guidelines can lead to effective yet inconsistent views (e.g., the same field has different axes domains across charts), making interpretation slow and error-prone. Moreover, little is known how consistency balances with other design considerations, making it difficult to incorporate consistency mechanisms in visualization authoring software. We present a wizard-of-oz study in which we observed how Tableau users achieve and sacrifice consistency in an exploration-to-presentation visualization design scenario. We extend (from our prior work) a set of encoding-specific constraints defining consistency across multiple views. Using the constraints as a checklist in our study, we observed cases where participants spontaneously maintained consistent encodings and warned cases where consistency was overlooked. In response to the warnings, participants either revised views for consistency or stated why they thought consistency should be overwritten. We categorize participants' actions and responses as constraint validations and exceptions, depicting the relative importance of consistency and other design considerations under various circumstances (e.g., data cardinality, available encoding resources, chart layout). We discuss automatic consistency checking as a constraint-satisfaction problem and provide design implications for communicating inconsistencies to users.",
+   "tldr": "A wizard-of-oz study in which it is observed how Tableau users achieve and sacrifice consistency in an exploration-to-presentation visualization design scenario, and extends a set of encoding-specific constraints defining consistency across multiple views.",
+   "citationCount": 123,
+   "pdf": "https://doi.org/10.31219/osf.io/zm4ub",
+   "url": "https://www.semanticscholar.org/paper/5cd41d1c31395310c349923869792a5705502d9c",
+   "metaSource": "semanticscholar",
+   "matchedByTitle": true,
+   "ids": {
+    "s2": "5cd41d1c31395310c349923869792a5705502d9c",
+    "doi": "10.1109/tvcg.2017.2744198"
+   },
+   "key": "doi:10.1109/tvcg.2017.2744198",
+   "verified": true,
+   "firstSeen": "2026-12-25T15:20:32Z",
    "lastSeen": "2026-12-28T14:21:33Z"
   },
   {
@@ -1591,46 +1638,6 @@
    "verified": true,
    "firstSeen": "2026-12-27T01:57:53Z",
    "lastSeen": "2026-12-27T01:57:53Z"
-  },
-  {
-   "refs": [
-    {
-     "at": "2026-12-25T15:20:32Z",
-     "source": "chat",
-     "project": "storyline-interval-repair",
-     "context": "論文 B の 2.2 節。本文確認、支持（同じ項目は同じ符号化）",
-     "url": null
-    },
-    {
-     "at": "2026-12-27T01:53:21Z",
-     "source": "chat",
-     "project": null,
-     "context": "複数の図の一貫性の制約。違反の段階や重みは定めていない",
-     "url": null
-    }
-   ],
-   "title": "Keeping Multiple Views Consistent: Constraints, Validations, and Exceptions in Visualization Authoring",
-   "authors": [
-    "Zening Qu",
-    "Jessica Hullman"
-   ],
-   "year": 2019,
-   "venue": "IEEE Transactions on Visualization and Computer Graphics",
-   "abstract": "Visualizations often appear in multiples, either in a single display (e.g., small multiples, dashboard) or across time or space (e.g., slideshow, set of dashboards). However, existing visualization design guidelines typically focus on single rather than multiple views. Solely following these guidelines can lead to effective yet inconsistent views (e.g., the same field has different axes domains across charts), making interpretation slow and error-prone. Moreover, little is known how consistency balances with other design considerations, making it difficult to incorporate consistency mechanisms in visualization authoring software. We present a wizard-of-oz study in which we observed how Tableau users achieve and sacrifice consistency in an exploration-to-presentation visualization design scenario. We extend (from our prior work) a set of encoding-specific constraints defining consistency across multiple views. Using the constraints as a checklist in our study, we observed cases where participants spontaneously maintained consistent encodings and warned cases where consistency was overlooked. In response to the warnings, participants either revised views for consistency or stated why they thought consistency should be overwritten. We categorize participants' actions and responses as constraint validations and exceptions, depicting the relative importance of consistency and other design considerations under various circumstances (e.g., data cardinality, available encoding resources, chart layout). We discuss automatic consistency checking as a constraint-satisfaction problem and provide design implications for communicating inconsistencies to users.",
-   "tldr": "A wizard-of-oz study in which it is observed how Tableau users achieve and sacrifice consistency in an exploration-to-presentation visualization design scenario, and extends a set of encoding-specific constraints defining consistency across multiple views.",
-   "citationCount": 123,
-   "pdf": "https://doi.org/10.31219/osf.io/zm4ub",
-   "url": "https://www.semanticscholar.org/paper/5cd41d1c31395310c349923869792a5705502d9c",
-   "metaSource": "semanticscholar",
-   "matchedByTitle": true,
-   "ids": {
-    "s2": "5cd41d1c31395310c349923869792a5705502d9c",
-    "doi": "10.1109/tvcg.2017.2744198"
-   },
-   "key": "doi:10.1109/tvcg.2017.2744198",
-   "verified": true,
-   "firstSeen": "2026-12-25T15:20:32Z",
-   "lastSeen": "2026-12-27T01:53:21Z"
   },
   {
    "refs": [
